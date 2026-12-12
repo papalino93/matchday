@@ -771,7 +771,12 @@
       "italians": true,
       "italyNational": false,
       "tier": null,
-      "tv": [],
+      "tv": [
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
       "description": "Debutto di Perugia, campione in carica, nel Pool B del Mondiale per club in Polonia contro i brasiliani del Sada Cruzeiro.",
       "sources": [
         {
@@ -781,6 +786,10 @@
         {
           "label": "Tuttosport",
           "url": "https://www.tuttosport.com/news/pallavolo/coppe/2026/12/11-153219333/mondiale_per_club_perugia_in_polonia_per_difendere_il_titolo"
+        },
+        {
+          "label": "Napoli Magazine – Mondiale per club 2026 su VBTV",
+          "url": "https://www.napolimagazine.com/altri-sport/articolo/pallavolo-mondiale-per-club-maschile-fivb-2026-dal-15-al-20-dicembre-tutte-le-partite-su-vbtv-11-12-2026"
         }
       ],
       "result": null
@@ -995,7 +1004,12 @@
       "italians": true,
       "italyNational": false,
       "tier": null,
-      "tv": [],
+      "tv": [
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
       "description": "Seconda partita del Pool B del Mondiale per club per Perugia, opposta agli egiziani dell'Al Ahly.",
       "sources": [
         {
@@ -1005,6 +1019,10 @@
         {
           "label": "Tuttosport",
           "url": "https://www.tuttosport.com/news/pallavolo/coppe/2026/12/11-153219333/mondiale_per_club_perugia_in_polonia_per_difendere_il_titolo"
+        },
+        {
+          "label": "Napoli Magazine – Mondiale per club 2026 su VBTV",
+          "url": "https://www.napolimagazine.com/altri-sport/articolo/pallavolo-mondiale-per-club-maschile-fivb-2026-dal-15-al-20-dicembre-tutte-le-partite-su-vbtv-11-12-2026"
         }
       ],
       "result": null
@@ -1047,7 +1065,12 @@
       "italians": true,
       "italyNational": false,
       "tier": null,
-      "tv": [],
+      "tv": [
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
       "description": "Ultima giornata del Pool B per Perugia contro gli indonesiani del Jakarta Bhayangkara Presisi: le prime due del girone vanno in semifinale.",
       "sources": [
         {
@@ -1057,6 +1080,10 @@
         {
           "label": "Tuttosport",
           "url": "https://www.tuttosport.com/news/pallavolo/coppe/2026/12/11-153219333/mondiale_per_club_perugia_in_polonia_per_difendere_il_titolo"
+        },
+        {
+          "label": "Napoli Magazine – Mondiale per club 2026 su VBTV",
+          "url": "https://www.napolimagazine.com/altri-sport/articolo/pallavolo-mondiale-per-club-maschile-fivb-2026-dal-15-al-20-dicembre-tutte-le-partite-su-vbtv-11-12-2026"
         }
       ],
       "result": null
@@ -1322,7 +1349,12 @@
       "italians": true,
       "italyNational": false,
       "tier": null,
-      "tv": [],
+      "tv": [
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
       "description": "Semifinali incrociate tra le prime due dei gironi del Mondiale per club, in programma alle 15:00 e alle 18:30; Perugia vi accede se tra le prime due del Pool B.",
       "sources": [
         {
@@ -1332,6 +1364,10 @@
         {
           "label": "Tuttosport",
           "url": "https://www.tuttosport.com/news/pallavolo/coppe/2026/12/11-153219333/mondiale_per_club_perugia_in_polonia_per_difendere_il_titolo"
+        },
+        {
+          "label": "Napoli Magazine – Mondiale per club 2026 su VBTV",
+          "url": "https://www.napolimagazine.com/altri-sport/articolo/pallavolo-mondiale-per-club-maschile-fivb-2026-dal-15-al-20-dicembre-tutte-le-partite-su-vbtv-11-12-2026"
         }
       ],
       "result": null
@@ -1685,7 +1721,12 @@
       "italians": true,
       "italyNational": false,
       "tier": 2,
-      "tv": [],
+      "tv": [
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
       "description": "Finale per il titolo mondiale per club (la finale per il terzo posto è alle 14:30); Perugia difende il titolo vinto nel 2025 a Belém.",
       "sources": [
         {
@@ -1695,6 +1736,10 @@
         {
           "label": "Tuttosport",
           "url": "https://www.tuttosport.com/news/pallavolo/coppe/2026/12/11-153219333/mondiale_per_club_perugia_in_polonia_per_difendere_il_titolo"
+        },
+        {
+          "label": "Napoli Magazine – Mondiale per club 2026 su VBTV",
+          "url": "https://www.napolimagazine.com/altri-sport/articolo/pallavolo-mondiale-per-club-maschile-fivb-2026-dal-15-al-20-dicembre-tutte-le-partite-su-vbtv-11-12-2026"
         }
       ],
       "result": null

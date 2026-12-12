@@ -33,7 +33,7 @@ export function TodayView() {
   const rest = all.filter((e) => !matchReason(prefs, e));
   const highlight = pickHighlight(prefs, mine);
   const note = dayNote(day);
-  const auto = describeDay(day, mine, all, prefs);
+  const auto = describeDay(day, mine, all, prefs, today);
   const story: DayNote = mine.length && note ? note : auto;
   const weekendOpen = prefs.weekendAll && isWeekend(day);
   const restOpen = weekendOpen || showRest === day;
@@ -75,11 +75,11 @@ export function TodayView() {
               ))}
             </p>
           ) : null}
-          <div className="relative flex flex-wrap gap-2 mt-5 text-xs">
+          {all.length > 0 && <div className="relative flex flex-wrap gap-2 mt-5 text-xs">
             <span className="rounded-full bg-white/[0.07] px-3 py-1.5"><b>{mine.length}</b> per te</span>
             <span className="rounded-full bg-white/[0.07] px-3 py-1.5"><b>{all.length}</b> in totale</span>
             {mine.some((e) => e.italians) && <span className="rounded-full bg-brunswick/70 text-mint px-3 py-1.5">🇮🇹 {mine.filter((e) => e.italians).length} con italiani</span>}
-          </div>
+          </div>}
         </div>
         {highlight && <FeatureCard e={highlight} prefs={prefs} now={now} />}
       </section>

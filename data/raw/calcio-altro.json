@@ -797,12 +797,25 @@
       "italians": false,
       "italyNational": false,
       "tier": null,
-      "tv": [],
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
       "description": "Sfida tra due delle big della Conference League nell'ultima giornata della fase campionato, con le 18 partite in contemporanea.",
       "sources": [
         {
           "label": "UEFA – Conference League 2026/27, tutte le partite della fase campionato",
           "url": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--2026-27-conference-league-all-league-phase-fixtures/"
+        },
+        {
+          "label": "Calcio e Finanza – dove vedere le partite 2026/27",
+          "url": "https://www.calcioefinanza.it/2026/06/20/partite-in-tv-2026-2027-dove-vederle/"
         }
       ],
       "result": null
@@ -858,12 +871,25 @@
       "italians": false,
       "italyNational": false,
       "tier": null,
-      "tv": [],
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
       "description": "Il Brighton chiude ad Atene la fase campionato di Conference League: tutte le 18 gare si giocano in contemporanea.",
       "sources": [
         {
           "label": "UEFA – Conference League 2026/27, tutte le partite della fase campionato",
           "url": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--2026-27-conference-league-all-league-phase-fixtures/"
+        },
+        {
+          "label": "Calcio e Finanza – dove vedere le partite 2026/27",
+          "url": "https://www.calcioefinanza.it/2026/06/20/partite-in-tv-2026-2027-dove-vederle/"
         }
       ],
       "result": null
@@ -882,12 +908,25 @@
       "italians": false,
       "italyNational": false,
       "tier": null,
-      "tv": [],
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
       "description": "Serata europea a Belgrado nell'ultima giornata della fase campionato, con le 18 partite in contemporanea.",
       "sources": [
         {
           "label": "UEFA – Conference League 2026/27, tutte le partite della fase campionato",
           "url": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--2026-27-conference-league-all-league-phase-fixtures/"
+        },
+        {
+          "label": "Calcio e Finanza – dove vedere le partite 2026/27",
+          "url": "https://www.calcioefinanza.it/2026/06/20/partite-in-tv-2026-2027-dove-vederle/"
         }
       ],
       "result": null

@@ -86,7 +86,16 @@
       "italians": true,
       "italyNational": true,
       "tier": null,
-      "tv": [],
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "RaiPlay",
+          "free": true
+        }
+      ],
       "description": "Staffetta mista sui 6500 metri agli Europei di corsa campestre di Belgrado.",
       "sources": [
         {
@@ -96,6 +105,10 @@
         {
           "label": "FIDAL – team guide Belgrado 2026",
           "url": "https://www.fidal.it/upload/files/MEDIA/Italia_Belgrado2026.pdf"
+        },
+        {
+          "label": "OA Sport – Europei di cross 2026: orari e tv",
+          "url": "https://www.oasport.it/2026/12/calendario-europei-atletica-cross-2026-programma-orari-tv-streaming/"
         }
       ],
       "result": null
@@ -121,7 +134,16 @@
       "italians": true,
       "italyNational": true,
       "tier": 2,
-      "tv": [],
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "RaiPlay",
+          "free": true
+        }
+      ],
       "description": "Nadia Battocletti difende il titolo europeo di cross conquistato a Lagoa 2025 (secondo successo consecutivo); in gara anche la classifica a squadre sugli 8 km.",
       "sources": [
         {
@@ -131,6 +153,10 @@
         {
           "label": "FIDAL – team guide Belgrado 2026",
           "url": "https://www.fidal.it/upload/files/MEDIA/Italia_Belgrado2026.pdf"
+        },
+        {
+          "label": "OA Sport – Europei di cross 2026: orari e tv",
+          "url": "https://www.oasport.it/2026/12/calendario-europei-atletica-cross-2026-programma-orari-tv-streaming/"
         }
       ],
       "result": null
@@ -156,7 +182,12 @@
       "italians": true,
       "italyNational": true,
       "tier": null,
-      "tv": [],
+      "tv": [
+        {
+          "name": "RaiPlay",
+          "free": true
+        }
+      ],
       "description": "Gara regina maschile sugli 8 km: lo spagnolo Thierry Ndikumwenayo difende il titolo; l'Italia schiera tra gli altri Chiappinelli.",
       "sources": [
         {
@@ -166,6 +197,10 @@
         {
           "label": "FIDAL – team guide Belgrado 2026",
           "url": "https://www.fidal.it/upload/files/MEDIA/Italia_Belgrado2026.pdf"
+        },
+        {
+          "label": "OA Sport – Europei di cross 2026: orari e tv",
+          "url": "https://www.oasport.it/2026/12/calendario-europei-atletica-cross-2026-programma-orari-tv-streaming/"
         }
       ],
       "result": null

@@ -43,7 +43,9 @@ export function describeDay(
   mine: SportEvent[],
   all: SportEvent[],
   p: Prefs,
+  today?: string,
 ): { headline: string; text: string } {
+  const when = key === today ? "oggi" : longDate(key).toLowerCase();
   if (!all.length) {
     return {
       headline: "Giornata di riposo.",
@@ -54,34 +56,41 @@ export function describeDay(
     const sports = [...new Set(all.map((e) => sportOf(e.sportId).name.toLowerCase()))].slice(0, 4);
     return {
       headline: "Niente di tuo, ma lo sport non si ferma.",
-      text: `Tra i tuoi sport e preferiti oggi non c'è nulla. In calendario però ci sono ${all.length} eventi: ${list(sports)}. Li trovi qui sotto.`,
+      text: `Tra i tuoi sport e preferiti ${when} non c'è nulla. In calendario però ${all.length === 1 ? "c'è un evento" : `ci sono ${all.length} eventi`}: ${list(sports)}. ${all.length === 1 ? "Lo trovi" : "Li trovi"} qui sotto.`,
     };
   }
   const top = pickHighlight(p, mine)!;
-  const first = mine[0];
-  const last = mine[mine.length - 1];
+  // per "si comincia… si chiude…" contano solo gli eventi con l'orario
+  const timed = mine.filter((e) => !e.timeTbd);
+  const first = timed[0];
+  const last = timed[timed.length - 1];
   const sports = [...new Set(mine.map((e) => sportOf(e.sportId).name.toLowerCase()))];
   const italians = mine.filter((e) => e.italians).length;
 
   const headline =
     mine.length === 1
-      ? `${top.title}, ${top.timeTbd ? "(orario da definire)" : `alle ${timeLabel(top)}`}.`
-      : `${top.title} e altri ${mine.length - 1} eventi per te.`;
+      ? `${top.title}${top.timeTbd ? " (orario da definire)" : `, alle ${timeLabel(top)}`}.`
+      : mine.length === 2
+        ? `${top.title} e un altro evento per te.`
+        : `${top.title} e altri ${mine.length - 1} eventi per te.`;
 
   const parts: string[] = [];
   parts.push(
     mine.length === 1
-      ? `Un solo appuntamento oggi: ${top.title}, ${sportPhrase(top)}.`
-      : `${mine.length} appuntamenti tra ${list(sports)}.`,
+      ? `Un solo appuntamento ${when}: ${top.title}, ${sportPhrase(top)}.`
+      : sports.length === 1
+        ? `${mine.length} appuntamenti di ${sports[0]}.`
+        : `${mine.length} appuntamenti tra ${list(sports)}.`,
   );
-  if (mine.length > 1) {
+  if (timed.length > 1) {
     parts.push(
       `Si comincia alle ${timeLabel(first)} con ${first.title}${first.id === last.id ? "" : ` e si chiude alle ${timeLabel(last)} con ${last.title}`}.`,
     );
     if (top.id !== first.id && top.id !== last.id)
       parts.push(`Il momento clou: ${top.title} ${top.timeTbd ? "(orario da definire)" : `alle ${timeLabel(top)}`}.`);
   }
-  if (italians && sports.length > 1) parts.push(`Italiani in gara in ${italians} eventi su ${mine.length}.`);
+  if (italians && sports.length > 1)
+    parts.push(italians === mine.length ? "Italiani in gara in tutti." : `Italiani in gara in ${italians === 1 ? "un evento" : `${italians} eventi`} su ${mine.length}.`);
   if (top.description && mine.length === 1) parts.push(top.description);
   return { headline, text: parts.join(" ") };
 }

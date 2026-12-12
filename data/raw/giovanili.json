@@ -79,7 +79,16 @@
       "italians": true,
       "italyNational": true,
       "tier": 2,
-      "tv": [],
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "RaiPlay",
+          "free": true
+        }
+      ],
       "description": "Gara giovanile sui 5 km agli Europei di corsa campestre di Belgrado, con titolo individuale e classifica a squadre; l'Italia schiera sei atleti. Diretta streaming gratuita su Eurovision Sport (TV italiana non confermata).",
       "sources": [
         {
@@ -89,6 +98,10 @@
         {
           "label": "Stadion Actu – programma Europei cross Belgrado",
           "url": "https://stadion-actu.fr/championnats-deurope-de-cross-country-2026-ou-regarder-les-courses-en-direct-a-belgrade/"
+        },
+        {
+          "label": "OA Sport – Europei di cross 2026: orari e tv",
+          "url": "https://www.oasport.it/2026/12/calendario-europei-atletica-cross-2026-programma-orari-tv-streaming/"
         }
       ],
       "result": null
@@ -114,7 +127,16 @@
       "italians": true,
       "italyNational": true,
       "tier": 2,
-      "tv": [],
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "RaiPlay",
+          "free": true
+        }
+      ],
       "description": "Gara giovanile sui 5 km agli Europei di corsa campestre di Belgrado, con titolo individuale e classifica a squadre; l'Italia schiera sei atleti. Diretta streaming gratuita su Eurovision Sport (TV italiana non confermata).",
       "sources": [
         {
@@ -124,6 +146,10 @@
         {
           "label": "Stadion Actu – programma Europei cross Belgrado",
           "url": "https://stadion-actu.fr/championnats-deurope-de-cross-country-2026-ou-regarder-les-courses-en-direct-a-belgrade/"
+        },
+        {
+          "label": "OA Sport – Europei di cross 2026: orari e tv",
+          "url": "https://www.oasport.it/2026/12/calendario-europei-atletica-cross-2026-programma-orari-tv-streaming/"
         }
       ],
       "result": null
@@ -149,7 +175,16 @@
       "italians": true,
       "italyNational": true,
       "tier": 2,
-      "tv": [],
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "RaiPlay",
+          "free": true
+        }
+      ],
       "description": "Gara giovanile sui 6,5 km agli Europei di corsa campestre di Belgrado, con titolo individuale e classifica a squadre; l'Italia schiera sei atleti. Diretta streaming gratuita su Eurovision Sport (TV italiana non confermata).",
       "sources": [
         {
@@ -159,6 +194,10 @@
         {
           "label": "Stadion Actu – programma Europei cross Belgrado",
           "url": "https://stadion-actu.fr/championnats-deurope-de-cross-country-2026-ou-regarder-les-courses-en-direct-a-belgrade/"
+        },
+        {
+          "label": "OA Sport – Europei di cross 2026: orari e tv",
+          "url": "https://www.oasport.it/2026/12/calendario-europei-atletica-cross-2026-programma-orari-tv-streaming/"
         }
       ],
       "result": null
@@ -184,7 +223,16 @@
       "italians": true,
       "italyNational": true,
       "tier": 2,
-      "tv": [],
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "RaiPlay",
+          "free": true
+        }
+      ],
       "description": "Gara giovanile sui 6,5 km agli Europei di corsa campestre di Belgrado, con titolo individuale e classifica a squadre; l'Italia schiera sei atleti. Diretta streaming gratuita su Eurovision Sport (TV italiana non confermata).",
       "sources": [
         {
@@ -194,6 +242,10 @@
         {
           "label": "Stadion Actu – programma Europei cross Belgrado",
           "url": "https://stadion-actu.fr/championnats-deurope-de-cross-country-2026-ou-regarder-les-courses-en-direct-a-belgrade/"
+        },
+        {
+          "label": "OA Sport – Europei di cross 2026: orari e tv",
+          "url": "https://www.oasport.it/2026/12/calendario-europei-atletica-cross-2026-programma-orari-tv-streaming/"
         }
       ],
       "result": null
