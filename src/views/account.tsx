@@ -1,0 +1,425 @@
+"use client";
+
+import Link from "next/link";
+import { useRouter, useSearchParams } from "next/navigation";
+import { use, useEffect, useRef, useState, type ReactNode } from "react";
+import { browser } from "react-dom";
+import { api, refreshAccount, resetAccount, useAccount, type AccountUser, type Features } from "@/lib/account";
+import { usePrefs } from "@/lib/store";
+import { Toggle } from "@/components/pref-controls";
+import { Skeleton } from "@/components/ui";
+
+const PROD_HOST = "matchday-pi-three.vercel.app";
+
+const MESSAGES: Record<string, { tone: "ok" | "err"; text: string }> = {
+  "ok=welcome": { tone: "ok", text: "Benvenuto! Il tuo account è pronto e le preferenze di questo dispositivo sono già salvate." },
+  "ok=login": { tone: "ok", text: "Bentornato! Preferenze sincronizzate." },
+  "ok=email": { tone: "ok", text: "Accesso effettuato. Preferenze sincronizzate." },
+  "ok=telegram-linked": { tone: "ok", text: "Telegram collegato: ora puoi ricevere i promemoria nella chat del bot." },
+  "err=telegram": { tone: "err", text: "Accesso con Telegram non riuscito o scaduto. Riprova." },
+  "err=telegram-linked": { tone: "err", text: "Questo Telegram è già collegato a un altro account matchday. Esci e accedi con Telegram per usare quell'account." },
+};
+
+function Section({ title, intro, children, id }: { title: string; intro?: ReactNode; children: ReactNode; id: string }) {
+  return (
+    <section aria-labelledby={`${id}-t`} className="rounded-[var(--radius-card)] border border-line bg-navy-900/60 p-5 sm:p-7">
+      <h2 id={`${id}-t`} className="text-xl sm:text-2xl font-black">{title}</h2>
+      {intro && <p className="text-sm text-muted mt-1.5 max-w-2xl leading-relaxed">{intro}</p>}
+      <div className="mt-4">{children}</div>
+    </section>
+  );
+}
+
+function Banner({ tone, children }: { tone: "ok" | "err" | "info"; children: ReactNode }) {
+  const cls =
+    tone === "ok"
+      ? "border-brunswick bg-brunswick/40 text-[#cfeedd]"
+      : tone === "err"
+        ? "border-claret bg-claret/30 text-[#ffd9e6]"
+        : "border-line bg-white/[0.04] text-[#c5cddc]";
+  return (
+    <p role={tone === "err" ? "alert" : "status"} className={`rounded-2xl border px-4 py-3 text-sm leading-relaxed ${cls}`}>
+      {children}
+    </p>
+  );
+}
+
+const btn = "inline-flex items-center justify-center gap-2 rounded-full font-display font-bold text-sm px-5 py-3 transition-colors disabled:opacity-50 disabled:cursor-not-allowed";
+const btnPrimary = `${btn} bg-gold text-navy-950 hover:bg-gold-hi`;
+const btnGhost = `${btn} border border-line hover:border-line-strong text-white`;
+
+/* ---------- Telegram ---------- */
+function TelegramButton({ bot }: { bot: string }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const [host] = useState(() => window.location.host);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || host !== PROD_HOST) return;
+    const s = document.createElement("script");
+    s.src = "https://telegram.org/js/telegram-widget.js?22";
+    s.async = true;
+    s.setAttribute("data-telegram-login", bot);
+    s.setAttribute("data-size", "large");
+    s.setAttribute("data-radius", "999");
+    s.setAttribute("data-auth-url", `${window.location.origin}/api/auth/telegram`);
+    s.setAttribute("data-request-access", "write");
+    s.setAttribute("data-lang", "it");
+    el.appendChild(s);
+    return () => {
+      el.innerHTML = "";
+    };
+  }, [bot, host]);
+  if (host !== PROD_HOST)
+    return (
+      <a href={`https://${PROD_HOST}/account`} className={btnGhost}>
+        Apri matchday sul sito ufficiale per usare Telegram
+      </a>
+    );
+  return <div ref={ref} className="min-h-[46px]" aria-label="Accedi con Telegram" />;
+}
+
+/* ---------- Email ---------- */
+function EmailForm({ cta = "Inviami il link", onSent }: { cta?: string; onSent?: () => void }) {
+  const [email, setEmail] = useState("");
+  const [state, setState] = useState<"idle" | "sending" | "sent" | "error">("idle");
+  const [msg, setMsg] = useState("");
+  async function submit(e: React.FormEvent) {
+    e.preventDefault();
+    setState("sending");
+    const r = await api<{ error?: string }>("/api/auth/email", "POST", { email });
+    if (r.ok) {
+      setState("sent");
+      onSent?.();
+      return;
+    }
+    setState("error");
+    const err = r.data.error;
+    setMsg(
+      err === "invalid_email"
+        ? "Controlla l'indirizzo email."
+        : err === "too_many"
+          ? "Troppe richieste: riprova tra un po'."
+          : err === "email_unavailable"
+            ? "L'accesso via email non è ancora attivo. Usa Telegram oppure riprova più tardi."
+            : err === "already_has_email"
+              ? "Il tuo account ha già un'altra email collegata."
+              : "Invio non riuscito. Riprova tra qualche minuto.",
+    );
+  }
+  if (state === "sent")
+    return (
+      <Banner tone="ok">
+        📬 Fatto! Ti abbiamo scritto a <b>{email}</b>. Apri l&apos;email e tocca &laquo;Accedi a matchday&raquo; entro 15 minuti. Non la trovi? Guarda nello spam o nella cartella Promozioni.{" "}
+        <button type="button" className="underline font-semibold" onClick={() => setState("idle")}>Cambia indirizzo</button>
+      </Banner>
+    );
+  return (
+    <form onSubmit={submit} className="flex flex-col sm:flex-row gap-2.5">
+      <label htmlFor="login-email" className="sr-only">Indirizzo email</label>
+      <input
+        id="login-email"
+        type="email"
+        inputMode="email"
+        autoComplete="email"
+        required
+        value={email}
+        onChange={(e) => setEmail(e.target.value)}
+        placeholder="nome@esempio.it"
+        className="flex-1 min-w-0 rounded-full border border-line bg-navy-950 px-5 py-3 placeholder:text-muted focus:border-gold outline-none"
+      />
+      <button type="submit" className={btnPrimary} disabled={state === "sending"}>
+        {state === "sending" ? "Invio…" : cta}
+      </button>
+      {state === "error" && <p role="alert" className="text-sm text-[#ffb3cc] sm:basis-full">{msg}</p>}
+    </form>
+  );
+}
+
+/* ---------- Push ---------- */
+function b64ToBytes(b64: string) {
+  const pad = "=".repeat((4 - (b64.length % 4)) % 4);
+  const raw = atob((b64 + pad).replace(/-/g, "+").replace(/_/g, "/"));
+  return Uint8Array.from(raw, (c) => c.charCodeAt(0));
+}
+
+function usePushSupport() {
+  const [info] = useState(() => {
+    const ua = navigator.userAgent;
+    const ios = /iPhone|iPad|iPod/.test(ua) || (ua.includes("Mac") && "ontouchend" in document);
+    const standalone = window.matchMedia("(display-mode: standalone)").matches || (navigator as { standalone?: boolean }).standalone === true;
+    const supported = "serviceWorker" in navigator && "PushManager" in window && "Notification" in window;
+    return { ios, standalone, supported };
+  });
+  return info;
+}
+
+function PushControl({ features, onChange }: { features: Features; onChange: () => void }) {
+  const { ios, standalone, supported } = usePushSupport();
+  const [on, setOn] = useState<boolean | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [err, setErr] = useState("");
+
+  useEffect(() => {
+    if (!supported) return;
+    navigator.serviceWorker.ready.then((r) => r.pushManager.getSubscription()).then((s) => setOn(Boolean(s)), () => setOn(false));
+  }, [supported]);
+
+  if (!features.pushKey) return <p className="text-sm text-muted">Le notifiche push saranno disponibili a breve.</p>;
+  if (ios && !standalone)
+    return (
+      <Banner tone="info">
+        📱 Su iPhone e iPad le notifiche funzionano dall&apos;app: in Safari tocca <b>Condividi</b> → <b>Aggiungi alla schermata Home</b>, poi apri matchday dall&apos;icona e torna qui.
+      </Banner>
+    );
+  if (!supported) return <p className="text-sm text-muted">Questo browser non supporta le notifiche push. Usa Telegram per ricevere i promemoria.</p>;
+
+  async function enable() {
+    setBusy(true);
+    setErr("");
+    try {
+      const perm = await Notification.requestPermission();
+      if (perm !== "granted") {
+        setErr("Permesso negato: abilita le notifiche per matchday nelle impostazioni del browser.");
+        return;
+      }
+      const reg = await navigator.serviceWorker.register("/sw.js");
+      await navigator.serviceWorker.ready;
+      const sub =
+        (await reg.pushManager.getSubscription()) ??
+        (await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64ToBytes(features.pushKey!) }));
+      const r = await api("/api/push", "POST", sub.toJSON());
+      if (!r.ok) throw new Error();
+      setOn(true);
+      onChange();
+    } catch {
+      setErr("Attivazione non riuscita. Riprova.");
+    } finally {
+      setBusy(false);
+    }
+  }
+  async function disable() {
+    setBusy(true);
+    const reg = await navigator.serviceWorker.ready;
+    const sub = await reg.pushManager.getSubscription();
+    if (sub) {
+      await api("/api/push", "DELETE", { endpoint: sub.endpoint });
+      await sub.unsubscribe().catch(() => {});
+    }
+    setOn(false);
+    setBusy(false);
+    onChange();
+  }
+  return (
+    <div className="flex flex-wrap items-center gap-3">
+      {on ? (
+        <>
+          <span className="text-sm font-semibold text-[#cfeedd]">✓ Attive su questo dispositivo</span>
+          <button type="button" className={btnGhost} onClick={disable} disabled={busy}>Disattiva qui</button>
+        </>
+      ) : (
+        <button type="button" className={btnPrimary} onClick={enable} disabled={busy || on === null}>
+          🔔 Attiva le notifiche su questo dispositivo
+        </button>
+      )}
+      {err && <p role="alert" className="text-sm text-[#ffb3cc] basis-full">{err}</p>}
+    </div>
+  );
+}
+
+/* ---------- Vista ---------- */
+function Avatar({ user }: { user: AccountUser }) {
+  const initial = (user.name || user.email || "?").trim().charAt(0).toUpperCase();
+  if (user.telegram?.photo)
+    // eslint-disable-next-line @next/next/no-img-element
+    return <img src={user.telegram.photo} alt="" className="size-16 rounded-full object-cover border border-line" />;
+  return <span className="size-16 rounded-full grid place-items-center bg-claret font-display font-black text-2xl">{initial}</span>;
+}
+
+function LoggedOut({ features }: { features: Features }) {
+  return (
+    <div className="space-y-5">
+      <ul className="grid sm:grid-cols-3 gap-3">
+        {[
+          ["🔄", "Ovunque", "Le tue preferenze su telefono, tablet e PC."],
+          ["⏰", "Promemoria", "Un avviso su Telegram o sul telefono prima che inizi."],
+          ["🔒", "Senza password", "Entri con Telegram o con un link via email."],
+        ].map(([i, t, d]) => (
+          <li key={t} className="rounded-2xl border border-line bg-white/[0.03] p-4">
+            <span className="text-2xl" aria-hidden>{i}</span>
+            <p className="font-display font-bold mt-2">{t}</p>
+            <p className="text-sm text-muted mt-0.5">{d}</p>
+          </li>
+        ))}
+      </ul>
+      <Section id="tg" title="Accedi con Telegram" intro="Il modo più rapido: un tocco e sei dentro. Riceverai i promemoria nella chat con @matchday_it_bot.">
+        {features.telegramBot ? <TelegramButton bot={features.telegramBot} /> : <p className="text-sm text-muted">Accesso con Telegram non disponibile al momento.</p>}
+      </Section>
+      <Section id="mail" title="Oppure con la tua email" intro="Ti mandiamo un link: lo apri e sei dentro. Nessuna password da ricordare, e puoi rientrare quando vuoi chiedendo un nuovo link.">
+        <EmailForm />
+      </Section>
+      <p className="text-sm text-muted">
+        Anche senza account matchday funziona: le preferenze restano salvate su questo dispositivo. Leggi l&apos;
+        <Link href="/privacy" className="underline">informativa privacy</Link>.
+      </p>
+    </div>
+  );
+}
+
+function LoggedIn({ user, features, syncedAt }: { user: AccountUser; features: Features; syncedAt: number | null }) {
+  const router = useRouter();
+  const [prefs, update] = usePrefs();
+  const [linkingEmail, setLinkingEmail] = useState(false);
+  const [test, setTest] = useState<"" | "sending" | "done" | "none" | "error">("");
+  const [confirmDelete, setConfirmDelete] = useState(false);
+  const [deleteText, setDeleteText] = useState("");
+  const hasChannel = (user.telegram && user.telegramNotify) || user.pushDevices > 0;
+
+  async function setTgNotify(v: boolean) {
+    await api("/api/me", "PATCH", { telegramNotify: v });
+    refreshAccount();
+  }
+  async function sendTest() {
+    setTest("sending");
+    const r = await api<{ push: number; telegram: boolean }>("/api/push/test", "POST", {});
+    setTest(!r.ok ? "error" : r.data.push > 0 || r.data.telegram ? "done" : "none");
+  }
+  async function logout() {
+    await api("/api/auth/logout", "POST", {});
+    resetAccount();
+    await refreshAccount();
+    router.replace("/account");
+  }
+  async function del() {
+    await api("/api/me", "DELETE", {});
+    resetAccount();
+    await refreshAccount();
+    router.replace("/account");
+  }
+
+  return (
+    <div className="space-y-5">
+      <div className="flex items-center gap-4">
+        <Avatar user={user} />
+        <div className="min-w-0">
+          <p className="text-2xl font-black truncate">{user.name || "Il tuo account"}</p>
+          <p className="text-sm text-muted truncate">
+            {[user.telegram && `Telegram${user.telegram.username ? ` @${user.telegram.username}` : ""}`, user.email].filter(Boolean).join(" · ")}
+          </p>
+          <p className="text-xs text-[#9fd9bb] mt-1">
+            ● Preferenze sincronizzate{syncedAt ? ` alle ${new Date(syncedAt).toLocaleTimeString("it-IT", { hour: "2-digit", minute: "2-digit" })}` : ""}
+          </p>
+        </div>
+      </div>
+
+      <Section id="notifiche" title="Promemoria" intro="Ti avvisiamo prima degli eventi con la campanella 🔔 attiva e di quelli delle tue squadre e dei tuoi atleti preferiti.">
+        <div className="divide-y divide-line">
+          <div className="flex flex-wrap items-center justify-between gap-3 pb-4">
+            <label htmlFor="lead" className="font-semibold">Avvisami</label>
+            <select
+              id="lead"
+              value={prefs.reminderMinutes}
+              onChange={(e) => update((p) => ({ ...p, reminderMinutes: Number(e.target.value) }))}
+              className="rounded-full border border-line bg-navy-950 px-4 py-2.5 focus:border-gold outline-none"
+            >
+              {[5, 10, 15, 30, 60, 120].map((m) => (
+                <option key={m} value={m}>{m < 60 ? `${m} minuti prima` : m === 60 ? "1 ora prima" : "2 ore prima"}</option>
+              ))}
+            </select>
+          </div>
+          <div className="py-4">
+            <p className="font-semibold mb-1">Telegram</p>
+            {user.telegram ? (
+              <Toggle id="tg-notify" checked={user.telegramNotify} onChange={setTgNotify} label="Messaggi da @matchday_it_bot" hint="Arrivano nella chat del bot, su tutti i tuoi dispositivi." />
+            ) : (
+              <div className="space-y-2">
+                <p className="text-sm text-muted">Collega Telegram per ricevere i promemoria in chat.</p>
+                {features.telegramBot && <TelegramButton bot={features.telegramBot} />}
+              </div>
+            )}
+          </div>
+          <div className="py-4">
+            <p className="font-semibold mb-2">Notifiche sul dispositivo</p>
+            <PushControl features={features} onChange={refreshAccount} />
+            {user.pushDevices > 0 && <p className="text-xs text-muted mt-2">Dispositivi attivi: {user.pushDevices}</p>}
+          </div>
+          <div className="pt-4 flex flex-wrap items-center gap-3">
+            <button type="button" className={btnGhost} onClick={sendTest} disabled={!hasChannel || test === "sending"}>
+              Invia una notifica di prova
+            </button>
+            {test === "done" && <span role="status" className="text-sm text-[#cfeedd]">Inviata! Controlla il telefono.</span>}
+            {test === "none" && <span role="status" className="text-sm text-muted">Nessun canale attivo: collega Telegram o attiva le notifiche.</span>}
+            {test === "error" && <span role="alert" className="text-sm text-[#ffb3cc]">Non riuscita, riprova tra poco.</span>}
+            {!hasChannel && <span className="text-sm text-muted">Attiva almeno un canale qui sopra.</span>}
+          </div>
+        </div>
+      </Section>
+
+      <Section id="accesso" title="Modi per entrare" intro="Collegali entrambi: se perdi l'accesso a uno, entri con l'altro.">
+        <ul className="divide-y divide-line">
+          <li className="py-3 flex flex-wrap items-center justify-between gap-3">
+            <span><b>Telegram</b> <span className="text-muted text-sm">{user.telegram ? `collegato${user.telegram.username ? ` · @${user.telegram.username}` : ""}` : "non collegato"}</span></span>
+            {!user.telegram && features.telegramBot && <TelegramButton bot={features.telegramBot} />}
+          </li>
+          <li className="py-3">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <span><b>Email</b> <span className="text-muted text-sm">{user.email ?? "non collegata"}</span></span>
+              {!user.email && !linkingEmail && <button type="button" className={btnGhost} onClick={() => setLinkingEmail(true)}>Collega email</button>}
+            </div>
+            {!user.email && linkingEmail && <div className="mt-3"><EmailForm cta="Invia link di conferma" /></div>}
+          </li>
+        </ul>
+      </Section>
+
+      <Section id="esci" title="Sessione e dati">
+        <div className="flex flex-wrap gap-3">
+          <button type="button" className={btnGhost} onClick={logout}>Esci da questo dispositivo</button>
+          <Link href="/preferenze#dati" className={btnGhost}>Esporta le preferenze</Link>
+          {!confirmDelete && <button type="button" className={`${btnGhost} text-[#ffb3cc]`} onClick={() => setConfirmDelete(true)}>Elimina account</button>}
+        </div>
+        {confirmDelete && (
+          <div className="mt-4 rounded-2xl border border-claret bg-claret/15 p-4 space-y-3">
+            <p className="text-sm">Eliminiamo l&apos;account, le preferenze salvate e i dispositivi collegati. Su questo dispositivo le preferenze restano. Per confermare scrivi <b>ELIMINA</b>.</p>
+            <div className="flex flex-col sm:flex-row gap-2.5">
+              <label htmlFor="del" className="sr-only">Scrivi ELIMINA per confermare</label>
+              <input id="del" value={deleteText} onChange={(e) => setDeleteText(e.target.value)} autoComplete="off"
+                className="flex-1 min-w-0 rounded-full border border-line bg-navy-950 px-5 py-3 focus:border-gold outline-none" />
+              <button type="button" className={`${btn} bg-claret text-white`} disabled={deleteText.trim().toUpperCase() !== "ELIMINA"} onClick={del}>Elimina per sempre</button>
+              <button type="button" className={btnGhost} onClick={() => setConfirmDelete(false)}>Annulla</button>
+            </div>
+          </div>
+        )}
+      </Section>
+    </div>
+  );
+}
+
+export function AccountView() {
+  use(browser("L'account si gestisce nel browser."));
+  const { status, user, features, syncedAt } = useAccount();
+  const params = useSearchParams();
+  const key = ["ok", "err"].map((k) => (params.get(k) ? `${k}=${params.get(k)}` : "")).find(Boolean) ?? "";
+  const msg = MESSAGES[key];
+
+  return (
+    <div className="pt-6 sm:pt-10 max-w-3xl mx-auto space-y-5">
+      <header>
+        <p className="tag text-gold-hi">Account</p>
+        <h1 className="text-3xl sm:text-4xl font-black mt-1">{user ? "Il tuo matchday" : "Porta matchday ovunque"}</h1>
+        {!user && status !== "loading" && <p className="text-muted mt-2 max-w-xl">Crea un account gratuito in pochi secondi: preferenze sincronizzate e promemoria prima di ogni evento che ti interessa.</p>}
+      </header>
+      {msg && <Banner tone={msg.tone}>{msg.text}</Banner>}
+      {status === "loading" ? (
+        <div className="space-y-4">
+          <Skeleton className="h-24" />
+          <Skeleton className="h-40" />
+        </div>
+      ) : status === "offline" ? (
+        <Banner tone="err">Non riesco a raggiungere il server. Controlla la connessione e riprova.</Banner>
+      ) : user ? (
+        <LoggedIn user={user} features={features} syncedAt={syncedAt} />
+      ) : (
+        <LoggedOut features={features} />
+      )}
+    </div>
+  );
+}

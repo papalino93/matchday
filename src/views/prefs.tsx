@@ -124,6 +124,10 @@ export function PrefsView() {
           <div className="mt-4 border-t border-line">
             <Toggle id="italy" checked={prefs.italyNational} onChange={(v) => update((p) => ({ ...p, italyNational: v }))}
               label="🇮🇹 Segui tutte le nazionali italiane" hint="Partite e gare delle nazionali in ogni sport, maschili e femminili." />
+            {prefs.italyNational && (
+              <Toggle id="italy-youth" checked={prefs.italyYouth} onChange={(v) => update((p) => ({ ...p, italyYouth: v }))}
+                label="Anche le giovanili" hint="Under 21, Under 19, Under 17 e juniores: finali mondiali ed europee comprese." />
+            )}
           </div>
         </Card>
 

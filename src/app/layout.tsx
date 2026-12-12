@@ -3,6 +3,7 @@ import { Montserrat, Open_Sans } from "next/font/google";
 import "./globals.css";
 import { Suspense } from "react";
 import { HeaderInner, SiteHeader, TabBar, TabBarInner } from "@/components/nav";
+import { AccountSync } from "@/components/account-sync";
 import { SiteFooter } from "@/components/footer";
 
 const montserrat = Montserrat({
@@ -56,6 +57,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </Suspense>
         <main className="flex-1 w-full max-w-[1200px] mx-auto px-4 sm:px-6 pb-28 md:pb-12">{children}</main>
         <SiteFooter />
+        <AccountSync />
         <Suspense fallback={<TabBarInner path="" />}>
           <TabBar />
         </Suspense>

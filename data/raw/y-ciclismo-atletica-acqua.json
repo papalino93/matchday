@@ -1,0 +1,3753 @@
+{
+  "generatedAt": "2026-12-12T21:00:00+01:00",
+  "notes": "Periodo 11/01/2027-12/12/2027. Fonti consultate il 12/12/2026. Orari in ora italiana: Mondiali di atletica dal timetable ufficiale World Athletics (ora locale Pechino −6 h); Mondiali ciclocross dal programma ufficiale Ostenda 2027 (stesso fuso). Tutti gli altri eventi senza orario (time null, timeTbd true). TV: nessun canale italiano verificato per il 2027, tv sempre vuoto. Giro d'Italia: tutte le 21 tappe (LaPresse + Sky). Tour de France: elenco tappe da Hedgehog Cycling, coerente con BikeRadar/AP; incluse solo partenza, crono, arrivi in salita/tappe chiave e Parigi; il primo giorno di riposo (trasferimento, probabile 5 luglio) non è esplicitato dalla fonte. Vuelta: solo partenza (4/9 Santiago de Compostela) e arrivo (26/9 Madrid); il percorso completo sarà presentato il 14/01/2027. Tirreno-Adriatico e Il Lombardia: percorsi 2027 non ancora noti (venue null). Classiche femminili: inserite Strade Bianche, Sanremo, Fiandre e Liegi (stessa data degli uomini secondo Cyclingnews); esclusa la Parigi-Roubaix Femmes perché la data (11/4 per Cyclingnews) potrebbe essere il sabato precedente. Mondiali di ciclismo Alta Savoia (24/8-5/9): date per giorno ricavate dal PDF ufficiale UCI del 20/07/2026 (crono élite 1/9, staffetta mista 2/9); Mondiali pista élite 26-30/8 a Saint-Quentin-en-Yvelines. Europei su pista 2027: non trovati (lacuna). Diamond League: 15 tappe dal calendario ufficiale; la Finale non è etichettata esplicitamente, ma Zurigo (25-26/8) è l'unica tappa su due giorni e il regolamento prevede 14 tappe + Finale di due giorni: indicata come Finale per deduzione. 'italians' true solo per il Golden Gala (presenza azzurra nelle altre tappe non verificabile). Mondiali indoor di atletica: non previsti nel 2027; Europei indoor Valencia 4-7/3 (programma per sessione, senza orari). Maratone: Tokyo, Boston, Londra (su due giorni 24-25/4, giornata élite non indicata: dateApprox), Berlino, Chicago dai siti ufficiali; New York e Sydney 2027 non verificate (lacuna). Mondiali di nuoto Budapest 26/6-18/7: World Aquatics ha pubblicato solo le finestre per disciplina, non il programma giornaliero delle finali; inseriti inizio/fine di ogni disciplina. Europei di nuoto in vasca lunga non previsti nel 2027 (prossimi 2028); Europei in vasca corta 2027 non trovati. Inseriti Europei di acque libere ad Alghero (19-22/5). Settecolli 16-19/6 dal sito Federnuoto. Champions League pallanuoto: Final Four 2027 senza data/sede annunciate (lacuna); sorteggio dei quarti il 18/12/2026. Nota: il budget di ricerche web si è esaurito durante la raccolta; le ultime verifiche sono state fatte solo su siti ufficiali e Wikipedia.",
+  "newCompetitions": [
+    {
+      "id": "grandi-giri-donne",
+      "name": "Grandi giri femminili · Giro Women, Tour Femmes",
+      "sportId": "ciclismo",
+      "tier": 1
+    },
+    {
+      "id": "mondiali-pista",
+      "name": "Mondiali di ciclismo su pista",
+      "sportId": "ciclismo",
+      "tier": 2
+    },
+    {
+      "id": "mondiali-ciclocross",
+      "name": "Mondiali di ciclocross",
+      "sportId": "ciclismo",
+      "tier": 2
+    },
+    {
+      "id": "europei-atletica-indoor",
+      "name": "Europei di atletica indoor",
+      "sportId": "atletica",
+      "tier": 2
+    },
+    {
+      "id": "maratone-major",
+      "name": "Maratone major",
+      "sportId": "atletica",
+      "tier": 1
+    }
+  ],
+  "events": [
+    {
+      "sportId": "ciclismo",
+      "competitionId": "ciclocross",
+      "date": "2027-01-17",
+      "time": null,
+      "title": "Coppa del Mondo di ciclocross – Benidorm",
+      "home": null,
+      "away": null,
+      "phase": "Benidorm",
+      "venue": "Benidorm (Spagna)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Prova di Coppa del Mondo di ciclocross, gare élite maschili e femminili.",
+      "sources": [
+        {
+          "label": "UCI Cyclo-cross World Cup – calendario 2026-27",
+          "url": "https://www.ucicyclocrossworldcup.com/en/news/discover-the-calendar-of-the-2026-2027-uci-cyclo-cross-world-cup"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "ciclocross",
+      "date": "2027-01-23",
+      "time": null,
+      "title": "Coppa del Mondo di ciclocross – Hamme",
+      "home": null,
+      "away": null,
+      "phase": "Hamme",
+      "venue": "Hamme (Belgio)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Prova di Coppa del Mondo di ciclocross, gare élite maschili e femminili.",
+      "sources": [
+        {
+          "label": "UCI Cyclo-cross World Cup – calendario 2026-27",
+          "url": "https://www.ucicyclocrossworldcup.com/en/news/discover-the-calendar-of-the-2026-2027-uci-cyclo-cross-world-cup"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "ciclocross",
+      "date": "2027-01-24",
+      "time": null,
+      "title": "Coppa del Mondo di ciclocross – Hoogerheide",
+      "home": null,
+      "away": null,
+      "phase": "Hoogerheide",
+      "venue": "Hoogerheide (Paesi Bassi)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima prova della Coppa del Mondo 2026-27: si assegnano le classifiche finali.",
+      "sources": [
+        {
+          "label": "UCI Cyclo-cross World Cup – calendario 2026-27",
+          "url": "https://www.ucicyclocrossworldcup.com/en/news/discover-the-calendar-of-the-2026-2027-uci-cyclo-cross-world-cup"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "mondiali-ciclocross",
+      "date": "2027-01-29",
+      "time": "12:35",
+      "title": "Mondiali di ciclocross: staffetta a squadre",
+      "home": null,
+      "away": null,
+      "phase": "Ostenda",
+      "venue": "Ippodromo Wellington e spiaggia, Ostenda (Belgio)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Apertura dei Mondiali di ciclocross di Ostenda (29-31 gennaio) con la team relay mista.",
+      "sources": [
+        {
+          "label": "Ostend 2027 – programma Mondiali ciclocross",
+          "url": "https://www.ostend2027.com/en/programme"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "mondiali-ciclocross",
+      "date": "2027-01-30",
+      "time": "15:10",
+      "title": "Mondiali di ciclocross: élite femminile",
+      "home": null,
+      "away": null,
+      "phase": "Ostenda",
+      "venue": "Ippodromo Wellington e spiaggia, Ostenda (Belgio)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Titolo iridato élite donne sul tracciato di 3,4 km tra ippodromo e spiaggia. In mattinata juniores donne (11:05) e U23 uomini (13:10).",
+      "sources": [
+        {
+          "label": "Ostend 2027 – programma Mondiali ciclocross",
+          "url": "https://www.ostend2027.com/en/programme"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "mondiali-ciclocross",
+      "date": "2027-01-31",
+      "time": "15:10",
+      "title": "Mondiali di ciclocross: élite maschile",
+      "home": null,
+      "away": null,
+      "phase": "Ostenda",
+      "venue": "Ippodromo Wellington e spiaggia, Ostenda (Belgio)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Gara conclusiva dei Mondiali: maglia iridata élite uomini. In giornata anche juniores uomini (11:05) e U23 donne (13:10).",
+      "sources": [
+        {
+          "label": "Ostend 2027 – programma Mondiali ciclocross",
+          "url": "https://www.ostend2027.com/en/programme"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "europei-atletica-indoor",
+      "date": "2027-03-04",
+      "time": null,
+      "title": "Europei indoor di atletica: giornata inaugurale",
+      "home": null,
+      "away": null,
+      "phase": "Valencia",
+      "venue": "Palau Velòdrom Lluís Puig, Valencia (Spagna)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Cerimonia d'apertura e prime qualificazioni (alto e lungo uomini, asta e triplo donne) nella sessione serale di giovedì.",
+      "sources": [
+        {
+          "label": "European Athletics – programma Valencia 2027 (PDF)",
+          "url": "https://european-athletics.directus.app/assets/5bee2292-86d8-40bd-9f60-194d4823f3b3/Competition_Schedule_by_session_Valencia2027.pdf"
+        },
+        {
+          "label": "Wikipedia – Europei indoor 2027",
+          "url": "https://en.wikipedia.org/wiki/2027_European_Athletics_Indoor_Championships"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "europei-atletica-indoor",
+      "date": "2027-03-05",
+      "time": null,
+      "title": "Europei indoor di atletica: finali del venerdì",
+      "home": null,
+      "away": null,
+      "phase": "Valencia",
+      "venue": "Palau Velòdrom Lluís Puig, Valencia (Spagna)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "In serata finali di 1500 m uomini e donne, lungo uomini, 60 hs donne e triplo donne.",
+      "sources": [
+        {
+          "label": "European Athletics – programma Valencia 2027 (PDF)",
+          "url": "https://european-athletics.directus.app/assets/5bee2292-86d8-40bd-9f60-194d4823f3b3/Competition_Schedule_by_session_Valencia2027.pdf"
+        },
+        {
+          "label": "Wikipedia – Europei indoor 2027",
+          "url": "https://en.wikipedia.org/wiki/2027_European_Athletics_Indoor_Championships"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "world-tour",
+      "date": "2027-03-06",
+      "time": null,
+      "title": "Strade Bianche",
+      "home": null,
+      "away": null,
+      "phase": "Siena",
+      "venue": "Siena",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "La classica degli sterrati toscani apre la stagione WorldTour italiana con arrivo a Siena.",
+      "sources": [
+        {
+          "label": "Domestique – calendario UCI WorldTour 2027",
+          "url": "https://www.domestiquecycling.com/en/2027-uci-worldtour-calendar/"
+        },
+        {
+          "label": "Cyclingnews – calendari WorldTour 2027",
+          "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "world-tour",
+      "date": "2027-03-06",
+      "time": null,
+      "title": "Strade Bianche Women",
+      "home": null,
+      "away": null,
+      "phase": "Siena",
+      "venue": "Siena",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Edizione femminile della classica degli sterrati, nello stesso giorno degli uomini.",
+      "sources": [
+        {
+          "label": "Cyclingnews – calendari WorldTour 2027",
+          "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "europei-atletica-indoor",
+      "date": "2027-03-06",
+      "time": null,
+      "title": "Europei indoor di atletica: finali del sabato",
+      "home": null,
+      "away": null,
+      "phase": "Valencia",
+      "venue": "Palau Velòdrom Lluís Puig, Valencia (Spagna)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Al mattino finali di 400 m uomini e donne e alto uomini; in serata 60 m uomini, triplo uomini, eptathlon, asta e peso donne e 4x400 mista.",
+      "sources": [
+        {
+          "label": "European Athletics – programma Valencia 2027 (PDF)",
+          "url": "https://european-athletics.directus.app/assets/5bee2292-86d8-40bd-9f60-194d4823f3b3/Competition_Schedule_by_session_Valencia2027.pdf"
+        },
+        {
+          "label": "Wikipedia – Europei indoor 2027",
+          "url": "https://en.wikipedia.org/wiki/2027_European_Athletics_Indoor_Championships"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "europei-atletica-indoor",
+      "date": "2027-03-07",
+      "time": null,
+      "title": "Europei indoor di atletica: finali della domenica",
+      "home": null,
+      "away": null,
+      "phase": "Valencia",
+      "venue": "Palau Velòdrom Lluís Puig, Valencia (Spagna)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Giornata conclusiva: lungo donne e 3000 m al mattino; in serata 800 m, 60 hs uomini, asta e peso uomini, 60 m donne, alto donne, pentathlon e staffette 4x400.",
+      "sources": [
+        {
+          "label": "European Athletics – programma Valencia 2027 (PDF)",
+          "url": "https://european-athletics.directus.app/assets/5bee2292-86d8-40bd-9f60-194d4823f3b3/Competition_Schedule_by_session_Valencia2027.pdf"
+        },
+        {
+          "label": "Wikipedia – Europei indoor 2027",
+          "url": "https://en.wikipedia.org/wiki/2027_European_Athletics_Indoor_Championships"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "maratone-major",
+      "date": "2027-03-07",
+      "time": null,
+      "title": "Maratona di Tokyo",
+      "home": null,
+      "away": null,
+      "phase": "Tokyo",
+      "venue": "Tokyo (Giappone)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Prima major della stagione 2027.",
+      "sources": [
+        {
+          "label": "Tokyo Marathon – sito ufficiale",
+          "url": "https://www.marathon.tokyo/en/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "world-tour",
+      "date": "2027-03-08",
+      "time": null,
+      "title": "Tirreno-Adriatico: 1ª tappa",
+      "home": null,
+      "away": null,
+      "phase": "1ª tappa",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Al via la Corsa dei Due Mari (8-14 marzo), banco di prova verso la Milano-Sanremo. Percorso 2027 non ancora presentato.",
+      "sources": [
+        {
+          "label": "Domestique – calendario UCI WorldTour 2027",
+          "url": "https://www.domestiquecycling.com/en/2027-uci-worldtour-calendar/"
+        },
+        {
+          "label": "Cyclingnews – calendari WorldTour 2027",
+          "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "world-tour",
+      "date": "2027-03-14",
+      "time": null,
+      "title": "Tirreno-Adriatico: ultima tappa",
+      "home": null,
+      "away": null,
+      "phase": "7ª tappa",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Giornata conclusiva della Tirreno-Adriatico con l'assegnazione del Tridente. Percorso 2027 non ancora presentato.",
+      "sources": [
+        {
+          "label": "Domestique – calendario UCI WorldTour 2027",
+          "url": "https://www.domestiquecycling.com/en/2027-uci-worldtour-calendar/"
+        },
+        {
+          "label": "Cyclingnews – calendari WorldTour 2027",
+          "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "monumenti",
+      "date": "2027-03-20",
+      "time": null,
+      "title": "Milano-Sanremo",
+      "home": null,
+      "away": null,
+      "phase": "Sanremo",
+      "venue": "Arrivo a Sanremo",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "La Classicissima di primavera, primo Monumento della stagione e corsa più lunga del calendario.",
+      "sources": [
+        {
+          "label": "Domestique – calendario UCI WorldTour 2027",
+          "url": "https://www.domestiquecycling.com/en/2027-uci-worldtour-calendar/"
+        },
+        {
+          "label": "Cyclingnews – calendari WorldTour 2027",
+          "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "monumenti",
+      "date": "2027-03-20",
+      "time": null,
+      "title": "Milano-Sanremo Women",
+      "home": null,
+      "away": null,
+      "phase": "Sanremo",
+      "venue": "Arrivo a Sanremo",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Edizione femminile della Classicissima, nel calendario Women's WorldTour lo stesso giorno degli uomini.",
+      "sources": [
+        {
+          "label": "Cyclingnews – calendari WorldTour 2027",
+          "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "monumenti",
+      "date": "2027-04-04",
+      "time": null,
+      "title": "Giro delle Fiandre",
+      "home": null,
+      "away": null,
+      "phase": "Fiandre (Belgio)",
+      "venue": "Fiandre (Belgio)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ronde van Vlaanderen, il Monumento del pavé e dei muri fiamminghi.",
+      "sources": [
+        {
+          "label": "Domestique – calendario UCI WorldTour 2027",
+          "url": "https://www.domestiquecycling.com/en/2027-uci-worldtour-calendar/"
+        },
+        {
+          "label": "Cyclingnews – calendari WorldTour 2027",
+          "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "monumenti",
+      "date": "2027-04-04",
+      "time": null,
+      "title": "Giro delle Fiandre femminile",
+      "home": null,
+      "away": null,
+      "phase": "Fiandre (Belgio)",
+      "venue": "Fiandre (Belgio)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ronde van Vlaanderen femminile, nello stesso giorno della gara maschile.",
+      "sources": [
+        {
+          "label": "Cyclingnews – calendari WorldTour 2027",
+          "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "monumenti",
+      "date": "2027-04-11",
+      "time": null,
+      "title": "Parigi-Roubaix",
+      "home": null,
+      "away": null,
+      "phase": "Roubaix (Francia)",
+      "venue": "Arrivo al velodromo di Roubaix",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "L'Inferno del Nord, terzo Monumento stagionale con i settori in pavé del nord della Francia.",
+      "sources": [
+        {
+          "label": "Domestique – calendario UCI WorldTour 2027",
+          "url": "https://www.domestiquecycling.com/en/2027-uci-worldtour-calendar/"
+        },
+        {
+          "label": "Cyclingnews – calendari WorldTour 2027",
+          "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "maratone-major",
+      "date": "2027-04-19",
+      "time": null,
+      "title": "Maratona di Boston",
+      "home": null,
+      "away": null,
+      "phase": "Boston",
+      "venue": "Boston (Stati Uniti)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "131ª edizione della maratona più antica del circuito major, nel Patriots' Day.",
+      "sources": [
+        {
+          "label": "B.A.A. – Boston Marathon",
+          "url": "https://www.baa.org/races/boston-marathon"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "maratone-major",
+      "date": "2027-04-24",
+      "time": null,
+      "title": "Maratona di Londra (24-25 aprile)",
+      "home": null,
+      "away": null,
+      "phase": "Londra",
+      "venue": "Londra (Regno Unito)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Per la prima e unica volta la maratona di Londra si corre su due giorni (sabato 24 e domenica 25 aprile) con 100.000 partecipanti; giornata delle gare élite non ancora indicata.",
+      "sources": [
+        {
+          "label": "TCS London Marathon – sito ufficiale",
+          "url": "https://www.tcslondonmarathon.com/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true,
+      "dateApprox": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "monumenti",
+      "date": "2027-04-25",
+      "time": null,
+      "title": "Liegi-Bastogne-Liegi",
+      "home": null,
+      "away": null,
+      "phase": "Liegi (Belgio)",
+      "venue": "Liegi (Belgio)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "La Doyenne chiude la campagna delle classiche delle Ardenne.",
+      "sources": [
+        {
+          "label": "Domestique – calendario UCI WorldTour 2027",
+          "url": "https://www.domestiquecycling.com/en/2027-uci-worldtour-calendar/"
+        },
+        {
+          "label": "Cyclingnews – calendari WorldTour 2027",
+          "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "monumenti",
+      "date": "2027-04-25",
+      "time": null,
+      "title": "Liegi-Bastogne-Liegi femminile",
+      "home": null,
+      "away": null,
+      "phase": "Liegi (Belgio)",
+      "venue": "Liegi (Belgio)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Edizione femminile della Doyenne, lo stesso giorno della gara maschile.",
+      "sources": [
+        {
+          "label": "Cyclingnews – calendari WorldTour 2027",
+          "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "diamond-league",
+      "date": "2027-05-07",
+      "time": null,
+      "title": "Diamond League: Doha",
+      "home": null,
+      "away": null,
+      "phase": "Doha",
+      "venue": "Doha (Qatar)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa d'apertura della Diamond League 2027.",
+      "sources": [
+        {
+          "label": "Diamond League – calendario 2027",
+          "url": "https://www.diamondleague.com/calendar/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-05-08",
+      "time": null,
+      "title": "Giro d'Italia, 1ª tappa: Trieste – Trieste",
+      "home": null,
+      "away": null,
+      "phase": "1ª tappa",
+      "venue": "Trieste → Trieste (172 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Grande Partenza da Trieste con tre brevi GPM nel finale: in palio la prima maglia rosa del 110° Giro.",
+      "sources": [
+        {
+          "label": "LaPresse – Giro d'Italia 2027, tappe e percorso",
+          "url": "https://www.lapresse.it/sport/ciclismo/2026/11/03/giro-ditalia-2027-ecco-tappe-e-percorso-da-trieste-a-roma-con-8-arrivi-in-salita/"
+        },
+        {
+          "label": "Sky Sport – Giro d'Italia 2027, percorso e tappe",
+          "url": "https://sport.sky.it/ciclismo/2026/11/03/giro-d-italia-2027-percorso-tappe"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-05-09",
+      "time": null,
+      "title": "Giro d'Italia, 2ª tappa: Lubiana – Capodistria (Koper)",
+      "home": null,
+      "away": null,
+      "phase": "2ª tappa",
+      "venue": "Lubiana → Capodistria (Koper) (166 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Seconda tappa interamente in Slovenia, con GPM nel finale.",
+      "sources": [
+        {
+          "label": "LaPresse – Giro d'Italia 2027, tappe e percorso",
+          "url": "https://www.lapresse.it/sport/ciclismo/2026/11/03/giro-ditalia-2027-ecco-tappe-e-percorso-da-trieste-a-roma-con-8-arrivi-in-salita/"
+        },
+        {
+          "label": "Sky Sport – Giro d'Italia 2027, percorso e tappe",
+          "url": "https://sport.sky.it/ciclismo/2026/11/03/giro-d-italia-2027-percorso-tappe"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-05-10",
+      "time": null,
+      "title": "Giro d'Italia, 3ª tappa: Cervignano del Friuli – Possagno",
+      "home": null,
+      "away": null,
+      "phase": "3ª tappa",
+      "venue": "Cervignano del Friuli → Possagno (163 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Rientro in Italia verso il Veneto con Santa Maria della Vittoria e Forcella Mostaccin.",
+      "sources": [
+        {
+          "label": "LaPresse – Giro d'Italia 2027, tappe e percorso",
+          "url": "https://www.lapresse.it/sport/ciclismo/2026/11/03/giro-ditalia-2027-ecco-tappe-e-percorso-da-trieste-a-roma-con-8-arrivi-in-salita/"
+        },
+        {
+          "label": "Sky Sport – Giro d'Italia 2027, percorso e tappe",
+          "url": "https://sport.sky.it/ciclismo/2026/11/03/giro-d-italia-2027-percorso-tappe"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-05-11",
+      "time": null,
+      "title": "Giro d'Italia, 4ª tappa: Argenta – Misano Adriatico (Autodromo Marco Simoncelli)",
+      "home": null,
+      "away": null,
+      "phase": "4ª tappa",
+      "venue": "Argenta → Misano Adriatico (Autodromo Marco Simoncelli) (151 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa piatta con arrivo sul circuito di Misano: occasione per i velocisti.",
+      "sources": [
+        {
+          "label": "LaPresse – Giro d'Italia 2027, tappe e percorso",
+          "url": "https://www.lapresse.it/sport/ciclismo/2026/11/03/giro-ditalia-2027-ecco-tappe-e-percorso-da-trieste-a-roma-con-8-arrivi-in-salita/"
+        },
+        {
+          "label": "Sky Sport – Giro d'Italia 2027, percorso e tappe",
+          "url": "https://sport.sky.it/ciclismo/2026/11/03/giro-d-italia-2027-percorso-tappe"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-05-12",
+      "time": null,
+      "title": "Giro d'Italia, 5ª tappa: Filottrano – Sarnano-Sassotetto",
+      "home": null,
+      "away": null,
+      "phase": "5ª tappa",
+      "venue": "Filottrano → Sarnano-Sassotetto (139 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Primo arrivo in salita: 13,1 km al 7,4% medio con punte del 14%.",
+      "sources": [
+        {
+          "label": "LaPresse – Giro d'Italia 2027, tappe e percorso",
+          "url": "https://www.lapresse.it/sport/ciclismo/2026/11/03/giro-ditalia-2027-ecco-tappe-e-percorso-da-trieste-a-roma-con-8-arrivi-in-salita/"
+        },
+        {
+          "label": "Sky Sport – Giro d'Italia 2027, percorso e tappe",
+          "url": "https://sport.sky.it/ciclismo/2026/11/03/giro-d-italia-2027-percorso-tappe"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-05-13",
+      "time": null,
+      "title": "Giro d'Italia, 6ª tappa: Alba Adriatica – Lanciano",
+      "home": null,
+      "away": null,
+      "phase": "6ª tappa",
+      "venue": "Alba Adriatica → Lanciano (148 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Frazione abruzzese mossa con i GPM di Chieti e Ripa Teatina.",
+      "sources": [
+        {
+          "label": "LaPresse – Giro d'Italia 2027, tappe e percorso",
+          "url": "https://www.lapresse.it/sport/ciclismo/2026/11/03/giro-ditalia-2027-ecco-tappe-e-percorso-da-trieste-a-roma-con-8-arrivi-in-salita/"
+        },
+        {
+          "label": "Sky Sport – Giro d'Italia 2027, percorso e tappe",
+          "url": "https://sport.sky.it/ciclismo/2026/11/03/giro-d-italia-2027-percorso-tappe"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-05-14",
+      "time": null,
+      "title": "Giro d'Italia, 7ª tappa: Sulmona – Campo di Giove (cronometro)",
+      "home": null,
+      "away": null,
+      "phase": "7ª tappa",
+      "venue": "Sulmona → Campo di Giove (19,6 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Prima cronometro individuale, una cronoscalata di 19,6 km con arrivo in quota.",
+      "sources": [
+        {
+          "label": "LaPresse – Giro d'Italia 2027, tappe e percorso",
+          "url": "https://www.lapresse.it/sport/ciclismo/2026/11/03/giro-ditalia-2027-ecco-tappe-e-percorso-da-trieste-a-roma-con-8-arrivi-in-salita/"
+        },
+        {
+          "label": "Sky Sport – Giro d'Italia 2027, percorso e tappe",
+          "url": "https://sport.sky.it/ciclismo/2026/11/03/giro-d-italia-2027-percorso-tappe"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-05-15",
+      "time": null,
+      "title": "Giro d'Italia, 8ª tappa: Trasacco – Napoli",
+      "home": null,
+      "away": null,
+      "phase": "8ª tappa",
+      "venue": "Trasacco → Napoli (219 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Lunga tappa senza salite di rilievo con arrivo a Napoli.",
+      "sources": [
+        {
+          "label": "LaPresse – Giro d'Italia 2027, tappe e percorso",
+          "url": "https://www.lapresse.it/sport/ciclismo/2026/11/03/giro-ditalia-2027-ecco-tappe-e-percorso-da-trieste-a-roma-con-8-arrivi-in-salita/"
+        },
+        {
+          "label": "Sky Sport – Giro d'Italia 2027, percorso e tappe",
+          "url": "https://sport.sky.it/ciclismo/2026/11/03/giro-d-italia-2027-percorso-tappe"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "diamond-league",
+      "date": "2027-05-15",
+      "time": null,
+      "title": "Diamond League: Shanghai/Keqiao",
+      "home": null,
+      "away": null,
+      "phase": "Shanghai/Keqiao",
+      "venue": "Shanghai/Keqiao (Cina)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Seconda tappa del circuito, in Cina.",
+      "sources": [
+        {
+          "label": "Diamond League – calendario 2027",
+          "url": "https://www.diamondleague.com/calendar/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-05-16",
+      "time": null,
+      "title": "Giro d'Italia, 9ª tappa: Itri – Subiaco-Monte Livata",
+      "home": null,
+      "away": null,
+      "phase": "9ª tappa",
+      "venue": "Itri → Subiaco-Monte Livata (180 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Arrivo in salita a Monte Livata alla vigilia del primo giorno di riposo.",
+      "sources": [
+        {
+          "label": "LaPresse – Giro d'Italia 2027, tappe e percorso",
+          "url": "https://www.lapresse.it/sport/ciclismo/2026/11/03/giro-ditalia-2027-ecco-tappe-e-percorso-da-trieste-a-roma-con-8-arrivi-in-salita/"
+        },
+        {
+          "label": "Sky Sport – Giro d'Italia 2027, percorso e tappe",
+          "url": "https://sport.sky.it/ciclismo/2026/11/03/giro-d-italia-2027-percorso-tappe"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-05-18",
+      "time": null,
+      "title": "Giro d'Italia, 10ª tappa: Palombara Sabina – Norcia",
+      "home": null,
+      "away": null,
+      "phase": "10ª tappa",
+      "venue": "Palombara Sabina → Norcia (218 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa appenninica con Forca di Presta e Forca Ventolosa.",
+      "sources": [
+        {
+          "label": "LaPresse – Giro d'Italia 2027, tappe e percorso",
+          "url": "https://www.lapresse.it/sport/ciclismo/2026/11/03/giro-ditalia-2027-ecco-tappe-e-percorso-da-trieste-a-roma-con-8-arrivi-in-salita/"
+        },
+        {
+          "label": "Sky Sport – Giro d'Italia 2027, percorso e tappe",
+          "url": "https://sport.sky.it/ciclismo/2026/11/03/giro-d-italia-2027-percorso-tappe"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-05-19",
+      "time": null,
+      "title": "Giro d'Italia, 11ª tappa: Gualdo Tadino – Scarperia (Autodromo del Mugello)",
+      "home": null,
+      "away": null,
+      "phase": "11ª tappa",
+      "venue": "Gualdo Tadino → Scarperia (Autodromo del Mugello) (220 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Arrivo sul circuito del Mugello al termine di una frazione senza GPM impegnativi.",
+      "sources": [
+        {
+          "label": "LaPresse – Giro d'Italia 2027, tappe e percorso",
+          "url": "https://www.lapresse.it/sport/ciclismo/2026/11/03/giro-ditalia-2027-ecco-tappe-e-percorso-da-trieste-a-roma-con-8-arrivi-in-salita/"
+        },
+        {
+          "label": "Sky Sport – Giro d'Italia 2027, percorso e tappe",
+          "url": "https://sport.sky.it/ciclismo/2026/11/03/giro-d-italia-2027-percorso-tappe"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "nuoto",
+      "competitionId": "europei-nuoto",
+      "date": "2027-05-19",
+      "time": null,
+      "title": "Europei di nuoto in acque libere: prima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Alghero",
+      "venue": "Alghero (Sassari)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": 2,
+      "tv": [],
+      "description": "I campionati europei di nuoto di fondo (19-22 maggio) si disputano in Sardegna, ad Alghero.",
+      "sources": [
+        {
+          "label": "European Aquatics – Europei acque libere Alghero 2027",
+          "url": "https://europeanaquatics.org/european-aquatics-open-water-swimming-championships-2027-set-for-19-22-may-in-alghero/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-05-20",
+      "time": null,
+      "title": "Giro d'Italia, 12ª tappa: Montecatini Terme – Zeri (Passo dei Due Santi)",
+      "home": null,
+      "away": null,
+      "phase": "12ª tappa",
+      "venue": "Montecatini Terme → Zeri (Passo dei Due Santi) (173 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Arrivo in salita in Lunigiana: 8,7 km all'8,7% medio con punte del 13%.",
+      "sources": [
+        {
+          "label": "LaPresse – Giro d'Italia 2027, tappe e percorso",
+          "url": "https://www.lapresse.it/sport/ciclismo/2026/11/03/giro-ditalia-2027-ecco-tappe-e-percorso-da-trieste-a-roma-con-8-arrivi-in-salita/"
+        },
+        {
+          "label": "Sky Sport – Giro d'Italia 2027, percorso e tappe",
+          "url": "https://sport.sky.it/ciclismo/2026/11/03/giro-d-italia-2027-percorso-tappe"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-05-21",
+      "time": null,
+      "title": "Giro d'Italia, 13ª tappa: Borgo Val di Taro – Reggio Emilia",
+      "home": null,
+      "away": null,
+      "phase": "13ª tappa",
+      "venue": "Borgo Val di Taro → Reggio Emilia (176 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa emiliana con il GPM di Borsea a metà percorso.",
+      "sources": [
+        {
+          "label": "LaPresse – Giro d'Italia 2027, tappe e percorso",
+          "url": "https://www.lapresse.it/sport/ciclismo/2026/11/03/giro-ditalia-2027-ecco-tappe-e-percorso-da-trieste-a-roma-con-8-arrivi-in-salita/"
+        },
+        {
+          "label": "Sky Sport – Giro d'Italia 2027, percorso e tappe",
+          "url": "https://sport.sky.it/ciclismo/2026/11/03/giro-d-italia-2027-percorso-tappe"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-05-22",
+      "time": null,
+      "title": "Giro d'Italia, 14ª tappa: Cantù Arena – Piani di Bobbio/Valtorta",
+      "home": null,
+      "away": null,
+      "phase": "14ª tappa",
+      "venue": "Cantù Arena → Piani di Bobbio/Valtorta (187 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Madonna del Ghisallo e arrivo ai Piani di Bobbio (10 km al 9%, punte del 18%), 4.900 m di dislivello.",
+      "sources": [
+        {
+          "label": "LaPresse – Giro d'Italia 2027, tappe e percorso",
+          "url": "https://www.lapresse.it/sport/ciclismo/2026/11/03/giro-ditalia-2027-ecco-tappe-e-percorso-da-trieste-a-roma-con-8-arrivi-in-salita/"
+        },
+        {
+          "label": "Sky Sport – Giro d'Italia 2027, percorso e tappe",
+          "url": "https://sport.sky.it/ciclismo/2026/11/03/giro-d-italia-2027-percorso-tappe"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "diamond-league",
+      "date": "2027-05-22",
+      "time": null,
+      "title": "Diamond League: Xiamen",
+      "home": null,
+      "away": null,
+      "phase": "Xiamen",
+      "venue": "Xiamen (Cina)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Terza tappa stagionale, la seconda in Cina.",
+      "sources": [
+        {
+          "label": "Diamond League – calendario 2027",
+          "url": "https://www.diamondleague.com/calendar/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "nuoto",
+      "competitionId": "europei-nuoto",
+      "date": "2027-05-22",
+      "time": null,
+      "title": "Europei di nuoto in acque libere: ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Alghero",
+      "venue": "Alghero (Sassari)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": 2,
+      "tv": [],
+      "description": "Ultima giornata degli Europei di acque libere di Alghero; programma gare non ancora pubblicato.",
+      "sources": [
+        {
+          "label": "European Aquatics – Europei acque libere Alghero 2027",
+          "url": "https://europeanaquatics.org/european-aquatics-open-water-swimming-championships-2027-set-for-19-22-may-in-alghero/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-05-23",
+      "time": null,
+      "title": "Giro d'Italia, 15ª tappa: Monza (Autodromo Nazionale) – Milano (cronometro)",
+      "home": null,
+      "away": null,
+      "phase": "15ª tappa",
+      "venue": "Monza (Autodromo Nazionale) → Milano (37,3 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Seconda cronometro individuale, 37,3 km pianeggianti dall'Autodromo di Monza a Milano.",
+      "sources": [
+        {
+          "label": "LaPresse – Giro d'Italia 2027, tappe e percorso",
+          "url": "https://www.lapresse.it/sport/ciclismo/2026/11/03/giro-ditalia-2027-ecco-tappe-e-percorso-da-trieste-a-roma-con-8-arrivi-in-salita/"
+        },
+        {
+          "label": "Sky Sport – Giro d'Italia 2027, percorso e tappe",
+          "url": "https://sport.sky.it/ciclismo/2026/11/03/giro-d-italia-2027-percorso-tappe"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-05-25",
+      "time": null,
+      "title": "Giro d'Italia, 16ª tappa: Sondrio – Aprica",
+      "home": null,
+      "away": null,
+      "phase": "16ª tappa",
+      "venue": "Sondrio → Aprica (192 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa regina alpina: doppio Mortirolo e Passo di Gavia, Cima Coppi a 2.618 metri, con 5.700 m di dislivello.",
+      "sources": [
+        {
+          "label": "LaPresse – Giro d'Italia 2027, tappe e percorso",
+          "url": "https://www.lapresse.it/sport/ciclismo/2026/11/03/giro-ditalia-2027-ecco-tappe-e-percorso-da-trieste-a-roma-con-8-arrivi-in-salita/"
+        },
+        {
+          "label": "Sky Sport – Giro d'Italia 2027, percorso e tappe",
+          "url": "https://sport.sky.it/ciclismo/2026/11/03/giro-d-italia-2027-percorso-tappe"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-05-26",
+      "time": null,
+      "title": "Giro d'Italia, 17ª tappa: Chiari – Vo'",
+      "home": null,
+      "away": null,
+      "phase": "17ª tappa",
+      "venue": "Chiari → Vo' (194 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Frazione verso i Colli Euganei con Passo Roverello e Castelnuovo.",
+      "sources": [
+        {
+          "label": "LaPresse – Giro d'Italia 2027, tappe e percorso",
+          "url": "https://www.lapresse.it/sport/ciclismo/2026/11/03/giro-ditalia-2027-ecco-tappe-e-percorso-da-trieste-a-roma-con-8-arrivi-in-salita/"
+        },
+        {
+          "label": "Sky Sport – Giro d'Italia 2027, percorso e tappe",
+          "url": "https://sport.sky.it/ciclismo/2026/11/03/giro-d-italia-2027-percorso-tappe"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-05-27",
+      "time": null,
+      "title": "Giro d'Italia, 18ª tappa: Rovereto – Madonna di Campiglio",
+      "home": null,
+      "away": null,
+      "phase": "18ª tappa",
+      "venue": "Rovereto → Madonna di Campiglio (154 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa dolomitica con doppio Passo Durone, Ballino, Daone e salita finale di 12,5 km.",
+      "sources": [
+        {
+          "label": "LaPresse – Giro d'Italia 2027, tappe e percorso",
+          "url": "https://www.lapresse.it/sport/ciclismo/2026/11/03/giro-ditalia-2027-ecco-tappe-e-percorso-da-trieste-a-roma-con-8-arrivi-in-salita/"
+        },
+        {
+          "label": "Sky Sport – Giro d'Italia 2027, percorso e tappe",
+          "url": "https://sport.sky.it/ciclismo/2026/11/03/giro-d-italia-2027-percorso-tappe"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "diamond-league",
+      "date": "2027-05-27",
+      "time": null,
+      "title": "Diamond League: Roma – Golden Gala Pietro Mennea",
+      "home": null,
+      "away": null,
+      "phase": "Roma",
+      "venue": "Roma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Il Golden Gala Pietro Mennea, tappa italiana della Diamond League.",
+      "sources": [
+        {
+          "label": "Diamond League – calendario 2027",
+          "url": "https://www.diamondleague.com/calendar/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-05-28",
+      "time": null,
+      "title": "Giro d'Italia, 19ª tappa: Rovereto – Sacile",
+      "home": null,
+      "away": null,
+      "phase": "19ª tappa",
+      "venue": "Rovereto → Sacile (199 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima occasione per le ruote veloci prima del gran finale friulano.",
+      "sources": [
+        {
+          "label": "LaPresse – Giro d'Italia 2027, tappe e percorso",
+          "url": "https://www.lapresse.it/sport/ciclismo/2026/11/03/giro-ditalia-2027-ecco-tappe-e-percorso-da-trieste-a-roma-con-8-arrivi-in-salita/"
+        },
+        {
+          "label": "Sky Sport – Giro d'Italia 2027, percorso e tappe",
+          "url": "https://sport.sky.it/ciclismo/2026/11/03/giro-d-italia-2027-percorso-tappe"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-05-29",
+      "time": null,
+      "title": "Giro d'Italia, 20ª tappa: Pordenone – Monte Zoncolan",
+      "home": null,
+      "away": null,
+      "phase": "20ª tappa",
+      "venue": "Pordenone → Monte Zoncolan (180 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Penultima tappa decisiva: Duron e Sella Valcalda prima dello Zoncolan da Ovaro (10,1 km all'11,9%, punte del 22%).",
+      "sources": [
+        {
+          "label": "LaPresse – Giro d'Italia 2027, tappe e percorso",
+          "url": "https://www.lapresse.it/sport/ciclismo/2026/11/03/giro-ditalia-2027-ecco-tappe-e-percorso-da-trieste-a-roma-con-8-arrivi-in-salita/"
+        },
+        {
+          "label": "Sky Sport – Giro d'Italia 2027, percorso e tappe",
+          "url": "https://sport.sky.it/ciclismo/2026/11/03/giro-d-italia-2027-percorso-tappe"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri-donne",
+      "date": "2027-05-29",
+      "time": null,
+      "title": "Giro d'Italia Women, 1ª tappa: Viareggio – Viareggio",
+      "home": null,
+      "away": null,
+      "phase": "1ª tappa",
+      "venue": "Viareggio (124 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Partenza del Giro d'Italia Women 2027 da Viareggio, prima di nove tappe fino al 6 giugno.",
+      "sources": [
+        {
+          "label": "Sky Sport – Giro d'Italia Women 2027, percorso e tappe",
+          "url": "https://sport.sky.it/ciclismo/2026/11/03/giro-d-italia-women-2027-percorso-tappe"
+        },
+        {
+          "label": "Cyclingnews – calendari WorldTour 2027",
+          "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-05-30",
+      "time": null,
+      "title": "Giro d'Italia, 21ª tappa: Roma – Roma",
+      "home": null,
+      "away": null,
+      "phase": "21ª tappa",
+      "venue": "Roma → Roma (131 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 3,
+      "tv": [],
+      "description": "Passerella finale per le strade di Roma con la proclamazione della maglia rosa del Giro 2027.",
+      "sources": [
+        {
+          "label": "LaPresse – Giro d'Italia 2027, tappe e percorso",
+          "url": "https://www.lapresse.it/sport/ciclismo/2026/11/03/giro-ditalia-2027-ecco-tappe-e-percorso-da-trieste-a-roma-con-8-arrivi-in-salita/"
+        },
+        {
+          "label": "Sky Sport – Giro d'Italia 2027, percorso e tappe",
+          "url": "https://sport.sky.it/ciclismo/2026/11/03/giro-d-italia-2027-percorso-tappe"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "diamond-league",
+      "date": "2027-05-30",
+      "time": null,
+      "title": "Diamond League: Rabat",
+      "home": null,
+      "away": null,
+      "phase": "Rabat",
+      "venue": "Rabat (Marocco)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Meeting di Rabat, quinta tappa del circuito.",
+      "sources": [
+        {
+          "label": "Diamond League – calendario 2027",
+          "url": "https://www.diamondleague.com/calendar/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "diamond-league",
+      "date": "2027-06-03",
+      "time": null,
+      "title": "Diamond League: Oslo – Bislett Games",
+      "home": null,
+      "away": null,
+      "phase": "Oslo",
+      "venue": "Oslo (Norvegia)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa norvegese della Diamond League.",
+      "sources": [
+        {
+          "label": "Diamond League – calendario 2027",
+          "url": "https://www.diamondleague.com/calendar/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri-donne",
+      "date": "2027-06-06",
+      "time": null,
+      "title": "Giro d'Italia Women, 9ª tappa: arrivo al Monte Bianco",
+      "home": null,
+      "away": null,
+      "phase": "9ª tappa",
+      "venue": "Monte Bianco, Valle d'Aosta (132 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima tappa del Giro Women con arrivo ai piedi del Monte Bianco, il giorno dopo la cronometro in Valdigne.",
+      "sources": [
+        {
+          "label": "Sky Sport – Giro d'Italia Women 2027, percorso e tappe",
+          "url": "https://sport.sky.it/ciclismo/2026/11/03/giro-d-italia-women-2027-percorso-tappe"
+        },
+        {
+          "label": "Cyclingnews – calendari WorldTour 2027",
+          "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "diamond-league",
+      "date": "2027-06-06",
+      "time": null,
+      "title": "Diamond League: Stoccolma",
+      "home": null,
+      "away": null,
+      "phase": "Stoccolma",
+      "venue": "Stoccolma (Svezia)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa svedese della Diamond League.",
+      "sources": [
+        {
+          "label": "Diamond League – calendario 2027",
+          "url": "https://www.diamondleague.com/calendar/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "nuoto",
+      "competitionId": "settecolli",
+      "date": "2027-06-16",
+      "time": null,
+      "title": "Trofeo Settecolli: prima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Roma",
+      "venue": "Stadio del Nuoto, Foro Italico, Roma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "63ª edizione del Settecolli (16-19 giugno), ultimo grande test internazionale in vasca lunga prima dei Mondiali di Budapest.",
+      "sources": [
+        {
+          "label": "Federnuoto – Settecolli 2027",
+          "url": "https://www.federnuoto.it/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "nuoto",
+      "competitionId": "settecolli",
+      "date": "2027-06-19",
+      "time": null,
+      "title": "Trofeo Settecolli: ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Roma",
+      "venue": "Stadio del Nuoto, Foro Italico, Roma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Giornata conclusiva del 63° Settecolli al Foro Italico.",
+      "sources": [
+        {
+          "label": "Federnuoto – Settecolli 2027",
+          "url": "https://www.federnuoto.it/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "diamond-league",
+      "date": "2027-06-25",
+      "time": null,
+      "title": "Diamond League: Parigi",
+      "home": null,
+      "away": null,
+      "phase": "Parigi",
+      "venue": "Parigi (Francia)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Meeting di Parigi della Diamond League.",
+      "sources": [
+        {
+          "label": "Diamond League – calendario 2027",
+          "url": "https://www.diamondleague.com/calendar/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "tuffi",
+      "competitionId": "mondiali-tuffi",
+      "date": "2027-06-26",
+      "time": null,
+      "title": "Mondiali di tuffi: prima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Budapest",
+      "venue": "Duna Aréna, Budapest (Ungheria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Al via i Mondiali di Budapest 2027 (26 giugno-18 luglio) con i tuffi, in programma fino al 4 luglio.",
+      "sources": [
+        {
+          "label": "World Aquatics – programma Budapest 2027",
+          "url": "https://www.worldaquatics.com/news/4441229/world-aquatics-announces-competition-schedule-for-the-world-aquatics-championships-and-world-aquatics-masters-championships-budapest-2027"
+        },
+        {
+          "label": "World Aquatics – sedi Budapest 2027",
+          "url": "https://www.worldaquatics.com/news/4420368/mvm-dome-and-duna-arena-confirmed-as-main-venues-for-world-aquatics-championships-budapest-2027"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "pallanuoto",
+      "competitionId": "mondiali-pallanuoto",
+      "date": "2027-06-26",
+      "time": null,
+      "title": "Mondiali di pallanuoto: inizio dei tornei",
+      "home": null,
+      "away": null,
+      "phase": "Budapest",
+      "venue": "MVM Dome, Budapest (Ungheria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Settebello e Setterosa al via dei tornei mondiali (26 giugno-9 luglio) nella MVM Dome.",
+      "sources": [
+        {
+          "label": "World Aquatics – programma Budapest 2027",
+          "url": "https://www.worldaquatics.com/news/4441229/world-aquatics-announces-competition-schedule-for-the-world-aquatics-championships-and-world-aquatics-masters-championships-budapest-2027"
+        },
+        {
+          "label": "World Aquatics – sedi Budapest 2027",
+          "url": "https://www.worldaquatics.com/news/4420368/mvm-dome-and-duna-arena-confirmed-as-main-venues-for-world-aquatics-championships-budapest-2027"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-07-02",
+      "time": null,
+      "title": "Tour de France, 1ª tappa: Edimburgo – Carlisle",
+      "home": null,
+      "away": null,
+      "phase": "1ª tappa",
+      "venue": "Edimburgo → Carlisle (185 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Grand Départ di venerdì dalla Scozia, tappa adatta ai velocisti con la sola côte de Melrose: in palio la prima maglia gialla.",
+      "sources": [
+        {
+          "label": "Hedgehog Cycling – Tour de France 2027, tutte le tappe",
+          "url": "https://hedgehogcycling.co.uk/tour-de-france-2027.html"
+        },
+        {
+          "label": "BikeRadar – percorso Tour de France 2027",
+          "url": "https://www.bikeradar.com/news/2027-tour-de-france-route-revealed"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "diamond-league",
+      "date": "2027-07-03",
+      "time": null,
+      "title": "Diamond League: Eugene – Prefontaine Classic",
+      "home": null,
+      "away": null,
+      "phase": "Eugene",
+      "venue": "Eugene (Stati Uniti)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Unica tappa statunitense del circuito.",
+      "sources": [
+        {
+          "label": "Diamond League – calendario 2027",
+          "url": "https://www.diamondleague.com/calendar/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "nuoto",
+      "competitionId": "mondiali-nuoto",
+      "date": "2027-07-03",
+      "time": null,
+      "title": "Mondiali di nuoto in acque libere: prima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Budapest",
+      "venue": "Budapest (Ungheria), sede da definire",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Il nuoto di fondo apre il suo programma (3-8 luglio); sede di gara non ancora comunicata.",
+      "sources": [
+        {
+          "label": "World Aquatics – programma Budapest 2027",
+          "url": "https://www.worldaquatics.com/news/4441229/world-aquatics-announces-competition-schedule-for-the-world-aquatics-championships-and-world-aquatics-masters-championships-budapest-2027"
+        },
+        {
+          "label": "World Aquatics – sedi Budapest 2027",
+          "url": "https://www.worldaquatics.com/news/4420368/mvm-dome-and-duna-arena-confirmed-as-main-venues-for-world-aquatics-championships-budapest-2027"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "tuffi",
+      "competitionId": "mondiali-tuffi",
+      "date": "2027-07-04",
+      "time": null,
+      "title": "Mondiali di tuffi: ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Budapest",
+      "venue": "Duna Aréna, Budapest (Ungheria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata del programma dei tuffi alla Duna Aréna.",
+      "sources": [
+        {
+          "label": "World Aquatics – programma Budapest 2027",
+          "url": "https://www.worldaquatics.com/news/4441229/world-aquatics-announces-competition-schedule-for-the-world-aquatics-championships-and-world-aquatics-masters-championships-budapest-2027"
+        },
+        {
+          "label": "World Aquatics – sedi Budapest 2027",
+          "url": "https://www.worldaquatics.com/news/4420368/mvm-dome-and-duna-arena-confirmed-as-main-venues-for-world-aquatics-championships-budapest-2027"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "nuoto",
+      "competitionId": "mondiali-nuoto",
+      "date": "2027-07-08",
+      "time": null,
+      "title": "Mondiali di nuoto in acque libere: ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Budapest",
+      "venue": "Budapest (Ungheria), sede da definire",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata delle gare di acque libere.",
+      "sources": [
+        {
+          "label": "World Aquatics – programma Budapest 2027",
+          "url": "https://www.worldaquatics.com/news/4441229/world-aquatics-announces-competition-schedule-for-the-world-aquatics-championships-and-world-aquatics-masters-championships-budapest-2027"
+        },
+        {
+          "label": "World Aquatics – sedi Budapest 2027",
+          "url": "https://www.worldaquatics.com/news/4420368/mvm-dome-and-duna-arena-confirmed-as-main-venues-for-world-aquatics-championships-budapest-2027"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "tuffi",
+      "competitionId": "mondiali-tuffi",
+      "date": "2027-07-08",
+      "time": null,
+      "title": "Mondiali di tuffi dalle grandi altezze: prima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Budapest",
+      "venue": "Budapest (Ungheria), sede da definire",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "High diving in programma dall'8 all'11 luglio; sede non ancora comunicata.",
+      "sources": [
+        {
+          "label": "World Aquatics – programma Budapest 2027",
+          "url": "https://www.worldaquatics.com/news/4441229/world-aquatics-announces-competition-schedule-for-the-world-aquatics-championships-and-world-aquatics-masters-championships-budapest-2027"
+        },
+        {
+          "label": "World Aquatics – sedi Budapest 2027",
+          "url": "https://www.worldaquatics.com/news/4420368/mvm-dome-and-duna-arena-confirmed-as-main-venues-for-world-aquatics-championships-budapest-2027"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-07-09",
+      "time": null,
+      "title": "Tour de France, 7ª tappa: Blois – Chambord (cronometro)",
+      "home": null,
+      "away": null,
+      "phase": "7ª tappa",
+      "venue": "Blois → Chambord (38 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Prima cronometro individuale, 38 km quasi piatti nella Valle della Loira.",
+      "sources": [
+        {
+          "label": "Hedgehog Cycling – Tour de France 2027, tutte le tappe",
+          "url": "https://hedgehogcycling.co.uk/tour-de-france-2027.html"
+        },
+        {
+          "label": "BikeRadar – percorso Tour de France 2027",
+          "url": "https://www.bikeradar.com/news/2027-tour-de-france-route-revealed"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "diamond-league",
+      "date": "2027-07-09",
+      "time": null,
+      "title": "Diamond League: Monaco – Herculis",
+      "home": null,
+      "away": null,
+      "phase": "Monaco",
+      "venue": "Monaco",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Meeting Herculis del Principato.",
+      "sources": [
+        {
+          "label": "Diamond League – calendario 2027",
+          "url": "https://www.diamondleague.com/calendar/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "pallanuoto",
+      "competitionId": "mondiali-pallanuoto",
+      "date": "2027-07-09",
+      "time": null,
+      "title": "Mondiali di pallanuoto: ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Budapest",
+      "venue": "MVM Dome, Budapest (Ungheria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Ultimo giorno del programma della pallanuoto, che si chiude il 9 luglio; ripartizione delle finali maschile e femminile non ancora pubblicata.",
+      "sources": [
+        {
+          "label": "World Aquatics – programma Budapest 2027",
+          "url": "https://www.worldaquatics.com/news/4441229/world-aquatics-announces-competition-schedule-for-the-world-aquatics-championships-and-world-aquatics-masters-championships-budapest-2027"
+        },
+        {
+          "label": "World Aquatics – sedi Budapest 2027",
+          "url": "https://www.worldaquatics.com/news/4420368/mvm-dome-and-duna-arena-confirmed-as-main-venues-for-world-aquatics-championships-budapest-2027"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "nuoto-artistico",
+      "competitionId": "mondiali-nuoto-artistico",
+      "date": "2027-07-10",
+      "time": null,
+      "title": "Mondiali di nuoto artistico: prima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Budapest",
+      "venue": "Duna Aréna, Budapest (Ungheria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Il nuoto artistico è in programma dal 10 al 17 luglio alla Duna Aréna.",
+      "sources": [
+        {
+          "label": "World Aquatics – programma Budapest 2027",
+          "url": "https://www.worldaquatics.com/news/4441229/world-aquatics-announces-competition-schedule-for-the-world-aquatics-championships-and-world-aquatics-masters-championships-budapest-2027"
+        },
+        {
+          "label": "World Aquatics – sedi Budapest 2027",
+          "url": "https://www.worldaquatics.com/news/4420368/mvm-dome-and-duna-arena-confirmed-as-main-venues-for-world-aquatics-championships-budapest-2027"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "nuoto",
+      "competitionId": "mondiali-nuoto",
+      "date": "2027-07-10",
+      "time": null,
+      "title": "Mondiali di nuoto in vasca: prima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Budapest",
+      "venue": "MVM Dome, Budapest (Ungheria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Al via le nove giornate del nuoto in vasca lunga (10-18 luglio, 42 gare) nella MVM Dome.",
+      "sources": [
+        {
+          "label": "World Aquatics – programma Budapest 2027",
+          "url": "https://www.worldaquatics.com/news/4441229/world-aquatics-announces-competition-schedule-for-the-world-aquatics-championships-and-world-aquatics-masters-championships-budapest-2027"
+        },
+        {
+          "label": "World Aquatics – sedi Budapest 2027",
+          "url": "https://www.worldaquatics.com/news/4420368/mvm-dome-and-duna-arena-confirmed-as-main-venues-for-world-aquatics-championships-budapest-2027"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-07-11",
+      "time": null,
+      "title": "Tour de France, 9ª tappa: Villars-les-Dombes – Grand Colombier",
+      "home": null,
+      "away": null,
+      "phase": "9ª tappa",
+      "venue": "Villars-les-Dombes → Grand Colombier (162 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Primo arrivo in salita nel Giura sul Grand Colombier, alla vigilia del riposo di Annecy.",
+      "sources": [
+        {
+          "label": "Hedgehog Cycling – Tour de France 2027, tutte le tappe",
+          "url": "https://hedgehogcycling.co.uk/tour-de-france-2027.html"
+        },
+        {
+          "label": "BikeRadar – percorso Tour de France 2027",
+          "url": "https://www.bikeradar.com/news/2027-tour-de-france-route-revealed"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "tuffi",
+      "competitionId": "mondiali-tuffi",
+      "date": "2027-07-11",
+      "time": null,
+      "title": "Mondiali di tuffi dalle grandi altezze: ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Budapest",
+      "venue": "Budapest (Ungheria), sede da definire",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata dell'high diving.",
+      "sources": [
+        {
+          "label": "World Aquatics – programma Budapest 2027",
+          "url": "https://www.worldaquatics.com/news/4441229/world-aquatics-announces-competition-schedule-for-the-world-aquatics-championships-and-world-aquatics-masters-championships-budapest-2027"
+        },
+        {
+          "label": "World Aquatics – sedi Budapest 2027",
+          "url": "https://www.worldaquatics.com/news/4420368/mvm-dome-and-duna-arena-confirmed-as-main-venues-for-world-aquatics-championships-budapest-2027"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "diamond-league",
+      "date": "2027-07-13",
+      "time": null,
+      "title": "Diamond League: Losanna – Athletissima",
+      "home": null,
+      "away": null,
+      "phase": "Losanna",
+      "venue": "Losanna (Svizzera)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa di Losanna della Diamond League.",
+      "sources": [
+        {
+          "label": "Diamond League – calendario 2027",
+          "url": "https://www.diamondleague.com/calendar/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-07-14",
+      "time": null,
+      "title": "Tour de France, 11ª tappa: Cluses – Les Saisies",
+      "home": null,
+      "away": null,
+      "phase": "11ª tappa",
+      "venue": "Cluses → Les Saisies (150 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa alpina del 14 luglio con il primo arrivo della storia a Les Saisies.",
+      "sources": [
+        {
+          "label": "Hedgehog Cycling – Tour de France 2027, tutte le tappe",
+          "url": "https://hedgehogcycling.co.uk/tour-de-france-2027.html"
+        },
+        {
+          "label": "BikeRadar – percorso Tour de France 2027",
+          "url": "https://www.bikeradar.com/news/2027-tour-de-france-route-revealed"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-07-17",
+      "time": null,
+      "title": "Tour de France, 14ª tappa: Montpellier – Mende",
+      "home": null,
+      "away": null,
+      "phase": "14ª tappa",
+      "venue": "Montpellier → Mende (199 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Arrivo sulla Côte de la Croix-Neuve a Mende, frazione di media montagna.",
+      "sources": [
+        {
+          "label": "Hedgehog Cycling – Tour de France 2027, tutte le tappe",
+          "url": "https://hedgehogcycling.co.uk/tour-de-france-2027.html"
+        },
+        {
+          "label": "BikeRadar – percorso Tour de France 2027",
+          "url": "https://www.bikeradar.com/news/2027-tour-de-france-route-revealed"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "diamond-league",
+      "date": "2027-07-17",
+      "time": null,
+      "title": "Diamond League: Londra",
+      "home": null,
+      "away": null,
+      "phase": "Londra",
+      "venue": "Londra (Regno Unito)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa londinese della Diamond League.",
+      "sources": [
+        {
+          "label": "Diamond League – calendario 2027",
+          "url": "https://www.diamondleague.com/calendar/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "nuoto-artistico",
+      "competitionId": "mondiali-nuoto-artistico",
+      "date": "2027-07-17",
+      "time": null,
+      "title": "Mondiali di nuoto artistico: ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Budapest",
+      "venue": "Duna Aréna, Budapest (Ungheria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata del nuoto artistico.",
+      "sources": [
+        {
+          "label": "World Aquatics – programma Budapest 2027",
+          "url": "https://www.worldaquatics.com/news/4441229/world-aquatics-announces-competition-schedule-for-the-world-aquatics-championships-and-world-aquatics-masters-championships-budapest-2027"
+        },
+        {
+          "label": "World Aquatics – sedi Budapest 2027",
+          "url": "https://www.worldaquatics.com/news/4420368/mvm-dome-and-duna-arena-confirmed-as-main-venues-for-world-aquatics-championships-budapest-2027"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "nuoto",
+      "competitionId": "mondiali-nuoto",
+      "date": "2027-07-18",
+      "time": null,
+      "title": "Mondiali di nuoto in vasca: ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Budapest",
+      "venue": "MVM Dome, Budapest (Ungheria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Giornata conclusiva del nuoto in vasca e dei Mondiali di Budapest 2027.",
+      "sources": [
+        {
+          "label": "World Aquatics – programma Budapest 2027",
+          "url": "https://www.worldaquatics.com/news/4441229/world-aquatics-announces-competition-schedule-for-the-world-aquatics-championships-and-world-aquatics-masters-championships-budapest-2027"
+        },
+        {
+          "label": "World Aquatics – sedi Budapest 2027",
+          "url": "https://www.worldaquatics.com/news/4420368/mvm-dome-and-duna-arena-confirmed-as-main-venues-for-world-aquatics-championships-budapest-2027"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-07-20",
+      "time": null,
+      "title": "Tour de France, 16ª tappa: Toulouse – Toulouse (cronometro)",
+      "home": null,
+      "away": null,
+      "phase": "16ª tappa",
+      "venue": "Toulouse → Toulouse (33 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Seconda cronometro individuale (33 km) dopo l'ultimo giorno di riposo: 71 km di crono in totale, record dal 2012.",
+      "sources": [
+        {
+          "label": "Hedgehog Cycling – Tour de France 2027, tutte le tappe",
+          "url": "https://hedgehogcycling.co.uk/tour-de-france-2027.html"
+        },
+        {
+          "label": "BikeRadar – percorso Tour de France 2027",
+          "url": "https://www.bikeradar.com/news/2027-tour-de-france-route-revealed"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-07-22",
+      "time": null,
+      "title": "Tour de France, 18ª tappa: Pau – Saint-Lary-Soulan (Col du Portet)",
+      "home": null,
+      "away": null,
+      "phase": "18ª tappa",
+      "venue": "Pau → Saint-Lary-Soulan (Col du Portet) (174 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa regina pirenaica: Tourmalet e Col du Portet abbinati per la prima volta, con Soulor e Hourquette d'Ancizan.",
+      "sources": [
+        {
+          "label": "Hedgehog Cycling – Tour de France 2027, tutte le tappe",
+          "url": "https://hedgehogcycling.co.uk/tour-de-france-2027.html"
+        },
+        {
+          "label": "BikeRadar – percorso Tour de France 2027",
+          "url": "https://www.bikeradar.com/news/2027-tour-de-france-route-revealed"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-07-23",
+      "time": null,
+      "title": "Tour de France, 19ª tappa: Hasparren – Laruns",
+      "home": null,
+      "away": null,
+      "phase": "19ª tappa",
+      "venue": "Hasparren → Laruns (160 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima tappa di montagna con il Col de Marie Blanque prima dell'arrivo a Laruns.",
+      "sources": [
+        {
+          "label": "Hedgehog Cycling – Tour de France 2027, tutte le tappe",
+          "url": "https://hedgehogcycling.co.uk/tour-de-france-2027.html"
+        },
+        {
+          "label": "BikeRadar – percorso Tour de France 2027",
+          "url": "https://www.bikeradar.com/news/2027-tour-de-france-route-revealed"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-07-25",
+      "time": null,
+      "title": "Tour de France, 21ª tappa: Saint-Quentin-en-Yvelines – Parigi, Champs-Élysées",
+      "home": null,
+      "away": null,
+      "phase": "21ª tappa",
+      "venue": "Saint-Quentin-en-Yvelines → Parigi, Champs-Élysées (116 km)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 3,
+      "tv": [],
+      "description": "Tappa conclusiva con circuito di Montmartre e arrivo sugli Champs-Élysées.",
+      "sources": [
+        {
+          "label": "Hedgehog Cycling – Tour de France 2027, tutte le tappe",
+          "url": "https://hedgehogcycling.co.uk/tour-de-france-2027.html"
+        },
+        {
+          "label": "BikeRadar – percorso Tour de France 2027",
+          "url": "https://www.bikeradar.com/news/2027-tour-de-france-route-revealed"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri-donne",
+      "date": "2027-07-30",
+      "time": null,
+      "title": "Tour de France Femmes: Grand Départ da Leeds",
+      "home": null,
+      "away": null,
+      "phase": "1ª tappa",
+      "venue": "Leeds (Regno Unito)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Partenza britannica del Tour de France Femmes 2027 (nove tappe), con passaggi a Manchester, Sheffield e Londra.",
+      "sources": [
+        {
+          "label": "AP – presentazione Tour 2027 e Tour Femmes",
+          "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/22/2027-tour-de-france-visits-3-different-nations-early-and-has-most-time-trial-kilometers-since-2012"
+        },
+        {
+          "label": "Cyclingnews – calendari WorldTour 2027",
+          "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri-donne",
+      "date": "2027-08-07",
+      "time": null,
+      "title": "Tour de France Femmes: arrivo al Puy de Dôme",
+      "home": null,
+      "away": null,
+      "phase": "9ª tappa",
+      "venue": "Puy de Dôme (Francia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima e più lunga tappa del Tour Femmes 2027 con arrivo in vetta al Puy de Dôme.",
+      "sources": [
+        {
+          "label": "AP – presentazione Tour 2027 e Tour Femmes",
+          "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/22/2027-tour-de-france-visits-3-different-nations-early-and-has-most-time-trial-kilometers-since-2012"
+        },
+        {
+          "label": "Cyclingnews – calendari WorldTour 2027",
+          "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "diamond-league",
+      "date": "2027-08-15",
+      "time": null,
+      "title": "Diamond League: Slesia – Memoriale Kamila Skolimowska",
+      "home": null,
+      "away": null,
+      "phase": "Chorzów, Slesia",
+      "venue": "Chorzów, Slesia (Polonia)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa polacca della Diamond League.",
+      "sources": [
+        {
+          "label": "Diamond League – calendario 2027",
+          "url": "https://www.diamondleague.com/calendar/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "diamond-league",
+      "date": "2027-08-20",
+      "time": null,
+      "title": "Diamond League: Bruxelles – Memorial Van Damme",
+      "home": null,
+      "away": null,
+      "phase": "Bruxelles",
+      "venue": "Bruxelles (Belgio)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima tappa prima dell'atto conclusivo di Zurigo.",
+      "sources": [
+        {
+          "label": "Diamond League – calendario 2027",
+          "url": "https://www.diamondleague.com/calendar/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "diamond-league",
+      "date": "2027-08-25",
+      "time": null,
+      "title": "Diamond League: Zurigo – Weltklasse (Finale, 25-26 agosto)",
+      "home": null,
+      "away": null,
+      "phase": "Zurigo",
+      "venue": "Zurigo (Svizzera)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Weltklasse Zürich, ultimo appuntamento in calendario e unico su due giorni (25-26 agosto), formato previsto per la Finale in cui si assegnano i Diamond Trophy.",
+      "sources": [
+        {
+          "label": "Diamond League – calendario 2027",
+          "url": "https://www.diamondleague.com/calendar/"
+        },
+        {
+          "label": "Diamond League – regolamento e Finale",
+          "url": "https://www.diamondleague.com/rules-format/"
+        },
+        {
+          "label": "Weltklasse Zürich",
+          "url": "https://zurich.diamondleague.com/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "mondiali-pista",
+      "date": "2027-08-26",
+      "time": null,
+      "title": "Mondiali su pista: prima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Saint-Quentin-en-Yvelines",
+      "venue": "Vélodrome National, Saint-Quentin-en-Yvelines (Francia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Al via i Mondiali élite su pista (26-30 agosto), parte dei Mondiali di ciclismo 2027 ma disputati nel velodromo vicino a Parigi.",
+      "sources": [
+        {
+          "label": "UCI – calendario Mondiali 2027 Haute-Savoie",
+          "url": "https://www.uci.org/pressrelease/discover-the-calendar-for-the-2027-uci-cycling-world-championships-in-haute-savoie-mont-blanc/1tEIUtEoRq13aaef4p3bdx"
+        },
+        {
+          "label": "UCI – programma Mondiali 2027 (PDF)",
+          "url": "https://assets.ctfassets.net/761l7gh5x5an/7kp1rZ9wA21gcWaK6eiyXl/847b7301952c2d82a6b3dcd35b3cbcce/Calendrier_20072026_GB_1.pdf"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "mondiali-ciclismo",
+      "date": "2027-08-29",
+      "time": null,
+      "title": "Mondiali su strada: prova in linea élite maschile",
+      "home": null,
+      "away": null,
+      "phase": "Sallanches (Alta Savoia)",
+      "venue": "Sallanches-Domancy-Pays du Mont-Blanc (Francia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Prova in linea maschile dei 'Super Mondiali' di Alta Savoia Mont-Blanc, che assegnano 288 maglie iridate in 13 giorni.",
+      "sources": [
+        {
+          "label": "UCI – calendario Mondiali 2027 Haute-Savoie",
+          "url": "https://www.uci.org/pressrelease/discover-the-calendar-for-the-2027-uci-cycling-world-championships-in-haute-savoie-mont-blanc/1tEIUtEoRq13aaef4p3bdx"
+        },
+        {
+          "label": "UCI – programma Mondiali 2027 (PDF)",
+          "url": "https://assets.ctfassets.net/761l7gh5x5an/7kp1rZ9wA21gcWaK6eiyXl/847b7301952c2d82a6b3dcd35b3cbcce/Calendrier_20072026_GB_1.pdf"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "mondiali-pista",
+      "date": "2027-08-30",
+      "time": null,
+      "title": "Mondiali su pista: ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Saint-Quentin-en-Yvelines",
+      "venue": "Vélodrome National, Saint-Quentin-en-Yvelines (Francia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata dei Mondiali élite su pista a Saint-Quentin-en-Yvelines.",
+      "sources": [
+        {
+          "label": "UCI – calendario Mondiali 2027 Haute-Savoie",
+          "url": "https://www.uci.org/pressrelease/discover-the-calendar-for-the-2027-uci-cycling-world-championships-in-haute-savoie-mont-blanc/1tEIUtEoRq13aaef4p3bdx"
+        },
+        {
+          "label": "UCI – programma Mondiali 2027 (PDF)",
+          "url": "https://assets.ctfassets.net/761l7gh5x5an/7kp1rZ9wA21gcWaK6eiyXl/847b7301952c2d82a6b3dcd35b3cbcce/Calendrier_20072026_GB_1.pdf"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "mondiali-ciclismo",
+      "date": "2027-09-01",
+      "time": null,
+      "title": "Mondiali su strada: cronometro individuale élite maschile e femminile",
+      "home": null,
+      "away": null,
+      "phase": "Lago di Annecy",
+      "venue": "Annecy – Doussard (Francia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Le cronometro élite si corrono attorno al lago di Annecy con partenza dal centro della città.",
+      "sources": [
+        {
+          "label": "UCI – calendario Mondiali 2027 Haute-Savoie",
+          "url": "https://www.uci.org/pressrelease/discover-the-calendar-for-the-2027-uci-cycling-world-championships-in-haute-savoie-mont-blanc/1tEIUtEoRq13aaef4p3bdx"
+        },
+        {
+          "label": "UCI – programma Mondiali 2027 (PDF)",
+          "url": "https://assets.ctfassets.net/761l7gh5x5an/7kp1rZ9wA21gcWaK6eiyXl/847b7301952c2d82a6b3dcd35b3cbcce/Calendrier_20072026_GB_1.pdf"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "mondiali-ciclismo",
+      "date": "2027-09-02",
+      "time": null,
+      "title": "Mondiali su strada: staffetta mista a cronometro",
+      "home": null,
+      "away": null,
+      "phase": "Lago di Annecy",
+      "venue": "Annecy – Doussard (Francia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": 2,
+      "tv": [],
+      "description": "Team relay mista a cronometro, ultima prova contro il tempo del programma su strada.",
+      "sources": [
+        {
+          "label": "UCI – programma Mondiali 2027 (PDF)",
+          "url": "https://assets.ctfassets.net/761l7gh5x5an/7kp1rZ9wA21gcWaK6eiyXl/847b7301952c2d82a6b3dcd35b3cbcce/Calendrier_20072026_GB_1.pdf"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-09-04",
+      "time": null,
+      "title": "Vuelta a España, 1ª tappa: partenza da Santiago de Compostela",
+      "home": null,
+      "away": null,
+      "phase": "1ª tappa",
+      "venue": "Santiago de Compostela (Spagna)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Vuelta in date eccezionali per i Mondiali in Alta Savoia: si parte dalla Galizia nell'Anno Xacobeo con una tappa in linea, non una crono. Percorso completo presentato il 14 gennaio 2027.",
+      "sources": [
+        {
+          "label": "Brujula Bike – Vuelta 2027 da Santiago de Compostela",
+          "url": "https://en.brujulabike.com/vuelta-2027-will-start-from-santiago-compostela-and-will-do-so-later-than-usual/"
+        },
+        {
+          "label": "CyclingStage – Vuelta 2027",
+          "url": "https://www.cyclingstage.com/vuelta-2027-route"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "mondiali-ciclismo",
+      "date": "2027-09-05",
+      "time": null,
+      "title": "Mondiali su strada: prova in linea élite femminile",
+      "home": null,
+      "away": null,
+      "phase": "Sallanches (Alta Savoia)",
+      "venue": "Sallanches-Domancy-Pays du Mont-Blanc (Francia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "La prova in linea femminile élite chiude i Mondiali 2027 di Alta Savoia.",
+      "sources": [
+        {
+          "label": "UCI – calendario Mondiali 2027 Haute-Savoie",
+          "url": "https://www.uci.org/pressrelease/discover-the-calendar-for-the-2027-uci-cycling-world-championships-in-haute-savoie-mont-blanc/1tEIUtEoRq13aaef4p3bdx"
+        },
+        {
+          "label": "UCI – programma Mondiali 2027 (PDF)",
+          "url": "https://assets.ctfassets.net/761l7gh5x5an/7kp1rZ9wA21gcWaK6eiyXl/847b7301952c2d82a6b3dcd35b3cbcce/Calendrier_20072026_GB_1.pdf"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-10",
+      "time": "12:33",
+      "title": "Mondiali di atletica: giornata inaugurale",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Cerimonia d'apertura e prime batterie (100 m uomini, 800 m e 5000 m donne) al Nido d'Uccello: Mondiali dal 10 al 19 settembre.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-11",
+      "time": "01:00",
+      "title": "Mondiali di atletica: mezza maratona di marcia femminile e maschile",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Prime medaglie con la mezza maratona di marcia: donne all'01:00 e uomini alle 03:00 ora italiana.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-11",
+      "time": "14:55",
+      "title": "Mondiali di atletica: finale getto del peso maschile",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Prima finale da stadio della rassegna iridata.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-11",
+      "time": "16:00",
+      "title": "Mondiali di atletica: finale 4x400 mista",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Finale della staffetta 4x400 mista.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-11",
+      "time": "16:18",
+      "title": "Mondiali di atletica: finale 100 m maschili",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "La finale più attesa del day 2: si assegna il titolo dell'uomo più veloce del mondo.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-12",
+      "time": "01:30",
+      "title": "Mondiali di atletica: maratona femminile",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Maratona donne nella mattina di Pechino.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-12",
+      "time": "14:30",
+      "title": "Mondiali di atletica: finale salto triplo maschile",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Finale del triplo uomini.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-12",
+      "time": "15:15",
+      "title": "Mondiali di atletica: finale 10.000 m maschili",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Finale dei 10.000 metri uomini.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-12",
+      "time": "15:58",
+      "title": "Mondiali di atletica: decathlon, 1500 m conclusivi",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima prova del decathlon con l'assegnazione delle medaglie.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-12",
+      "time": "16:18",
+      "title": "Mondiali di atletica: finale 100 m femminili",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Si assegna il titolo mondiale dei 100 metri donne.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-13",
+      "time": "13:18",
+      "title": "Mondiali di atletica: finale salto in lungo femminile",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Finale del lungo donne.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-13",
+      "time": "15:42",
+      "title": "Mondiali di atletica: finale 5000 m femminili",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Finale dei 5000 metri donne.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-13",
+      "time": "16:18",
+      "title": "Mondiali di atletica: finale 4x100 mista",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Debutto mondiale della staffetta 4x100 mista.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-14",
+      "time": "14:05",
+      "title": "Mondiali di atletica: finale salto in alto maschile",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Finale dell'alto uomini.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-14",
+      "time": "15:45",
+      "title": "Mondiali di atletica: finale 100 m ostacoli femminili",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Finale dei 100 hs donne; a seguire siepi uomini (15:55) e 800 m donne (16:18).",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-14",
+      "time": "15:55",
+      "title": "Mondiali di atletica: finale 3000 m siepi maschili",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Finale delle siepi uomini.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-15",
+      "time": "14:51",
+      "title": "Mondiali di atletica: finale salto in lungo maschile",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Finale del lungo uomini.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-15",
+      "time": "15:56",
+      "title": "Mondiali di atletica: finale 1500 m maschili",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Finale dei 1500 metri uomini.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-15",
+      "time": "16:18",
+      "title": "Mondiali di atletica: finale 400 m ostacoli maschili",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Finale dei 400 hs uomini a chiudere il day 6.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-16",
+      "time": "13:15",
+      "title": "Mondiali di atletica: finale salto con l'asta maschile",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Finale dell'asta uomini.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-16",
+      "time": "16:18",
+      "title": "Mondiali di atletica: finale 400 m ostacoli femminili",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Finale dei 400 hs donne; poco prima (16:02) la finale dei 400 m uomini.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-17",
+      "time": "14:48",
+      "title": "Mondiali di atletica: finale salto triplo femminile",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Finale del triplo donne.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-17",
+      "time": "16:00",
+      "title": "Mondiali di atletica: finali 200 m femminili e maschili",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Doppia finale dei 200 metri: donne alle 16:00 e uomini alle 16:15 ora italiana.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-18",
+      "time": "01:00",
+      "title": "Mondiali di atletica: maratona di marcia maschile e femminile",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Le due maratone di marcia (42,195 km) partono insieme all'01:00 ora italiana.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-18",
+      "time": "13:05",
+      "title": "Mondiali di atletica: finale salto con l'asta femminile",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Finale dell'asta donne.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-18",
+      "time": "13:15",
+      "title": "Mondiali di atletica: finale 10.000 m femminili",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Finale dei 10.000 metri donne.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-18",
+      "time": "15:32",
+      "title": "Mondiali di atletica: finali 4x400 maschile e femminile",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Staffette 4x400: uomini alle 15:32, donne alle 15:47 ora italiana.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-19",
+      "time": "01:30",
+      "title": "Mondiali di atletica: maratona maschile",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Maratona uomini nell'ultima mattina dei Mondiali.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-19",
+      "time": "11:58",
+      "title": "Mondiali di atletica: finale salto in alto femminile",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Finale dell'alto donne in apertura dell'ultima sessione.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-19",
+      "time": "13:00",
+      "title": "Mondiali di atletica: finale getto del peso femminile",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Finale del peso donne.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-19",
+      "time": "14:14",
+      "title": "Mondiali di atletica: finale 5000 m maschili",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Finale dei 5000 metri uomini; alle 14:07 la finale del giavellotto uomini.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-19",
+      "time": "14:53",
+      "title": "Mondiali di atletica: finale 110 m ostacoli maschili",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Finale dei 110 hs uomini.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "mondiali-atletica",
+      "date": "2027-09-19",
+      "time": "15:07",
+      "title": "Mondiali di atletica: finali 4x100 femminile e maschile",
+      "home": null,
+      "away": null,
+      "phase": "Pechino",
+      "venue": "Stadio Nazionale (Nido d'Uccello), Pechino (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Gran finale dei Mondiali con le staffette 4x100: donne alle 15:07, uomini alle 15:20 ora italiana.",
+      "sources": [
+        {
+          "label": "World Athletics – timetable Beijing 27 (PDF)",
+          "url": "https://assets.aws.worldathletics.org/document/6af58a6ffe783324fba64da5.pdf"
+        },
+        {
+          "label": "World Athletics – timetable Beijing 27",
+          "url": "https://worldathletics.org/competitions/world-athletics-championships/beijing27/news/press-releases/wch-beijing-27-timetable"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "grandi-giri",
+      "date": "2027-09-26",
+      "time": null,
+      "title": "Vuelta a España, 21ª tappa: arrivo a Madrid",
+      "home": null,
+      "away": null,
+      "phase": "21ª tappa",
+      "venue": "Madrid",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 3,
+      "tv": [],
+      "description": "Ritorno al tradizionale arrivo di Madrid per l'ultima tappa della Vuelta 2027.",
+      "sources": [
+        {
+          "label": "Brujula Bike – Vuelta 2027 da Santiago de Compostela",
+          "url": "https://en.brujulabike.com/vuelta-2027-will-start-from-santiago-compostela-and-will-do-so-later-than-usual/"
+        },
+        {
+          "label": "Domestique – calendario UCI WorldTour 2027",
+          "url": "https://www.domestiquecycling.com/en/2027-uci-worldtour-calendar/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "maratone-major",
+      "date": "2027-09-26",
+      "time": null,
+      "title": "Maratona di Berlino",
+      "home": null,
+      "away": null,
+      "phase": "Berlino",
+      "venue": "Berlino (Germania)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "La maratona più veloce del mondo, prima edizione con il nuovo title sponsor Generali.",
+      "sources": [
+        {
+          "label": "Berlin Marathon – sito ufficiale",
+          "url": "https://www.bmw-berlin-marathon.com/en/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "monumenti",
+      "date": "2027-10-09",
+      "time": null,
+      "title": "Il Lombardia",
+      "home": null,
+      "away": null,
+      "phase": "Lombardia",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "La classica delle foglie morte, ultimo Monumento e ultima grande classica della stagione WorldTour. Percorso 2027 non ancora annunciato.",
+      "sources": [
+        {
+          "label": "Domestique – calendario UCI WorldTour 2027",
+          "url": "https://www.domestiquecycling.com/en/2027-uci-worldtour-calendar/"
+        },
+        {
+          "label": "Cyclingnews – calendari WorldTour 2027",
+          "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "maratone-major",
+      "date": "2027-10-10",
+      "time": null,
+      "title": "Maratona di Chicago",
+      "home": null,
+      "away": null,
+      "phase": "Chicago",
+      "venue": "Chicago (Stati Uniti)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Major autunnale americana su percorso piatto.",
+      "sources": [
+        {
+          "label": "Chicago Marathon – sito ufficiale",
+          "url": "https://www.chicagomarathon.com/"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "cross-europei",
+      "date": "2027-12-12",
+      "time": null,
+      "title": "Europei di cross 2027",
+      "home": null,
+      "away": null,
+      "phase": "Glasgow",
+      "venue": "Bellahouston Park, Glasgow (Regno Unito)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "I campionati europei di corsa campestre tornano in Scozia a Bellahouston Park.",
+      "sources": [
+        {
+          "label": "Glasgow Life – Europei di cross 2027",
+          "url": "https://www.glasgowlife.org.uk/news/glasgow-to-host-the-2027-spar-european-cross-country-championships"
+        }
+      ],
+      "result": null,
+      "timeTbd": true
+    }
+  ]
+}

@@ -4,6 +4,7 @@ import { useCallback, useSyncExternalStore } from "react";
 import { defaultPrefs, type Prefs } from "./prefs";
 
 const KEY = "matchday:prefs:v1";
+const TS_KEY = "matchday:prefs:ts";
 type Listener = () => void;
 const listeners = new Set<Listener>();
 let cache: Prefs | null = null;
@@ -30,10 +31,20 @@ export function getPrefs(): Prefs {
   return typeof window === "undefined" ? SERVER_PREFS : read();
 }
 
-export function setPrefs(next: Prefs, opts: { silent?: boolean } = {}) {
+/** Momento dell'ultima modifica locale (per la sincronizzazione con l'account). */
+export function prefsUpdatedAt(): number {
+  try {
+    return Number(localStorage.getItem(TS_KEY)) || 0;
+  } catch {
+    return 0;
+  }
+}
+
+export function setPrefs(next: Prefs, opts: { silent?: boolean; at?: number } = {}) {
   cache = next;
   try {
     localStorage.setItem(KEY, JSON.stringify(next));
+    localStorage.setItem(TS_KEY, String(opts.at ?? Date.now()));
   } catch {
     /* storage pieno o disabilitato */
   }

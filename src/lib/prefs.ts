@@ -22,6 +22,8 @@ export interface Prefs {
   favCompetitions: string[];
   /** Segui tutte le nazionali italiane, in ogni sport. */
   italyNational: boolean;
+  /** Includi le nazionali giovanili (Under 21, U19, U17…). */
+  italyYouth: boolean;
   /** Nel weekend mostra tutti gli sport. */
   weekendAll: boolean;
   /** Nascondi i risultati finché non li apri. */
@@ -58,6 +60,7 @@ export function defaultPrefs(): Prefs {
     athletes: [],
     favCompetitions: [],
     italyNational: true,
+    italyYouth: true,
     weekendAll: true,
     noSpoiler: false,
     reminders: [],
@@ -92,7 +95,7 @@ export function matchReason(p: Prefs, e: SportEvent): MatchReason | null {
   if (e.athleteIds?.some((a) => p.athletes.includes(a))) return "athlete";
   if (p.favCompetitions.includes(e.competitionId)) return "competition";
   if (p.reminders.includes(e.id)) return "reminder";
-  if (p.italyNational && isItalyNational(e)) return "italy";
+  if (p.italyNational && isItalyNational(e) && (p.italyYouth || !isYouthEvent(e))) return "italy";
 
   const override = p.competitions[e.competitionId];
   if (override === "exclude") return null;
@@ -113,6 +116,12 @@ export function isItalyNational(e: SportEvent): boolean {
   return [e.homeId, e.awayId].some((id) => id && TEAM_BY_ID[id]?.italyNational);
 }
 
+const YOUTH_RE = /(^|-)(u1\d|u2\d|under|junior|juniores|giovanil|primavera)/;
+export function isYouthEvent(e: SportEvent): boolean {
+  if ([e.homeId, e.awayId].some((id) => id && TEAM_BY_ID[id]?.category === "giovanile")) return true;
+  return YOUTH_RE.test(e.competitionId);
+}
+
 export function isFavorite(p: Prefs, e: SportEvent): boolean {
   const r = matchReason(p, e);
   return r === "team" || r === "athlete" || r === "competition";
@@ -127,6 +136,7 @@ interface CompactPrefs {
   a?: string[];
   fc?: string[];
   i?: 0 | 1;
+  y?: 0 | 1;
   r?: string[];
   m?: number;
 }
@@ -146,6 +156,7 @@ export function compactPrefs(p: Prefs): CompactPrefs {
   if (p.athletes.length) out.a = p.athletes;
   if (p.favCompetitions.length) out.fc = p.favCompetitions;
   if (!p.italyNational) out.i = 0;
+  if (!p.italyYouth) out.y = 0;
   if (p.reminders.length) out.r = p.reminders;
   if (p.reminderMinutes !== 15) out.m = p.reminderMinutes;
   return out;
@@ -161,6 +172,7 @@ export function expandPrefs(cp: CompactPrefs): Prefs {
   p.athletes = cp.a ?? [];
   p.favCompetitions = cp.fc ?? [];
   p.italyNational = cp.i !== 0;
+  p.italyYouth = cp.y !== 0;
   p.reminders = cp.r ?? [];
   p.reminderMinutes = typeof cp.m === "number" ? cp.m : 15;
   return p;
