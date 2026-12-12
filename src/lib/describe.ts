@@ -3,7 +3,7 @@ import { sportOf } from "@/data/sports";
 import { competitionOf } from "@/data/competitions";
 import { eventTier, type Prefs, matchReason } from "./prefs";
 import { longDate } from "./time";
-import { timeLabel } from "./events";
+import { statusOf, timeLabel } from "./events";
 
 /** Peso per scegliere l'evento principale della giornata. */
 export function weight(p: Prefs, e: SportEvent): number {
@@ -24,8 +24,16 @@ export function isFinal(e: SportEvent): boolean {
   return /(^|[\s·–-])finale?\b/.test(ph) && !/semifinal|quarti|ottavi|3°|terzo|grand prix/.test(ph);
 }
 
-export function pickHighlight(p: Prefs, events: SportEvent[]): SportEvent | undefined {
-  return [...events].sort((a, b) => weight(p, b) - weight(p, a) || a.start.localeCompare(b.start))[0];
+/**
+ * L'evento da mettere in evidenza. Con `now`, prima ciò che è in corso o deve ancora iniziare:
+ * a sera non ha senso mettere in primo piano una partita finita mentre un'altra si sta giocando.
+ */
+export function pickHighlight(p: Prefs, events: SportEvent[], now?: number): SportEvent | undefined {
+  const byWeight = (list: SportEvent[]) =>
+    [...list].sort((a, b) => weight(p, b) - weight(p, a) || a.start.localeCompare(b.start))[0];
+  if (now === undefined) return byWeight(events);
+  const open = events.filter((e) => statusOf(e, now) !== "finished");
+  return byWeight(open.length ? open : events);
 }
 
 function list(items: string[]): string {
@@ -45,6 +53,7 @@ export function describeDay(
   all: SportEvent[],
   p: Prefs,
   today?: string,
+  now?: number,
 ): { headline: string; text: string } {
   const when = key === today ? "oggi" : longDate(key).toLowerCase();
   if (!all.length) {
@@ -93,5 +102,14 @@ export function describeDay(
   if (italians && sports.length > 1)
     parts.push(italians === mine.length ? "Italiani in gara in tutti." : `Italiani in gara in ${italians === 1 ? "un evento" : `${italians} eventi`} su ${mine.length}.`);
   if (top.description && mine.length === 1) parts.push(top.description);
+  // a giornata iniziata: cosa succede adesso
+  if (key === today && now !== undefined && mine.length > 1) {
+    const live = mine.filter((e) => statusOf(e, now) === "live");
+    const next = mine.find((e) => statusOf(e, now) === "upcoming" && !e.timeTbd);
+    const started = mine.some((e) => statusOf(e, now) !== "upcoming");
+    if (live.length) parts.push(`In corso adesso: ${list(live.slice(0, 2).map((e) => e.title))}${live.length > 2 ? ` e altri ${live.length - 2}` : ""}.`);
+    else if (started && next) parts.push(`Il prossimo: ${next.title} alle ${timeLabel(next)}.`);
+    else if (started && !mine.some((e) => statusOf(e, now) !== "finished")) parts.push("Per oggi è tutto: risultati e programma restano qui sotto.");
+  }
   return { headline, text: parts.join(" ") };
 }

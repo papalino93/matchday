@@ -93,6 +93,8 @@ export function OnboardingView() {
           <div className="mt-5 rounded-2xl border border-line bg-navy-900 px-4 divide-y divide-line">
             <Toggle id="ob-italy" checked={prefs.italyNational} onChange={(v) => update((p) => ({ ...p, italyNational: v }))}
               label="🇮🇹 Segui tutte le nazionali italiane" hint="In ogni sport, maschili e femminili." />
+            <Toggle id="ob-laqual" checked={prefs.laQualifiers} onChange={(v) => update((p) => ({ ...p, laQualifiers: v }))}
+              label="🎟️ Qualificazioni per LA 2028" hint="Le gare che assegnano i posti per le Olimpiadi di Los Angeles, in tutti gli sport olimpici." />
             <Toggle id="ob-weekend" checked={prefs.weekendAll} onChange={(v) => update((p) => ({ ...p, weekendAll: v }))}
               label="Nel weekend mostra tutti gli sport" hint="Sabato e domenica vedi anche tutto il resto, con i tuoi eventi in evidenza." />
             <Toggle id="ob-spoiler" checked={prefs.noSpoiler} onChange={(v) => update((p) => ({ ...p, noSpoiler: v }))}

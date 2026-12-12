@@ -33,9 +33,9 @@ export function TodayView() {
   const all = eventsOfDay(day);
   const mine = all.filter((e) => matchReason(prefs, e));
   const rest = all.filter((e) => !matchReason(prefs, e));
-  const highlight = pickHighlight(prefs, mine);
+  const highlight = pickHighlight(prefs, mine, day === today ? now : undefined);
   const note = dayNote(day);
-  const auto = describeDay(day, mine, all, prefs, today);
+  const auto = describeDay(day, mine, all, prefs, today, now);
   const story: DayNote = mine.length && note ? note : auto;
   const weekendOpen = prefs.weekendAll && isWeekend(day);
   const restOpen = weekendOpen || showRest === day;

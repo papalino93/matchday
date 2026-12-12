@@ -162,12 +162,12 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
   const italiansCount = athletesOf(e).filter((a) => a.italian).length;
   return (
     <div className="relative grid grid-cols-[56px_1fr_auto] sm:grid-cols-[64px_1fr_auto_auto] items-center gap-3 sm:gap-4 px-3.5 sm:px-4 py-3 border-t border-line first:border-t-0 bg-navy-900 hover:bg-navy-800 transition-colors">
-      <span className={`font-display font-extrabold text-sm tabular-nums flex items-center gap-1.5 ${st === "live" ? "text-rose-soft" : ""}`}>
+      <span className={`font-display font-extrabold text-sm tabular-nums flex items-center gap-1.5 ${st === "live" ? "text-rose-soft" : st === "finished" ? "text-muted" : ""}`}>
         {st === "live" && <span className="live-dot" />}
         {timeLabel(e, true)}
       </span>
       <span className="min-w-0">
-        <Link href={href(e)} className={`font-semibold text-[14px] leading-snug after:absolute after:inset-0 ${fav ? "text-rose-soft" : ""}`}>
+        <Link href={href(e)} className={`font-semibold text-[14px] leading-snug after:absolute after:inset-0 ${fav ? "text-rose-soft" : ""} ${st === "finished" ? "opacity-60" : ""}`}>
           {fav && "♥ "}
           {showSport && <span aria-hidden>{sportOf(e.sportId).emoji} </span>}
           {inGroup ? rowTitle(e.title, competitionOf(e.competitionId).name) : e.title}
