@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useSyncExternalStore } from "react";
-import { defaultPrefs, type Prefs } from "./prefs";
+import { defaultPrefs, fixRenamedIds, type Prefs } from "./prefs";
 
 const KEY = "matchday:prefs:v1";
 const TS_KEY = "matchday:prefs:ts";
@@ -14,7 +14,7 @@ function read(): Prefs {
   if (cache) return cache;
   try {
     const raw = localStorage.getItem(KEY);
-    cache = raw ? { ...defaultPrefs(), ...(JSON.parse(raw) as Partial<Prefs>) } : defaultPrefs();
+    cache = raw ? fixRenamedIds({ ...defaultPrefs(), ...(JSON.parse(raw) as Partial<Prefs>) }) : defaultPrefs();
   } catch {
     cache = defaultPrefs();
   }
@@ -41,6 +41,7 @@ export function prefsUpdatedAt(): number {
 }
 
 export function setPrefs(next: Prefs, opts: { silent?: boolean; at?: number } = {}) {
+  next = fixRenamedIds(next);
   cache = next;
   try {
     localStorage.setItem(KEY, JSON.stringify(next));

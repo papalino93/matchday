@@ -32,6 +32,11 @@ function romeISO(date, time) {
   return new Date(guess - o2 * 60000).toISOString();
 }
 
+/** "Fiorentina Women" = "Fiorentina Femminile", "Como 1907" = "Como": stessa squadra. */
+function teamKey(name) {
+  return norm(name).replace(/\bwomen\b/g, "femminile").replace(/\b(18|19|20)\d\d\b/g, "").replace(/\s+/g, " ").trim();
+}
+
 /* ---------- Catalogo esistente (parse leggero dei sorgenti TS) ---------- */
 const entSrc = readFileSync(join(ROOT, "src/data/entities.ts"), "utf8");
 const teamByKey = new Map();
@@ -39,7 +44,7 @@ const teamIds = new Set();
 for (const m of entSrc.matchAll(/t\("([^"]+)", "([^"]+)", "([^"]+)", "([^"]+)"/g)) {
   const [, id, name, , sport] = m;
   teamIds.add(id);
-  teamByKey.set(`${sport}|${norm(name)}`, id);
+  teamByKey.set(`${sport}|${teamKey(name)}`, id);
 }
 const athleteByName = new Map();
 const athleteIds = new Set();
@@ -66,7 +71,9 @@ const warnings = [];
 
 function teamId(name, sport, comp) {
   if (!name) return undefined;
-  const key = `${sport}|${norm(name)}`;
+  // "Napoli/Fiorentina", "Vincente quarto 1": non sono squadre vere, l'evento resta col solo titolo
+  if (/\/|^(vincente|perdente|tbd|da definire)\b/i.test(name.trim())) return undefined;
+  const key = `${sport}|${teamKey(name)}`;
   if (teamByKey.has(key)) return teamByKey.get(key);
   let id = sport === "calcio" ? slug(name) : `${slug(name)}-${sport}`;
   if (teamIds.has(id) && !newTeams.has(id)) id = `${id}-${sport}`;

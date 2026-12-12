@@ -1425,17 +1425,6 @@
    "color": "#0B3D91"
   },
   {
-   "id": "fiorentina-women",
-   "kind": "team",
-   "name": "Fiorentina Women",
-   "sportId": "calcio",
-   "category": "femminile",
-   "italian": true,
-   "italyNational": false,
-   "short": "FIO",
-   "color": "#1C3F94"
-  },
-  {
    "id": "bologna-primavera",
    "kind": "team",
    "name": "Bologna Primavera",
@@ -1456,17 +1445,6 @@
    "italyNational": false,
    "short": "GEN",
    "color": "#0B3D91"
-  },
-  {
-   "id": "roma-women",
-   "kind": "team",
-   "name": "Roma Women",
-   "sportId": "calcio",
-   "category": "femminile",
-   "italian": true,
-   "italyNational": false,
-   "short": "ROM",
-   "color": "#1C3F94"
   },
   {
    "id": "como-women",
@@ -1544,17 +1522,6 @@
    "italyNational": false,
    "short": "LAZ",
    "color": "#8E1F2F"
-  },
-  {
-   "id": "como-1907-women",
-   "kind": "team",
-   "name": "Como 1907 Women",
-   "sportId": "calcio",
-   "category": "femminile",
-   "italian": true,
-   "italyNational": false,
-   "short": "COM",
-   "color": "#007A3D"
   },
   {
    "id": "parma-women",
@@ -2261,28 +2228,6 @@
    "color": "#5B2A86"
   },
   {
-   "id": "bologna-palermo",
-   "kind": "team",
-   "name": "Bologna/Palermo",
-   "sportId": "calcio",
-   "category": "maschile",
-   "italian": true,
-   "italyNational": false,
-   "short": "BOL",
-   "color": "#8E1F2F"
-  },
-  {
-   "id": "milan-monza",
-   "kind": "team",
-   "name": "Milan/Monza",
-   "sportId": "calcio",
-   "category": "maschile",
-   "italian": true,
-   "italyNational": false,
-   "short": "MIL",
-   "color": "#5B2A86"
-  },
-  {
    "id": "cremonese",
    "kind": "team",
    "name": "Cremonese",
@@ -2292,39 +2237,6 @@
    "italyNational": false,
    "short": "CRE",
    "color": "#1A4233"
-  },
-  {
-   "id": "roma-verona",
-   "kind": "team",
-   "name": "Roma/Verona",
-   "sportId": "calcio",
-   "category": "maschile",
-   "italian": true,
-   "italyNational": false,
-   "short": "ROM",
-   "color": "#AD9665"
-  },
-  {
-   "id": "atalanta-udinese",
-   "kind": "team",
-   "name": "Atalanta/Udinese",
-   "sportId": "calcio",
-   "category": "maschile",
-   "italian": true,
-   "italyNational": false,
-   "short": "ATA",
-   "color": "#472624"
-  },
-  {
-   "id": "napoli-fiorentina",
-   "kind": "team",
-   "name": "Napoli/Fiorentina",
-   "sportId": "calcio",
-   "category": "maschile",
-   "italian": true,
-   "italyNational": false,
-   "short": "NAP",
-   "color": "#007A3D"
   },
   {
    "id": "danimarca",
@@ -2368,17 +2280,6 @@
    "italian": false,
    "italyNational": false,
    "short": "FIN",
-   "color": "#0B3D91"
-  },
-  {
-   "id": "como-1907",
-   "kind": "team",
-   "name": "Como 1907",
-   "sportId": "calcio",
-   "category": "maschile",
-   "italian": true,
-   "italyNational": false,
-   "short": "COM",
    "color": "#0B3D91"
   },
   {

@@ -192,6 +192,18 @@ function b64urlDecode(s: string): string {
   return new TextDecoder().decode(Uint8Array.from(bin, (ch) => ch.charCodeAt(0)));
 }
 
+/** Squadre unificate nel catalogo: chi seguiva il vecchio id continua a seguirle. */
+const RENAMED_TEAMS: Record<string, string> = {
+  "fiorentina-women": "fiorentina-femminile",
+  "como-1907": "como",
+  "como-1907-women": "como-women",
+};
+
+export function fixRenamedIds(p: Prefs): Prefs {
+  if (!Array.isArray(p.teams) || !p.teams.some((id) => id in RENAMED_TEAMS)) return p;
+  return { ...p, teams: [...new Set(p.teams.map((id) => RENAMED_TEAMS[id] ?? id))] };
+}
+
 export function encodePrefs(p: Prefs): string {
   return b64urlEncode(JSON.stringify(compactPrefs(p)));
 }
