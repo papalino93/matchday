@@ -10,6 +10,7 @@ import { eventTier, isItalyNational, matchReason, type Prefs } from "@/lib/prefs
 import { athletesOf, statusOf, timeLabel } from "@/lib/events";
 import { dayKey, hhmm, shortDay } from "@/lib/time";
 import { flagOf } from "@/lib/flags";
+import { kitBackground, kitOf } from "@/data/kits";
 import { BellButton, Chip, Flag, isLongResult, LiveBadge, Result, SportIcon, TierBadge, tierIcon, tierLabel, TvChips, TvLabel } from "./ui";
 
 const href = (e: SportEvent) => `/evento/${encodeURIComponent(e.id)}`;
@@ -38,6 +39,14 @@ function Crest({ id }: { id?: string }) {
   if (flag) return <Flag code={flag} className="size-14 sm:size-16 !ring-2 ring-fg/15" />;
   const t = id ? TEAM_BY_ID[id] : undefined;
   const short = t?.short ?? "—";
+  const kit = kitOf(id);
+  if (kit) {
+    return (
+      <span className="relative size-14 sm:size-16 rounded-full grid place-items-center overflow-hidden ring-2 ring-white/25 shadow-md" style={{ background: kitBackground(kit) }} aria-hidden>
+        <span className="rounded-md bg-black/55 px-1.5 py-0.5 font-display font-black text-xs sm:text-sm text-white tracking-wide">{short}</span>
+      </span>
+    );
+  }
   const light = t ? isLight(t.color) : false;
   return (
     <span
@@ -48,6 +57,18 @@ function Crest({ id }: { id?: string }) {
       {short}
     </span>
   );
+}
+
+function hasMark(id: string) {
+  return !!(flagOf(id) || kitOf(id));
+}
+
+/** Bandiera o colori sociali in piccolo, davanti al titolo della partita. */
+function TeamDot({ id }: { id: string }) {
+  const flag = flagOf(id);
+  if (flag) return <Flag code={flag} />;
+  const kit = kitOf(id)!;
+  return <span className="inline-block size-4 shrink-0 rounded-full ring-1 ring-fg/20" style={{ background: kitBackground(kit) }} />;
 }
 
 function isLight(hex: string) {
@@ -171,8 +192,7 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
   const fav = mine === "team" || mine === "athlete" || mine === "competition";
   const italiansCount = athletesOf(e).filter((a) => a.italian).length;
   const hot = prefs.hotMoments !== false ? hotReason(e) : null;
-  const fh = flagOf(e.homeId), fa = flagOf(e.awayId);
-  const flags = fh && fa ? [fh, fa] : null;
+  const marks = e.homeId && e.awayId && hasMark(e.homeId) && hasMark(e.awayId) ? [e.homeId, e.awayId] : null;
   return (
     <div className="relative grid grid-cols-[56px_1fr_auto] sm:grid-cols-[64px_1fr_auto_auto] items-center gap-3 sm:gap-4 px-3.5 sm:px-4 py-3 border-t border-line first:border-t-0 bg-navy-900 hover:bg-navy-800 transition-colors">
       <span className={`font-display font-extrabold text-sm tabular-nums flex items-center gap-1.5 ${st === "live" ? "text-rose-soft" : st === "finished" ? "text-muted" : ""}`}>
@@ -190,10 +210,10 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
         <Link href={href(e)} className={`font-semibold text-[14px] leading-snug after:absolute after:inset-0 ${fav ? "text-rose-soft" : ""} ${st === "finished" ? "opacity-70" : ""}`}>
           {fav && "♥ "}
           {showSport && <span aria-hidden>{sportOf(e.sportId).emoji} </span>}
-          {flags && (
+          {marks && (
             <span className="inline-flex -space-x-1 align-[-2px] mr-1.5" aria-hidden>
-              <Flag code={flags[0]} />
-              <Flag code={flags[1]} />
+              <TeamDot id={marks[0]} />
+              <TeamDot id={marks[1]} />
             </span>
           )}
           {inGroup ? rowTitle(e.title, competitionOf(e.competitionId).name) : e.title}
