@@ -66,7 +66,7 @@ export function CalendarView() {
       <div className="grid lg:grid-cols-[1.25fr_1fr] gap-6 mt-6 items-start">
         <div className="rounded-3xl border border-line bg-navy-900 p-2 sm:p-4">
           <div className="grid grid-cols-7 text-center tag text-muted py-2">
-            {WD.map((d, i) => <span key={d} className={i >= 5 ? "text-gold-tx/80" : ""}>{d}</span>)}
+            {WD.map((d, i) => <span key={d} className={i >= 5 ? "text-gold-tx" : ""}>{d}</span>)}
           </div>
           <div className="grid grid-cols-7 gap-1 sm:gap-1.5">
             {shown.map((k) => {
@@ -86,7 +86,7 @@ export function CalendarView() {
                       ? "bg-gradient-to-br from-claret-hi to-claret border-transparent text-white on-color"
                       : inMonth
                         ? "border-line hover:border-line-strong bg-fg/[0.02]"
-                        : "border-transparent opacity-55"
+                        : "border-transparent opacity-70"
                   }`}
                 >
                   <span className="sr-only">

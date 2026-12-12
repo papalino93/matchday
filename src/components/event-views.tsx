@@ -167,7 +167,7 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
         {timeLabel(e, true)}
       </span>
       <span className="min-w-0">
-        <Link href={href(e)} className={`font-semibold text-[14px] leading-snug after:absolute after:inset-0 ${fav ? "text-rose-soft" : ""} ${st === "finished" ? "opacity-60" : ""}`}>
+        <Link href={href(e)} className={`font-semibold text-[14px] leading-snug after:absolute after:inset-0 ${fav ? "text-rose-soft" : ""} ${st === "finished" ? "opacity-70" : ""}`}>
           {fav && "♥ "}
           {showSport && <span aria-hidden>{sportOf(e.sportId).emoji} </span>}
           {inGroup ? rowTitle(e.title, competitionOf(e.competitionId).name) : e.title}
