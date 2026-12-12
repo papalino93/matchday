@@ -4,16 +4,28 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Logo } from "./logo";
 
+/** Menu desktop: tutte le sezioni. */
 export const NAV = [
   { href: "/", label: "Oggi", icon: "🏠" },
   { href: "/agenda", label: "Agenda", icon: "🗒️" },
   { href: "/calendario", label: "Calendario", icon: "🗓️" },
-  { href: "/olimpiadi", label: "Olimpiadi", icon: "🏅" },
+  { href: "/grandi-eventi", label: "Grandi eventi", icon: "🏆" },
+  { href: "/olimpiadi", label: "LA 2028", icon: "🏅" },
   { href: "/preferenze", label: "Preferenze", icon: "⚙️" },
 ] as const;
 
-function isActive(path: string, href: string) {
-  return href === "/" ? path === "/" : path.startsWith(href);
+/** Barra in basso su mobile: 5 voci; "Eventi" raccoglie grandi eventi e Olimpiadi. */
+const TABS = [
+  { href: "/", label: "Oggi", icon: "🏠", also: [] as string[] },
+  { href: "/agenda", label: "Agenda", icon: "🗒️", also: [] },
+  { href: "/calendario", label: "Calendario", icon: "🗓️", also: [] },
+  { href: "/grandi-eventi", label: "Eventi", icon: "🏆", also: ["/olimpiadi"] },
+  { href: "/preferenze", label: "Preferenze", icon: "⚙️", also: ["/account", "/benvenuto"] },
+];
+
+function isActive(path: string, href: string, also: string[] = []) {
+  if (href === "/") return path === "/";
+  return path.startsWith(href) || also.some((a) => path.startsWith(a));
 }
 
 export function SiteHeader() {
@@ -27,7 +39,7 @@ export function HeaderInner({ path }: { path: string }) {
         <Link href="/" aria-label="matchday, vai a Oggi">
           <Logo />
         </Link>
-        <nav aria-label="Principale" className="hidden md:flex gap-1 rounded-full border border-line bg-white/[0.04] p-1">
+        <nav aria-label="Principale" className="hidden lg:flex gap-1 rounded-full border border-line bg-white/[0.04] p-1">
           {NAV.map((n) => (
             <Link
               key={n.href}
@@ -66,11 +78,11 @@ export function TabBarInner({ path }: { path: string }) {
   return (
     <nav
       aria-label="Principale"
-      className="md:hidden fixed bottom-0 inset-x-0 z-40 bg-navy-950/90 backdrop-blur-xl border-t border-line pb-[max(env(safe-area-inset-bottom),10px)] pt-2"
+      className="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-navy-950/90 backdrop-blur-xl border-t border-line pb-[max(env(safe-area-inset-bottom),10px)] pt-2"
     >
       <ul className="flex justify-around">
-        {NAV.map((n) => {
-          const on = isActive(path, n.href);
+        {TABS.map((n) => {
+          const on = isActive(path, n.href, n.also);
           return (
             <li key={n.href}>
               <Link

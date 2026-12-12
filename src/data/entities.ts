@@ -81,9 +81,12 @@ export const TEAMS: Team[] = [
   t("tolosa", "Tolosa", "TOU", "rugby", "#C8102E", "maschile", false),
   // Pallanuoto
   t("pro-recco", "Pro Recco", "REC", "pallanuoto", "#1C3F94"),
-  // F1 (team)
-  t("ferrari", "Ferrari", "FER", "f1", "#DC0000"),
-  t("ducati", "Ducati Lenovo", "DUC", "motogp", "#CC0000"),
+  // Motori: le scuderie corrono ogni gara, seguirle = seguire tutto il campionato
+  { ...t("ferrari", "Ferrari", "FER", "f1", "#DC0000"), allEvents: true },
+  { ...t("ducati", "Ducati (MotoGP)", "DUC", "motogp", "#CC0000"), allEvents: true },
+  { ...t("aprilia", "Aprilia (MotoGP)", "APR", "motogp", "#111111"), allEvents: true },
+  { ...t("vr46", "Pertamina VR46", "VR46", "motogp", "#F5E600"), allEvents: true },
+  { ...t("ducati-sbk", "Ducati (Superbike)", "DUC", "superbike", "#CC0000"), allEvents: true },
 ];
 
 export const ATHLETES: Athlete[] = [

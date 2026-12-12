@@ -1,0 +1,38 @@
+# Aggiornamento automatico dei dati di matchday
+
+Queste istruzioni le esegue un'attività programmata di Claude (sessione cloud nuova a ogni giro).
+Il formato dei file è descritto in `BRIEF.md` e `BRIEF-12M.md` (stessa cartella): rileggili prima di iniziare.
+
+## Regole fisse (non negoziabili)
+- Repository: `github.com/papalino93/matchday`, branch `main`. Usa SOLO l'account GitHub papalino93.
+- Prima di qualunque commit: `git config user.name "papalino93"` e `git config user.email "papalino93@gmail.com"`.
+- Non toccare nient'altro: niente impostazioni Vercel, niente variabili d'ambiente, niente add-on, niente servizi a pagamento.
+- Non scrivere mai token o chiavi in file, log o messaggi.
+- **Mai inventare**: date, orari, canali e risultati solo se verificati su fonti web (siti ufficiali, Lega Serie A, FIS, UCI, Sky, Rai, Gazzetta, OA Sport…). Se non è certo: `time: null` + `timeTbd: true`, `tv: []`.
+- Fai **un solo commit** per giro (ogni commit genera un deploy Vercel). Se non cambia nulla, non fare commit.
+
+## Giro giornaliero (domenica–venerdì): "leggero"
+Obiettivo: i prossimi 3 giorni perfetti, più i risultati degli ultimi 2 giorni.
+1. Leggi `data/events.json` e individua gli eventi da ieri l'altro a dopodomani (ora italiana).
+2. Per gli eventi **già giocati**: aggiungi `result` (es. "2-1", "1° Brignone", "Italia campione") nel file raw di provenienza, solo se verificato.
+3. Per gli eventi dei **prossimi 3 giorni**: controlla e correggi orari (togli `timeTbd` quando l'orario è ufficiale), canali TV (in chiaro sì/no), sedi, rinvii, italiani convocati.
+4. Aggiungi eventi nuovi dei prossimi 3 giorni che mancano (es. turni di coppa appena sorteggiati, finali giovanili con l'Italia).
+5. Le modifiche vanno nei file `data/raw/*.json` (cerca l'evento per data + competizione + titolo). Eventi nuovi senza file adatto: `data/raw/aggiornamenti.json` (stesso formato).
+6. `node scripts/build-data.mjs` → controlla gli avvisi (sport sconosciuti, competizioni create d'ufficio: correggi l'id invece di crearne di nuove).
+7. `npm ci` (se serve) e `npm run build`: deve passare. Se fallisce, correggi i dati, non il codice dell'app.
+8. Commit "Dati: aggiornamento del <data>" e `git push origin main`.
+
+## Giro del sabato mattina: "completo" (prossimi 12 mesi)
+Come il giro giornaliero, più il rinnovo dei 12 mesi successivi:
+1. Fai il giro giornaliero (punti 1–5).
+2. Rinnova i calendari dei prossimi 12 mesi per area, con al massimo 6 sotto-agenti in parallelo
+   (uno per area, ciascuno riscrive il proprio file `data/raw/y-<area>.json` seguendo `BRIEF.md` + `BRIEF-12M.md`):
+   `y-calcio` (Serie A, coppe europee, nazionali, femminile, Primavera), `y-squadre` (basket, volley, rugby, pallanuoto, pallamano),
+   `y-invernali`, `y-motori-tennis`, `y-ciclismo-atletica-acqua`, `y-olimpici` (+ `giovanili` per le nazionali giovanili italiane).
+   Ogni sotto-agente: conserva gli eventi già presenti e verificati, aggiunge quelli appena pubblicati, corregge date/orari cambiati,
+   toglie gli eventi cancellati, sposta in avanti la finestra (da oggi a oggi + 12 mesi).
+3. Gli eventi passati da più di 7 giorni possono restare (servono per i risultati) ma non serve aggiornarli.
+4. Punti 6–8 del giro giornaliero.
+
+## Riepilogo finale
+Chiudi con un riepilogo in italiano di 5–10 righe: quanti eventi aggiunti/corretti, eventuali lacune, se il deploy è partito.

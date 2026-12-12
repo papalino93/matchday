@@ -38,6 +38,8 @@ export interface Team {
   italyNational?: boolean;
   italian: boolean;
   color: string;
+  /** Scuderia/costruttore presente in ogni gara del campionato (Ferrari, Ducati, Aprilia…). */
+  allEvents?: boolean;
 }
 
 export interface Athlete {

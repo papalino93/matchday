@@ -92,6 +92,7 @@ export type MatchReason =
 export function matchReason(p: Prefs, e: SportEvent): MatchReason | null {
   if (e.homeId && p.teams.includes(e.homeId)) return "team";
   if (e.awayId && p.teams.includes(e.awayId)) return "team";
+  if (p.teams.some((id) => TEAM_BY_ID[id]?.allEvents && TEAM_BY_ID[id].sportId === e.sportId)) return "team";
   if (e.athleteIds?.some((a) => p.athletes.includes(a))) return "athlete";
   if (p.favCompetitions.includes(e.competitionId)) return "competition";
   if (p.reminders.includes(e.id)) return "reminder";

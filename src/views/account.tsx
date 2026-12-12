@@ -238,16 +238,18 @@ function Avatar({ user }: { user: AccountUser }) {
 function LoggedOut({ features }: { features: Features }) {
   return (
     <div className="space-y-5">
-      <ul className="grid sm:grid-cols-3 gap-3">
+      <ul className="grid sm:grid-cols-3 gap-2 sm:gap-3">
         {[
           ["🔄", "Ovunque", "Le tue preferenze su telefono, tablet e PC."],
           ["⏰", "Promemoria", "Un avviso su Telegram o sul telefono prima che inizi."],
           ["🔒", "Senza password", "Entri con Telegram o con un link via email."],
         ].map(([i, t, d]) => (
-          <li key={t} className="rounded-2xl border border-line bg-white/[0.03] p-4">
-            <span className="text-2xl" aria-hidden>{i}</span>
-            <p className="font-display font-bold mt-2">{t}</p>
-            <p className="text-sm text-muted mt-0.5">{d}</p>
+          <li key={t} className="flex sm:block items-center gap-3 rounded-2xl border border-line bg-white/[0.03] px-4 py-3 sm:p-4">
+            <span className="text-xl sm:text-2xl" aria-hidden>{i}</span>
+            <span className="block min-w-0">
+              <span className="block font-display font-bold sm:mt-2">{t}</span>
+              <span className="block text-sm text-muted sm:mt-0.5">{d}</span>
+            </span>
           </li>
         ))}
       </ul>

@@ -55,7 +55,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Suspense fallback={<HeaderInner path="" />}>
           <SiteHeader />
         </Suspense>
-        <main className="flex-1 w-full max-w-[1200px] mx-auto px-4 sm:px-6 pb-28 md:pb-12">{children}</main>
+        <main className="flex-1 w-full max-w-[1200px] mx-auto px-4 sm:px-6 pb-28 lg:pb-12">{children}</main>
         <SiteFooter />
         <AccountSync />
         <Suspense fallback={<TabBarInner path="" />}>

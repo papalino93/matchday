@@ -152,7 +152,8 @@ for (const f of files) {
       ...(homeId ? { homeId } : {}),
       ...(awayId ? { awayId } : {}),
       ...(athleteIds.length ? { athleteIds } : {}),
-      italians: !!r.italians,
+      // nei motori contano anche le scuderie italiane (Ferrari, Ducati, Aprilia), sempre in pista
+      italians: !!r.italians || ["f1", "motogp", "superbike"].includes(r.sportId),
       ...(r.italyNational || /^(italia|settebello|setterosa)\b/i.test(r.home ?? "") || /^(italia|settebello|setterosa)\b/i.test(r.away ?? "") ? { italyNational: true } : {}),
       ...([1, 2, 3].includes(r.tier) ? { tier: r.tier } : {}),
       ...(hasTime ? {} : { timeTbd: true }),
