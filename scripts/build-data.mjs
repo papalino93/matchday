@@ -208,7 +208,8 @@ for (const r of peopleRaw) {
     name: prevP?.name ?? name,
     sportId: sport,
     italian: r.italian !== false,
-    ...(r.role || prevP?.role ? { role: String(prevP?.role ?? r.role).slice(0, 60) } : {}),
+    // niente classifiche nel ruolo: invecchiano in una settimana
+    ...(r.role || prevP?.role ? { role: String(prevP?.role ?? r.role).replace(/\s*·?\s*n\.\s*\d+[^·]*ranking[^·]*/i, "").trim().slice(0, 60) } : {}),
     ...(r.born || prevP?.born ? { born: Number(prevP?.born ?? r.born) || undefined } : {}),
   };
   const allTeams = [...new Set([...(prevP?.teamIds ?? []), ...teamIdsOf])];

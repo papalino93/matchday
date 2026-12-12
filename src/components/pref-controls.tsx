@@ -311,7 +311,9 @@ function personItems(): FavItem[] {
 function rank(it: FavItem, nq: string): number {
   const n = norm(it.name);
   if (n.startsWith(nq)) return 0;
-  if (n.split(/[\s-]+/).some((w) => w.startsWith(nq))) return 1;
+  const words = n.split(/[\s-]+/);
+  if (words.some((w) => w === nq)) return 0.25; // cognome esatto: «Croci» prima di «Crociani»
+  if (words.some((w) => w.startsWith(nq))) return 1;
   if (n.includes(nq)) return 2;
   return 3;
 }
