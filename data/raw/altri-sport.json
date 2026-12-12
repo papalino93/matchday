@@ -1,0 +1,1060 @@
+{
+  "generatedAt": "2026-12-12T21:00:00+01:00",
+  "notes": "Lacune: (1) Pallanuoto: calendario Serie A1 2026-27 e date della Champions League (fase successiva ai gironi) non reperiti su fonti verificabili, nessun evento inserito. (2) Scherma: calendario FIE 2026-27 non verificato; le prime prove di Coppa del Mondo del 2027 risultano dal 15 gennaio (fioretto), quindi fuori periodo; nessun evento inserito. (3) Nuoto: Mondiali in vasca corta (Pechino, 1-6 dicembre) e Assoluti invernali già conclusi, Europei vasca corta 2026 non previsti/non trovati: nessun evento. (4) Tennis: Sinner operato al ginocchio il 24/11, salta l'inizio stagione; canali TV italiani per United Cup, Brisbane e Hong Kong 2027 non confermati (nel 2026 United Cup su SuperTennis). Date di Brisbane e Hong Kong '3-10 gennaio' come comunicate dagli organizzatori (tabellone principale presumibilmente dal 4). (5) Ciclocross: orari ufficiali noti solo per Glasgow; per le tappe belghe/francese time=null e TV non confermata (in genere Eurosport/HBO Max). Atleti italiani nominati solo per Glasgow (startlist provvisoria). (6) Europei di cross: TV italiana non confermata (streaming gratuito Eurovision Sport). (7) Campaccio: data gara élite 6 gennaio dedotta dal programma 5-6 gennaio. BOclassic: atleti élite 2026 non ancora annunciati. (8) Rugby: TV per singola partita non verificata, indicati i detentori dei diritti (URC: Sky Sport/NOW; Challenge Cup: DAZN); Champions Cup senza squadre italiane, non inserita. (9) NFL: diritti TV italiani per le partite di Natale non verificati. Dakar: sportId 'rally-raid' proposto (non presente in lista). Premier Padel Finals: presenza italiana non verificata (posta a false).",
+  "newCompetitions": [
+    {
+      "id": "challenge-cup-rugby",
+      "name": "EPCR Challenge Cup",
+      "sportId": "rugby",
+      "tier": 1
+    },
+    {
+      "id": "six-kings-slam",
+      "name": "Six Kings Slam (esibizione)",
+      "sportId": "tennis",
+      "tier": 1
+    },
+    {
+      "id": "boclassic",
+      "name": "BOclassic – San Silvestro di Bolzano",
+      "sportId": "atletica",
+      "tier": 1
+    },
+    {
+      "id": "campaccio",
+      "name": "Campaccio – cross internazionale",
+      "sportId": "atletica",
+      "tier": 1
+    },
+    {
+      "id": "dakar",
+      "name": "Rally Dakar",
+      "sportId": "rally-raid",
+      "tier": 2
+    }
+  ],
+  "events": [
+    {
+      "sportId": "rugby",
+      "competitionId": "challenge-cup-rugby",
+      "date": "2026-12-12",
+      "time": "18:30",
+      "title": "Benetton – Lione",
+      "home": "Benetton",
+      "away": "Lione",
+      "phase": "Fase a gironi, 2ª giornata (Pool 2)",
+      "venue": "Stadio Comunale di Monigo, Treviso",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Secondo turno di Challenge Cup per Benetton, reduce dalla sconfitta di Castres all'esordio. Netta vittoria dei biancoverdi a Monigo contro il LOU.",
+      "sources": [
+        {
+          "label": "RugbyPass – Benetton v Lyon",
+          "url": "https://www.rugbypass.com/live/benetton-vs-lyon/?g=952399"
+        },
+        {
+          "label": "Eurosport – Benetton-Lyon",
+          "url": "https://www.eurosport.de/rugby/challenge-cup/2026-2027/benetton-rugby-treviso-lyon_mtc21908094/live.shtml"
+        }
+      ],
+      "result": "43-19"
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "cross-europei",
+      "date": "2026-12-13",
+      "time": "10:57",
+      "title": "Europei di cross – staffetta mista",
+      "home": null,
+      "away": null,
+      "phase": "Belgrado",
+      "venue": "Parco Ušće, Belgrado (Serbia)",
+      "athletes": [
+        "Matteo Bardea",
+        "Pietro Pellegrini",
+        "Lorenza De Noni",
+        "Valeria Minati"
+      ],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Staffetta mista sui 6500 metri agli Europei di corsa campestre di Belgrado.",
+      "sources": [
+        {
+          "label": "Stadion Actu – programma Europei cross Belgrado",
+          "url": "https://stadion-actu.fr/championnats-deurope-de-cross-country-2026-ou-regarder-les-courses-en-direct-a-belgrade/"
+        },
+        {
+          "label": "FIDAL – team guide Belgrado 2026",
+          "url": "https://www.fidal.it/upload/files/MEDIA/Italia_Belgrado2026.pdf"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "cross-europei",
+      "date": "2026-12-13",
+      "time": "12:36",
+      "title": "Europei di cross – senior donne",
+      "home": null,
+      "away": null,
+      "phase": "Belgrado",
+      "venue": "Parco Ušće, Belgrado (Serbia)",
+      "athletes": [
+        "Nadia Battocletti",
+        "Sara Gandolfi",
+        "Micol Majori",
+        "Elvanie Nimbona",
+        "Federica Zanne",
+        "Giulia Zanne"
+      ],
+      "italians": true,
+      "italyNational": true,
+      "tier": 2,
+      "tv": [],
+      "description": "Nadia Battocletti difende il titolo europeo di cross conquistato a Lagoa 2025 (secondo successo consecutivo); in gara anche la classifica a squadre sugli 8 km.",
+      "sources": [
+        {
+          "label": "Stadion Actu – programma Europei cross Belgrado",
+          "url": "https://stadion-actu.fr/championnats-deurope-de-cross-country-2026-ou-regarder-les-courses-en-direct-a-belgrade/"
+        },
+        {
+          "label": "FIDAL – team guide Belgrado 2026",
+          "url": "https://www.fidal.it/upload/files/MEDIA/Italia_Belgrado2026.pdf"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "cross-europei",
+      "date": "2026-12-13",
+      "time": "13:15",
+      "title": "Europei di cross – senior uomini",
+      "home": null,
+      "away": null,
+      "phase": "Belgrado",
+      "venue": "Parco Ušće, Belgrado (Serbia)",
+      "athletes": [
+        "Yohanes Chiappinelli",
+        "Luca Alfieri",
+        "Nicolò Bedini",
+        "Abderrazzak Gasmi",
+        "Sebastiano Parolini",
+        "Enrico Vecchi"
+      ],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Gara regina maschile sugli 8 km: lo spagnolo Thierry Ndikumwenayo difende il titolo; l'Italia schiera tra gli altri Chiappinelli.",
+      "sources": [
+        {
+          "label": "Stadion Actu – programma Europei cross Belgrado",
+          "url": "https://stadion-actu.fr/championnats-deurope-de-cross-country-2026-ou-regarder-les-courses-en-direct-a-belgrade/"
+        },
+        {
+          "label": "FIDAL – team guide Belgrado 2026",
+          "url": "https://www.fidal.it/upload/files/MEDIA/Italia_Belgrado2026.pdf"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "ciclocross",
+      "date": "2026-12-13",
+      "time": "13:40",
+      "title": "Coppa del Mondo ciclocross – Glasgow",
+      "home": null,
+      "away": null,
+      "phase": "Glasgow",
+      "venue": "Kelvingrove Park, Glasgow (Regno Unito)",
+      "athletes": [
+        "Sara Casasola",
+        "Lucia Bramati",
+        "Rebecca Gariboldi",
+        "Stefano Viezzi"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Prima tappa di Coppa del Mondo in Scozia (élite donne 13:40, uomini 15:10). Sara Casasola arriva da favorita dopo la vittoria di Tábor.",
+      "sources": [
+        {
+          "label": "UCI – calendario Coppa del Mondo ciclocross 2026-27",
+          "url": "https://www.ucicyclocrossworldcup.com/en/news/discover-the-calendar-of-the-2026-2027-uci-cyclo-cross-world-cup"
+        },
+        {
+          "label": "Cycling Upto Date – orari e startlist Glasgow",
+          "url": "https://cyclinguptodate.com/cyclocross/glasgow-cyclocross-world-cup-2026-startlists-favourites-and-where-to-watch-live-in-the-usa-and-uk"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "rugby",
+      "competitionId": "challenge-cup-rugby",
+      "date": "2026-12-13",
+      "time": "16:15",
+      "title": "Perpignan – Zebre",
+      "home": "Perpignan",
+      "away": "Zebre",
+      "phase": "Fase a gironi, 2ª giornata (Pool 1)",
+      "venue": "Stade Aimé Giral, Perpignan",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Le Zebre, sconfitte in casa dall'Ulster all'esordio, cercano i primi punti europei sul campo dell'USAP.",
+      "sources": [
+        {
+          "label": "RugbyPass – Perpignan v Zebre",
+          "url": "https://www.rugbypass.com/live/perpignan-vs-zebre/?g=952405"
+        },
+        {
+          "label": "Rugby World – calendario Challenge Cup 2026-27",
+          "url": "https://www.rugbyworld.com/rugby-fixtures/epcr-challenge-cup-fixtures"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2026-12-13",
+      "time": null,
+      "title": "Premier Padel Finals – finali",
+      "home": null,
+      "away": null,
+      "phase": "Barcellona",
+      "venue": "Palau Sant Jordi, Barcellona",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Giornata conclusiva delle Finals di Premier Padel, riservate alle migliori coppie maschili e femminili della Race stagionale.",
+      "sources": [
+        {
+          "label": "Palau Sant Jordi – Premier Padel Finals 10-13 dicembre",
+          "url": "https://palausantjordi.barcelona/en/premier-padel-finals-december-10th-13th"
+        },
+        {
+          "label": "Premier Padel – Tour Finals",
+          "url": "https://www.premierpadel.com/en/tourfinals"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "rugby",
+      "competitionId": "urc",
+      "date": "2026-12-19",
+      "time": "14:30",
+      "title": "Zebre – Benetton",
+      "home": "Zebre",
+      "away": "Benetton",
+      "phase": "7ª giornata",
+      "venue": "Stadio Sergio Lanfranchi, Parma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Primo dei due derby italiani di URC del periodo natalizio, tra Parma e Treviso.",
+      "sources": [
+        {
+          "label": "RugbyPass – Zebre v Benetton",
+          "url": "https://www.rugbypass.com/live/benetton-vs-zebre/?g=951239"
+        },
+        {
+          "label": "Sky Sport – URC su Sky fino al 2029",
+          "url": "https://sport.sky.it/rugby/2026/09/21/united-rugby-championship-2026-2029-su-sky"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "ciclocross",
+      "date": "2026-12-19",
+      "time": null,
+      "title": "Coppa del Mondo ciclocross – Anversa",
+      "home": null,
+      "away": null,
+      "phase": "Anversa",
+      "venue": "Anversa (Belgio)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Quarta prova di Coppa del Mondo, apre il blocco natalizio di sette gare in sedici giorni.",
+      "sources": [
+        {
+          "label": "UCI – calendario Coppa del Mondo ciclocross 2026-27",
+          "url": "https://www.ucicyclocrossworldcup.com/en/news/discover-the-calendar-of-the-2026-2027-uci-cyclo-cross-world-cup"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "ciclocross",
+      "date": "2026-12-20",
+      "time": null,
+      "title": "Coppa del Mondo ciclocross – Koksijde",
+      "home": null,
+      "away": null,
+      "phase": "Koksijde",
+      "venue": "Koksijde (Belgio)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Quinta prova sulle dune di sabbia di Koksijde, una delle tappe più tecniche del circuito.",
+      "sources": [
+        {
+          "label": "UCI – calendario Coppa del Mondo ciclocross 2026-27",
+          "url": "https://www.ucicyclocrossworldcup.com/en/news/discover-the-calendar-of-the-2026-2027-uci-cyclo-cross-world-cup"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "football-americano",
+      "competitionId": "nfl",
+      "date": "2026-12-25",
+      "time": "19:00",
+      "title": "Chicago Bears – Green Bay Packers",
+      "home": "Chicago Bears",
+      "away": "Green Bay Packers",
+      "phase": "Christmas Day",
+      "venue": "Soldier Field, Chicago",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Apre il tripleheader di Natale la rivalità più antica della NFL, rivincita di un playoff della scorsa stagione.",
+      "sources": [
+        {
+          "label": "NFL.com – partite di Natale 2026",
+          "url": "https://www.nfl.com/news/christmas-netflix-2026-nfl-schedule-release"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "football-americano",
+      "competitionId": "nfl",
+      "date": "2026-12-25",
+      "time": "22:30",
+      "title": "Denver Broncos – Buffalo Bills",
+      "home": "Denver Broncos",
+      "away": "Buffalo Bills",
+      "phase": "Christmas Day",
+      "venue": "Empower Field at Mile High, Denver",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Seconda partita di Natale, anch'essa rivincita di una sfida playoff della stagione precedente.",
+      "sources": [
+        {
+          "label": "NFL.com – partite di Natale 2026",
+          "url": "https://www.nfl.com/news/christmas-netflix-2026-nfl-schedule-release"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "football-americano",
+      "competitionId": "nfl",
+      "date": "2026-12-26",
+      "time": "02:15",
+      "title": "Seattle Seahawks – Los Angeles Rams",
+      "home": "Seattle Seahawks",
+      "away": "Los Angeles Rams",
+      "phase": "Christmas Day",
+      "venue": "Lumen Field, Seattle",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Chiude il tripleheader di Natale (notte italiana tra 25 e 26 dicembre) il derby di division NFC West, rivincita playoff.",
+      "sources": [
+        {
+          "label": "NFL.com – partite di Natale 2026",
+          "url": "https://www.nfl.com/news/christmas-netflix-2026-nfl-schedule-release"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "ciclocross",
+      "date": "2026-12-26",
+      "time": null,
+      "title": "Coppa del Mondo ciclocross – Gavere",
+      "home": null,
+      "away": null,
+      "phase": "Gavere",
+      "venue": "Gavere (Belgio)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tradizionale tappa di Santo Stefano sul circuito di Gavere.",
+      "sources": [
+        {
+          "label": "UCI – calendario Coppa del Mondo ciclocross 2026-27",
+          "url": "https://www.ucicyclocrossworldcup.com/en/news/discover-the-calendar-of-the-2026-2027-uci-cyclo-cross-world-cup"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "rugby",
+      "competitionId": "urc",
+      "date": "2026-12-27",
+      "time": "14:30",
+      "title": "Benetton – Zebre",
+      "home": "Benetton",
+      "away": "Zebre",
+      "phase": "8ª giornata",
+      "venue": "Stadio Comunale di Monigo, Treviso",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Derby di ritorno a Treviso, a otto giorni dalla sfida di Parma: in palio punti pesanti per la classifica URC e la supremazia italiana.",
+      "sources": [
+        {
+          "label": "Planet Rugby – calendario URC 2026-27",
+          "url": "https://www.planetrugby.com/news/full-2026-27-united-rugby-championship-fixtures-confirmed-as-munster-and-glasgow-warriors-set-for-blockbuster-opening-round-clash"
+        },
+        {
+          "label": "Sky Sport – URC su Sky fino al 2029",
+          "url": "https://sport.sky.it/rugby/2026/09/21/united-rugby-championship-2026-2029-su-sky"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "six-kings-slam",
+      "date": "2026-12-27",
+      "time": null,
+      "title": "Six Kings Slam",
+      "home": null,
+      "away": null,
+      "phase": "Riad",
+      "venue": "Riad, Arabia Saudita",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Netflix",
+          "free": false
+        }
+      ],
+      "description": "Esibizione milionaria di Riad, rinviata da ottobre a fine dicembre (27, 28 e 30). In campo Alcaraz, Djokovic, Zverev, Fritz, de Minaur e Tien; assente Sinner, operato al ginocchio.",
+      "sources": [
+        {
+          "label": "Netflix Tudum – Six Kings Slam 2026",
+          "url": "https://www.netflix.com/tudum/articles/six-kings-slam-tennis-riyadh-season-2026"
+        },
+        {
+          "label": "La Voce di New York – nuove date",
+          "url": "https://lavocedinewyork.com/lifestyles/sport/2026/10/26/il-ritorno-di-sinner-a-fine-anno-riparte-dal-six-kings-slam-di-riad/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "ciclocross",
+      "date": "2026-12-27",
+      "time": null,
+      "title": "Coppa del Mondo ciclocross – Namur",
+      "home": null,
+      "away": null,
+      "phase": "Namur",
+      "venue": "Namur (Belgio)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Settima prova sulla cittadella di Namur, tra le gare più dure della stagione.",
+      "sources": [
+        {
+          "label": "UCI – calendario Coppa del Mondo ciclocross 2026-27",
+          "url": "https://www.ucicyclocrossworldcup.com/en/news/discover-the-calendar-of-the-2026-2027-uci-cyclo-cross-world-cup"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "ciclocross",
+      "date": "2026-12-29",
+      "time": null,
+      "title": "Coppa del Mondo ciclocross – Besançon",
+      "home": null,
+      "away": null,
+      "phase": "Besançon",
+      "venue": "Besançon (Francia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Unica tappa francese della Coppa del Mondo, nel turno infrasettimanale tra Natale e Capodanno.",
+      "sources": [
+        {
+          "label": "UCI – calendario Coppa del Mondo ciclocross 2026-27",
+          "url": "https://www.ucicyclocrossworldcup.com/en/news/discover-the-calendar-of-the-2026-2027-uci-cyclo-cross-world-cup"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "boclassic",
+      "date": "2026-12-31",
+      "time": "12:50",
+      "title": "BOclassic – San Silvestro di Bolzano",
+      "home": null,
+      "away": null,
+      "phase": "Bolzano",
+      "venue": "Centro storico, Bolzano",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        }
+      ],
+      "description": "Classica corsa di San Silvestro nel centro di Bolzano: 10 km élite maschile alle 12:50 e 5 km élite femminile alle 13:30. Nel 2025 vinsero Battocletti e Kejelcha (record del percorso).",
+      "sources": [
+        {
+          "label": "BOclassic – programma 2026",
+          "url": "https://www.boclassic.it/"
+        },
+        {
+          "label": "Sky Sport – BOclassic 2025",
+          "url": "https://sport.sky.it/altri-sport/atletica/2025/12/31/nadia-battocletti-corsa-san-silvestro-bolzano-oggi"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "united-cup",
+      "date": "2027-01-02",
+      "time": "03:00",
+      "title": "Italia – Danimarca",
+      "home": "Italia",
+      "away": "Danimarca",
+      "phase": "Gruppo C",
+      "venue": "RAC Arena, Perth",
+      "athletes": [
+        "Flavio Cobolli",
+        "Elisabetta Cocciaretto"
+      ],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Esordio azzurro alla United Cup: Cocciaretto contro Tauson, Cobolli contro Rune, poi il doppio misto. Solo la prima del girone va ai quarti (più la miglior seconda).",
+      "sources": [
+        {
+          "label": "United Cup – calendario 2027",
+          "url": "https://www.unitedcup.com/en/scores/2027-schedule"
+        },
+        {
+          "label": "Tennis Up To Date – gironi 2027",
+          "url": "https://tennisuptodate.com/tennis-news/united-cup-2027-groups-confirmed-as-coco-gauff-holger-rune-and-emma-raducanu-headline-star-studded-field"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "rugby",
+      "competitionId": "urc",
+      "date": "2027-01-02",
+      "time": "16:00",
+      "title": "Zebre – Glasgow Warriors",
+      "home": "Zebre",
+      "away": "Glasgow Warriors",
+      "phase": "9ª giornata",
+      "venue": "Stadio Sergio Lanfranchi, Parma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Prima partita del 2027 per le Zebre, che ospitano a Parma i Glasgow Warriors.",
+      "sources": [
+        {
+          "label": "Planet Rugby – calendario URC 2026-27",
+          "url": "https://www.planetrugby.com/news/full-2026-27-united-rugby-championship-fixtures-confirmed-as-munster-and-glasgow-warriors-set-for-blockbuster-opening-round-clash"
+        },
+        {
+          "label": "Sky Sport – URC su Sky fino al 2029",
+          "url": "https://sport.sky.it/rugby/2026/09/21/united-rugby-championship-2026-2029-su-sky"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "rugby",
+      "competitionId": "urc",
+      "date": "2027-01-02",
+      "time": "18:30",
+      "title": "Edinburgh – Benetton",
+      "home": "Edinburgh",
+      "away": "Benetton",
+      "phase": "9ª giornata",
+      "venue": "Hive Stadium, Edimburgo",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Trasferta scozzese per Benetton nel primo turno URC del nuovo anno.",
+      "sources": [
+        {
+          "label": "RugbyPass – Edinburgh v Benetton",
+          "url": "https://www.rugbypass.com/live/edinburgh-vs-benetton/"
+        },
+        {
+          "label": "Planet Rugby – calendario URC 2026-27",
+          "url": "https://www.planetrugby.com/news/full-2026-27-united-rugby-championship-fixtures-confirmed-as-munster-and-glasgow-warriors-set-for-blockbuster-opening-round-clash"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "united-cup",
+      "date": "2027-01-03",
+      "time": "10:00",
+      "title": "Canada – Italia",
+      "home": "Canada",
+      "away": "Italia",
+      "phase": "Gruppo C",
+      "venue": "RAC Arena, Perth",
+      "athletes": [
+        "Flavio Cobolli",
+        "Elisabetta Cocciaretto"
+      ],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Seconda sfida del girone per l'Italia: Cocciaretto contro Mboko e Cobolli contro Auger-Aliassime, poi il misto. Probabilmente decisiva per il primo posto.",
+      "sources": [
+        {
+          "label": "United Cup – calendario 2027",
+          "url": "https://www.unitedcup.com/en/scores/2027-schedule"
+        },
+        {
+          "label": "United Cup – formato e date 2027",
+          "url": "https://www.unitedcup.com/en/about/overview"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "atp-500",
+      "date": "2027-01-03",
+      "time": null,
+      "title": "Brisbane International (ATP 250 / WTA 500)",
+      "home": null,
+      "away": null,
+      "phase": "Brisbane",
+      "venue": "Queensland Tennis Centre, Brisbane",
+      "athletes": [
+        "Jasmine Paolini",
+        "Matteo Arnaldi"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Torneo combinato di apertura stagione verso gli Australian Open: nel femminile Rybakina, Andreeva, Sabalenka e Swiatek, nel maschile Zverev, Medvedev e Fritz. Al via Paolini e Arnaldi.",
+      "sources": [
+        {
+          "label": "Tennis Tour Talk – campo partecipanti Brisbane 2027",
+          "url": "https://tennistourtalk.com/139782/brisbane-international-2027-full-field-announced"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "atp-500",
+      "date": "2027-01-03",
+      "time": null,
+      "title": "Hong Kong Tennis Open (ATP 250)",
+      "home": null,
+      "away": null,
+      "phase": "Hong Kong",
+      "venue": "Victoria Park Tennis Centre, Hong Kong",
+      "athletes": [
+        "Lorenzo Musetti",
+        "Matteo Berrettini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "ATP 250 di inizio stagione con il campione uscente Bublik, Ruud e due azzurri annunciati dagli organizzatori: Musetti e Berrettini.",
+      "sources": [
+        {
+          "label": "The Standard – partecipanti Hong Kong 2027",
+          "url": "https://www.thestandard.com.hk/sports-updates/article/350294/Bublik-returns-as-Hong-Kong-Tennis-Open-unveils-star-lineup"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "ciclocross",
+      "date": "2027-01-03",
+      "time": null,
+      "title": "Coppa del Mondo ciclocross – Zonhoven",
+      "home": null,
+      "away": null,
+      "phase": "Zonhoven",
+      "venue": "Zonhoven (Belgio)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Nona prova di Coppa del Mondo nella sabbia della 'Kuil' di Zonhoven, ultima gara del periodo natalizio.",
+      "sources": [
+        {
+          "label": "UCI – calendario Coppa del Mondo ciclocross 2026-27",
+          "url": "https://www.ucicyclocrossworldcup.com/en/news/discover-the-calendar-of-the-2026-2027-uci-cyclo-cross-world-cup"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "united-cup",
+      "date": "2027-01-06",
+      "time": "10:00",
+      "title": "Quarto di finale: vincente Gruppo C – vincente Gruppo E",
+      "home": null,
+      "away": null,
+      "phase": "Quarti di finale",
+      "venue": "RAC Arena, Perth",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Quarto di finale riservato alla vincitrice del girone dell'Italia (Gruppo C) contro la prima del Gruppo E (Polonia, Germania, Svizzera).",
+      "sources": [
+        {
+          "label": "United Cup – calendario 2027",
+          "url": "https://www.unitedcup.com/en/scores/2027-schedule"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "atletica",
+      "competitionId": "campaccio",
+      "date": "2027-01-06",
+      "time": null,
+      "title": "Campaccio – cross internazionale",
+      "home": null,
+      "away": null,
+      "phase": "San Giorgio su Legnano",
+      "venue": "San Giorgio su Legnano (MI)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "70ª edizione dello storico cross di San Giorgio su Legnano (5-6 gennaio), tappa del World Athletics Cross Country Tour; Nadia Battocletti ha vinto le ultime due edizioni.",
+      "sources": [
+        {
+          "label": "Il Giorno – 70° Campaccio",
+          "url": "https://www.ilgiorno.it/sport/la-storica-corsa-legnanese-settanta-74641853"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "rugby",
+      "competitionId": "challenge-cup-rugby",
+      "date": "2027-01-08",
+      "time": "21:00",
+      "title": "Newcastle Red Bulls – Benetton",
+      "home": "Newcastle Red Bulls",
+      "away": "Benetton",
+      "phase": "Fase a gironi, 3ª giornata (Pool 2)",
+      "venue": "Newcastle",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Terza giornata di Challenge Cup: Benetton in Inghilterra, a una settimana dalla sfida decisiva con gli Sharks a Monigo.",
+      "sources": [
+        {
+          "label": "Rugby World – calendario Challenge Cup 2026-27",
+          "url": "https://www.rugbyworld.com/rugby-fixtures/epcr-challenge-cup-fixtures"
+        },
+        {
+          "label": "Sportcal – EPCR su DAZN in Italia",
+          "url": "https://www.sportcal.com/news/dazn-strikes-epcr-rights-deal-for-italy-among-a-myriad-of-global-markets/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "united-cup",
+      "date": "2027-01-09",
+      "time": "00:30",
+      "title": "Semifinali United Cup",
+      "home": null,
+      "away": null,
+      "phase": "Semifinali",
+      "venue": "Ken Rosewall Arena, Sydney",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Due semifinali a Sydney (ore italiane 00:30 e 07:30). La prima opporrà la vincente del quarto del Gruppo C, quello dell'Italia, alla vincente del Gruppo B.",
+      "sources": [
+        {
+          "label": "United Cup – calendario 2027",
+          "url": "https://www.unitedcup.com/en/scores/2027-schedule"
+        },
+        {
+          "label": "United Cup – formato e date 2027",
+          "url": "https://www.unitedcup.com/en/about/overview"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "rally-raid",
+      "competitionId": "dakar",
+      "date": "2027-01-09",
+      "time": null,
+      "title": "Dakar 2027 – partenza e prologo",
+      "home": null,
+      "away": null,
+      "phase": "Loulé (Portogallo)",
+      "venue": "Estádio Algarve, Loulé-Faro (Portogallo)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Al via la 49ª Dakar, spostata dall'Arabia Saudita a un percorso Portogallo-Marocco per motivi di sicurezza: prologo e prima speciale in Algarve, arrivo a Marrakech il 23 gennaio.",
+      "sources": [
+        {
+          "label": "Cycle News – percorso Dakar 2027",
+          "url": "https://www.cyclenews.com/2026/10/article/dakar-rally-confirms-2027-route/"
+        },
+        {
+          "label": "Al Jazeera – Dakar 2027 in Portogallo e Marocco",
+          "url": "https://aljazeera.com/sports/2026/10/30/dakar-rally-2027-to-be-held-in-portugal-morocco-as-saudi-hosting-revoked"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "united-cup",
+      "date": "2027-01-10",
+      "time": "07:30",
+      "title": "Finale United Cup",
+      "home": null,
+      "away": null,
+      "phase": "Finale",
+      "venue": "Ken Rosewall Arena, Sydney",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Finale della quinta edizione della United Cup, la competizione mista a squadre che apre la stagione ATP e WTA.",
+      "sources": [
+        {
+          "label": "United Cup – calendario 2027",
+          "url": "https://www.unitedcup.com/en/scores/2027-schedule"
+        },
+        {
+          "label": "United Cup – formato e date 2027",
+          "url": "https://www.unitedcup.com/en/about/overview"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "rugby",
+      "competitionId": "challenge-cup-rugby",
+      "date": "2027-01-10",
+      "time": "18:30",
+      "title": "Zebre – Toyota Cheetahs",
+      "home": "Zebre",
+      "away": "Toyota Cheetahs",
+      "phase": "Fase a gironi, 3ª giornata (Pool 1)",
+      "venue": "Stadio Sergio Lanfranchi, Parma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Le Zebre ospitano i sudafricani Cheetahs nella terza giornata della fase a gironi di Challenge Cup.",
+      "sources": [
+        {
+          "label": "RugbyPass – Zebre v Cheetahs",
+          "url": "https://www.rugbypass.com/live/zebre-vs-cheetahs/"
+        },
+        {
+          "label": "Rugby World – calendario Challenge Cup 2026-27",
+          "url": "https://www.rugbyworld.com/rugby-fixtures/epcr-challenge-cup-fixtures"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "atp-500",
+      "date": "2027-01-10",
+      "time": null,
+      "title": "Finali Brisbane International",
+      "home": null,
+      "away": null,
+      "phase": "Brisbane",
+      "venue": "Queensland Tennis Centre, Brisbane",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Giornata delle finali maschile (ATP 250) e femminile (WTA 500) a Brisbane, ultimo test prima degli Australian Open.",
+      "sources": [
+        {
+          "label": "Tennis Tour Talk – Brisbane 2027",
+          "url": "https://tennistourtalk.com/139782/brisbane-international-2027-full-field-announced"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "atp-500",
+      "date": "2027-01-10",
+      "time": null,
+      "title": "Finale Hong Kong Tennis Open",
+      "home": null,
+      "away": null,
+      "phase": "Hong Kong",
+      "venue": "Victoria Park Tennis Centre, Hong Kong",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Finale del singolare maschile del torneo ATP 250 di Hong Kong.",
+      "sources": [
+        {
+          "label": "The Standard – Hong Kong 2027",
+          "url": "https://www.thestandard.com.hk/sports-updates/article/350294/Bublik-returns-as-Hong-Kong-Tennis-Open-unveils-star-lineup"
+        }
+      ],
+      "result": null
+    }
+  ]
+}

@@ -1,0 +1,2833 @@
+{
+  "generatedAt": "2026-12-12T21:00:00+01:00",
+  "notes": "Orari in ora italiana; per Yanqing e Chongqing convertiti dall'ora locale (UTC+8), per Sigulda dal programma provvisorio in ora locale lettone (UTC+2, -1h). Combinata nordica: 'time' = inizio del primo segmento, l'orario del fondo è in descrizione. Lacune: orari non ancora pubblicati per Engelberg (salto), Ljubno, Klingenthal, Cortina bob/skeleton (solo date 18-20/12, nessun dettaglio per specialità), Europei speed skating di Heerenveen e Assoluti di figura di Rho; Stavanger con solo orario indicativo d'inizio giornata. Canali TV verificati solo per le gare di questo weekend (OA Sport); per biathlon da gennaio sono indicati i titolari dei diritti della stagione (Eurosport via Discovery+/HBO Max/DAZN) secondo OA Sport, senza palinsesto specifico; per Tour de Ski, 4 trampolini, combinata, slittino, bob dopo il 13/12 i palinsesti italiani non sono ancora pubblicati (tv vuoto). Risultati del 12/12 inseriti solo per la Finale Grand Prix (verificati su ISU); gli altri risultati di oggi non sono stati verificati. Presenza italiana per salto, slittino e speed skating assunta dalla partecipazione regolare della squadra in Coppa, non verificata gara per gara. Short track: nessuna gara internazionale nel periodo (Europei a Dresda 15-17/1) e Assoluti 2026/27 non trovati. Biathlon: le date IBU per Pokljuka sono 2-3/1 (il sito dell'organizzatore cita anche l'1/1).",
+  "newCompetitions": [
+    {
+      "id": "cdm-salto",
+      "name": "Coppa del Mondo di salto con gli sci",
+      "sportId": "salto",
+      "tier": 1
+    },
+    {
+      "id": "cdm-combinata-nordica",
+      "name": "Coppa del Mondo di combinata nordica",
+      "sportId": "combinata-nordica",
+      "tier": 1
+    },
+    {
+      "id": "cdm-bob",
+      "name": "Coppa del Mondo di bob",
+      "sportId": "bob",
+      "tier": 1
+    },
+    {
+      "id": "cdm-skeleton",
+      "name": "Coppa del Mondo di skeleton",
+      "sportId": "skeleton",
+      "tier": 1
+    },
+    {
+      "id": "cdm-pattinaggio-velocita",
+      "name": "Coppa del Mondo di pattinaggio di velocità",
+      "sportId": "pattinaggio-velocita",
+      "tier": 1
+    },
+    {
+      "id": "campionati-italiani-pattinaggio-figura",
+      "name": "Campionati italiani assoluti di pattinaggio di figura",
+      "sportId": "pattinaggio-figura",
+      "tier": 1
+    }
+  ],
+  "events": [
+    {
+      "sportId": "slittino",
+      "competitionId": "cdm-slittino",
+      "date": "2026-12-12",
+      "time": "07:00",
+      "title": "Doppio maschile",
+      "home": null,
+      "away": null,
+      "phase": "PyeongChang",
+      "venue": "Alpensia Sliding Centre, PyeongChang (Corea del Sud)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Discovery+",
+          "free": false
+        }
+      ],
+      "description": "Seconda tappa di Coppa del Mondo sulla pista olimpica del 2018: prima manche alle 07:00, seconda alle 08:10.",
+      "sources": [
+        {
+          "label": "FIL – programma tv PyeongChang (orari CET)",
+          "url": "https://www.fil-luge.org/cdn/uploads/pyeongchang-wc2-4.pdf"
+        },
+        {
+          "label": "OA Sport – calendario sport invernali 7-13 dicembre",
+          "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "combinata-nordica",
+      "competitionId": "cdm-combinata-nordica",
+      "date": "2026-12-12",
+      "time": "08:30",
+      "title": "Gundersen femminile HS / 5 km",
+      "home": null,
+      "away": null,
+      "phase": "Val di Fiemme",
+      "venue": "Trampolini di Predazzo e Lago di Tesero (TN)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "Discovery+",
+          "free": false
+        }
+      ],
+      "description": "Gundersen femminile nella tappa di casa: salto alle 08:30, 5 km di fondo alle 13:00.",
+      "sources": [
+        {
+          "label": "FIS – combinata nordica Val di Fiemme",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63015&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – calendario sport invernali 7-13 dicembre",
+          "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "slittino",
+      "competitionId": "cdm-slittino",
+      "date": "2026-12-12",
+      "time": "09:05",
+      "title": "Singolo femminile",
+      "home": null,
+      "away": null,
+      "phase": "PyeongChang",
+      "venue": "Alpensia Sliding Centre, PyeongChang (Corea del Sud)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Discovery+",
+          "free": false
+        }
+      ],
+      "description": "Singolo femminile in Corea: prima manche alle 09:05, seconda alle 10:30.",
+      "sources": [
+        {
+          "label": "FIL – programma tv PyeongChang (orari CET)",
+          "url": "https://www.fil-luge.org/cdn/uploads/pyeongchang-wc2-4.pdf"
+        },
+        {
+          "label": "OA Sport – calendario sport invernali 7-13 dicembre",
+          "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "combinata-nordica",
+      "competitionId": "cdm-combinata-nordica",
+      "date": "2026-12-12",
+      "time": "09:15",
+      "title": "Gundersen maschile HS / 10 km",
+      "home": null,
+      "away": null,
+      "phase": "Val di Fiemme",
+      "venue": "Trampolini di Predazzo e Lago di Tesero (TN)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "Discovery+",
+          "free": false
+        }
+      ],
+      "description": "Gundersen maschile in Val di Fiemme: salto alle 09:15, 10 km di fondo alle 13:45.",
+      "sources": [
+        {
+          "label": "FIS – combinata nordica Val di Fiemme",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63015&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – calendario sport invernali 7-13 dicembre",
+          "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "pattinaggio-figura",
+      "competitionId": "grand-prix-pattinaggio",
+      "date": "2026-12-12",
+      "time": "10:35",
+      "title": "Finale Grand Prix – programma libero coppie",
+      "home": null,
+      "away": null,
+      "phase": "Finale Grand Prix – Chongqing",
+      "venue": "Huaxi Live Yudong Arena, Chongqing (Cina)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [
+        {
+          "name": "RaiPlay",
+          "free": true
+        },
+        {
+          "name": "Discovery+",
+          "free": false
+        }
+      ],
+      "description": "Libero che assegna il titolo della Finale Grand Prix nelle coppie; nessuna coppia italiana in gara.",
+      "sources": [
+        {
+          "label": "ISU – orario Finale Grand Prix 2026 (ora locale)",
+          "url": "https://results.isu.org/schedules/gpf2026_ColouredTimeSchedule.pdf"
+        },
+        {
+          "label": "ISU – risultati coppie GPF 2026",
+          "url": "https://results.isu.org/results/season2627/gpf2026/CAT003RS.htm"
+        }
+      ],
+      "result": "1. Hase/Volodin (GER) 214.76; 2. Metelkina/Berulava (GEO) 210.59; 3. Pereira/Michaud (CAN) 205.24"
+    },
+    {
+      "sportId": "bob",
+      "competitionId": "cdm-bob",
+      "date": "2026-12-12",
+      "time": "11:00",
+      "title": "Monobob femminile",
+      "home": null,
+      "away": null,
+      "phase": "Igls (2ª tappa)",
+      "venue": "Olympia Eiskanal, Igls – Innsbruck (Austria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "YouTube IBSF",
+          "free": true
+        },
+        {
+          "name": "Discovery+",
+          "free": false
+        }
+      ],
+      "description": "Seconda settimana consecutiva di Coppa del Mondo a Igls, aperta dal monobob femminile.",
+      "sources": [
+        {
+          "label": "Innsbruck.info – IBSF World Cup Bob & Skeleton",
+          "url": "https://www.innsbruck.info/events/e/122308912.html"
+        },
+        {
+          "label": "OA Sport – calendario sport invernali 7-13 dicembre",
+          "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2026-12-12",
+      "time": "12:15",
+      "title": "Inseguimento femminile 10 km",
+      "home": null,
+      "away": null,
+      "phase": "Le Grand-Bornand",
+      "venue": "Le Grand-Bornand (Francia)",
+      "athletes": [
+        "Lisa Vittozzi"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Discovery+",
+          "free": false
+        }
+      ],
+      "description": "Inseguimento della terza tappa di Coppa del Mondo, con partenze scaglionate in base alla sprint di giovedì, in cui Lisa Vittozzi ha chiuso seconda.",
+      "sources": [
+        {
+          "label": "IBU – calendario Coppa del Mondo",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "OA Sport – calendario sport invernali 7-13 dicembre",
+          "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "pattinaggio-figura",
+      "competitionId": "grand-prix-pattinaggio",
+      "date": "2026-12-12",
+      "time": "12:25",
+      "title": "Finale Grand Prix – programma libero donne",
+      "home": null,
+      "away": null,
+      "phase": "Finale Grand Prix – Chongqing",
+      "venue": "Huaxi Live Yudong Arena, Chongqing (Cina)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [
+        {
+          "name": "RaiPlay",
+          "free": true
+        },
+        {
+          "name": "Discovery+",
+          "free": false
+        }
+      ],
+      "description": "Libero femminile della Finale Grand Prix; nessuna italiana in gara.",
+      "sources": [
+        {
+          "label": "ISU – orario Finale Grand Prix 2026 (ora locale)",
+          "url": "https://results.isu.org/schedules/gpf2026_ColouredTimeSchedule.pdf"
+        },
+        {
+          "label": "ISU – risultati donne GPF 2026",
+          "url": "https://results.isu.org/results/season2627/gpf2026/CAT002RS.htm"
+        }
+      ],
+      "result": "1. Mao Shimada (JPN) 247.42; 2. Ami Nakai (JPN) 234.41; 3. Mone Chiba (JPN) 224.40"
+    },
+    {
+      "sportId": "salto",
+      "competitionId": "cdm-salto",
+      "date": "2026-12-12",
+      "time": "13:00",
+      "title": "Trampolino grande femminile",
+      "home": null,
+      "away": null,
+      "phase": "Titisee-Neustadt",
+      "venue": "Hochfirstschanze, Titisee-Neustadt (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Discovery+",
+          "free": false
+        }
+      ],
+      "description": "Gara individuale femminile su trampolino grande nella tappa della Foresta Nera.",
+      "sources": [
+        {
+          "label": "FIS – Titisee-Neustadt",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63027&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – calendario sport invernali 7-13 dicembre",
+          "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "pattinaggio-velocita",
+      "competitionId": "cdm-pattinaggio-velocita",
+      "date": "2026-12-12",
+      "time": "14:00",
+      "title": "Coppa del Mondo – 2ª giornata",
+      "home": null,
+      "away": null,
+      "phase": "Stavanger",
+      "venue": "Vår Energi Arena Sørmarka, Stavanger (Norvegia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Seconda giornata della quarta tappa di Coppa del Mondo, ultima del 2026; orario indicativo d'inizio della Division A.",
+      "sources": [
+        {
+          "label": "Visit Norway – Verdenscup på skøyter 2026",
+          "url": "https://www.visitnorway.com/events/verdenscup-pa-skoyter-2026/515584/"
+        },
+        {
+          "label": "ISU – calendario speed skating 2026/27",
+          "url": "https://isu-skating.com/speed-skating/news/isu-speed-skating-event-calendar-202627/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-fondo",
+      "competitionId": "cdm-fondo",
+      "date": "2026-12-12",
+      "time": "14:30",
+      "title": "Sprint a tecnica libera maschile e femminile",
+      "home": null,
+      "away": null,
+      "phase": "Davos",
+      "venue": "Davos (Svizzera)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "Discovery+",
+          "free": false
+        }
+      ],
+      "description": "Sprint TL di Davos: qualificazioni alle 14:30, fasi finali dalle 17:00. Prima tappa di Davos senza Federico Pellegrino, ritiratosi a fine 2025/26.",
+      "sources": [
+        {
+          "label": "FIS – Davos",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63004&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – calendario sport invernali 7-13 dicembre",
+          "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2026-12-12",
+      "time": "14:45",
+      "title": "Inseguimento maschile 12,5 km",
+      "home": null,
+      "away": null,
+      "phase": "Le Grand-Bornand",
+      "venue": "Le Grand-Bornand (Francia)",
+      "athletes": [
+        "Tommaso Giacomel"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Discovery+",
+          "free": false
+        }
+      ],
+      "description": "Inseguimento maschile della tappa francese di Coppa del Mondo, con griglia di partenza determinata dalla sprint di venerdì.",
+      "sources": [
+        {
+          "label": "IBU – calendario Coppa del Mondo",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "OA Sport – calendario sport invernali 7-13 dicembre",
+          "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "bob",
+      "competitionId": "cdm-bob",
+      "date": "2026-12-12",
+      "time": "15:00",
+      "title": "Bob a quattro maschile",
+      "home": null,
+      "away": null,
+      "phase": "Igls (2ª tappa)",
+      "venue": "Olympia Eiskanal, Igls – Innsbruck (Austria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "YouTube IBSF",
+          "free": true
+        },
+        {
+          "name": "Discovery+",
+          "free": false
+        }
+      ],
+      "description": "Prima delle due gare di bob a quattro del weekend di Igls.",
+      "sources": [
+        {
+          "label": "Innsbruck.info – IBSF World Cup Bob & Skeleton",
+          "url": "https://www.innsbruck.info/events/e/122308912.html"
+        },
+        {
+          "label": "OA Sport – calendario sport invernali 7-13 dicembre",
+          "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "salto",
+      "competitionId": "cdm-salto",
+      "date": "2026-12-12",
+      "time": "15:40",
+      "title": "Trampolino grande maschile",
+      "home": null,
+      "away": null,
+      "phase": "Titisee-Neustadt",
+      "venue": "Hochfirstschanze, Titisee-Neustadt (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Discovery+",
+          "free": false
+        }
+      ],
+      "description": "Gara individuale maschile su trampolino grande a Titisee-Neustadt.",
+      "sources": [
+        {
+          "label": "FIS – Titisee-Neustadt",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63027&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – calendario sport invernali 7-13 dicembre",
+          "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "slittino",
+      "competitionId": "cdm-slittino",
+      "date": "2026-12-13",
+      "time": "06:50",
+      "title": "Doppio femminile",
+      "home": null,
+      "away": null,
+      "phase": "PyeongChang",
+      "venue": "Alpensia Sliding Centre, PyeongChang (Corea del Sud)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Discovery+",
+          "free": false
+        }
+      ],
+      "description": "Doppio femminile: prima manche alle 06:50, seconda alle 07:45.",
+      "sources": [
+        {
+          "label": "FIL – programma tv PyeongChang (orari CET)",
+          "url": "https://www.fil-luge.org/cdn/uploads/pyeongchang-wc2-4.pdf"
+        },
+        {
+          "label": "OA Sport – calendario sport invernali 7-13 dicembre",
+          "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "slittino",
+      "competitionId": "cdm-slittino",
+      "date": "2026-12-13",
+      "time": "08:40",
+      "title": "Singolo maschile",
+      "home": null,
+      "away": null,
+      "phase": "PyeongChang",
+      "venue": "Alpensia Sliding Centre, PyeongChang (Corea del Sud)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Discovery+",
+          "free": false
+        }
+      ],
+      "description": "Singolo maschile: prima manche alle 08:40, seconda alle 10:15 circa.",
+      "sources": [
+        {
+          "label": "FIL – programma tv PyeongChang (orari CET)",
+          "url": "https://www.fil-luge.org/cdn/uploads/pyeongchang-wc2-4.pdf"
+        },
+        {
+          "label": "OA Sport – calendario sport invernali 7-13 dicembre",
+          "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "bob",
+      "competitionId": "cdm-bob",
+      "date": "2026-12-13",
+      "time": "09:00",
+      "title": "Bob a due femminile",
+      "home": null,
+      "away": null,
+      "phase": "Igls (2ª tappa)",
+      "venue": "Olympia Eiskanal, Igls – Innsbruck (Austria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "YouTube IBSF",
+          "free": true
+        },
+        {
+          "name": "Discovery+",
+          "free": false
+        }
+      ],
+      "description": "Bob a due femminile nella seconda tappa austriaca.",
+      "sources": [
+        {
+          "label": "Innsbruck.info – IBSF World Cup Bob & Skeleton",
+          "url": "https://www.innsbruck.info/events/e/122308912.html"
+        },
+        {
+          "label": "OA Sport – calendario sport invernali 7-13 dicembre",
+          "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "combinata-nordica",
+      "competitionId": "cdm-combinata-nordica",
+      "date": "2026-12-13",
+      "time": "09:15",
+      "title": "Gara a squadre maschile HS / 4x5 km",
+      "home": null,
+      "away": null,
+      "phase": "Val di Fiemme",
+      "venue": "Trampolini di Predazzo e Lago di Tesero (TN)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "Discovery+",
+          "free": false
+        }
+      ],
+      "description": "Team event che chiude la tappa italiana: salto alle 09:15 (OA Sport indica le 09:00), fondo alle 12:30.",
+      "sources": [
+        {
+          "label": "FIS – combinata nordica Val di Fiemme",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63015&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – calendario sport invernali 7-13 dicembre",
+          "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-fondo",
+      "competitionId": "cdm-fondo",
+      "date": "2026-12-13",
+      "time": "11:00",
+      "title": "5 km heat mass start TL maschile",
+      "home": null,
+      "away": null,
+      "phase": "Davos",
+      "venue": "Davos (Svizzera)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "RaiPlay",
+          "free": true
+        },
+        {
+          "name": "Discovery+",
+          "free": false
+        },
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Debutto stagionale del nuovo format heat mass start, con batterie composte in base alla classifica di Coppa; ultima gara prima del Tour de Ski.",
+      "sources": [
+        {
+          "label": "FIS – Davos",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63004&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – Davos 2026 programma e tv",
+          "url": "https://www.oasport.it/2026/12/coppa-del-mondo-sci-di-fondo-davos-2026-programma-orari-tv-streaming/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "slittino",
+      "competitionId": "cdm-slittino",
+      "date": "2026-12-13",
+      "time": "11:40",
+      "title": "Mixed World Cup: doppio misto e singolo misto",
+      "home": null,
+      "away": null,
+      "phase": "PyeongChang",
+      "venue": "Alpensia Sliding Centre, PyeongChang (Corea del Sud)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Discovery+",
+          "free": false
+        }
+      ],
+      "description": "Le nuove gare miste della FIL: doppio misto alle 11:40, singolo misto alle 12:15.",
+      "sources": [
+        {
+          "label": "FIL – programma tv PyeongChang (orari CET)",
+          "url": "https://www.fil-luge.org/cdn/uploads/pyeongchang-wc2-4.pdf"
+        },
+        {
+          "label": "OA Sport – calendario sport invernali 7-13 dicembre",
+          "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2026-12-13",
+      "time": "12:15",
+      "title": "Mass start femminile 12,5 km",
+      "home": null,
+      "away": null,
+      "phase": "Le Grand-Bornand",
+      "venue": "Le Grand-Bornand (Francia)",
+      "athletes": [
+        "Lisa Vittozzi"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Discovery+",
+          "free": false
+        }
+      ],
+      "description": "Mass start femminile che chiude la tappa di Le Grand-Bornand e l'ultimo blocco di gare prima della pausa natalizia.",
+      "sources": [
+        {
+          "label": "IBU – calendario Coppa del Mondo",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "OA Sport – calendario sport invernali 7-13 dicembre",
+          "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "salto",
+      "competitionId": "cdm-salto",
+      "date": "2026-12-13",
+      "time": "13:00",
+      "title": "Trampolino grande femminile",
+      "home": null,
+      "away": null,
+      "phase": "Titisee-Neustadt",
+      "venue": "Hochfirstschanze, Titisee-Neustadt (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Discovery+",
+          "free": false
+        }
+      ],
+      "description": "Seconda gara individuale femminile del weekend tedesco (OA Sport indica le 13:30).",
+      "sources": [
+        {
+          "label": "FIS – Titisee-Neustadt",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63027&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – calendario sport invernali 7-13 dicembre",
+          "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "bob",
+      "competitionId": "cdm-bob",
+      "date": "2026-12-13",
+      "time": "13:00",
+      "title": "Bob a quattro maschile",
+      "home": null,
+      "away": null,
+      "phase": "Igls (2ª tappa)",
+      "venue": "Olympia Eiskanal, Igls – Innsbruck (Austria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "YouTube IBSF",
+          "free": true
+        },
+        {
+          "name": "Discovery+",
+          "free": false
+        }
+      ],
+      "description": "Seconda gara di bob a quattro del weekend di Igls.",
+      "sources": [
+        {
+          "label": "Innsbruck.info – IBSF World Cup Bob & Skeleton",
+          "url": "https://www.innsbruck.info/events/e/122308912.html"
+        },
+        {
+          "label": "OA Sport – calendario sport invernali 7-13 dicembre",
+          "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-fondo",
+      "competitionId": "cdm-fondo",
+      "date": "2026-12-13",
+      "time": "14:00",
+      "title": "5 km heat mass start TL femminile",
+      "home": null,
+      "away": null,
+      "phase": "Davos",
+      "venue": "Davos (Svizzera)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "RaiPlay",
+          "free": true
+        },
+        {
+          "name": "Discovery+",
+          "free": false
+        },
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Heat mass start femminile in tecnica libera, ultima prova di Coppa del Mondo prima della pausa natalizia.",
+      "sources": [
+        {
+          "label": "FIS – Davos",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63004&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – Davos 2026 programma e tv",
+          "url": "https://www.oasport.it/2026/12/coppa-del-mondo-sci-di-fondo-davos-2026-programma-orari-tv-streaming/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "pattinaggio-velocita",
+      "competitionId": "cdm-pattinaggio-velocita",
+      "date": "2026-12-13",
+      "time": "14:00",
+      "title": "Coppa del Mondo – 3ª giornata",
+      "home": null,
+      "away": null,
+      "phase": "Stavanger",
+      "venue": "Vår Energi Arena Sørmarka, Stavanger (Norvegia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Giornata conclusiva della tappa norvegese prima della pausa e degli Europei; orario indicativo.",
+      "sources": [
+        {
+          "label": "Visit Norway – Verdenscup på skøyter 2026",
+          "url": "https://www.visitnorway.com/events/verdenscup-pa-skoyter-2026/515584/"
+        },
+        {
+          "label": "ISU – calendario speed skating 2026/27",
+          "url": "https://isu-skating.com/speed-skating/news/isu-speed-skating-event-calendar-202627/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2026-12-13",
+      "time": "14:45",
+      "title": "Mass start maschile 15 km",
+      "home": null,
+      "away": null,
+      "phase": "Le Grand-Bornand",
+      "venue": "Le Grand-Bornand (Francia)",
+      "athletes": [
+        "Tommaso Giacomel"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Discovery+",
+          "free": false
+        }
+      ],
+      "description": "Mass start maschile conclusiva della tappa francese, ultima gara di Coppa del Mondo del 2026.",
+      "sources": [
+        {
+          "label": "IBU – calendario Coppa del Mondo",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "OA Sport – calendario sport invernali 7-13 dicembre",
+          "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "salto",
+      "competitionId": "cdm-salto",
+      "date": "2026-12-13",
+      "time": "15:30",
+      "title": "Trampolino grande maschile",
+      "home": null,
+      "away": null,
+      "phase": "Titisee-Neustadt",
+      "venue": "Hochfirstschanze, Titisee-Neustadt (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Discovery+",
+          "free": false
+        }
+      ],
+      "description": "Seconda gara individuale maschile a Titisee-Neustadt.",
+      "sources": [
+        {
+          "label": "FIS – Titisee-Neustadt",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63027&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – calendario sport invernali 7-13 dicembre",
+          "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "combinata-nordica",
+      "competitionId": "cdm-combinata-nordica",
+      "date": "2026-12-18",
+      "time": "13:00",
+      "title": "Mass start femminile 5 km / HS98",
+      "home": null,
+      "away": null,
+      "phase": "Ramsau",
+      "venue": "Ramsau am Dachstein (Austria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Formato mass start con il fondo prima del salto: 5 km alle 13:00, salto alle 15:20.",
+      "sources": [
+        {
+          "label": "Steiermark.com – Weltcup Ramsau, programma",
+          "url": "https://www.steiermark.com/de/Schladming-Dachstein/Urlaub-planen/Veranstaltungen/FIS-Weltcup-Ramsau-am-Dachstein_ed_87811925"
+        },
+        {
+          "label": "FIS – combinata nordica Ramsau",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63016&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "combinata-nordica",
+      "competitionId": "cdm-combinata-nordica",
+      "date": "2026-12-18",
+      "time": "13:45",
+      "title": "Mass start maschile 10 km / HS98",
+      "home": null,
+      "away": null,
+      "phase": "Ramsau",
+      "venue": "Ramsau am Dachstein (Austria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mass start maschile: 10 km di fondo alle 13:45, salto alle 16:10.",
+      "sources": [
+        {
+          "label": "Steiermark.com – Weltcup Ramsau, programma",
+          "url": "https://www.steiermark.com/de/Schladming-Dachstein/Urlaub-planen/Veranstaltungen/FIS-Weltcup-Ramsau-am-Dachstein_ed_87811925"
+        },
+        {
+          "label": "FIS – combinata nordica Ramsau",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63016&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "bob",
+      "competitionId": "cdm-bob",
+      "date": "2026-12-18",
+      "time": null,
+      "title": "Coppa del Mondo di bob a Cortina (18-20 dicembre)",
+      "home": null,
+      "away": null,
+      "phase": "Cortina d'Ampezzo",
+      "venue": "Pista olimpica Eugenio Monti, Cortina d'Ampezzo (BL)",
+      "athletes": [
+        "Patrick Baumgartner"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "La Coppa del Mondo torna sulla pista olimpica di Milano Cortina 2026; l'Italia punta sul bob a quattro di Patrick Baumgartner. Programma orario per specialità non ancora pubblicato.",
+      "sources": [
+        {
+          "label": "Panorama – Coppa del Mondo a Cortina",
+          "url": "https://www.panorama.it/attualita/sport/bob-e-skeleton-mondiale-a-cortina-la-nuova-vita-della-pista-eugenio-monti"
+        },
+        {
+          "label": "Eurosport – calendario bob",
+          "url": "https://www.eurosport.it/bob/calendario-risultati.shtml"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "skeleton",
+      "competitionId": "cdm-skeleton",
+      "date": "2026-12-18",
+      "time": null,
+      "title": "Coppa del Mondo di skeleton a Cortina",
+      "home": null,
+      "away": null,
+      "phase": "Cortina d'Ampezzo",
+      "venue": "Pista olimpica Eugenio Monti, Cortina d'Ampezzo (BL)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa casalinga di skeleton sulla pista olimpica di Cortina, nella settimana 18-20 dicembre; programma orario non ancora pubblicato.",
+      "sources": [
+        {
+          "label": "Panorama – Coppa del Mondo a Cortina",
+          "url": "https://www.panorama.it/attualita/sport/bob-e-skeleton-mondiale-a-cortina-la-nuova-vita-della-pista-eugenio-monti"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "slittino",
+      "competitionId": "cdm-slittino",
+      "date": "2026-12-19",
+      "time": "06:01",
+      "title": "Doppio femminile e doppio maschile",
+      "home": null,
+      "away": null,
+      "phase": "Yanqing",
+      "venue": "Yanqing National Sliding Centre (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Terza tappa sulla pista olimpica di Pechino 2022: apre il doppio femminile alle 06:01, poi il doppio maschile.",
+      "sources": [
+        {
+          "label": "FIL – programma tv Yanqing (orari CET)",
+          "url": "https://www.fil-luge.org/cdn/uploads/yanqing-wc3.pdf"
+        },
+        {
+          "label": "FIL – information letter Yanqing",
+          "url": "https://www.fil-luge.org/cdn/uploads/3rd-fil-wc-yanqing-information-letter.pdf"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "combinata-nordica",
+      "competitionId": "cdm-combinata-nordica",
+      "date": "2026-12-19",
+      "time": "09:00",
+      "title": "Gundersen femminile HS98 / 5 km",
+      "home": null,
+      "away": null,
+      "phase": "Ramsau",
+      "venue": "Ramsau am Dachstein (Austria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Gundersen femminile: salto alle 09:00, 5 km di fondo alle 15:30.",
+      "sources": [
+        {
+          "label": "Steiermark.com – Weltcup Ramsau, programma",
+          "url": "https://www.steiermark.com/de/Schladming-Dachstein/Urlaub-planen/Veranstaltungen/FIS-Weltcup-Ramsau-am-Dachstein_ed_87811925"
+        },
+        {
+          "label": "FIS – combinata nordica Ramsau",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63016&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "slittino",
+      "competitionId": "cdm-slittino",
+      "date": "2026-12-19",
+      "time": "09:30",
+      "title": "Singolo femminile",
+      "home": null,
+      "away": null,
+      "phase": "Yanqing",
+      "venue": "Yanqing National Sliding Centre (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Singolo femminile a Yanqing: prima manche alle 09:30, seconda intorno alle 11:05.",
+      "sources": [
+        {
+          "label": "FIL – programma tv Yanqing (orari CET)",
+          "url": "https://www.fil-luge.org/cdn/uploads/yanqing-wc3.pdf"
+        },
+        {
+          "label": "FIL – information letter Yanqing",
+          "url": "https://www.fil-luge.org/cdn/uploads/3rd-fil-wc-yanqing-information-letter.pdf"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "combinata-nordica",
+      "competitionId": "cdm-combinata-nordica",
+      "date": "2026-12-19",
+      "time": "10:00",
+      "title": "Gundersen maschile HS98 / 10 km",
+      "home": null,
+      "away": null,
+      "phase": "Ramsau",
+      "venue": "Ramsau am Dachstein (Austria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Gundersen maschile, ultima gara prima della pausa: salto alle 10:00, 10 km alle 14:45.",
+      "sources": [
+        {
+          "label": "Steiermark.com – Weltcup Ramsau, programma",
+          "url": "https://www.steiermark.com/de/Schladming-Dachstein/Urlaub-planen/Veranstaltungen/FIS-Weltcup-Ramsau-am-Dachstein_ed_87811925"
+        },
+        {
+          "label": "FIS – combinata nordica Ramsau",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63016&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "salto",
+      "competitionId": "cdm-salto",
+      "date": "2026-12-19",
+      "time": null,
+      "title": "Trampolino grande femminile",
+      "home": null,
+      "away": null,
+      "phase": "Engelberg",
+      "venue": "Gross-Titlis-Schanze, Engelberg (Svizzera)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Prima delle due gare femminili di Engelberg, ultima tappa prima del Torneo dei 4 trampolini.",
+      "sources": [
+        {
+          "label": "FIS – Engelberg",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63028&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "salto",
+      "competitionId": "cdm-salto",
+      "date": "2026-12-19",
+      "time": null,
+      "title": "Trampolino grande maschile",
+      "home": null,
+      "away": null,
+      "phase": "Engelberg",
+      "venue": "Gross-Titlis-Schanze, Engelberg (Svizzera)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Prima gara maschile di Engelberg, tradizionale prova generale prima della Tournée.",
+      "sources": [
+        {
+          "label": "FIS – Engelberg",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63028&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "slittino",
+      "competitionId": "cdm-slittino",
+      "date": "2026-12-20",
+      "time": "08:15",
+      "title": "Singolo maschile",
+      "home": null,
+      "away": null,
+      "phase": "Yanqing",
+      "venue": "Yanqing National Sliding Centre (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Singolo maschile: prima manche alle 08:15, seconda intorno alle 09:40.",
+      "sources": [
+        {
+          "label": "FIL – programma tv Yanqing (orari CET)",
+          "url": "https://www.fil-luge.org/cdn/uploads/yanqing-wc3.pdf"
+        },
+        {
+          "label": "FIL – information letter Yanqing",
+          "url": "https://www.fil-luge.org/cdn/uploads/3rd-fil-wc-yanqing-information-letter.pdf"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "slittino",
+      "competitionId": "cdm-slittino",
+      "date": "2026-12-20",
+      "time": "11:05",
+      "title": "Mixed World Cup e team relay",
+      "home": null,
+      "away": null,
+      "phase": "Yanqing",
+      "venue": "Yanqing National Sliding Centre (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata prima di Natale con doppio misto (11:05), team relay (11:25) e singolo misto.",
+      "sources": [
+        {
+          "label": "FIL – programma tv Yanqing (orari CET)",
+          "url": "https://www.fil-luge.org/cdn/uploads/yanqing-wc3.pdf"
+        },
+        {
+          "label": "FIL – information letter Yanqing",
+          "url": "https://www.fil-luge.org/cdn/uploads/3rd-fil-wc-yanqing-information-letter.pdf"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "salto",
+      "competitionId": "cdm-salto",
+      "date": "2026-12-20",
+      "time": null,
+      "title": "Trampolino grande femminile",
+      "home": null,
+      "away": null,
+      "phase": "Engelberg",
+      "venue": "Gross-Titlis-Schanze, Engelberg (Svizzera)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Seconda gara femminile del weekend svizzero.",
+      "sources": [
+        {
+          "label": "FIS – Engelberg",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63028&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "salto",
+      "competitionId": "cdm-salto",
+      "date": "2026-12-20",
+      "time": null,
+      "title": "Trampolino grande maschile",
+      "home": null,
+      "away": null,
+      "phase": "Engelberg",
+      "venue": "Gross-Titlis-Schanze, Engelberg (Svizzera)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Seconda gara maschile di Engelberg, ultima prima di Natale.",
+      "sources": [
+        {
+          "label": "FIS – Engelberg",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63028&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "pattinaggio-figura",
+      "competitionId": "campionati-italiani-pattinaggio-figura",
+      "date": "2026-12-21",
+      "time": null,
+      "title": "Campionati italiani assoluti di pattinaggio di figura (21-23 dicembre)",
+      "home": null,
+      "away": null,
+      "phase": "Rho (MI)",
+      "venue": "Fiera Ice Arena, Fiera Milano – Rho (MI)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Per la prima volta gli Assoluti si disputano nell'arena olimpica di Fiera Milano: tre giorni con singolo, coppie, danza e sincronizzato, con il debutto del Synchro9.",
+      "sources": [
+        {
+          "label": "Affaritaliani – Campionati italiani a Fiera Milano Rho",
+          "url": "https://www.affaritaliani.it/milano/pattinaggio-di-figura-per-la-prima-volta-i-campionati-italiani-a-fiera-milano-rho-dal-21-al-23-dicembre.html"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "salto",
+      "competitionId": "cdm-salto",
+      "date": "2026-12-28",
+      "time": "15:15",
+      "title": "Torneo dei 4 trampolini femminile – Oberstdorf",
+      "home": null,
+      "away": null,
+      "phase": "Torneo dei 4 trampolini – Oberstdorf",
+      "venue": "Schattenbergschanze, Oberstdorf (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Storica prima edizione del Torneo dei 4 trampolini femminile, con gare nei giorni di qualificazione maschile; qualificazione alle 13:30.",
+      "sources": [
+        {
+          "label": "Vierschanzentournee – Oberstdorf",
+          "url": "https://www.vierschanzentournee.com/en/oberstdorf/"
+        },
+        {
+          "label": "FIS – calendario salto 2026/27",
+          "url": "https://www.fis-ski.com/DB/ski-jumping/calendar-results.html?sectorcode=JP&seasoncode=2027&categorycode=WC"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "salto",
+      "competitionId": "cdm-salto",
+      "date": "2026-12-29",
+      "time": "16:30",
+      "title": "Torneo dei 4 trampolini maschile – Oberstdorf",
+      "home": null,
+      "away": null,
+      "phase": "Torneo dei 4 trampolini – Oberstdorf",
+      "venue": "Schattenbergschanze, Oberstdorf (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Apertura della 75ª Tournée maschile; qualificazione il 28 dicembre alle 17:45.",
+      "sources": [
+        {
+          "label": "Vierschanzentournee – Oberstdorf",
+          "url": "https://www.vierschanzentournee.com/en/oberstdorf/"
+        },
+        {
+          "label": "FIS – calendario salto 2026/27",
+          "url": "https://www.fis-ski.com/DB/ski-jumping/calendar-results.html?sectorcode=JP&seasoncode=2027&categorycode=WC"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "salto",
+      "competitionId": "cdm-salto",
+      "date": "2026-12-31",
+      "time": "14:00",
+      "title": "Torneo dei 4 trampolini femminile – Garmisch-Partenkirchen",
+      "home": null,
+      "away": null,
+      "phase": "Torneo dei 4 trampolini – Garmisch-Partenkirchen",
+      "venue": "Große Olympiaschanze, Garmisch-Partenkirchen (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Seconda tappa della Tournée femminile a San Silvestro; qualificazione alle 12:15.",
+      "sources": [
+        {
+          "label": "Vierschanzentournee – Garmisch-Partenkirchen",
+          "url": "https://www.vierschanzentournee.com/en/garmisch-partenkirchen/"
+        },
+        {
+          "label": "FIS – calendario salto 2026/27",
+          "url": "https://www.fis-ski.com/DB/ski-jumping/calendar-results.html?sectorcode=JP&seasoncode=2027&categorycode=WC"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-fondo",
+      "competitionId": "tour-de-ski",
+      "date": "2027-01-01",
+      "time": "11:45",
+      "title": "Sprint a tecnica classica (tappa 1)",
+      "home": null,
+      "away": null,
+      "phase": "Tour de Ski – Les Rousses",
+      "venue": "Stade nordique des Tuffes, Prémanon – Les Rousses (Francia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Il Tour de Ski parte per la prima volta dalla Francia: sprint in classico, qualificazioni alle 11:45 e finali maschili alle 14:15.",
+      "sources": [
+        {
+          "label": "FIS – Tour de Ski, Les Rousses",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63001&seasoncode=2027"
+        },
+        {
+          "label": "SVT – guida Tour de Ski 2026/27",
+          "url": "https://www.svt.se/sport/langdskidor/guide-tour-de-ski-20262027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "salto",
+      "competitionId": "cdm-salto",
+      "date": "2027-01-01",
+      "time": "16:30",
+      "title": "Torneo dei 4 trampolini maschile – Garmisch-Partenkirchen",
+      "home": null,
+      "away": null,
+      "phase": "Torneo dei 4 trampolini – Garmisch-Partenkirchen",
+      "venue": "Große Olympiaschanze, Garmisch-Partenkirchen (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Il tradizionale salto di Capodanno, seconda tappa della Tournée maschile.",
+      "sources": [
+        {
+          "label": "Vierschanzentournee – Garmisch-Partenkirchen",
+          "url": "https://www.vierschanzentournee.com/en/garmisch-partenkirchen/"
+        },
+        {
+          "label": "FIS – calendario salto 2026/27",
+          "url": "https://www.fis-ski.com/DB/ski-jumping/calendar-results.html?sectorcode=JP&seasoncode=2027&categorycode=WC"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-fondo",
+      "competitionId": "tour-de-ski",
+      "date": "2027-01-02",
+      "time": "10:25",
+      "title": "20 km mass start classica femminile (tappa 2)",
+      "home": null,
+      "away": null,
+      "phase": "Tour de Ski – Les Rousses",
+      "venue": "Les Rousses (Francia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Seconda tappa del Tour: 20 km mass start a tecnica classica per le donne.",
+      "sources": [
+        {
+          "label": "FIS – Tour de Ski, Les Rousses",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63001&seasoncode=2027"
+        },
+        {
+          "label": "SVT – guida Tour de Ski 2026/27",
+          "url": "https://www.svt.se/sport/langdskidor/guide-tour-de-ski-20262027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-01-02",
+      "time": "11:25",
+      "title": "Sprint maschile 10 km",
+      "home": null,
+      "away": null,
+      "phase": "Pokljuka",
+      "venue": "Pokljuka (Slovenia)",
+      "athletes": [
+        "Tommaso Giacomel"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Eurosport (in streaming)",
+          "free": false
+        },
+        {
+          "name": "Discovery+",
+          "free": false
+        },
+        {
+          "name": "HBO Max",
+          "free": false
+        },
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Prima gara del 2027: la nuova tappa di Capodanno a Pokljuka apre il girone di ritorno della Coppa del Mondo con la sprint maschile.",
+      "sources": [
+        {
+          "label": "leinetal24 – Biathlon Weltcup Pokljuka",
+          "url": "https://www.leinetal24.de/sport/biathlon-alle-termine-und-ergebnisse-zum-weltcup-in-pokljuka-zr-94567776.html"
+        },
+        {
+          "label": "IBU – calendario Coppa del Mondo",
+          "url": "https://www.biathlonworld.com/calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-01-02",
+      "time": "14:10",
+      "title": "Sprint femminile 7,5 km",
+      "home": null,
+      "away": null,
+      "phase": "Pokljuka",
+      "venue": "Pokljuka (Slovenia)",
+      "athletes": [
+        "Lisa Vittozzi"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Eurosport (in streaming)",
+          "free": false
+        },
+        {
+          "name": "Discovery+",
+          "free": false
+        },
+        {
+          "name": "HBO Max",
+          "free": false
+        },
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Sprint femminile della tappa slovena di inizio anno, inserita nel calendario 2026/27 come nuovo appuntamento di Capodanno.",
+      "sources": [
+        {
+          "label": "leinetal24 – Biathlon Weltcup Pokljuka",
+          "url": "https://www.leinetal24.de/sport/biathlon-alle-termine-und-ergebnisse-zum-weltcup-in-pokljuka-zr-94567776.html"
+        },
+        {
+          "label": "IBU – calendario Coppa del Mondo",
+          "url": "https://www.biathlonworld.com/calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-fondo",
+      "competitionId": "tour-de-ski",
+      "date": "2027-01-02",
+      "time": "14:15",
+      "title": "20 km mass start classica maschile (tappa 2)",
+      "home": null,
+      "away": null,
+      "phase": "Tour de Ski – Les Rousses",
+      "venue": "Les Rousses (Francia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Seconda tappa del Tour: 20 km mass start a tecnica classica per gli uomini.",
+      "sources": [
+        {
+          "label": "FIS – Tour de Ski, Les Rousses",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63001&seasoncode=2027"
+        },
+        {
+          "label": "SVT – guida Tour de Ski 2026/27",
+          "url": "https://www.svt.se/sport/langdskidor/guide-tour-de-ski-20262027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "salto",
+      "competitionId": "cdm-salto",
+      "date": "2027-01-02",
+      "time": "15:30",
+      "title": "Torneo dei 4 trampolini femminile – Innsbruck",
+      "home": null,
+      "away": null,
+      "phase": "Torneo dei 4 trampolini – Innsbruck",
+      "venue": "Bergisel, Innsbruck (Austria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Terza tappa della Tournée femminile sul Bergisel; qualificazione alle 13:30.",
+      "sources": [
+        {
+          "label": "Vierschanzentournee – Innsbruck",
+          "url": "https://www.vierschanzentournee.com/en/innsbruck/"
+        },
+        {
+          "label": "FIS – calendario salto 2026/27",
+          "url": "https://www.fis-ski.com/DB/ski-jumping/calendar-results.html?sectorcode=JP&seasoncode=2027&categorycode=WC"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-01-03",
+      "time": "11:35",
+      "title": "Staffetta maschile 4x7,5 km",
+      "home": null,
+      "away": null,
+      "phase": "Pokljuka",
+      "venue": "Pokljuka (Slovenia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Eurosport (in streaming)",
+          "free": false
+        },
+        {
+          "name": "Discovery+",
+          "free": false
+        },
+        {
+          "name": "HBO Max",
+          "free": false
+        },
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Staffetta maschile sulle piste di Pokljuka, prima prova a squadre del 2027.",
+      "sources": [
+        {
+          "label": "leinetal24 – Biathlon Weltcup Pokljuka",
+          "url": "https://www.leinetal24.de/sport/biathlon-alle-termine-und-ergebnisse-zum-weltcup-in-pokljuka-zr-94567776.html"
+        },
+        {
+          "label": "IBU – calendario Coppa del Mondo",
+          "url": "https://www.biathlonworld.com/calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-fondo",
+      "competitionId": "tour-de-ski",
+      "date": "2027-01-03",
+      "time": "13:20",
+      "title": "15 km inseguimento TL femminile (tappa 3)",
+      "home": null,
+      "away": null,
+      "phase": "Tour de Ski – Les Rousses",
+      "venue": "Les Rousses (Francia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Inseguimento in tecnica libera che chiude il trittico francese del Tour.",
+      "sources": [
+        {
+          "label": "FIS – Tour de Ski, Les Rousses",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63001&seasoncode=2027"
+        },
+        {
+          "label": "SVT – guida Tour de Ski 2026/27",
+          "url": "https://www.svt.se/sport/langdskidor/guide-tour-de-ski-20262027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-01-03",
+      "time": "14:15",
+      "title": "Staffetta femminile 4x6 km",
+      "home": null,
+      "away": null,
+      "phase": "Pokljuka",
+      "venue": "Pokljuka (Slovenia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Eurosport (in streaming)",
+          "free": false
+        },
+        {
+          "name": "Discovery+",
+          "free": false
+        },
+        {
+          "name": "HBO Max",
+          "free": false
+        },
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Staffetta femminile che chiude il weekend di Pokljuka.",
+      "sources": [
+        {
+          "label": "leinetal24 – Biathlon Weltcup Pokljuka",
+          "url": "https://www.leinetal24.de/sport/biathlon-alle-termine-und-ergebnisse-zum-weltcup-in-pokljuka-zr-94567776.html"
+        },
+        {
+          "label": "IBU – calendario Coppa del Mondo",
+          "url": "https://www.biathlonworld.com/calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-fondo",
+      "competitionId": "tour-de-ski",
+      "date": "2027-01-03",
+      "time": "15:30",
+      "title": "15 km inseguimento TL maschile (tappa 3)",
+      "home": null,
+      "away": null,
+      "phase": "Tour de Ski – Les Rousses",
+      "venue": "Les Rousses (Francia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Inseguimento maschile in tecnica libera, ultima tappa francese prima del giorno di riposo.",
+      "sources": [
+        {
+          "label": "FIS – Tour de Ski, Les Rousses",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63001&seasoncode=2027"
+        },
+        {
+          "label": "SVT – guida Tour de Ski 2026/27",
+          "url": "https://www.svt.se/sport/langdskidor/guide-tour-de-ski-20262027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "salto",
+      "competitionId": "cdm-salto",
+      "date": "2027-01-03",
+      "time": "16:30",
+      "title": "Torneo dei 4 trampolini maschile – Innsbruck",
+      "home": null,
+      "away": null,
+      "phase": "Torneo dei 4 trampolini – Innsbruck",
+      "venue": "Bergisel, Innsbruck (Austria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Terza tappa della Tournée maschile sul trampolino del Bergisel.",
+      "sources": [
+        {
+          "label": "Vierschanzentournee – Innsbruck",
+          "url": "https://www.vierschanzentournee.com/en/innsbruck/"
+        },
+        {
+          "label": "FIS – calendario salto 2026/27",
+          "url": "https://www.fis-ski.com/DB/ski-jumping/calendar-results.html?sectorcode=JP&seasoncode=2027&categorycode=WC"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-fondo",
+      "competitionId": "tour-de-ski",
+      "date": "2027-01-05",
+      "time": "13:15",
+      "title": "15 km mass start classica maschile (tappa 4)",
+      "home": null,
+      "away": null,
+      "phase": "Tour de Ski – Oberstdorf",
+      "venue": "Oberstdorf (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Il Tour torna a Oberstdorf per la prima volta dal 2022/23 con la mass start in classico.",
+      "sources": [
+        {
+          "label": "FIS – Tour de Ski, Oberstdorf",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63005&seasoncode=2027"
+        },
+        {
+          "label": "SVT – guida Tour de Ski 2026/27",
+          "url": "https://www.svt.se/sport/langdskidor/guide-tour-de-ski-20262027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "salto",
+      "competitionId": "cdm-salto",
+      "date": "2027-01-05",
+      "time": "14:15",
+      "title": "Torneo dei 4 trampolini femminile – Bischofshofen",
+      "home": null,
+      "away": null,
+      "phase": "Torneo dei 4 trampolini – Bischofshofen",
+      "venue": "Paul-Außerleitner-Schanze, Bischofshofen (Austria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Gara conclusiva che assegna il primo Torneo dei 4 trampolini femminile; qualificazione alle 12:15.",
+      "sources": [
+        {
+          "label": "Vierschanzentournee – Bischofshofen",
+          "url": "https://www.vierschanzentournee.com/en/bischofshofen/"
+        },
+        {
+          "label": "FIS – calendario salto 2026/27",
+          "url": "https://www.fis-ski.com/DB/ski-jumping/calendar-results.html?sectorcode=JP&seasoncode=2027&categorycode=WC"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-fondo",
+      "competitionId": "tour-de-ski",
+      "date": "2027-01-05",
+      "time": "15:40",
+      "title": "15 km mass start classica femminile (tappa 4)",
+      "home": null,
+      "away": null,
+      "phase": "Tour de Ski – Oberstdorf",
+      "venue": "Oberstdorf (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Mass start femminile in tecnica classica, quarta tappa del Tour de Ski.",
+      "sources": [
+        {
+          "label": "FIS – Tour de Ski, Oberstdorf",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63005&seasoncode=2027"
+        },
+        {
+          "label": "SVT – guida Tour de Ski 2026/27",
+          "url": "https://www.svt.se/sport/langdskidor/guide-tour-de-ski-20262027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-fondo",
+      "competitionId": "tour-de-ski",
+      "date": "2027-01-06",
+      "time": "13:00",
+      "title": "5 km heat mass start TL femminile (tappa 5)",
+      "home": null,
+      "away": null,
+      "phase": "Tour de Ski – Oberstdorf",
+      "venue": "Oberstdorf (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Seconda heat mass start della stagione, inserita nel Tour de Ski.",
+      "sources": [
+        {
+          "label": "FIS – Tour de Ski, Oberstdorf",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63005&seasoncode=2027"
+        },
+        {
+          "label": "SVT – guida Tour de Ski 2026/27",
+          "url": "https://www.svt.se/sport/langdskidor/guide-tour-de-ski-20262027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-01-06",
+      "time": "14:15",
+      "title": "Staffetta femminile 4x6 km",
+      "home": null,
+      "away": null,
+      "phase": "Ruhpolding",
+      "venue": "Chiemgau Arena, Ruhpolding (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Eurosport (in streaming)",
+          "free": false
+        },
+        {
+          "name": "Discovery+",
+          "free": false
+        },
+        {
+          "name": "HBO Max",
+          "free": false
+        },
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Apre la tappa di Ruhpolding, sei gare in cinque giorni nella Chiemgau Arena.",
+      "sources": [
+        {
+          "label": "leinetal24 – Biathlon Weltcup Ruhpolding",
+          "url": "https://www.leinetal24.de/sport/biathlon-alle-termine-und-ergebnisse-zum-weltcup-in-ruhpolding-zr-94567793.html"
+        },
+        {
+          "label": "IBU – calendario Coppa del Mondo",
+          "url": "https://www.biathlonworld.com/calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-fondo",
+      "competitionId": "tour-de-ski",
+      "date": "2027-01-06",
+      "time": "15:30",
+      "title": "5 km heat mass start TL maschile (tappa 5)",
+      "home": null,
+      "away": null,
+      "phase": "Tour de Ski – Oberstdorf",
+      "venue": "Oberstdorf (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Heat mass start maschile a Oberstdorf, ultima tappa tedesca prima del trasferimento in Val di Fiemme.",
+      "sources": [
+        {
+          "label": "FIS – Tour de Ski, Oberstdorf",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63005&seasoncode=2027"
+        },
+        {
+          "label": "SVT – guida Tour de Ski 2026/27",
+          "url": "https://www.svt.se/sport/langdskidor/guide-tour-de-ski-20262027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "salto",
+      "competitionId": "cdm-salto",
+      "date": "2027-01-06",
+      "time": "16:30",
+      "title": "Torneo dei 4 trampolini maschile – Bischofshofen",
+      "home": null,
+      "away": null,
+      "phase": "Torneo dei 4 trampolini – Bischofshofen",
+      "venue": "Paul-Außerleitner-Schanze, Bischofshofen (Austria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Finale dell'Epifania che assegna il Torneo dei 4 trampolini maschile.",
+      "sources": [
+        {
+          "label": "Vierschanzentournee – Bischofshofen",
+          "url": "https://www.vierschanzentournee.com/en/bischofshofen/"
+        },
+        {
+          "label": "FIS – calendario salto 2026/27",
+          "url": "https://www.fis-ski.com/DB/ski-jumping/calendar-results.html?sectorcode=JP&seasoncode=2027&categorycode=WC"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-01-07",
+      "time": "14:15",
+      "title": "Staffetta maschile 4x7,5 km",
+      "home": null,
+      "away": null,
+      "phase": "Ruhpolding",
+      "venue": "Chiemgau Arena, Ruhpolding (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Eurosport (in streaming)",
+          "free": false
+        },
+        {
+          "name": "Discovery+",
+          "free": false
+        },
+        {
+          "name": "HBO Max",
+          "free": false
+        },
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Staffetta maschile a Ruhpolding, una delle sedi storiche del biathlon tedesco.",
+      "sources": [
+        {
+          "label": "leinetal24 – Biathlon Weltcup Ruhpolding",
+          "url": "https://www.leinetal24.de/sport/biathlon-alle-termine-und-ergebnisse-zum-weltcup-in-ruhpolding-zr-94567793.html"
+        },
+        {
+          "label": "IBU – calendario Coppa del Mondo",
+          "url": "https://www.biathlonworld.com/calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-fondo",
+      "competitionId": "tour-de-ski",
+      "date": "2027-01-08",
+      "time": "13:00",
+      "title": "15 km skiathlon femminile (tappa 6)",
+      "home": null,
+      "away": null,
+      "phase": "Tour de Ski – Val di Fiemme",
+      "venue": "Centro del fondo di Lago di Tesero, Val di Fiemme (TN)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Il Tour sbarca in Italia per le ultime tre tappe, aperte dallo skiathlon.",
+      "sources": [
+        {
+          "label": "FIS – Tour de Ski, Val di Fiemme",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63006&seasoncode=2027"
+        },
+        {
+          "label": "SVT – guida Tour de Ski 2026/27",
+          "url": "https://www.svt.se/sport/langdskidor/guide-tour-de-ski-20262027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-01-08",
+      "time": "14:15",
+      "title": "Sprint femminile 7,5 km",
+      "home": null,
+      "away": null,
+      "phase": "Ruhpolding",
+      "venue": "Chiemgau Arena, Ruhpolding (Germania)",
+      "athletes": [
+        "Lisa Vittozzi"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Eurosport (in streaming)",
+          "free": false
+        },
+        {
+          "name": "Discovery+",
+          "free": false
+        },
+        {
+          "name": "HBO Max",
+          "free": false
+        },
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Sprint femminile che determina la griglia dell'inseguimento di domenica.",
+      "sources": [
+        {
+          "label": "leinetal24 – Biathlon Weltcup Ruhpolding",
+          "url": "https://www.leinetal24.de/sport/biathlon-alle-termine-und-ergebnisse-zum-weltcup-in-ruhpolding-zr-94567793.html"
+        },
+        {
+          "label": "IBU – calendario Coppa del Mondo",
+          "url": "https://www.biathlonworld.com/calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-fondo",
+      "competitionId": "tour-de-ski",
+      "date": "2027-01-08",
+      "time": "15:30",
+      "title": "15 km skiathlon maschile (tappa 6)",
+      "home": null,
+      "away": null,
+      "phase": "Tour de Ski – Val di Fiemme",
+      "venue": "Centro del fondo di Lago di Tesero, Val di Fiemme (TN)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Skiathlon maschile in Val di Fiemme, prima delle tre tappe italiane del Tour.",
+      "sources": [
+        {
+          "label": "FIS – Tour de Ski, Val di Fiemme",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63006&seasoncode=2027"
+        },
+        {
+          "label": "SVT – guida Tour de Ski 2026/27",
+          "url": "https://www.svt.se/sport/langdskidor/guide-tour-de-ski-20262027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "pattinaggio-velocita",
+      "competitionId": "europei-pattinaggio-velocita",
+      "date": "2027-01-08",
+      "time": null,
+      "title": "Europei allround e sprint – 1ª giornata",
+      "home": null,
+      "away": null,
+      "phase": "Heerenveen",
+      "venue": "Thialf, Heerenveen (Paesi Bassi)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Campionati europei con titoli allround e sprint al Thialf (8-10 gennaio); programma per giornata non ancora pubblicato.",
+      "sources": [
+        {
+          "label": "ISU – calendario speed skating 2026/27",
+          "url": "https://isu-skating.com/speed-skating/news/isu-speed-skating-event-calendar-202627/"
+        },
+        {
+          "label": "OA Sport – calendario speed skating 2026-27",
+          "url": "https://www.oasport.it/2026/11/calendario-speed-skating-2026-2027-programma-coppa-del-mondo-europei-e-mondiali/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "slittino",
+      "competitionId": "cdm-slittino",
+      "date": "2027-01-09",
+      "time": "11:32",
+      "title": "Doppio femminile",
+      "home": null,
+      "away": null,
+      "phase": "Sigulda",
+      "venue": "Pista di bob e slittino di Sigulda (Lettonia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ripresa della Coppa del Mondo dopo la pausa: doppio femminile con due manche (11:32 e 12:28, programma provvisorio).",
+      "sources": [
+        {
+          "label": "FIL – bando Coppa del Mondo Sigulda",
+          "url": "https://www.fil-luge.org/cdn/uploads/lksf-ielugums-2027-1-1.pdf"
+        },
+        {
+          "label": "FIL – calendario gare 2026/27",
+          "url": "https://www.fil-luge.org/de/ergebnisse?event_season_id=34"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-fondo",
+      "competitionId": "tour-de-ski",
+      "date": "2027-01-09",
+      "time": "12:30",
+      "title": "Sprint a tecnica libera (tappa 7)",
+      "home": null,
+      "away": null,
+      "phase": "Tour de Ski – Val di Fiemme",
+      "venue": "Centro del fondo di Lago di Tesero, Val di Fiemme (TN)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Sprint TL in Val di Fiemme: qualificazioni alle 12:30, finali dalle 15:00.",
+      "sources": [
+        {
+          "label": "FIS – Tour de Ski, Val di Fiemme",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63006&seasoncode=2027"
+        },
+        {
+          "label": "SVT – guida Tour de Ski 2026/27",
+          "url": "https://www.svt.se/sport/langdskidor/guide-tour-de-ski-20262027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "slittino",
+      "competitionId": "cdm-slittino",
+      "date": "2027-01-09",
+      "time": "13:13",
+      "title": "Singolo maschile – 1ª manche",
+      "home": null,
+      "away": null,
+      "phase": "Sigulda",
+      "venue": "Pista di bob e slittino di Sigulda (Lettonia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Prima manche del singolo maschile; la seconda si disputa domenica alle 12:43 (programma provvisorio).",
+      "sources": [
+        {
+          "label": "FIL – bando Coppa del Mondo Sigulda",
+          "url": "https://www.fil-luge.org/cdn/uploads/lksf-ielugums-2027-1-1.pdf"
+        },
+        {
+          "label": "FIL – calendario gare 2026/27",
+          "url": "https://www.fil-luge.org/de/ergebnisse?event_season_id=34"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-01-09",
+      "time": "14:30",
+      "title": "Sprint maschile 10 km",
+      "home": null,
+      "away": null,
+      "phase": "Ruhpolding",
+      "venue": "Chiemgau Arena, Ruhpolding (Germania)",
+      "athletes": [
+        "Tommaso Giacomel"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Eurosport (in streaming)",
+          "free": false
+        },
+        {
+          "name": "Discovery+",
+          "free": false
+        },
+        {
+          "name": "HBO Max",
+          "free": false
+        },
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Sprint maschile di Ruhpolding, qualificante per l'inseguimento del giorno dopo.",
+      "sources": [
+        {
+          "label": "leinetal24 – Biathlon Weltcup Ruhpolding",
+          "url": "https://www.leinetal24.de/sport/biathlon-alle-termine-und-ergebnisse-zum-weltcup-in-ruhpolding-zr-94567793.html"
+        },
+        {
+          "label": "IBU – calendario Coppa del Mondo",
+          "url": "https://www.biathlonworld.com/calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "slittino",
+      "competitionId": "cdm-slittino",
+      "date": "2027-01-09",
+      "time": "14:39",
+      "title": "Singolo femminile – 1ª manche",
+      "home": null,
+      "away": null,
+      "phase": "Sigulda",
+      "venue": "Pista di bob e slittino di Sigulda (Lettonia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Prima manche del singolo femminile; la seconda si disputa domenica alle 11:10 (programma provvisorio).",
+      "sources": [
+        {
+          "label": "FIL – bando Coppa del Mondo Sigulda",
+          "url": "https://www.fil-luge.org/cdn/uploads/lksf-ielugums-2027-1-1.pdf"
+        },
+        {
+          "label": "FIL – calendario gare 2026/27",
+          "url": "https://www.fil-luge.org/de/ergebnisse?event_season_id=34"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "slittino",
+      "competitionId": "cdm-slittino",
+      "date": "2027-01-09",
+      "time": "16:05",
+      "title": "Doppio maschile",
+      "home": null,
+      "away": null,
+      "phase": "Sigulda",
+      "venue": "Pista di bob e slittino di Sigulda (Lettonia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Doppio maschile in notturna: prima manche alle 16:05, seconda alle 17:19 (programma provvisorio).",
+      "sources": [
+        {
+          "label": "FIL – bando Coppa del Mondo Sigulda",
+          "url": "https://www.fil-luge.org/cdn/uploads/lksf-ielugums-2027-1-1.pdf"
+        },
+        {
+          "label": "FIL – calendario gare 2026/27",
+          "url": "https://www.fil-luge.org/de/ergebnisse?event_season_id=34"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "salto",
+      "competitionId": "cdm-salto",
+      "date": "2027-01-09",
+      "time": null,
+      "title": "Trampolino normale femminile",
+      "home": null,
+      "away": null,
+      "phase": "Ljubno",
+      "venue": "Ljubno ob Savinji (Slovenia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Prima delle due gare femminili su trampolino normale a Ljubno.",
+      "sources": [
+        {
+          "label": "FIS – Ljubno",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63034&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "combinata-nordica",
+      "competitionId": "cdm-combinata-nordica",
+      "date": "2027-01-09",
+      "time": null,
+      "title": "Gundersen maschile HS / 10 km",
+      "home": null,
+      "away": null,
+      "phase": "Klingenthal",
+      "venue": "Vogtland Arena, Klingenthal (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Prima gara del 2027 per la combinata maschile, Gundersen su trampolino grande.",
+      "sources": [
+        {
+          "label": "FIS – combinata nordica Klingenthal",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63017&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "combinata-nordica",
+      "competitionId": "cdm-combinata-nordica",
+      "date": "2027-01-09",
+      "time": null,
+      "title": "Gundersen femminile HS / 5 km",
+      "home": null,
+      "away": null,
+      "phase": "Klingenthal",
+      "venue": "Vogtland Arena, Klingenthal (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Gundersen femminile su trampolino grande a Klingenthal.",
+      "sources": [
+        {
+          "label": "FIS – combinata nordica Klingenthal",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63017&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "pattinaggio-velocita",
+      "competitionId": "europei-pattinaggio-velocita",
+      "date": "2027-01-09",
+      "time": null,
+      "title": "Europei allround e sprint – 2ª giornata",
+      "home": null,
+      "away": null,
+      "phase": "Heerenveen",
+      "venue": "Thialf, Heerenveen (Paesi Bassi)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Campionati europei con titoli allround e sprint al Thialf (8-10 gennaio); programma per giornata non ancora pubblicato.",
+      "sources": [
+        {
+          "label": "ISU – calendario speed skating 2026/27",
+          "url": "https://isu-skating.com/speed-skating/news/isu-speed-skating-event-calendar-202627/"
+        },
+        {
+          "label": "OA Sport – calendario speed skating 2026-27",
+          "url": "https://www.oasport.it/2026/11/calendario-speed-skating-2026-2027-programma-coppa-del-mondo-europei-e-mondiali/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-01-10",
+      "time": "12:00",
+      "title": "Inseguimento femminile 10 km",
+      "home": null,
+      "away": null,
+      "phase": "Ruhpolding",
+      "venue": "Chiemgau Arena, Ruhpolding (Germania)",
+      "athletes": [
+        "Lisa Vittozzi"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Eurosport (in streaming)",
+          "free": false
+        },
+        {
+          "name": "Discovery+",
+          "free": false
+        },
+        {
+          "name": "HBO Max",
+          "free": false
+        },
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Inseguimento femminile che chiude la tappa tedesca, ultima prima di Anterselva.",
+      "sources": [
+        {
+          "label": "leinetal24 – Biathlon Weltcup Ruhpolding",
+          "url": "https://www.leinetal24.de/sport/biathlon-alle-termine-und-ergebnisse-zum-weltcup-in-ruhpolding-zr-94567793.html"
+        },
+        {
+          "label": "IBU – calendario Coppa del Mondo",
+          "url": "https://www.biathlonworld.com/calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-fondo",
+      "competitionId": "tour-de-ski",
+      "date": "2027-01-10",
+      "time": "12:35",
+      "title": "Final Climb maschile – 10 km mass start TL (tappa 8)",
+      "home": null,
+      "away": null,
+      "phase": "Tour de Ski – Val di Fiemme",
+      "venue": "Alpe Cermis, Val di Fiemme (TN)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "La tradizionale scalata dell'Alpe Cermis assegna il Tour de Ski maschile.",
+      "sources": [
+        {
+          "label": "FIS – Tour de Ski, Val di Fiemme",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63006&seasoncode=2027"
+        },
+        {
+          "label": "SVT – guida Tour de Ski 2026/27",
+          "url": "https://www.svt.se/sport/langdskidor/guide-tour-de-ski-20262027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "slittino",
+      "competitionId": "cdm-slittino",
+      "date": "2027-01-10",
+      "time": "14:20",
+      "title": "Team relay",
+      "home": null,
+      "away": null,
+      "phase": "Sigulda",
+      "venue": "Pista di bob e slittino di Sigulda (Lettonia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Staffetta a squadre che chiude la tappa lettone (programma provvisorio).",
+      "sources": [
+        {
+          "label": "FIL – bando Coppa del Mondo Sigulda",
+          "url": "https://www.fil-luge.org/cdn/uploads/lksf-ielugums-2027-1-1.pdf"
+        },
+        {
+          "label": "FIL – calendario gare 2026/27",
+          "url": "https://www.fil-luge.org/de/ergebnisse?event_season_id=34"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-01-10",
+      "time": "14:45",
+      "title": "Inseguimento maschile 12,5 km",
+      "home": null,
+      "away": null,
+      "phase": "Ruhpolding",
+      "venue": "Chiemgau Arena, Ruhpolding (Germania)",
+      "athletes": [
+        "Tommaso Giacomel"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Eurosport (in streaming)",
+          "free": false
+        },
+        {
+          "name": "Discovery+",
+          "free": false
+        },
+        {
+          "name": "HBO Max",
+          "free": false
+        },
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Inseguimento maschile conclusivo a Ruhpolding, alla vigilia della tappa di casa ad Anterselva.",
+      "sources": [
+        {
+          "label": "leinetal24 – Biathlon Weltcup Ruhpolding",
+          "url": "https://www.leinetal24.de/sport/biathlon-alle-termine-und-ergebnisse-zum-weltcup-in-ruhpolding-zr-94567793.html"
+        },
+        {
+          "label": "IBU – calendario Coppa del Mondo",
+          "url": "https://www.biathlonworld.com/calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-fondo",
+      "competitionId": "tour-de-ski",
+      "date": "2027-01-10",
+      "time": "15:40",
+      "title": "Final Climb femminile – 10 km mass start TL (tappa 8)",
+      "home": null,
+      "away": null,
+      "phase": "Tour de Ski – Val di Fiemme",
+      "venue": "Alpe Cermis, Val di Fiemme (TN)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Salita finale dell'Alpe Cermis che decide il Tour de Ski femminile.",
+      "sources": [
+        {
+          "label": "FIS – Tour de Ski, Val di Fiemme",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63006&seasoncode=2027"
+        },
+        {
+          "label": "SVT – guida Tour de Ski 2026/27",
+          "url": "https://www.svt.se/sport/langdskidor/guide-tour-de-ski-20262027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "salto",
+      "competitionId": "cdm-salto",
+      "date": "2027-01-10",
+      "time": null,
+      "title": "Trampolino normale femminile",
+      "home": null,
+      "away": null,
+      "phase": "Ljubno",
+      "venue": "Ljubno ob Savinji (Slovenia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Seconda gara femminile del weekend sloveno.",
+      "sources": [
+        {
+          "label": "FIS – Ljubno",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63034&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "combinata-nordica",
+      "competitionId": "cdm-combinata-nordica",
+      "date": "2027-01-10",
+      "time": null,
+      "title": "Gundersen maschile HS / 10 km",
+      "home": null,
+      "away": null,
+      "phase": "Klingenthal",
+      "venue": "Vogtland Arena, Klingenthal (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Seconda Gundersen maschile del weekend tedesco.",
+      "sources": [
+        {
+          "label": "FIS – combinata nordica Klingenthal",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63017&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "combinata-nordica",
+      "competitionId": "cdm-combinata-nordica",
+      "date": "2027-01-10",
+      "time": null,
+      "title": "Gundersen femminile HS / 5 km",
+      "home": null,
+      "away": null,
+      "phase": "Klingenthal",
+      "venue": "Vogtland Arena, Klingenthal (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Seconda Gundersen femminile del weekend di Klingenthal.",
+      "sources": [
+        {
+          "label": "FIS – combinata nordica Klingenthal",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63017&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "pattinaggio-velocita",
+      "competitionId": "europei-pattinaggio-velocita",
+      "date": "2027-01-10",
+      "time": null,
+      "title": "Europei allround e sprint – 3ª giornata",
+      "home": null,
+      "away": null,
+      "phase": "Heerenveen",
+      "venue": "Thialf, Heerenveen (Paesi Bassi)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Campionati europei con titoli allround e sprint al Thialf (8-10 gennaio); programma per giornata non ancora pubblicato.",
+      "sources": [
+        {
+          "label": "ISU – calendario speed skating 2026/27",
+          "url": "https://isu-skating.com/speed-skating/news/isu-speed-skating-event-calendar-202627/"
+        },
+        {
+          "label": "OA Sport – calendario speed skating 2026-27",
+          "url": "https://www.oasport.it/2026/11/calendario-speed-skating-2026-2027-programma-coppa-del-mondo-europei-e-mondiali/"
+        }
+      ],
+      "result": null
+    }
+  ]
+}

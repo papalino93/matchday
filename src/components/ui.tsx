@@ -1,0 +1,162 @@
+"use client";
+
+import type { ReactNode } from "react";
+import type { SportEvent, Tier } from "@/lib/types";
+import { sportOf } from "@/data/sports";
+import { toggleIn, usePrefs } from "@/lib/store";
+import { statusOf } from "@/lib/events";
+
+export function SportIcon({ sportId, size = "md" }: { sportId: string; size?: "sm" | "md" | "lg" }) {
+  const s = sportOf(sportId);
+  const cls = size === "lg" ? "size-12 text-2xl rounded-2xl" : size === "sm" ? "size-6 text-[13px] rounded-lg" : "size-8 text-base rounded-[10px]";
+  return (
+    <span className={`${cls} grid place-items-center bg-white/[0.06] shrink-0`} aria-hidden title={s.name}>
+      {s.emoji}
+    </span>
+  );
+}
+
+export function Stars({ tier, className = "" }: { tier: Tier; className?: string }) {
+  return (
+    <span className={`text-gold-hi tracking-tight ${className}`} aria-label={`Fascia ${tier} su 3`}>
+      {"★".repeat(tier)}
+      <span className="text-white/15">{"★".repeat(3 - tier)}</span>
+    </span>
+  );
+}
+
+type ChipTone = "default" | "gold" | "it" | "fav" | "free" | "live";
+const TONES: Record<ChipTone, string> = {
+  default: "bg-white/[0.06] text-[#d5dbe6]",
+  gold: "bg-gold/20 text-gold-hi",
+  it: "bg-brunswick/70 text-mint",
+  fav: "bg-claret-hi/20 text-rose-soft",
+  free: "bg-white/[0.06] text-mint",
+  live: "bg-claret-hi text-white",
+};
+export function Chip({ children, tone = "default", className = "" }: { children: ReactNode; tone?: ChipTone; className?: string }) {
+  return (
+    <span className={`inline-flex items-center gap-1 text-[11px] font-semibold px-2.5 py-1 rounded-full whitespace-nowrap ${TONES[tone]} ${className}`}>
+      {children}
+    </span>
+  );
+}
+
+export function TvChips({ e, max = 3 }: { e: SportEvent; max?: number }) {
+  if (!e.tv.length) return null;
+  const shown = e.tv.slice(0, max);
+  return (
+    <Chip>
+      📺 {shown.map((t) => t.name).join(" · ")}
+      {e.tv.some((t) => t.free) && <span className="text-mint ml-1">· in chiaro</span>}
+    </Chip>
+  );
+}
+
+export function BellButton({ e, now, compact = false }: { e: SportEvent; now: number; compact?: boolean }) {
+  const [prefs, update] = usePrefs();
+  const on = prefs.reminders.includes(e.id);
+  const past = statusOf(e, now) === "finished";
+  if (past) return null;
+  return (
+    <button
+      type="button"
+      onClick={(ev) => {
+        ev.preventDefault();
+        ev.stopPropagation();
+        update((p) => ({ ...p, reminders: toggleIn(p.reminders, e.id) }));
+      }}
+      aria-pressed={on}
+      aria-label={on ? "Rimuovi promemoria" : "Aggiungi promemoria"}
+      title={on ? "Promemoria attivo" : "Aggiungi promemoria"}
+      className={`${compact ? "size-8" : "size-9"} shrink-0 rounded-full grid place-items-center border transition-all active:scale-90 ${
+        on ? "bg-gold text-navy-950 border-transparent" : "border-line text-muted hover:text-white hover:border-line-strong"
+      }`}
+    >
+      <svg width="16" height="16" viewBox="0 0 24 24" fill={on ? "currentColor" : "none"} stroke="currentColor" strokeWidth="2" aria-hidden>
+        <path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9" strokeLinejoin="round" />
+        <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0" strokeLinecap="round" />
+      </svg>
+    </button>
+  );
+}
+
+/** Risultato con modalità no-spoiler. */
+export function Result({ e, now, className = "" }: { e: SportEvent; now: number; className?: string }) {
+  const [prefs, update] = usePrefs();
+  const st = statusOf(e, now);
+  if (st !== "finished" || !e.result) return null;
+  const hidden = prefs.noSpoiler && !prefs.revealed.includes(e.id);
+  if (hidden)
+    return (
+      <button
+        type="button"
+        onClick={(ev) => {
+          ev.preventDefault();
+          ev.stopPropagation();
+          update((p) => ({ ...p, revealed: [...p.revealed.slice(-200), e.id] }));
+        }}
+        className={`font-display font-bold text-[11px] text-muted bg-white/[0.06] hover:bg-white/10 px-2.5 py-1.5 rounded-lg ${className}`}
+      >
+        👁 Mostra risultato
+      </button>
+    );
+  return (
+    <span className={`font-display font-extrabold bg-white/[0.08] px-2.5 py-1 rounded-lg tabular-nums ${className}`}>{e.result}</span>
+  );
+}
+
+export function LiveBadge() {
+  return (
+    <span className="inline-flex items-center gap-1.5 tag text-rose-soft">
+      <span className="live-dot" /> Live
+    </span>
+  );
+}
+
+export function SectionTitle({ children, count, action }: { children: ReactNode; count?: number; action?: ReactNode }) {
+  return (
+    <div className="flex items-center gap-3 mt-10 mb-4">
+      <h2 className="tag !text-[12px] text-muted whitespace-nowrap">
+        {children}
+        {count !== undefined && <span className="text-white/40"> · {count}</span>}
+      </h2>
+      <span className="h-px flex-1 bg-line" />
+      {action}
+    </div>
+  );
+}
+
+export function EmptyState({ title, children }: { title: string; children?: ReactNode }) {
+  return (
+    <div className="rounded-[var(--radius-card)] border border-dashed border-line-strong p-8 text-center">
+      <p className="font-display font-bold text-lg">{title}</p>
+      {children && <div className="text-sm text-muted mt-2 max-w-md mx-auto">{children}</div>}
+    </div>
+  );
+}
+
+export function Skeleton({ className = "" }: { className?: string }) {
+  return <div className={`skeleton rounded-2xl ${className}`} />;
+}
+
+export function PageSkeleton() {
+  return (
+    <div className="pt-6 space-y-6" aria-busy="true" aria-label="Caricamento">
+      <div className="flex gap-2">
+        {Array.from({ length: 7 }).map((_, i) => (
+          <Skeleton key={i} className="h-[72px] w-16" />
+        ))}
+      </div>
+      <div className="grid md:grid-cols-[1.4fr_1fr] gap-5">
+        <Skeleton className="h-64 rounded-[28px]" />
+        <Skeleton className="h-64 rounded-[28px]" />
+      </div>
+      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        {Array.from({ length: 3 }).map((_, i) => (
+          <Skeleton key={i} className="h-44" />
+        ))}
+      </div>
+    </div>
+  );
+}

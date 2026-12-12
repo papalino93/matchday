@@ -1,0 +1,2353 @@
+{
+  "generatedAt": "2026-12-12T21:00:00+01:00",
+  "notes": "Primavera 1: date, orari e canali dal C.U. Lega Serie A n.44 (2/10/2026) e C.U. n.69 (Inter-Verona alle 10:45); incluse tutte le gare 14ª-19ª giornata dal 12/12 al 10/01 (i posticipi della 19ª, tra cui Fiorentina-Inter, sono lunedì 11/01 e restano fuori periodo). 'Canale 60' = Sportitalia in chiaro sul DTT; 'Primavera TV' = canale streaming Sportitalia (app/sito, gratuito: non verificato per la stagione 2026/27); stadi indicati solo dove verificati. Risultati inseriti solo per le gare già giocate il 12/12. Serie A Women: in periodo solo la 9ª giornata (12-13/12), poi sosta natalizia fino al 16-17/01; DAZN in modalità freemium (gratis con registrazione) tranne la gara Rai. Aggiunti anche il 2° turno di Coppa Italia Women (20/12, canale TV non comunicato) e la Supercoppa Women Roma-Juventus (10/01, Taranto). Coppe europee: Champions League (MD6 8-9/12, MD7 19-20/01), Europa League (MD6 10/12, MD7 21/01) e Youth League (MD6 8-9/12, playoff a febbraio) non hanno partite nel periodo; solo la 6ª giornata di Conference League (17/12, 18 gare tutte alle 21:00): inclusa Atalanta-Mjällby (unica italiana) e tre big match; per questi il canale non è stato verificato singolarmente. Nazionali: nessuna partita della Nazionale maschile o femminile nel periodo (playoff femminile con la Finlandia giocato il 5/12). Non coperte: Coppa Italia Primavera, Primavera 1 Women.",
+  "newCompetitions": [
+    {
+      "id": "coppa-italia-femminile",
+      "name": "Coppa Italia Women",
+      "sportId": "calcio",
+      "tier": 1
+    },
+    {
+      "id": "supercoppa-femminile",
+      "name": "Supercoppa Women",
+      "sportId": "calcio",
+      "tier": 1
+    }
+  ],
+  "events": [
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2026-12-12",
+      "time": "11:00",
+      "title": "Parma Primavera – Lecce Primavera",
+      "home": "Parma Primavera",
+      "away": "Lecce Primavera",
+      "phase": "14ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Primavera TV (streaming Sportitalia)",
+          "free": true
+        }
+      ],
+      "description": "Il Lecce ha vinto 3-2 sul campo del Parma, una delle inseguitrici della capolista Roma.",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "MondoPrimavera – 14ª giornata live e risultati",
+          "url": "https://www.mondoprimavera.com/primavera-1/quattordicesima-giornata-risultati-cronache-marcatori"
+        }
+      ],
+      "result": "2-3"
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2026-12-12",
+      "time": "11:00",
+      "title": "Sassuolo Primavera – Milan Primavera",
+      "home": "Sassuolo Primavera",
+      "away": "Milan Primavera",
+      "phase": "14ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 14ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "MondoPrimavera – 14ª giornata live e risultati",
+          "url": "https://www.mondoprimavera.com/primavera-1/quattordicesima-giornata-risultati-cronache-marcatori"
+        }
+      ],
+      "result": "1-1"
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a-femminile",
+      "date": "2026-12-12",
+      "time": "12:30",
+      "title": "Milan Women – Fiorentina Women",
+      "home": "Milan Women",
+      "away": "Fiorentina Women",
+      "phase": "9ª giornata",
+      "venue": "Puma House of Football – Centro P. Vismara, Milano",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN (freemium, registrazione gratuita)",
+          "free": true
+        }
+      ],
+      "description": "Scontro diretto per la zona Europa all'esordio di Bruzzano sulla panchina del Milan: le rossonere hanno vinto 2-0 (Grimshaw, Kanutte Fornes), la Fiorentina resta a 16 punti.",
+      "sources": [
+        {
+          "label": "FIGC – Risultati 9ª giornata Serie A Women",
+          "url": "https://www.figc.it/it/serie-a-women/news/apoteosi-inter-roma-domata-4-0-e-2-dalla-vetta-juventus-e-milan-festeggiano-vittorie-importanti-q8vofkrp"
+        },
+        {
+          "label": "FIGC – Date e orari 7ª-9ª giornata Serie A Women",
+          "url": "https://www.figc.it/it/serie-a-women/news/Date-e-orari-dalla-7-alla-9-giornata-domenica-15-novembre-il-derby-di-Como-e-Inter-Juventus-aw0x3wqw"
+        }
+      ],
+      "result": "2-0"
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2026-12-12",
+      "time": "13:00",
+      "title": "Juventus Primavera – Roma Primavera",
+      "home": "Juventus Primavera",
+      "away": "Roma Primavera",
+      "phase": "14ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Big match della 14ª giornata: la Roma capolista ha vinto 1-0 in casa della Juventus difendendo il primo posto.",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "MondoPrimavera – 14ª giornata live e risultati",
+          "url": "https://www.mondoprimavera.com/primavera-1/quattordicesima-giornata-risultati-cronache-marcatori"
+        }
+      ],
+      "result": "0-1"
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2026-12-12",
+      "time": "15:00",
+      "title": "Bologna Primavera – Genoa Primavera",
+      "home": "Bologna Primavera",
+      "away": "Genoa Primavera",
+      "phase": "14ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 14ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "MondoPrimavera – 14ª giornata live e risultati",
+          "url": "https://www.mondoprimavera.com/primavera-1/quattordicesima-giornata-risultati-cronache-marcatori"
+        }
+      ],
+      "result": "0-2"
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a-femminile",
+      "date": "2026-12-12",
+      "time": "15:00",
+      "title": "Roma Women – Inter Women",
+      "home": "Roma Women",
+      "away": "Inter Women",
+      "phase": "9ª giornata",
+      "venue": "Stadio Tre Fontane, Roma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "RaiPlay",
+          "free": true
+        },
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Big match della 9ª giornata tra la capolista a punteggio pieno e la seconda: l'Inter ha travolto la Roma 4-0 portandosi a -2 dalla vetta.",
+      "sources": [
+        {
+          "label": "FIGC – Risultati 9ª giornata Serie A Women",
+          "url": "https://www.figc.it/it/serie-a-women/news/apoteosi-inter-roma-domata-4-0-e-2-dalla-vetta-juventus-e-milan-festeggiano-vittorie-importanti-q8vofkrp"
+        },
+        {
+          "label": "FIGC – Date e orari 7ª-9ª giornata Serie A Women",
+          "url": "https://www.figc.it/it/serie-a-women/news/Date-e-orari-dalla-7-alla-9-giornata-domenica-15-novembre-il-derby-di-Como-e-Inter-Juventus-aw0x3wqw"
+        }
+      ],
+      "result": "0-4"
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a-femminile",
+      "date": "2026-12-12",
+      "time": "18:00",
+      "title": "Juventus Women – Como Women",
+      "home": "Juventus Women",
+      "away": "Como Women",
+      "phase": "9ª giornata",
+      "venue": "Stadio Comunale Vittorio Pozzo – La Marmora, Biella",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN (freemium, registrazione gratuita)",
+          "free": true
+        }
+      ],
+      "description": "La Juventus ha rimontato il Como Women (Bartel, Redondo) centrando la quinta vittoria di fila e salendo al terzo posto.",
+      "sources": [
+        {
+          "label": "FIGC – Risultati 9ª giornata Serie A Women",
+          "url": "https://www.figc.it/it/serie-a-women/news/apoteosi-inter-roma-domata-4-0-e-2-dalla-vetta-juventus-e-milan-festeggiano-vittorie-importanti-q8vofkrp"
+        },
+        {
+          "label": "FIGC – Date e orari 7ª-9ª giornata Serie A Women",
+          "url": "https://www.figc.it/it/serie-a-women/news/Date-e-orari-dalla-7-alla-9-giornata-domenica-15-novembre-il-derby-di-Como-e-Inter-Juventus-aw0x3wqw"
+        }
+      ],
+      "result": "2-1"
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2026-12-13",
+      "time": "10:45",
+      "title": "Inter Primavera – Hellas Verona Primavera",
+      "home": "Inter Primavera",
+      "away": "Hellas Verona Primavera",
+      "phase": "14ª giornata",
+      "venue": "Konami Youth Football Centre, Milano",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "L'Inter, tra le inseguitrici della capolista Roma, ospita il Verona; calcio d'inizio anticipato alle 10:45.",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.69 (variazione Inter-Verona)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/1e/1eff20b72c5f427c2a4595edcb222c72.pdf"
+        },
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a-femminile",
+      "date": "2026-12-13",
+      "time": "12:30",
+      "title": "Sassuolo Women – Lazio Women",
+      "home": "Sassuolo Women",
+      "away": "Lazio Women",
+      "phase": "9ª giornata",
+      "venue": "Stadio Enzo Ricci, Sassuolo",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN (freemium, registrazione gratuita)",
+          "free": true
+        }
+      ],
+      "description": "Scontro salvezza tra le ultime due della classifica, entrambe ferme a 3 punti e ancora senza vittorie.",
+      "sources": [
+        {
+          "label": "FIGC – Date e orari 7ª-9ª giornata Serie A Women",
+          "url": "https://www.figc.it/it/serie-a-women/news/Date-e-orari-dalla-7-alla-9-giornata-domenica-15-novembre-il-derby-di-Como-e-Inter-Juventus-aw0x3wqw"
+        },
+        {
+          "label": "Calcio Femminile Italiano – Presentazione 9ª giornata",
+          "url": "https://www.calciofemminileitaliano.it/calcio-femminile/serie-a/serie-a-women-torna-il-campionato-la-9a-giornata-e-lultima-del-2026/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2026-12-13",
+      "time": "13:00",
+      "title": "Como Primavera – Cesena Primavera",
+      "home": "Como Primavera",
+      "away": "Cesena Primavera",
+      "phase": "14ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Primavera TV (streaming Sportitalia)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 14ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2026-12-13",
+      "time": "15:00",
+      "title": "Lazio Primavera – Fiorentina Primavera",
+      "home": "Lazio Primavera",
+      "away": "Fiorentina Primavera",
+      "phase": "14ª giornata",
+      "venue": "Stadio Mirko Fersini, Formello",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Primavera TV (streaming Sportitalia)",
+          "free": true
+        }
+      ],
+      "description": "Chiude la 14ª giornata la trasferta della Fiorentina Primavera a Formello, reduce dal 3-1 sul Cagliari.",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "ACF Fiorentina – Calendario Primavera",
+          "url": "https://www.acffiorentina.com/it/calendar/youth"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a-femminile",
+      "date": "2026-12-13",
+      "time": "15:00",
+      "title": "Como 1907 Women – Parma Women",
+      "home": "Como 1907 Women",
+      "away": "Parma Women",
+      "phase": "9ª giornata",
+      "venue": "Campo Sportivo Lambrone, Como",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN (freemium, registrazione gratuita)",
+          "free": true
+        }
+      ],
+      "description": "Ultima partita del 2026 per la Serie A Women, prima della sosta natalizia: il campionato riprende il 16-17 gennaio.",
+      "sources": [
+        {
+          "label": "FIGC – Date e orari 7ª-9ª giornata Serie A Women",
+          "url": "https://www.figc.it/it/serie-a-women/news/Date-e-orari-dalla-7-alla-9-giornata-domenica-15-novembre-il-derby-di-Como-e-Inter-Juventus-aw0x3wqw"
+        },
+        {
+          "label": "Calcio Femminile Italiano – Presentazione 9ª giornata",
+          "url": "https://www.calciofemminileitaliano.it/calcio-femminile/serie-a/serie-a-women-torna-il-campionato-la-9a-giornata-e-lultima-del-2026/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a-femminile",
+      "date": "2026-12-13",
+      "time": "15:00",
+      "title": "Napoli Women – Ternana Women",
+      "home": "Napoli Women",
+      "away": "Ternana Women",
+      "phase": "9ª giornata",
+      "venue": "Stadio Giuseppe Piccolo, Cercola",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN (freemium, registrazione gratuita)",
+          "free": true
+        }
+      ],
+      "description": "Sfida di bassa classifica che chiude la 9ª giornata, l'ultima prima della lunga sosta natalizia.",
+      "sources": [
+        {
+          "label": "FIGC – Date e orari 7ª-9ª giornata Serie A Women",
+          "url": "https://www.figc.it/it/serie-a-women/news/Date-e-orari-dalla-7-alla-9-giornata-domenica-15-novembre-il-derby-di-Como-e-Inter-Juventus-aw0x3wqw"
+        },
+        {
+          "label": "Calcio Femminile Italiano – Presentazione 9ª giornata",
+          "url": "https://www.calciofemminileitaliano.it/calcio-femminile/serie-a/serie-a-women-torna-il-campionato-la-9a-giornata-e-lultima-del-2026/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2026-12-15",
+      "time": "12:00",
+      "title": "Genoa Primavera – Cagliari Primavera",
+      "home": "Genoa Primavera",
+      "away": "Cagliari Primavera",
+      "phase": "15ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 15ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2026-12-15",
+      "time": "14:00",
+      "title": "Monza Primavera – Empoli Primavera",
+      "home": "Monza Primavera",
+      "away": "Empoli Primavera",
+      "phase": "15ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 15ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2026-12-16",
+      "time": "11:00",
+      "title": "Lecce Primavera – Como Primavera",
+      "home": "Lecce Primavera",
+      "away": "Como Primavera",
+      "phase": "15ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 15ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2026-12-16",
+      "time": "14:00",
+      "title": "Cesena Primavera – Inter Primavera",
+      "home": "Cesena Primavera",
+      "away": "Inter Primavera",
+      "phase": "15ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 15ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2026-12-16",
+      "time": "16:00",
+      "title": "Atalanta Primavera – Juventus Primavera",
+      "home": "Atalanta Primavera",
+      "away": "Juventus Primavera",
+      "phase": "15ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 15ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2026-12-16",
+      "time": "18:00",
+      "title": "Fiorentina Primavera – Bologna Primavera",
+      "home": "Fiorentina Primavera",
+      "away": "Bologna Primavera",
+      "phase": "15ª giornata",
+      "venue": "Viola Park (Stadio Curva Fiesole – Rocco B. Commisso), Bagno a Ripoli",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Primavera TV (streaming Sportitalia)",
+          "free": true
+        }
+      ],
+      "description": "Turno infrasettimanale per la Fiorentina Primavera, che ospita il Bologna al Viola Park nella 15ª giornata.",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "ACF Fiorentina – Calendario Primavera",
+          "url": "https://www.acffiorentina.com/it/calendar/youth"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2026-12-16",
+      "time": "18:00",
+      "title": "Milan Primavera – Parma Primavera",
+      "home": "Milan Primavera",
+      "away": "Parma Primavera",
+      "phase": "15ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 15ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2026-12-17",
+      "time": "12:00",
+      "title": "Roma Primavera – AlbinoLeffe Primavera",
+      "home": "Roma Primavera",
+      "away": "AlbinoLeffe Primavera",
+      "phase": "15ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 15ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2026-12-17",
+      "time": "12:00",
+      "title": "Torino Primavera – Lazio Primavera",
+      "home": "Torino Primavera",
+      "away": "Lazio Primavera",
+      "phase": "15ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Primavera TV (streaming Sportitalia)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 15ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2026-12-17",
+      "time": "16:00",
+      "title": "Hellas Verona Primavera – Sassuolo Primavera",
+      "home": "Hellas Verona Primavera",
+      "away": "Sassuolo Primavera",
+      "phase": "15ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 15ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "conference-league",
+      "date": "2026-12-17",
+      "time": "21:00",
+      "title": "Ajax – Getafe",
+      "home": "Ajax",
+      "away": "Getafe",
+      "phase": "6ª giornata · fase campionato",
+      "venue": null,
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Sfida tra due delle big della Conference League nell'ultima giornata della fase campionato, con le 18 partite in contemporanea.",
+      "sources": [
+        {
+          "label": "UEFA – Conference League 2026/27, tutte le partite della fase campionato",
+          "url": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--2026-27-conference-league-all-league-phase-fixtures/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "conference-league",
+      "date": "2026-12-17",
+      "time": "21:00",
+      "title": "Atalanta – Mjällby",
+      "home": "Atalanta",
+      "away": "Mjällby",
+      "phase": "6ª giornata · fase campionato",
+      "venue": "New Balance Arena, Bergamo",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Ultima giornata della fase campionato per l'Atalanta, unica italiana in Conference League, reduce dal 6-1 di Riga: si decide la qualificazione diretta agli ottavi o il passaggio dai playoff.",
+      "sources": [
+        {
+          "label": "UEFA – Conference League 2026/27, tutte le partite della fase campionato",
+          "url": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--2026-27-conference-league-all-league-phase-fixtures/"
+        },
+        {
+          "label": "Sky – Dove vedere Atalanta-Mjällby",
+          "url": "https://programmi.sky.it/sport/coppe-europee/uefa-conference-league/dove-vedere-atalanta-mjallby"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "conference-league",
+      "date": "2026-12-17",
+      "time": "21:00",
+      "title": "Panathinaikos – Brighton",
+      "home": "Panathinaikos",
+      "away": "Brighton",
+      "phase": "6ª giornata · fase campionato",
+      "venue": null,
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Il Brighton chiude ad Atene la fase campionato di Conference League: tutte le 18 gare si giocano in contemporanea.",
+      "sources": [
+        {
+          "label": "UEFA – Conference League 2026/27, tutte le partite della fase campionato",
+          "url": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--2026-27-conference-league-all-league-phase-fixtures/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "conference-league",
+      "date": "2026-12-17",
+      "time": "21:00",
+      "title": "Stella Rossa – Trabzonspor",
+      "home": "Stella Rossa",
+      "away": "Trabzonspor",
+      "phase": "6ª giornata · fase campionato",
+      "venue": null,
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Serata europea a Belgrado nell'ultima giornata della fase campionato, con le 18 partite in contemporanea.",
+      "sources": [
+        {
+          "label": "UEFA – Conference League 2026/27, tutte le partite della fase campionato",
+          "url": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--2026-27-conference-league-all-league-phase-fixtures/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2026-12-19",
+      "time": "11:00",
+      "title": "Empoli Primavera – Genoa Primavera",
+      "home": "Empoli Primavera",
+      "away": "Genoa Primavera",
+      "phase": "16ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 16ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2026-12-19",
+      "time": "13:00",
+      "title": "Inter Primavera – Milan Primavera",
+      "home": "Inter Primavera",
+      "away": "Milan Primavera",
+      "phase": "16ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Derby di Milano Primavera nella 16ª giornata, in diretta in chiaro su Sportitalia.",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2026-12-19",
+      "time": "15:00",
+      "title": "Bologna Primavera – Cesena Primavera",
+      "home": "Bologna Primavera",
+      "away": "Cesena Primavera",
+      "phase": "16ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 16ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2026-12-20",
+      "time": "11:00",
+      "title": "Cagliari Primavera – Lecce Primavera",
+      "home": "Cagliari Primavera",
+      "away": "Lecce Primavera",
+      "phase": "16ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Primavera TV (streaming Sportitalia)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 16ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2026-12-20",
+      "time": "11:00",
+      "title": "Juventus Primavera – Fiorentina Primavera",
+      "home": "Juventus Primavera",
+      "away": "Fiorentina Primavera",
+      "phase": "16ª giornata",
+      "venue": "Juventus Training Center, Vinovo",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Classica Juventus-Fiorentina a Vinovo per la 16ª giornata, l'ultima del 2026 per la Primavera viola.",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "ACF Fiorentina – Calendario Primavera",
+          "url": "https://www.acffiorentina.com/it/calendar/youth"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "coppa-italia-femminile",
+      "date": "2026-12-20",
+      "time": "12:30",
+      "title": "Frosinone Women – Juventus Women",
+      "home": "Frosinone Women",
+      "away": "Juventus Women",
+      "phase": "2° turno (ottavi di finale)",
+      "venue": "Stadio Benito Stirpe, Frosinone",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Secondo turno a eliminazione diretta in gara unica della Coppa Italia Women: la vincente accede ai quarti di finale (andata 19-21 gennaio).",
+      "sources": [
+        {
+          "label": "FIGC – Circolare n.32 variazione gare 2° turno Coppa Italia Women",
+          "url": "https://files.figc.it/version/c:NWMxYzk1ZWMtOGFkZC00:YmI3YzA0YmItM2ZlNi00/Circolare%20n.32%20-%20Variazione%20gare%202%C2%B0%20turno%20Coppa%20Italia%20Women.pdf"
+        },
+        {
+          "label": "FC Inter 1908 – Programma 2° turno Coppa Italia Women",
+          "url": "https://www.fcinter1908.it/inter-femminile/news-inter-femminile/coppa-italia-women-tabellone/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "coppa-italia-femminile",
+      "date": "2026-12-20",
+      "time": "12:30",
+      "title": "Ternana Women – Napoli Women",
+      "home": "Ternana Women",
+      "away": "Napoli Women",
+      "phase": "2° turno (ottavi di finale)",
+      "venue": "Stadio Moreno Gubbiotti, Narni",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Secondo turno a eliminazione diretta in gara unica della Coppa Italia Women: la vincente accede ai quarti di finale (andata 19-21 gennaio).",
+      "sources": [
+        {
+          "label": "FIGC – Circolare n.32 variazione gare 2° turno Coppa Italia Women",
+          "url": "https://files.figc.it/version/c:NWMxYzk1ZWMtOGFkZC00:YmI3YzA0YmItM2ZlNi00/Circolare%20n.32%20-%20Variazione%20gare%202%C2%B0%20turno%20Coppa%20Italia%20Women.pdf"
+        },
+        {
+          "label": "FC Inter 1908 – Programma 2° turno Coppa Italia Women",
+          "url": "https://www.fcinter1908.it/inter-femminile/news-inter-femminile/coppa-italia-women-tabellone/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2026-12-20",
+      "time": "13:00",
+      "title": "Parma Primavera – Atalanta Primavera",
+      "home": "Parma Primavera",
+      "away": "Atalanta Primavera",
+      "phase": "16ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Primavera TV (streaming Sportitalia)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 16ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "coppa-italia-femminile",
+      "date": "2026-12-20",
+      "time": "14:30",
+      "title": "Cesena Women – Inter Women",
+      "home": "Cesena Women",
+      "away": "Inter Women",
+      "phase": "2° turno (ottavi di finale)",
+      "venue": "Impianto sportivo Gatteo Mare, Gatteo",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Secondo turno a eliminazione diretta in gara unica della Coppa Italia Women: la vincente accede ai quarti di finale (andata 19-21 gennaio).",
+      "sources": [
+        {
+          "label": "FC Inter 1908 – Programma 2° turno Coppa Italia Women",
+          "url": "https://www.fcinter1908.it/inter-femminile/news-inter-femminile/coppa-italia-women-tabellone/"
+        },
+        {
+          "label": "Wikipedia – Coppa Italia 2026-2027 (calcio femminile)",
+          "url": "https://it.wikipedia.org/wiki/Coppa_Italia_2026-2027_(calcio_femminile)"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "coppa-italia-femminile",
+      "date": "2026-12-20",
+      "time": "14:30",
+      "title": "Como 1907 Women – Lazio Women",
+      "home": "Como 1907 Women",
+      "away": "Lazio Women",
+      "phase": "2° turno (ottavi di finale)",
+      "venue": "Centro sportivo Lambrone, Como",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Secondo turno a eliminazione diretta in gara unica della Coppa Italia Women: la vincente accede ai quarti di finale (andata 19-21 gennaio).",
+      "sources": [
+        {
+          "label": "FC Inter 1908 – Programma 2° turno Coppa Italia Women",
+          "url": "https://www.fcinter1908.it/inter-femminile/news-inter-femminile/coppa-italia-women-tabellone/"
+        },
+        {
+          "label": "Wikipedia – Coppa Italia 2026-2027 (calcio femminile)",
+          "url": "https://it.wikipedia.org/wiki/Coppa_Italia_2026-2027_(calcio_femminile)"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "coppa-italia-femminile",
+      "date": "2026-12-20",
+      "time": "14:30",
+      "title": "Genoa Women – Fiorentina Women",
+      "home": "Genoa Women",
+      "away": "Fiorentina Women",
+      "phase": "2° turno (ottavi di finale)",
+      "venue": "Stadio La Sciorba, Genova",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "La Fiorentina, testa di serie n.4, debutta in Coppa Italia Women nel 2° turno a gara unica sul campo del Genoa, che ha eliminato il Vicenza al primo turno.",
+      "sources": [
+        {
+          "label": "FC Inter 1908 – Programma 2° turno Coppa Italia Women",
+          "url": "https://www.fcinter1908.it/inter-femminile/news-inter-femminile/coppa-italia-women-tabellone/"
+        },
+        {
+          "label": "Wikipedia – Coppa Italia 2026-2027 (calcio femminile)",
+          "url": "https://it.wikipedia.org/wiki/Coppa_Italia_2026-2027_(calcio_femminile)"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "coppa-italia-femminile",
+      "date": "2026-12-20",
+      "time": "14:30",
+      "title": "Parma Women – Milan Women",
+      "home": "Parma Women",
+      "away": "Milan Women",
+      "phase": "2° turno (ottavi di finale)",
+      "venue": "Stadio Ennio Tardini, Parma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Secondo turno a eliminazione diretta in gara unica della Coppa Italia Women: la vincente accede ai quarti di finale (andata 19-21 gennaio).",
+      "sources": [
+        {
+          "label": "FIGC – Circolare n.32 variazione gare 2° turno Coppa Italia Women",
+          "url": "https://files.figc.it/version/c:NWMxYzk1ZWMtOGFkZC00:YmI3YzA0YmItM2ZlNi00/Circolare%20n.32%20-%20Variazione%20gare%202%C2%B0%20turno%20Coppa%20Italia%20Women.pdf"
+        },
+        {
+          "label": "FC Inter 1908 – Programma 2° turno Coppa Italia Women",
+          "url": "https://www.fcinter1908.it/inter-femminile/news-inter-femminile/coppa-italia-women-tabellone/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "coppa-italia-femminile",
+      "date": "2026-12-20",
+      "time": "14:30",
+      "title": "Sassuolo Women – Como Women",
+      "home": "Sassuolo Women",
+      "away": "Como Women",
+      "phase": "2° turno (ottavi di finale)",
+      "venue": "Stadio Enzo Ricci, Sassuolo",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Secondo turno a eliminazione diretta in gara unica della Coppa Italia Women: la vincente accede ai quarti di finale (andata 19-21 gennaio).",
+      "sources": [
+        {
+          "label": "FC Inter 1908 – Programma 2° turno Coppa Italia Women",
+          "url": "https://www.fcinter1908.it/inter-femminile/news-inter-femminile/coppa-italia-women-tabellone/"
+        },
+        {
+          "label": "Wikipedia – Coppa Italia 2026-2027 (calcio femminile)",
+          "url": "https://it.wikipedia.org/wiki/Coppa_Italia_2026-2027_(calcio_femminile)"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "coppa-italia-femminile",
+      "date": "2026-12-20",
+      "time": "15:00",
+      "title": "Bologna Women – Roma Women",
+      "home": "Bologna Women",
+      "away": "Roma Women",
+      "phase": "2° turno (ottavi di finale)",
+      "venue": "Centro Sportivo Luciano Bonarelli, Granarolo dell'Emilia",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "La Roma detentrice del trofeo, testa di serie n.1, esordisce nel 2° turno a gara unica in casa del Bologna.",
+      "sources": [
+        {
+          "label": "FIGC – Circolare n.32 variazione gare 2° turno Coppa Italia Women",
+          "url": "https://files.figc.it/version/c:NWMxYzk1ZWMtOGFkZC00:YmI3YzA0YmItM2ZlNi00/Circolare%20n.32%20-%20Variazione%20gare%202%C2%B0%20turno%20Coppa%20Italia%20Women.pdf"
+        },
+        {
+          "label": "FC Inter 1908 – Programma 2° turno Coppa Italia Women",
+          "url": "https://www.fcinter1908.it/inter-femminile/news-inter-femminile/coppa-italia-women-tabellone/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2026-12-20",
+      "time": "15:00",
+      "title": "Como Primavera – Monza Primavera",
+      "home": "Como Primavera",
+      "away": "Monza Primavera",
+      "phase": "16ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Primavera TV (streaming Sportitalia)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 16ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2026-12-21",
+      "time": "11:00",
+      "title": "Lazio Primavera – Hellas Verona Primavera",
+      "home": "Lazio Primavera",
+      "away": "Hellas Verona Primavera",
+      "phase": "16ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 16ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2026-12-21",
+      "time": "13:00",
+      "title": "Sassuolo Primavera – Roma Primavera",
+      "home": "Sassuolo Primavera",
+      "away": "Roma Primavera",
+      "phase": "16ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 16ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2026-12-21",
+      "time": "15:00",
+      "title": "AlbinoLeffe Primavera – Torino Primavera",
+      "home": "AlbinoLeffe Primavera",
+      "away": "Torino Primavera",
+      "phase": "16ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 16ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2027-01-02",
+      "time": "11:00",
+      "title": "Juventus Primavera – Bologna Primavera",
+      "home": "Juventus Primavera",
+      "away": "Bologna Primavera",
+      "phase": "17ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 17ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2027-01-02",
+      "time": "11:00",
+      "title": "Lecce Primavera – Empoli Primavera",
+      "home": "Lecce Primavera",
+      "away": "Empoli Primavera",
+      "phase": "17ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Primavera TV (streaming Sportitalia)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 17ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2027-01-02",
+      "time": "13:00",
+      "title": "Milan Primavera – Como Primavera",
+      "home": "Milan Primavera",
+      "away": "Como Primavera",
+      "phase": "17ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 17ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2027-01-02",
+      "time": "15:00",
+      "title": "AlbinoLeffe Primavera – Inter Primavera",
+      "home": "AlbinoLeffe Primavera",
+      "away": "Inter Primavera",
+      "phase": "17ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 17ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2027-01-02",
+      "time": "15:00",
+      "title": "Cesena Primavera – Parma Primavera",
+      "home": "Cesena Primavera",
+      "away": "Parma Primavera",
+      "phase": "17ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Primavera TV (streaming Sportitalia)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 17ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2027-01-03",
+      "time": "11:00",
+      "title": "Genoa Primavera – Lazio Primavera",
+      "home": "Genoa Primavera",
+      "away": "Lazio Primavera",
+      "phase": "17ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Primavera TV (streaming Sportitalia)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 17ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2027-01-03",
+      "time": "11:00",
+      "title": "Roma Primavera – Cagliari Primavera",
+      "home": "Roma Primavera",
+      "away": "Cagliari Primavera",
+      "phase": "17ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 17ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2027-01-03",
+      "time": "13:00",
+      "title": "Hellas Verona Primavera – Atalanta Primavera",
+      "home": "Hellas Verona Primavera",
+      "away": "Atalanta Primavera",
+      "phase": "17ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Primavera TV (streaming Sportitalia)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 17ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "title": "Fiorentina Primavera – Torino Primavera",
+      "home": "Fiorentina Primavera",
+      "away": "Torino Primavera",
+      "phase": "17ª giornata",
+      "venue": "Viola Park (Stadio Curva Fiesole – Rocco B. Commisso), Bagno a Ripoli",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Primavera TV (streaming Sportitalia)",
+          "free": true
+        }
+      ],
+      "description": "Primo impegno del 2027 per la Fiorentina Primavera, che riceve il Torino al Viola Park.",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "ACF Fiorentina – Calendario Primavera",
+          "url": "https://www.acffiorentina.com/it/calendar/youth"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "title": "Monza Primavera – Sassuolo Primavera",
+      "home": "Monza Primavera",
+      "away": "Sassuolo Primavera",
+      "phase": "17ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia Solocalcio",
+          "free": true
+        }
+      ],
+      "description": "Partita della 17ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2027-01-05",
+      "time": "14:00",
+      "title": "Empoli Primavera – Milan Primavera",
+      "home": "Empoli Primavera",
+      "away": "Milan Primavera",
+      "phase": "18ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 18ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2027-01-05",
+      "time": "16:00",
+      "title": "Como Primavera – AlbinoLeffe Primavera",
+      "home": "Como Primavera",
+      "away": "AlbinoLeffe Primavera",
+      "phase": "18ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 18ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2027-01-06",
+      "time": "12:00",
+      "title": "Lazio Primavera – Monza Primavera",
+      "home": "Lazio Primavera",
+      "away": "Monza Primavera",
+      "phase": "18ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Primavera TV (streaming Sportitalia)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 18ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2027-01-06",
+      "time": "14:00",
+      "title": "Parma Primavera – Roma Primavera",
+      "home": "Parma Primavera",
+      "away": "Roma Primavera",
+      "phase": "18ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Primavera TV (streaming Sportitalia)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 18ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2027-01-06",
+      "time": "16:00",
+      "title": "Atalanta Primavera – Fiorentina Primavera",
+      "home": "Atalanta Primavera",
+      "away": "Fiorentina Primavera",
+      "phase": "18ª giornata",
+      "venue": "Stadio Carillo Pesenti Pigna",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Primavera TV (streaming Sportitalia)",
+          "free": true
+        }
+      ],
+      "description": "Nel giorno dell'Epifania la Fiorentina Primavera fa visita all'Atalanta nella 18ª giornata.",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "ACF Fiorentina – Calendario Primavera",
+          "url": "https://www.acffiorentina.com/it/calendar/youth"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2027-01-06",
+      "time": "16:00",
+      "title": "Bologna Primavera – Hellas Verona Primavera",
+      "home": "Bologna Primavera",
+      "away": "Hellas Verona Primavera",
+      "phase": "18ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia Solocalcio",
+          "free": true
+        }
+      ],
+      "description": "Partita della 18ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2027-01-07",
+      "time": "12:00",
+      "title": "Cagliari Primavera – Cesena Primavera",
+      "home": "Cagliari Primavera",
+      "away": "Cesena Primavera",
+      "phase": "18ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Primavera TV (streaming Sportitalia)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 18ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2027-01-07",
+      "time": "12:00",
+      "title": "Inter Primavera – Lecce Primavera",
+      "home": "Inter Primavera",
+      "away": "Lecce Primavera",
+      "phase": "18ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 18ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2027-01-07",
+      "time": "14:00",
+      "title": "Torino Primavera – Genoa Primavera",
+      "home": "Torino Primavera",
+      "away": "Genoa Primavera",
+      "phase": "18ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 18ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2027-01-07",
+      "time": "16:00",
+      "title": "Sassuolo Primavera – Juventus Primavera",
+      "home": "Sassuolo Primavera",
+      "away": "Juventus Primavera",
+      "phase": "18ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 18ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2027-01-09",
+      "time": "11:00",
+      "title": "AlbinoLeffe Primavera – Empoli Primavera",
+      "home": "AlbinoLeffe Primavera",
+      "away": "Empoli Primavera",
+      "phase": "19ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 19ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2027-01-09",
+      "time": "13:00",
+      "title": "Milan Primavera – Bologna Primavera",
+      "home": "Milan Primavera",
+      "away": "Bologna Primavera",
+      "phase": "19ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 19ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2027-01-09",
+      "time": "15:00",
+      "title": "Hellas Verona Primavera – Parma Primavera",
+      "home": "Hellas Verona Primavera",
+      "away": "Parma Primavera",
+      "phase": "19ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 19ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2027-01-10",
+      "time": "11:00",
+      "title": "Roma Primavera – Lazio Primavera",
+      "home": "Roma Primavera",
+      "away": "Lazio Primavera",
+      "phase": "19ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sportitalia (canale 60)",
+          "free": true
+        }
+      ],
+      "description": "Derby della Capitale Primavera nella 19ª giornata, ultima del girone d'andata.",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2027-01-10",
+      "time": "13:00",
+      "title": "Genoa Primavera – Como Primavera",
+      "home": "Genoa Primavera",
+      "away": "Como Primavera",
+      "phase": "19ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Primavera TV (streaming Sportitalia)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 19ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "primavera-1",
+      "date": "2027-01-10",
+      "time": "15:00",
+      "title": "Monza Primavera – Torino Primavera",
+      "home": "Monza Primavera",
+      "away": "Torino Primavera",
+      "phase": "19ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Primavera TV (streaming Sportitalia)",
+          "free": true
+        }
+      ],
+      "description": "Partita della 19ª giornata del campionato Primavera 1 2026/27 (Trofeo Giacinto Facchetti).",
+      "sources": [
+        {
+          "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
+          "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Calendario Primavera 1 2026/27",
+          "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "supercoppa-femminile",
+      "date": "2027-01-10",
+      "time": "15:00",
+      "title": "Roma Women – Juventus Women",
+      "home": "Roma Women",
+      "away": "Juventus Women",
+      "phase": "Finale",
+      "venue": "Stadio Erasmo Iacovone, Taranto",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [
+        {
+          "name": "Rai 2",
+          "free": true
+        },
+        {
+          "name": "RaiPlay",
+          "free": true
+        },
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Finale secca di Supercoppa Women tra la Roma, campione d'Italia e detentrice della Coppa Italia, e la Juventus, vincitrice dell'ultima edizione: è il primo trofeo del 2027.",
+      "sources": [
+        {
+          "label": "FIGC – C.U. n.40/DAF Supercoppa Women",
+          "url": "https://files.figc.it/version/c:N2RhYTY4ZDktZDNlNy00:OWM4MjFjMGQtOGE2Mi00/CU%2040%20-%20Supercoppa%20Women.pdf"
+        },
+        {
+          "label": "FIGC – Biglietti Supercoppa Women a Taranto",
+          "url": "https://www.figc.it/it/serie-a-women/news/da-lunedi-7-dicembre-alle-12-in-vendita-i-biglietti-per-la-supercoppa-women-tra-roma-e-juventus-domenica-10-gennaio-il-grande-calcio-femminile-torna-a-taranto-lcso110t"
+        }
+      ],
+      "result": null
+    }
+  ]
+}

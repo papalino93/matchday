@@ -1,0 +1,190 @@
+#!/usr/bin/env node
+/**
+ * Unisce i file di ricerca in data/raw/*.json nel calendario data/events.json.
+ * Uso: node scripts/build-data.mjs
+ * - normalizza squadre e atleti negli id del catalogo (src/data/entities.ts)
+ * - crea squadre, atleti e competizioni nuove quando servono
+ * - converte data+ora italiane in ISO UTC, scarta duplicati
+ */
+import { readFileSync, writeFileSync, readdirSync } from "node:fs";
+import { join, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+const RAW = join(ROOT, "data/raw");
+
+const norm = (s) => String(s ?? "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+const slug = (s) => norm(s).replace(/ /g, "-");
+
+/* ---------- Ora italiana → UTC ---------- */
+const fmt = new Intl.DateTimeFormat("en-US", { timeZone: "Europe/Rome", hourCycle: "h23", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" });
+function offsetMin(d) {
+  const p = Object.fromEntries(fmt.formatToParts(d).map((x) => [x.type, x.value]));
+  return Math.round((Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour, +p.minute) - d.getTime()) / 60000);
+}
+function romeISO(date, time) {
+  const [y, m, d] = date.split("-").map(Number);
+  const [h, mi] = time.split(":").map(Number);
+  const guess = Date.UTC(y, m - 1, d, h, mi);
+  const o1 = offsetMin(new Date(guess));
+  const t = new Date(guess - o1 * 60000);
+  const o2 = offsetMin(t);
+  return new Date(guess - o2 * 60000).toISOString();
+}
+
+/* ---------- Catalogo esistente (parse leggero dei sorgenti TS) ---------- */
+const entSrc = readFileSync(join(ROOT, "src/data/entities.ts"), "utf8");
+const teamByKey = new Map();
+const teamIds = new Set();
+for (const m of entSrc.matchAll(/t\("([^"]+)", "([^"]+)", "([^"]+)", "([^"]+)"/g)) {
+  const [, id, name, , sport] = m;
+  teamIds.add(id);
+  teamByKey.set(`${sport}|${norm(name)}`, id);
+}
+const athleteByName = new Map();
+const athleteIds = new Set();
+for (const m of entSrc.matchAll(/a\("([^"]+)", "([^"]+)", "([^"]+)"/g)) {
+  athleteIds.add(m[1]);
+  athleteByName.set(norm(m[2]), m[1]);
+}
+const compSrc = readFileSync(join(ROOT, "src/data/competitions.ts"), "utf8");
+const compIds = new Set([...compSrc.matchAll(/c\("([^"]+)"/g)].map((m) => m[1]));
+const sportSrc = readFileSync(join(ROOT, "src/data/sports.ts"), "utf8");
+const sportIds = new Set([...sportSrc.matchAll(/\{ id: "([^"]+)"/g)].map((m) => m[1]));
+const NO_CHAMP = new Set(["f1", "motogp", "superbike", "football-americano", "multisport", "rally-raid"]);
+for (const id of sportIds) if (!NO_CHAMP.has(id)) { compIds.add(`mondiali-${id}`); compIds.add(`europei-${id}`); }
+const sportNames = Object.fromEntries([...sportSrc.matchAll(/\{ id: "([^"]+)", name: "([^"]+)"/g)].map((m) => [m[1], m[2]]));
+
+const DOMESTIC = /^(serie-a|primavera|serie-a-femminile|coppa-italia|supercoppa|lba|superlega|serie-a1|pallanuoto-serie-a|coppa-italia-femminile|supercoppa-femminile)/;
+const PALETTE = ["#2B3E5E", "#1A4233", "#472624", "#5B2A86", "#0B3D91", "#8E1F2F", "#1C3F94", "#AD9665", "#3A3A3A", "#007A3D"];
+
+const newTeams = new Map();
+const newAthletes = new Map();
+const newComps = new Map();
+const warnings = [];
+
+function teamId(name, sport, comp) {
+  if (!name) return undefined;
+  const key = `${sport}|${norm(name)}`;
+  if (teamByKey.has(key)) return teamByKey.get(key);
+  let id = sport === "calcio" ? slug(name) : `${slug(name)}-${sport}`;
+  if (teamIds.has(id) && !newTeams.has(id)) id = `${id}-${sport}`;
+  const italyNational = /^(italia|settebello|setterosa)\b/i.test(name);
+  const n = norm(name);
+  const category = /\b(primavera|u ?1[5-9]|u ?2[0-3]|under|giovani|juniores|youth)\b/.test(n)
+    ? "giovanile"
+    : /\b(women|femminile|donne|ladies|f)\b/.test(n)
+      ? "femminile"
+      : "maschile";
+  const prev = newTeams.get(id);
+  const italian = italyNational || DOMESTIC.test(comp) || prev?.italian || false;
+  newTeams.set(id, {
+    id, kind: "team", name, sport, sportId: sport, category, italian, italyNational,
+    short: name.replace(/^(AC|AS|SS|US|FC|SSC)\s+/i, "").replace(/[^A-Za-zÀ-ÿ]/g, "").slice(0, 3).toUpperCase() || "—",
+    color: PALETTE[[...id].reduce((a, c) => a + c.charCodeAt(0), 0) % PALETTE.length],
+  });
+  teamByKey.set(key, id);
+  teamIds.add(id);
+  return id;
+}
+
+function athleteId(name, sport) {
+  const n = norm(name);
+  if (athleteByName.has(n)) return athleteByName.get(n);
+  const id = slug(name);
+  if (!newAthletes.has(id)) newAthletes.set(id, { id, kind: "athlete", name, sportId: sport, italian: true });
+  athleteByName.set(n, id);
+  return id;
+}
+
+const files = readdirSync(RAW).filter((f) => f.endsWith(".json")).sort();
+const events = new Map();
+// Sinonimi usati dalle ricerche → id del catalogo
+const SPORT_ALIAS = {
+  "tiro-a-volo": "tiro", "tiro-a-segno": "tiro", "tiro-con-l-arco": "tiro-con-arco",
+  "pentathlon-moderno": "pentathlon", "formula-1": "f1",
+};
+const fixSport = (s) => SPORT_ALIAS[s] ?? s;
+const fixComp = (c) => {
+  const m = /^(mondiali|europei)-(.+)$/.exec(c ?? "");
+  return m && SPORT_ALIAS[m[2]] ? `${m[1]}-${SPORT_ALIAS[m[2]]}` : c;
+};
+
+let total = 0;
+for (const f of files) {
+  let data;
+  try {
+    data = JSON.parse(readFileSync(join(RAW, f), "utf8"));
+  } catch (e) {
+    warnings.push(`${f}: JSON non valido (${e.message})`);
+    continue;
+  }
+  for (const c of data.newCompetitions ?? []) {
+    if (c.sportId) c.sportId = fixSport(c.sportId);
+    if (!compIds.has(c.id) && c.id && c.name) newComps.set(c.id, { id: c.id, name: c.name, sportId: c.sportId ?? null, tier: [1, 2, 3].includes(c.tier) ? c.tier : 1, ...(c.short ? { short: c.short } : {}) });
+  }
+  for (const r of data.events ?? []) {
+    total++;
+    if (r.sportId) r.sportId = fixSport(r.sportId);
+    if (r.competitionId) r.competitionId = fixComp(r.competitionId);
+    if (!r.date || !/^\d{4}-\d{2}-\d{2}$/.test(r.date) || !r.sportId || !r.competitionId || !r.title) {
+      warnings.push(`${f}: evento scartato (campi mancanti): ${r.title ?? "?"}`);
+      continue;
+    }
+    if (!sportIds.has(r.sportId)) warnings.push(`${f}: sport sconosciuto "${r.sportId}" (${r.title})`);
+    if (!compIds.has(r.competitionId) && !newComps.has(r.competitionId)) {
+      newComps.set(r.competitionId, { id: r.competitionId, name: r.competitionId.replace(/-/g, " ").replace(/^./, (x) => x.toUpperCase()), sportId: r.sportId, tier: 1 });
+      warnings.push(`${f}: competizione "${r.competitionId}" creata d'ufficio`);
+    }
+    const hasTime = typeof r.time === "string" && /^\d{1,2}:\d{2}$/.test(r.time);
+    const homeId = teamId(r.home, r.sportId, r.competitionId);
+    const awayId = teamId(r.away, r.sportId, r.competitionId);
+    const athleteIds = (r.athletes ?? []).filter(Boolean).map((a) => athleteId(a, r.sportId));
+    const key = homeId && awayId ? `${homeId}-${awayId}` : r.title;
+    const id = `${r.date}--${slug(`${r.competitionId}-${key}`)}`.slice(0, 120);
+    const ev = {
+      id,
+      sportId: r.sportId,
+      competitionId: r.competitionId,
+      start: romeISO(r.date, hasTime ? r.time.padStart(5, "0") : "12:00"),
+      title: r.title,
+      ...(r.phase ? { phase: r.phase } : {}),
+      ...(homeId ? { homeId } : {}),
+      ...(awayId ? { awayId } : {}),
+      ...(athleteIds.length ? { athleteIds } : {}),
+      italians: !!r.italians,
+      ...(r.italyNational || /^(italia|settebello|setterosa)\b/i.test(r.home ?? "") || /^(italia|settebello|setterosa)\b/i.test(r.away ?? "") ? { italyNational: true } : {}),
+      ...([1, 2, 3].includes(r.tier) ? { tier: r.tier } : {}),
+      ...(hasTime ? {} : { timeTbd: true }),
+      ...(r.dateApprox ? { dateApprox: true } : {}),
+      ...(r.venue ? { venue: r.venue } : {}),
+      tv: (r.tv ?? []).filter((t) => t && t.name).map((t) => ({ name: t.name, free: !!t.free })),
+      ...(r.description ? { description: r.description } : {}),
+      ...(r.sources?.length ? { sources: r.sources.filter((s) => s?.url).map((s) => ({ label: s.label || new URL(s.url).hostname, url: s.url })) } : {}),
+      ...(r.result ? { result: String(r.result) } : {}),
+    };
+    const prev = events.get(id);
+    if (!prev || JSON.stringify(ev).length > JSON.stringify(prev).length) events.set(id, ev);
+  }
+}
+
+const list = [...events.values()].sort((a, b) => a.start.localeCompare(b.start));
+const dates = list.map((e) => e.start.slice(0, 10)).sort();
+const prev = JSON.parse(readFileSync(join(ROOT, "data/events.json"), "utf8"));
+const out = {
+  generatedAt: new Date().toISOString(),
+  from: dates[0] ?? null,
+  to: dates[dates.length - 1] ?? null,
+  competitions: [...newComps.values()],
+  teams: [...newTeams.values()].map(({ sport, ...t }) => t),
+  athletes: [...newAthletes.values()],
+  days: prev.days ?? {},
+  events: list,
+};
+writeFileSync(join(ROOT, "data/events.json"), JSON.stringify(out, null, 1) + "\n");
+console.log(`File: ${files.length} · eventi letti: ${total} · eventi unici: ${list.length}`);
+console.log(`Periodo: ${out.from} → ${out.to}`);
+console.log(`Nuove: ${out.competitions.length} competizioni, ${out.teams.length} squadre, ${out.athletes.length} atleti`);
+const unknownSports = [...new Set(list.map((e) => e.sportId).filter((s) => !sportIds.has(s)))];
+if (unknownSports.length) console.log(`Sport da aggiungere al catalogo: ${unknownSports.join(", ")}`);
+if (warnings.length) console.log(`Avvisi (${warnings.length}):\n- ` + warnings.slice(0, 40).join("\n- "));

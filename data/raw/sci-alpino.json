@@ -1,0 +1,1599 @@
+{
+  "generatedAt": "2026-12-12T21:00:00+01:00",
+  "notes": "Date, orari e programma verificati sui calendari ufficiali FIS (event-details) al 12/12/2026; orari convertiti in ora italiana (Beaver Creek/Breckenridge/Copper -8h, Ruka -1h, Secret Garden -7h, Lac-Beauport -6h). Per le gare a due manche 'time' è la 1ª manche, la 2ª è in 'description'. TV sci alpino: per il 12-13/12 canali da OA Sport; dalle gare successive la Rai trasmette tutta la Coppa del Mondo (ripartizione Rai 2/Rai Sport decisa gara per gara, non ancora nota) ed Eurosport/discovery+ in streaming a pagamento. TV snowboard/freestyle dopo il 13/12 non ancora annunciata (tv vuota). Discesa femminile di Beaver Creek del 12/12 in corso al momento della raccolta: risultato non inserito. Slopestyle freeski Breckenridge 12/12 in corso: risultato non inserito. Val Gardena: aggiunta una discesa il 17/12 in recupero di quella annullata a Beaver Creek il 3/12. Ski cross di Arosa (14-15/12) annullato e quindi escluso. Kranjska Gora maschile: FIS indica 2-3 gennaio (Sky Sport riportava il 7). Atleti italiani attesi desunti da start list/risultati FIS di questa stagione; per i Big Air di Kreischberg presenza italiana probabile ma atleti non indicati. Gli orari dei paralleli di snowboard si riferiscono alla fase finale. Le gare di gobbe/aerials non vedono azzurri di vertice.",
+  "newCompetitions": [
+    {
+      "id": "cdm-freestyle",
+      "name": "Coppa del Mondo di freestyle e ski cross",
+      "sportId": "freestyle",
+      "tier": 1
+    }
+  ],
+  "events": [
+    {
+      "sportId": "freestyle",
+      "competitionId": "cdm-freestyle",
+      "date": "2026-12-12",
+      "time": "04:00",
+      "title": "Halfpipe freeski maschile e femminile",
+      "home": null,
+      "away": null,
+      "phase": "Secret Garden",
+      "venue": "Genting Secret Garden, Chongli (Cina)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "discovery+",
+          "free": false
+        }
+      ],
+      "description": "Finali di halfpipe freeski in Cina (11:00 locali).",
+      "sources": [
+        {
+          "label": "FIS – Secret Garden",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62855&seasoncode=2027"
+        },
+        {
+          "label": "FIS – risultati HP maschile Secret Garden",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=FS&raceid=19702"
+        }
+      ],
+      "result": "Donne: 1. Indra Brown (AUS), 2. Liu Yishan (CHN), 3. Amy Fraser (CAN). Uomini: 1. Finley Melville Ives (NZL), 2. Matthew Labaugh (USA), 3. Hunter Hess (USA)."
+    },
+    {
+      "sportId": "snowboard",
+      "competitionId": "cdm-snowboard",
+      "date": "2026-12-12",
+      "time": "09:30",
+      "title": "Snowboard cross maschile e femminile",
+      "home": null,
+      "away": null,
+      "phase": "Cervinia",
+      "venue": "Cervinia (Italia)",
+      "athletes": [
+        "Michela Moioli",
+        "Sofia Groblechner",
+        "Lisa Francesia Boirai",
+        "Omar Visintin",
+        "Lorenzo Sommariva",
+        "Filippo Ferrari"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Gare di snowboard cross recuperate da venerdì 11: finale femminile dalle 9:30, maschile dalle 10:45.",
+      "sources": [
+        {
+          "label": "FIS – Cervinia",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=62815&seasoncode=2027"
+        },
+        {
+          "label": "FIS – risultati SBX femminile Cervinia",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25491"
+        }
+      ],
+      "result": "Donne: 1. Josie Baff (AUS), 2. Léa Casta (FRA), 3. Fiona Caiolo Serra (FRA); migliore italiana Sofia Groblechner 8ª. Uomini: 1. Aidan Chollet (FRA), 2. Alessandro Hämmerle (AUT), 3. Jonas Chollet (FRA); miglior italiano Filippo Ferrari 21°."
+    },
+    {
+      "sportId": "freestyle",
+      "competitionId": "cdm-freestyle",
+      "date": "2026-12-12",
+      "time": "09:45",
+      "title": "Gobbe maschili e femminili",
+      "home": null,
+      "away": null,
+      "phase": "Ruka",
+      "venue": "Ruka (Finlandia)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Apertura della Coppa del Mondo di gobbe a Ruka: gara femminile dalle 9:45 e maschile dalle 14:45 (ora italiana).",
+      "sources": [
+        {
+          "label": "FIS – Ruka",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62792&seasoncode=2027"
+        },
+        {
+          "label": "FIS – risultati gobbe maschili Ruka",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=FS&raceid=19478"
+        }
+      ],
+      "result": "Donne: 1. Jaelin Kauf (USA), 2. Rino Yanagimoto (JPN), 3. Alli Macuga (USA). Uomini: 1. Filip Gravenfors (SWE), 2. Benjamin Cavet (FRA), 3. Julien Viel (CAN)."
+    },
+    {
+      "sportId": "sci-alpino",
+      "competitionId": "cdm-sci",
+      "date": "2026-12-12",
+      "time": "10:00",
+      "title": "Slalom gigante maschile",
+      "home": null,
+      "away": null,
+      "phase": "Val d'Isère",
+      "venue": "Val d'Isère (Francia)",
+      "athletes": [
+        "Alex Vinatzer"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai 2",
+          "free": true
+        },
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "discovery+",
+          "free": false
+        }
+      ],
+      "description": "Gigante di Coppa del Mondo sulla pista francese di Val d'Isère: 1ª manche alle 10:00, 2ª manche alle 13:15. Tappa tecnica che apre la parte europea della stagione maschile.",
+      "sources": [
+        {
+          "label": "FIS – Val d'Isère",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62940&seasoncode=2027"
+        },
+        {
+          "label": "FIS – risultati GS Val d'Isère",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131706"
+        }
+      ],
+      "result": "1. Lucas Pinheiro Braathen (BRA), 2. Loïc Meillard (SUI) +0.44, 3. River Radamus (USA) +0.50; miglior italiano Alex Vinatzer 10°."
+    },
+    {
+      "sportId": "freestyle",
+      "competitionId": "cdm-freestyle",
+      "date": "2026-12-12",
+      "time": "13:15",
+      "title": "Ski cross maschile e femminile",
+      "home": null,
+      "away": null,
+      "phase": "Val Thorens",
+      "venue": "Val Thorens (Francia)",
+      "athletes": [
+        "Simone Deromedis",
+        "Jole Galli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Seconda gara di ski cross a Val Thorens, recuperata dall'11 dicembre: finali maschili dalle 13:15, femminili dalle 13:39.",
+      "sources": [
+        {
+          "label": "FIS – Val Thorens",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62830&seasoncode=2027"
+        },
+        {
+          "label": "FIS – risultati ski cross maschile Val Thorens",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=FS&raceid=19530"
+        }
+      ],
+      "result": "Uomini: 1. Simone Deromedis (ITA), 2. Tim Hronek (GER), 3. Florian Fischer (GER). Donne: 1. Sandra Näslund (SWE), 2. Fanny Smith (SUI), 3. Katrin Ofner (AUT); Jole Galli 6ª."
+    },
+    {
+      "sportId": "snowboard",
+      "competitionId": "cdm-snowboard",
+      "date": "2026-12-12",
+      "time": "17:30",
+      "title": "Slalom gigante parallelo maschile e femminile",
+      "home": null,
+      "away": null,
+      "phase": "Cortina d'Ampezzo",
+      "venue": "Cortina d'Ampezzo (Italia)",
+      "athletes": [
+        "Aaron March",
+        "Mirko Felicetti",
+        "Gabriel Messner",
+        "Daniele Bagozza",
+        "Roland Fischnaller",
+        "Elisa Caffont",
+        "Lucia Dalmasso",
+        "Elisa Fava"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "discovery+",
+          "free": false
+        }
+      ],
+      "description": "Parallelo in notturna a Cortina: fase finale femminile alle 17:30 e maschile alle 17:45, dopo le qualificazioni del pomeriggio.",
+      "sources": [
+        {
+          "label": "FIS – Cortina",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=62758&seasoncode=2027"
+        },
+        {
+          "label": "FIS – risultati PGS maschile Cortina",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25597"
+        }
+      ],
+      "result": "Donne: 1. Sofiya Nadyrshina (AIN), 2. Zuzana Maderova (CZE), 3. Elisa Caffont (ITA), 4. Lucia Dalmasso (ITA). Uomini: 1. Sangho Lee (KOR), 2. Tim Mastnak (SLO), 3. Aaron March (ITA)."
+    },
+    {
+      "sportId": "sci-alpino",
+      "competitionId": "cdm-sci",
+      "date": "2026-12-12",
+      "time": "19:30",
+      "title": "Discesa libera femminile",
+      "home": null,
+      "away": null,
+      "phase": "Beaver Creek",
+      "venue": "Beaver Creek (USA)",
+      "athletes": [
+        "Sofia Goggia",
+        "Laura Pirovano",
+        "Marta Bassino",
+        "Elena Curtoni"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai 2",
+          "free": true
+        },
+        {
+          "name": "discovery+",
+          "free": false
+        }
+      ],
+      "description": "Seconda discesa del weekend di Beaver Creek, ultima tappa nordamericana delle velociste prima del rientro in Europa. Partenza alle 11:30 locali (19:30 italiane).",
+      "sources": [
+        {
+          "label": "FIS – Beaver Creek femminile",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62811&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – calendario sport invernali 7-13 dicembre",
+          "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "freestyle",
+      "competitionId": "cdm-freestyle",
+      "date": "2026-12-12",
+      "time": "20:00",
+      "title": "Slopestyle freeski maschile e femminile",
+      "home": null,
+      "away": null,
+      "phase": "Breckenridge",
+      "venue": "Breckenridge (USA)",
+      "athletes": [
+        "Miro Tabanelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "discovery+",
+          "free": false
+        }
+      ],
+      "description": "Finali di slopestyle freeski a Breckenridge (12:00 locali); Miro Tabanelli ha chiuso al primo posto le qualificazioni maschili.",
+      "sources": [
+        {
+          "label": "FIS – Breckenridge",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62856&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – calendario sport invernali 7-13 dicembre",
+          "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpino",
+      "competitionId": "cdm-sci",
+      "date": "2026-12-13",
+      "time": "10:00",
+      "title": "Slalom maschile",
+      "home": null,
+      "away": null,
+      "phase": "Val d'Isère",
+      "venue": "Val d'Isère (Francia)",
+      "athletes": [
+        "Alex Vinatzer",
+        "Tobias Kastlunger"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai 2",
+          "free": true
+        },
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "discovery+",
+          "free": false
+        }
+      ],
+      "description": "Slalom di Coppa del Mondo a Val d'Isère: 1ª manche alle 10:00, 2ª manche alle 13:00. Primo slalom del mese di dicembre per gli uomini.",
+      "sources": [
+        {
+          "label": "FIS – Val d'Isère",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62940&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – calendario sport invernali 7-13 dicembre",
+          "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "snowboard",
+      "competitionId": "cdm-snowboard",
+      "date": "2026-12-13",
+      "time": "10:45",
+      "title": "Snowboard cross maschile e femminile",
+      "home": null,
+      "away": null,
+      "phase": "Cervinia",
+      "venue": "Cervinia (Italia)",
+      "athletes": [
+        "Michela Moioli",
+        "Sofia Groblechner",
+        "Lisa Francesia Boirai",
+        "Omar Visintin",
+        "Lorenzo Sommariva",
+        "Filippo Ferrari"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "discovery+",
+          "free": false
+        }
+      ],
+      "description": "Seconda gara di snowboard cross a Cervinia nel weekend, con le qualificazioni disputate sabato pomeriggio; finali dalle 10:45.",
+      "sources": [
+        {
+          "label": "FIS – Cervinia",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=62815&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – calendario sport invernali 7-13 dicembre",
+          "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpino",
+      "competitionId": "cdm-sci",
+      "date": "2026-12-13",
+      "time": "19:00",
+      "title": "Supergigante femminile",
+      "home": null,
+      "away": null,
+      "phase": "Beaver Creek",
+      "venue": "Beaver Creek (USA)",
+      "athletes": [
+        "Sofia Goggia",
+        "Laura Pirovano",
+        "Marta Bassino",
+        "Elena Curtoni"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai 2",
+          "free": true
+        },
+        {
+          "name": "discovery+",
+          "free": false
+        }
+      ],
+      "description": "Il supergigante chiude la trasferta americana delle donne a Beaver Creek. Partenza alle 11:00 locali (19:00 italiane).",
+      "sources": [
+        {
+          "label": "FIS – Beaver Creek femminile",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62811&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – calendario sport invernali 7-13 dicembre",
+          "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "snowboard",
+      "competitionId": "cdm-snowboard",
+      "date": "2026-12-13",
+      "time": "20:00",
+      "title": "Slopestyle maschile e femminile",
+      "home": null,
+      "away": null,
+      "phase": "Breckenridge",
+      "venue": "Breckenridge (USA)",
+      "athletes": [
+        "Marilù Poluzzi",
+        "Ian Matteoli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "discovery+",
+          "free": false
+        }
+      ],
+      "description": "Finali di slopestyle a Breckenridge (12:00 locali); in gara Marilù Poluzzi, seconda nelle qualificazioni, e Ian Matteoli.",
+      "sources": [
+        {
+          "label": "FIS – Breckenridge",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=62867&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – calendario sport invernali 7-13 dicembre",
+          "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpino",
+      "competitionId": "cdm-sci",
+      "date": "2026-12-17",
+      "time": "12:00",
+      "title": "Discesa libera maschile",
+      "home": null,
+      "away": null,
+      "phase": "Val Gardena",
+      "venue": "Saslong, Val Gardena (Italia)",
+      "athletes": [
+        "Giovanni Franzoni",
+        "Dominik Paris",
+        "Mattia Casse",
+        "Florian Schieder"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [
+        {
+          "name": "Rai 2 / Rai Sport",
+          "free": true
+        },
+        {
+          "name": "Eurosport / discovery+",
+          "free": false
+        }
+      ],
+      "description": "Discesa di recupero sulla Saslong che sostituisce quella annullata a Beaver Creek il 3 dicembre: la Val Gardena ospita così due discese e un supergigante in tre giorni.",
+      "sources": [
+        {
+          "label": "FIS – Val Gardena",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62941&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "snowboard",
+      "competitionId": "cdm-snowboard",
+      "date": "2026-12-17",
+      "time": "13:30",
+      "title": "Slalom gigante parallelo maschile e femminile",
+      "home": null,
+      "away": null,
+      "phase": "Carezza",
+      "venue": "Pra di Tori, Carezza (Italia)",
+      "athletes": [
+        "Aaron March",
+        "Mirko Felicetti",
+        "Gabriel Messner",
+        "Daniele Bagozza",
+        "Roland Fischnaller",
+        "Elisa Caffont",
+        "Lucia Dalmasso",
+        "Elisa Fava"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Il parallelo di Carezza, tappa storica dello snowboard alpino: qualificazioni in mattinata, fase finale dalle 13:30.",
+      "sources": [
+        {
+          "label": "FIS – Carezza",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=62759&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpino",
+      "competitionId": "cdm-sci",
+      "date": "2026-12-18",
+      "time": "10:30",
+      "title": "Supergigante femminile",
+      "home": null,
+      "away": null,
+      "phase": "St. Moritz",
+      "venue": "St. Moritz (Svizzera)",
+      "athletes": [
+        "Sofia Goggia",
+        "Laura Pirovano",
+        "Marta Bassino",
+        "Elena Curtoni"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai 2 / Rai Sport",
+          "free": true
+        },
+        {
+          "name": "Eurosport / discovery+",
+          "free": false
+        }
+      ],
+      "description": "Primo dei due supergiganti di St. Moritz, tappa engadinese che apre il trittico europeo delle velociste.",
+      "sources": [
+        {
+          "label": "FIS – St. Moritz",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62812&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpino",
+      "competitionId": "cdm-sci",
+      "date": "2026-12-18",
+      "time": "12:00",
+      "title": "Supergigante maschile",
+      "home": null,
+      "away": null,
+      "phase": "Val Gardena",
+      "venue": "Saslong, Val Gardena (Italia)",
+      "athletes": [
+        "Giovanni Franzoni",
+        "Mattia Casse",
+        "Guglielmo Bosca",
+        "Dominik Paris"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [
+        {
+          "name": "Rai 2 / Rai Sport",
+          "free": true
+        },
+        {
+          "name": "Eurosport / discovery+",
+          "free": false
+        }
+      ],
+      "description": "Il classico supergigante della Saslong, appuntamento storico della velocità in Coppa del Mondo in Val Gardena.",
+      "sources": [
+        {
+          "label": "FIS – Val Gardena",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62941&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "freestyle",
+      "competitionId": "cdm-freestyle",
+      "date": "2026-12-19",
+      "time": "10:15",
+      "title": "Ski cross maschile e femminile",
+      "home": null,
+      "away": null,
+      "phase": "San Candido",
+      "venue": "Tre Cime Dolomiti, San Candido (Italia)",
+      "athletes": [
+        "Simone Deromedis",
+        "Dominik Zuech",
+        "Federico Tomasoni",
+        "Jole Galli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Prima delle due gare di ski cross sulla pista di San Candido, tappa di casa per gli azzurri guidati da Simone Deromedis, vincitore a Val Thorens.",
+      "sources": [
+        {
+          "label": "FIS – San Candido / Innichen",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62833&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpino",
+      "competitionId": "cdm-sci",
+      "date": "2026-12-19",
+      "time": "10:30",
+      "title": "Supergigante femminile",
+      "home": null,
+      "away": null,
+      "phase": "St. Moritz",
+      "venue": "St. Moritz (Svizzera)",
+      "athletes": [
+        "Sofia Goggia",
+        "Laura Pirovano",
+        "Marta Bassino",
+        "Elena Curtoni"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai 2 / Rai Sport",
+          "free": true
+        },
+        {
+          "name": "Eurosport / discovery+",
+          "free": false
+        }
+      ],
+      "description": "Secondo supergigante in due giorni a St. Moritz, occasione per le azzurre della velocità di muovere la classifica di specialità.",
+      "sources": [
+        {
+          "label": "FIS – St. Moritz",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62812&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpino",
+      "competitionId": "cdm-sci",
+      "date": "2026-12-19",
+      "time": "12:00",
+      "title": "Discesa libera maschile",
+      "home": null,
+      "away": null,
+      "phase": "Val Gardena",
+      "venue": "Saslong, Val Gardena (Italia)",
+      "athletes": [
+        "Giovanni Franzoni",
+        "Dominik Paris",
+        "Mattia Casse",
+        "Florian Schieder"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [
+        {
+          "name": "Rai 2 / Rai Sport",
+          "free": true
+        },
+        {
+          "name": "Eurosport / discovery+",
+          "free": false
+        }
+      ],
+      "description": "La discesa della Saslong, una delle classiche del circo bianco con i celebri salti delle Gobbe del Cammello; gara simbolo del weekend gardenese.",
+      "sources": [
+        {
+          "label": "FIS – Val Gardena",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62941&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "snowboard",
+      "competitionId": "cdm-snowboard",
+      "date": "2026-12-19",
+      "time": "17:45",
+      "title": "Slalom parallelo maschile e femminile (notturno)",
+      "home": null,
+      "away": null,
+      "phase": "Davos",
+      "venue": "Davos (Svizzera)",
+      "athletes": [
+        "Aaron March",
+        "Mirko Felicetti",
+        "Gabriel Messner",
+        "Daniele Bagozza",
+        "Roland Fischnaller",
+        "Elisa Caffont",
+        "Lucia Dalmasso",
+        "Elisa Fava"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Primo slalom parallelo della stagione, in notturna a Davos: fase finale dalle 17:45.",
+      "sources": [
+        {
+          "label": "FIS – Davos",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=62760&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "snowboard",
+      "competitionId": "cdm-snowboard",
+      "date": "2026-12-19",
+      "time": "20:00",
+      "title": "Halfpipe maschile e femminile",
+      "home": null,
+      "away": null,
+      "phase": "Copper Mountain",
+      "venue": "Copper Mountain (USA)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Finali di halfpipe a Copper Mountain alle 12:00 locali (20:00 italiane).",
+      "sources": [
+        {
+          "label": "FIS – Copper Mountain",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=62868&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpino",
+      "competitionId": "cdm-sci",
+      "date": "2026-12-20",
+      "time": "09:30",
+      "title": "Slalom gigante femminile",
+      "home": null,
+      "away": null,
+      "phase": "St. Moritz",
+      "venue": "St. Moritz (Svizzera)",
+      "athletes": [
+        "Sophie Mathiou",
+        "Lara Della Mea",
+        "Marta Bassino",
+        "Asja Zenere",
+        "Sofia Goggia"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai 2 / Rai Sport",
+          "free": true
+        },
+        {
+          "name": "Eurosport / discovery+",
+          "free": false
+        }
+      ],
+      "description": "Gigante femminile a St. Moritz: 1ª manche alle 9:30, 2ª manche alle 12:30.",
+      "sources": [
+        {
+          "label": "FIS – St. Moritz",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62812&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpino",
+      "competitionId": "cdm-sci",
+      "date": "2026-12-20",
+      "time": "10:30",
+      "title": "Slalom gigante maschile",
+      "home": null,
+      "away": null,
+      "phase": "Alta Badia",
+      "venue": "Gran Risa, Alta Badia (Italia)",
+      "athletes": [
+        "Alex Vinatzer",
+        "Filippo Della Vite"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [
+        {
+          "name": "Rai 2 / Rai Sport",
+          "free": true
+        },
+        {
+          "name": "Eurosport / discovery+",
+          "free": false
+        }
+      ],
+      "description": "Il gigante della Gran Risa, una delle classiche della specialità: 1ª manche alle 10:30, 2ª manche alle 13:30.",
+      "sources": [
+        {
+          "label": "FIS – Alta Badia",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62942&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "freestyle",
+      "competitionId": "cdm-freestyle",
+      "date": "2026-12-20",
+      "time": "11:00",
+      "title": "Ski cross maschile e femminile",
+      "home": null,
+      "away": null,
+      "phase": "San Candido",
+      "venue": "Tre Cime Dolomiti, San Candido (Italia)",
+      "athletes": [
+        "Simone Deromedis",
+        "Dominik Zuech",
+        "Federico Tomasoni",
+        "Jole Galli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Seconda gara di ski cross a San Candido, ultima tappa della specialità nel 2026.",
+      "sources": [
+        {
+          "label": "FIS – San Candido / Innichen",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62833&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "freestyle",
+      "competitionId": "cdm-freestyle",
+      "date": "2026-12-20",
+      "time": "20:00",
+      "title": "Halfpipe freeski maschile e femminile",
+      "home": null,
+      "away": null,
+      "phase": "Copper Mountain",
+      "venue": "Copper Mountain (USA)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Finali di halfpipe freeski a Copper Mountain alle 12:00 locali (20:00 italiane).",
+      "sources": [
+        {
+          "label": "FIS – Copper Mountain",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62857&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpino",
+      "competitionId": "cdm-sci",
+      "date": "2026-12-21",
+      "time": "17:45",
+      "title": "Slalom maschile (notturno)",
+      "home": null,
+      "away": null,
+      "phase": "Alta Badia",
+      "venue": "Gran Risa, Alta Badia (Italia)",
+      "athletes": [
+        "Alex Vinatzer",
+        "Tobias Kastlunger"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [
+        {
+          "name": "Rai 2 / Rai Sport",
+          "free": true
+        },
+        {
+          "name": "Eurosport / discovery+",
+          "free": false
+        }
+      ],
+      "description": "Slalom in notturna sulla Gran Risa: 1ª manche alle 17:45, 2ª manche alle 21:00. Apre la settimana prenatalizia degli slalomisti in Italia.",
+      "sources": [
+        {
+          "label": "FIS – Alta Badia",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62942&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpino",
+      "competitionId": "cdm-sci",
+      "date": "2026-12-22",
+      "time": "17:45",
+      "title": "Slalom femminile (notturno)",
+      "home": null,
+      "away": null,
+      "phase": "Courchevel",
+      "venue": "Courchevel (Francia)",
+      "athletes": [
+        "Lara Della Mea",
+        "Beatrice Sola",
+        "Martina Peterlini",
+        "Marta Rossetti"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai 2 / Rai Sport",
+          "free": true
+        },
+        {
+          "name": "Eurosport / discovery+",
+          "free": false
+        }
+      ],
+      "description": "Slalom femminile in notturna a Courchevel: 1ª manche alle 17:45, 2ª manche alle 20:45.",
+      "sources": [
+        {
+          "label": "FIS – Courchevel",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62813&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpino",
+      "competitionId": "cdm-sci",
+      "date": "2026-12-23",
+      "time": "17:45",
+      "title": "Slalom maschile (notturno) – 3Tre",
+      "home": null,
+      "away": null,
+      "phase": "Madonna di Campiglio",
+      "venue": "Canalone Miramonti, Madonna di Campiglio (Italia)",
+      "athletes": [
+        "Alex Vinatzer",
+        "Tobias Kastlunger"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [
+        {
+          "name": "Rai 2 / Rai Sport",
+          "free": true
+        },
+        {
+          "name": "Eurosport / discovery+",
+          "free": false
+        }
+      ],
+      "description": "La classica 3Tre in notturna sul Canalone Miramonti: 1ª manche alle 17:45, 2ª manche alle 21:00. Ultima gara maschile prima di Natale.",
+      "sources": [
+        {
+          "label": "FIS – Madonna di Campiglio",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62943&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpino",
+      "competitionId": "cdm-sci",
+      "date": "2026-12-28",
+      "time": "10:00",
+      "title": "Slalom gigante femminile",
+      "home": null,
+      "away": null,
+      "phase": "Gosau",
+      "venue": "Dachstein West, Gosau (Austria)",
+      "athletes": [
+        "Sophie Mathiou",
+        "Lara Della Mea",
+        "Marta Bassino",
+        "Asja Zenere",
+        "Sofia Goggia"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai 2 / Rai Sport",
+          "free": true
+        },
+        {
+          "name": "Eurosport / discovery+",
+          "free": false
+        }
+      ],
+      "description": "Gigante femminile a Gosau (Dachstein West): 1ª manche alle 10:00, 2ª manche alle 13:00.",
+      "sources": [
+        {
+          "label": "FIS – Gosau",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62814&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpino",
+      "competitionId": "cdm-sci",
+      "date": "2026-12-28",
+      "time": "11:30",
+      "title": "Discesa libera maschile",
+      "home": null,
+      "away": null,
+      "phase": "Bormio",
+      "venue": "Pista Stelvio, Bormio (Italia)",
+      "athletes": [
+        "Giovanni Franzoni",
+        "Dominik Paris",
+        "Mattia Casse",
+        "Florian Schieder"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [
+        {
+          "name": "Rai 2 / Rai Sport",
+          "free": true
+        },
+        {
+          "name": "Eurosport / discovery+",
+          "free": false
+        }
+      ],
+      "description": "La discesa della Stelvio, tra le più dure del calendario, tradizionale appuntamento tra Natale e Capodanno. Prove cronometrate il 26 e 27 dicembre.",
+      "sources": [
+        {
+          "label": "FIS – Bormio",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62997&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpino",
+      "competitionId": "cdm-sci",
+      "date": "2026-12-29",
+      "time": "10:00",
+      "title": "Slalom femminile",
+      "home": null,
+      "away": null,
+      "phase": "Gosau",
+      "venue": "Dachstein West, Gosau (Austria)",
+      "athletes": [
+        "Lara Della Mea",
+        "Beatrice Sola",
+        "Martina Peterlini",
+        "Marta Rossetti"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai 2 / Rai Sport",
+          "free": true
+        },
+        {
+          "name": "Eurosport / discovery+",
+          "free": false
+        }
+      ],
+      "description": "Slalom femminile a Gosau: 1ª manche alle 10:00, 2ª manche alle 13:00. Ultima gara femminile dell'anno solare.",
+      "sources": [
+        {
+          "label": "FIS – Gosau",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62814&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpino",
+      "competitionId": "cdm-sci",
+      "date": "2026-12-29",
+      "time": "11:30",
+      "title": "Supergigante maschile",
+      "home": null,
+      "away": null,
+      "phase": "Bormio",
+      "venue": "Pista Stelvio, Bormio (Italia)",
+      "athletes": [
+        "Giovanni Franzoni",
+        "Mattia Casse",
+        "Guglielmo Bosca",
+        "Dominik Paris"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [
+        {
+          "name": "Rai 2 / Rai Sport",
+          "free": true
+        },
+        {
+          "name": "Eurosport / discovery+",
+          "free": false
+        }
+      ],
+      "description": "Supergigante sulla Stelvio che chiude il 2026 della velocità maschile.",
+      "sources": [
+        {
+          "label": "FIS – Bormio",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62997&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpino",
+      "competitionId": "cdm-sci",
+      "date": "2027-01-02",
+      "time": "10:00",
+      "title": "Slalom gigante maschile",
+      "home": null,
+      "away": null,
+      "phase": "Kranjska Gora",
+      "venue": "Kranjska Gora (Slovenia)",
+      "athletes": [
+        "Alex Vinatzer",
+        "Filippo Della Vite"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai 2 / Rai Sport",
+          "free": true
+        },
+        {
+          "name": "Eurosport / discovery+",
+          "free": false
+        }
+      ],
+      "description": "Il 2027 maschile si apre con il gigante di Kranjska Gora: 1ª manche alle 10:00, 2ª manche alle 13:00.",
+      "sources": [
+        {
+          "label": "FIS – Kranjska Gora maschile",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62944&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpino",
+      "competitionId": "cdm-sci",
+      "date": "2027-01-03",
+      "time": "10:00",
+      "title": "Slalom maschile",
+      "home": null,
+      "away": null,
+      "phase": "Kranjska Gora",
+      "venue": "Kranjska Gora (Slovenia)",
+      "athletes": [
+        "Alex Vinatzer",
+        "Tobias Kastlunger"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai 2 / Rai Sport",
+          "free": true
+        },
+        {
+          "name": "Eurosport / discovery+",
+          "free": false
+        }
+      ],
+      "description": "Slalom a Kranjska Gora: 1ª manche alle 10:00, 2ª manche alle 13:00.",
+      "sources": [
+        {
+          "label": "FIS – Kranjska Gora maschile",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62944&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpino",
+      "competitionId": "cdm-sci",
+      "date": "2027-01-04",
+      "time": "17:45",
+      "title": "Slalom gigante femminile (notturno)",
+      "home": null,
+      "away": null,
+      "phase": "Flachau",
+      "venue": "Flachau (Austria)",
+      "athletes": [
+        "Sophie Mathiou",
+        "Lara Della Mea",
+        "Marta Bassino",
+        "Asja Zenere",
+        "Sofia Goggia"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai 2 / Rai Sport",
+          "free": true
+        },
+        {
+          "name": "Eurosport / discovery+",
+          "free": false
+        }
+      ],
+      "description": "Gigante femminile in notturna a Flachau: 1ª manche alle 17:45, 2ª manche alle 20:45.",
+      "sources": [
+        {
+          "label": "FIS – Flachau",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62877&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpino",
+      "competitionId": "cdm-sci",
+      "date": "2027-01-05",
+      "time": "18:00",
+      "title": "Slalom femminile (notturno)",
+      "home": null,
+      "away": null,
+      "phase": "Flachau",
+      "venue": "Flachau (Austria)",
+      "athletes": [
+        "Lara Della Mea",
+        "Beatrice Sola",
+        "Martina Peterlini",
+        "Marta Rossetti"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai 2 / Rai Sport",
+          "free": true
+        },
+        {
+          "name": "Eurosport / discovery+",
+          "free": false
+        }
+      ],
+      "description": "Il tradizionale slalom notturno di Flachau: 1ª manche alle 18:00, 2ª manche alle 21:00.",
+      "sources": [
+        {
+          "label": "FIS – Flachau",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62877&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "freestyle",
+      "competitionId": "cdm-freestyle",
+      "date": "2027-01-08",
+      "time": "17:45",
+      "title": "Big Air freeski maschile e femminile (notturno)",
+      "home": null,
+      "away": null,
+      "phase": "Kreischberg",
+      "venue": "Kreischberg (Austria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Finali di Big Air freeski in notturna a Kreischberg, dopo le qualificazioni del 7 gennaio.",
+      "sources": [
+        {
+          "label": "FIS – Kreischberg",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62858&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpino",
+      "competitionId": "cdm-sci",
+      "date": "2027-01-09",
+      "time": "10:30",
+      "title": "Slalom gigante maschile",
+      "home": null,
+      "away": null,
+      "phase": "Adelboden",
+      "venue": "Chuenisbärgli, Adelboden (Svizzera)",
+      "athletes": [
+        "Alex Vinatzer",
+        "Filippo Della Vite"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [
+        {
+          "name": "Rai 2 / Rai Sport",
+          "free": true
+        },
+        {
+          "name": "Eurosport / discovery+",
+          "free": false
+        }
+      ],
+      "description": "Il gigante del Chuenisbärgli, una delle gare più prestigiose della specialità: 1ª manche alle 10:30, 2ª manche alle 13:30.",
+      "sources": [
+        {
+          "label": "FIS – Adelboden",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62945&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpino",
+      "competitionId": "cdm-sci",
+      "date": "2027-01-09",
+      "time": "11:30",
+      "title": "Discesa libera femminile",
+      "home": null,
+      "away": null,
+      "phase": "Val di Fassa",
+      "venue": "Val di Fassa (Italia)",
+      "athletes": [
+        "Sofia Goggia",
+        "Laura Pirovano",
+        "Marta Bassino",
+        "Elena Curtoni"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai 2 / Rai Sport",
+          "free": true
+        },
+        {
+          "name": "Eurosport / discovery+",
+          "free": false
+        }
+      ],
+      "description": "Discesa femminile in Val di Fassa, tappa italiana della velocità di inizio gennaio; prove il 7 e 8 gennaio.",
+      "sources": [
+        {
+          "label": "FIS – Val di Fassa",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62879&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "snowboard",
+      "competitionId": "cdm-snowboard",
+      "date": "2027-01-09",
+      "time": "13:30",
+      "title": "Slalom gigante parallelo maschile e femminile",
+      "home": null,
+      "away": null,
+      "phase": "Scuol",
+      "venue": "Scuol (Svizzera)",
+      "athletes": [
+        "Aaron March",
+        "Mirko Felicetti",
+        "Gabriel Messner",
+        "Daniele Bagozza",
+        "Roland Fischnaller",
+        "Elisa Caffont",
+        "Lucia Dalmasso",
+        "Elisa Fava"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Primo parallelo del 2027 a Scuol, in Engadina: fase finale dalle 13:30.",
+      "sources": [
+        {
+          "label": "FIS – Scuol",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=62761&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "snowboard",
+      "competitionId": "cdm-snowboard",
+      "date": "2027-01-09",
+      "time": "17:45",
+      "title": "Big Air maschile e femminile (notturno)",
+      "home": null,
+      "away": null,
+      "phase": "Kreischberg",
+      "venue": "Kreischberg (Austria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Finali di Big Air in notturna a Kreischberg, dopo le qualificazioni del 7 gennaio.",
+      "sources": [
+        {
+          "label": "FIS – Kreischberg",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=62869&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "freestyle",
+      "competitionId": "cdm-freestyle",
+      "date": "2027-01-09",
+      "time": null,
+      "title": "Salti a squadre (aerials team)",
+      "home": null,
+      "away": null,
+      "phase": "Lac-Beauport",
+      "venue": "Lac-Beauport (Canada)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Gara a squadre di salti (aerials) in Québec; orario non ancora pubblicato dalla FIS.",
+      "sources": [
+        {
+          "label": "FIS – Lac-Beauport",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62794&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpino",
+      "competitionId": "cdm-sci",
+      "date": "2027-01-10",
+      "time": "10:30",
+      "title": "Slalom maschile",
+      "home": null,
+      "away": null,
+      "phase": "Adelboden",
+      "venue": "Chuenisbärgli, Adelboden (Svizzera)",
+      "athletes": [
+        "Alex Vinatzer",
+        "Tobias Kastlunger"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [
+        {
+          "name": "Rai 2 / Rai Sport",
+          "free": true
+        },
+        {
+          "name": "Eurosport / discovery+",
+          "free": false
+        }
+      ],
+      "description": "Slalom di Adelboden: 1ª manche alle 10:30, 2ª manche alle 13:30. Apre il blocco delle grandi classiche di gennaio.",
+      "sources": [
+        {
+          "label": "FIS – Adelboden",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62945&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpino",
+      "competitionId": "cdm-sci",
+      "date": "2027-01-10",
+      "time": "11:30",
+      "title": "Supergigante femminile",
+      "home": null,
+      "away": null,
+      "phase": "Val di Fassa",
+      "venue": "Val di Fassa (Italia)",
+      "athletes": [
+        "Sofia Goggia",
+        "Laura Pirovano",
+        "Marta Bassino",
+        "Elena Curtoni"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai 2 / Rai Sport",
+          "free": true
+        },
+        {
+          "name": "Eurosport / discovery+",
+          "free": false
+        }
+      ],
+      "description": "Supergigante femminile in Val di Fassa a chiusura del weekend trentino.",
+      "sources": [
+        {
+          "label": "FIS – Val di Fassa",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62879&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "freestyle",
+      "competitionId": "cdm-freestyle",
+      "date": "2027-01-10",
+      "time": "17:45",
+      "title": "Salti (aerials) femminili e maschili",
+      "home": null,
+      "away": null,
+      "phase": "Lac-Beauport",
+      "venue": "Lac-Beauport (Canada)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Gare individuali di salti a Lac-Beauport: femminile alle 11:45 locali (17:45 italiane), maschile alle 14:00 locali (20:00 italiane).",
+      "sources": [
+        {
+          "label": "FIS – Lac-Beauport",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62794&seasoncode=2027"
+        }
+      ],
+      "result": null
+    }
+  ]
+}

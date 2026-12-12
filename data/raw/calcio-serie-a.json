@@ -1,0 +1,1720 @@
+{
+  "generatedAt": "2026-12-12T21:00:00+01:00",
+  "notes": "Serie A: giornate 15 (dal 12/12) a 19 (fino al 10/01; esclusi Cagliari-Sassuolo e Udinese-Napoli dell'11/01 e Udinese-Frosinone 2-3 dell'11/12, fuori periodo). Orari e ripartizione DAZN/Sky da due fonti concordi (TMW 06/12/2026, Calciodangolo); manca la verifica diretta sul sito legaseriea.it. Tutte le partite sono su DAZN, tre per turno anche su Sky. Como-Bologna (12/12, 20:45) in corso alle 21: risultato non inserito. Stadi da tabella Wikipedia 2026-27 Serie A. Coppa Italia: diritti in esclusiva Mediaset in chiaro, ma il canale specifico (Italia 1/Canale 5) degli ottavi non è stato verificato; Roma-Verona (12/01) e Milan-Monza (13/01) fuori periodo. Supercoppa: finale unica Inter-Lazio 22/12 a San Siro su Mediaset, canale specifico non verificato.",
+  "newCompetitions": [
+    {
+      "id": "supercoppa-italiana",
+      "name": "Supercoppa italiana",
+      "sportId": "calcio",
+      "tier": 2
+    }
+  ],
+  "events": [
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2026-12-12",
+      "time": "15:00",
+      "title": "Cagliari – Venezia",
+      "home": "Cagliari",
+      "away": "Venezia",
+      "phase": "15ª giornata",
+      "venue": "Unipol Domus, Cagliari",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Pareggio a reti bianche alla Unipol Domus tra Cagliari e il neopromosso Venezia nella 15ª giornata di Serie A.",
+      "sources": [
+        {
+          "label": "Sky Sport – cronaca e risultato",
+          "url": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-15/cagliari-venezia/risultato-gol"
+        },
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        }
+      ],
+      "result": "0-0"
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2026-12-12",
+      "time": "18:00",
+      "title": "Lecce – Sassuolo",
+      "home": "Lecce",
+      "away": "Sassuolo",
+      "phase": "15ª giornata",
+      "venue": "Stadio Via del Mare, Lecce",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Il Sassuolo ha vinto 1-0 al Via del Mare con un gol di Thorstvedt al 34' nella 15ª giornata di Serie A.",
+      "sources": [
+        {
+          "label": "Sky Sport – cronaca e risultato",
+          "url": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-15/lecce-sassuolo/risultato-gol"
+        },
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        }
+      ],
+      "result": "0-1"
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2026-12-12",
+      "time": "20:45",
+      "title": "Como – Bologna",
+      "home": "Como",
+      "away": "Bologna",
+      "phase": "15ª giornata",
+      "venue": "Stadio Giuseppe Sinigaglia, Como",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "Sky Sport",
+          "free": false
+        }
+      ],
+      "description": "Como e Bologna si affrontano nella 15ª giornata di Serie A.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2026-12-13",
+      "time": "12:30",
+      "title": "Lazio – Roma",
+      "home": "Lazio",
+      "away": "Roma",
+      "phase": "15ª giornata",
+      "venue": "Stadio Olimpico, Roma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Derby della Capitale, il primo della stagione, valido per la 15ª giornata di Serie A.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2026-12-13",
+      "time": "15:00",
+      "title": "Inter – Torino",
+      "home": "Inter",
+      "away": "Torino",
+      "phase": "15ª giornata",
+      "venue": "Stadio Giuseppe Meazza (San Siro), Milano",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Inter e Torino si affrontano nella 15ª giornata di Serie A.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2026-12-13",
+      "time": "18:00",
+      "title": "Parma – Fiorentina",
+      "home": "Parma",
+      "away": "Fiorentina",
+      "phase": "15ª giornata",
+      "venue": "Stadio Ennio Tardini, Parma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "Sky Sport",
+          "free": false
+        }
+      ],
+      "description": "Parma e Fiorentina si affrontano nella 15ª giornata di Serie A.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2026-12-13",
+      "time": "20:45",
+      "title": "Napoli – Milan",
+      "home": "Napoli",
+      "away": "Milan",
+      "phase": "15ª giornata",
+      "venue": "Stadio Diego Armando Maradona, Napoli",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Big match della domenica sera della 15ª giornata tra due delle grandi del campionato.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2026-12-14",
+      "time": "18:30",
+      "title": "Atalanta – Genoa",
+      "home": "Atalanta",
+      "away": "Genoa",
+      "phase": "15ª giornata",
+      "venue": "New Balance Arena, Bergamo",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Atalanta e Genoa si affrontano nella 15ª giornata di Serie A.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2026-12-14",
+      "time": "20:45",
+      "title": "Juventus – Monza",
+      "home": "Juventus",
+      "away": "Monza",
+      "phase": "15ª giornata",
+      "venue": "Allianz Stadium, Torino",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "Sky Sport",
+          "free": false
+        }
+      ],
+      "description": "Juventus e Monza si affrontano nella 15ª giornata di Serie A.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "coppa-italia",
+      "date": "2026-12-15",
+      "time": "21:00",
+      "title": "Bologna – Palermo",
+      "home": "Bologna",
+      "away": "Palermo",
+      "phase": "Ottavi di finale",
+      "venue": "Stadio Renato Dall'Ara, Bologna",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Mediaset",
+          "free": true
+        }
+      ],
+      "description": "Ottavo di finale in gara secca al Dall'Ara: la vincente affronterà ai quarti l'Inter, che ha già eliminato il Genoa.",
+      "sources": [
+        {
+          "label": "Sky Sport – tabellone Coppa Italia 2026/27",
+          "url": "https://sport.sky.it/calcio/coppa-italia/tabellone-coppa-italia-2026-2027"
+        },
+        {
+          "label": "Fantamaster – date e orari ottavi Coppa Italia",
+          "url": "https://www.fantamaster.it/coppa-italia-2026-2027-date-orari-ottavi-tabellone-completo-finale/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "coppa-italia",
+      "date": "2026-12-16",
+      "time": "21:00",
+      "title": "Napoli – Fiorentina",
+      "home": "Napoli",
+      "away": "Fiorentina",
+      "phase": "Ottavi di finale",
+      "venue": "Stadio Diego Armando Maradona, Napoli",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Mediaset",
+          "free": true
+        }
+      ],
+      "description": "Ottavo di finale in gara secca al Maradona: la vincente affronterà ai quarti la vincente di Atalanta-Udinese.",
+      "sources": [
+        {
+          "label": "Sky Sport – tabellone Coppa Italia 2026/27",
+          "url": "https://sport.sky.it/calcio/coppa-italia/tabellone-coppa-italia-2026-2027"
+        },
+        {
+          "label": "Fantamaster – date e orari ottavi Coppa Italia",
+          "url": "https://www.fantamaster.it/coppa-italia-2026-2027-date-orari-ottavi-tabellone-completo-finale/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2026-12-18",
+      "time": "18:30",
+      "title": "Frosinone – Lazio",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "phase": "16ª giornata",
+      "venue": "Stadio Benito Stirpe, Frosinone",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "Sky Sport",
+          "free": false
+        }
+      ],
+      "description": "Frosinone e Lazio si affrontano nella 16ª giornata di Serie A. Ultimo turno prima della sosta natalizia.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2026-12-18",
+      "time": "20:45",
+      "title": "Lecce – Inter",
+      "home": "Lecce",
+      "away": "Inter",
+      "phase": "16ª giornata",
+      "venue": "Stadio Via del Mare, Lecce",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Lecce e Inter si affrontano nella 16ª giornata di Serie A. Ultimo turno prima della sosta natalizia.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2026-12-19",
+      "time": "15:00",
+      "title": "Sassuolo – Parma",
+      "home": "Sassuolo",
+      "away": "Parma",
+      "phase": "16ª giornata",
+      "venue": "Mapei Stadium – Città del Tricolore, Reggio Emilia",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Sassuolo e Parma si affrontano nella 16ª giornata di Serie A. Ultimo turno prima della sosta natalizia.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2026-12-19",
+      "time": "18:00",
+      "title": "Milan – Como",
+      "home": "Milan",
+      "away": "Como",
+      "phase": "16ª giornata",
+      "venue": "Stadio Giuseppe Meazza (San Siro), Milano",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Milan e Como si affrontano nella 16ª giornata di Serie A. Ultimo turno prima della sosta natalizia.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2026-12-19",
+      "time": "20:45",
+      "title": "Roma – Juventus",
+      "home": "Roma",
+      "away": "Juventus",
+      "phase": "16ª giornata",
+      "venue": "Stadio Olimpico, Roma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "Sky Sport",
+          "free": false
+        }
+      ],
+      "description": "Big match del sabato sera della 16ª giornata, l'ultima prima della sosta natalizia, in co-esclusiva DAZN e Sky.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2026-12-20",
+      "time": "12:30",
+      "title": "Fiorentina – Bologna",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "phase": "16ª giornata",
+      "venue": "Stadio Artemio Franchi, Firenze",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Fiorentina e Bologna si affrontano nella 16ª giornata di Serie A. Ultimo turno prima della sosta natalizia.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2026-12-20",
+      "time": "15:00",
+      "title": "Torino – Cagliari",
+      "home": "Torino",
+      "away": "Cagliari",
+      "phase": "16ª giornata",
+      "venue": "Stadio Olimpico Grande Torino, Torino",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Torino e Cagliari si affrontano nella 16ª giornata di Serie A. Ultimo turno prima della sosta natalizia.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2026-12-20",
+      "time": "15:00",
+      "title": "Venezia – Monza",
+      "home": "Venezia",
+      "away": "Monza",
+      "phase": "16ª giornata",
+      "venue": "Stadio Pier Luigi Penzo, Venezia",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Venezia e Monza si affrontano nella 16ª giornata di Serie A. Ultimo turno prima della sosta natalizia.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2026-12-20",
+      "time": "18:00",
+      "title": "Genoa – Udinese",
+      "home": "Genoa",
+      "away": "Udinese",
+      "phase": "16ª giornata",
+      "venue": "Stadio Luigi Ferraris, Genova",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "Sky Sport",
+          "free": false
+        }
+      ],
+      "description": "Genoa e Udinese si affrontano nella 16ª giornata di Serie A. Ultimo turno prima della sosta natalizia.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2026-12-20",
+      "time": "20:45",
+      "title": "Atalanta – Napoli",
+      "home": "Atalanta",
+      "away": "Napoli",
+      "phase": "16ª giornata",
+      "venue": "New Balance Arena, Bergamo",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Atalanta e Napoli si affrontano nella 16ª giornata di Serie A. Ultimo turno prima della sosta natalizia.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "supercoppa-italiana",
+      "date": "2026-12-22",
+      "time": "21:00",
+      "title": "Inter – Lazio",
+      "home": "Inter",
+      "away": "Lazio",
+      "phase": "Finale",
+      "venue": "Stadio Giuseppe Meazza (San Siro), Milano",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Mediaset",
+          "free": true
+        }
+      ],
+      "description": "La Supercoppa italiana torna in Italia e alla finale unica: Inter e Lazio si giocano il primo trofeo della stagione a San Siro, con eventuali supplementari e rigori.",
+      "sources": [
+        {
+          "label": "Inter.it – Supercoppa Italiana Inter-Lazio",
+          "url": "https://www.inter.it/en/news/supercoppa-italiana-inter-lazio-22-december-2026-san-siro"
+        },
+        {
+          "label": "Calcio e Finanza – Supercoppa 2026 finale unica, niente Arabia",
+          "url": "https://www.calcioefinanza.it/?p=212971"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2027-01-02",
+      "time": "12:30",
+      "title": "Cagliari – Genoa",
+      "home": "Cagliari",
+      "away": "Genoa",
+      "phase": "17ª giornata",
+      "venue": "Unipol Domus, Cagliari",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Cagliari e Genoa si affrontano nella 17ª giornata di Serie A. Primo turno del 2027, alla ripresa dopo la sosta natalizia.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2027-01-02",
+      "time": "15:00",
+      "title": "Fiorentina – Lazio",
+      "home": "Fiorentina",
+      "away": "Lazio",
+      "phase": "17ª giornata",
+      "venue": "Stadio Artemio Franchi, Firenze",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Fiorentina e Lazio si affrontano nella 17ª giornata di Serie A. Primo turno del 2027, alla ripresa dopo la sosta natalizia.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2027-01-02",
+      "time": "15:00",
+      "title": "Torino – Venezia",
+      "home": "Torino",
+      "away": "Venezia",
+      "phase": "17ª giornata",
+      "venue": "Stadio Olimpico Grande Torino, Torino",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "Sky Sport",
+          "free": false
+        }
+      ],
+      "description": "Torino e Venezia si affrontano nella 17ª giornata di Serie A. Primo turno del 2027, alla ripresa dopo la sosta natalizia.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2027-01-02",
+      "time": "18:00",
+      "title": "Roma – Frosinone",
+      "home": "Roma",
+      "away": "Frosinone",
+      "phase": "17ª giornata",
+      "venue": "Stadio Olimpico, Roma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Roma e Frosinone si affrontano nella 17ª giornata di Serie A. Primo turno del 2027, alla ripresa dopo la sosta natalizia.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2027-01-02",
+      "time": "20:45",
+      "title": "Monza – Milan",
+      "home": "Monza",
+      "away": "Milan",
+      "phase": "17ª giornata",
+      "venue": "Stadio Brianteo, Monza",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "Sky Sport",
+          "free": false
+        }
+      ],
+      "description": "Monza e Milan si affrontano nella 17ª giornata di Serie A. Primo turno del 2027, alla ripresa dopo la sosta natalizia.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2027-01-03",
+      "time": "12:30",
+      "title": "Inter – Sassuolo",
+      "home": "Inter",
+      "away": "Sassuolo",
+      "phase": "17ª giornata",
+      "venue": "Stadio Giuseppe Meazza (San Siro), Milano",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Inter e Sassuolo si affrontano nella 17ª giornata di Serie A. Primo turno del 2027, alla ripresa dopo la sosta natalizia.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "title": "Como – Lecce",
+      "home": "Como",
+      "away": "Lecce",
+      "phase": "17ª giornata",
+      "venue": "Stadio Giuseppe Sinigaglia, Como",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Como e Lecce si affrontano nella 17ª giornata di Serie A. Primo turno del 2027, alla ripresa dopo la sosta natalizia.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "title": "Udinese – Atalanta",
+      "home": "Udinese",
+      "away": "Atalanta",
+      "phase": "17ª giornata",
+      "venue": "Bluenergy Stadium, Udine",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Udinese e Atalanta si affrontano nella 17ª giornata di Serie A. Primo turno del 2027, alla ripresa dopo la sosta natalizia.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2027-01-03",
+      "time": "18:00",
+      "title": "Parma – Napoli",
+      "home": "Parma",
+      "away": "Napoli",
+      "phase": "17ª giornata",
+      "venue": "Stadio Ennio Tardini, Parma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "Sky Sport",
+          "free": false
+        }
+      ],
+      "description": "Parma e Napoli si affrontano nella 17ª giornata di Serie A. Primo turno del 2027, alla ripresa dopo la sosta natalizia.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2027-01-03",
+      "time": "20:45",
+      "title": "Bologna – Juventus",
+      "home": "Bologna",
+      "away": "Juventus",
+      "phase": "17ª giornata",
+      "venue": "Stadio Renato Dall'Ara, Bologna",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Bologna e Juventus si affrontano nella 17ª giornata di Serie A. Primo turno del 2027, alla ripresa dopo la sosta natalizia.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2027-01-05",
+      "time": "18:30",
+      "title": "Genoa – Monza",
+      "home": "Genoa",
+      "away": "Monza",
+      "phase": "18ª giornata",
+      "venue": "Stadio Luigi Ferraris, Genova",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Genoa e Monza si affrontano nella 18ª giornata di Serie A. Turno infrasettimanale a cavallo dell'Epifania.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2027-01-05",
+      "time": "18:30",
+      "title": "Venezia – Roma",
+      "home": "Venezia",
+      "away": "Roma",
+      "phase": "18ª giornata",
+      "venue": "Stadio Pier Luigi Penzo, Venezia",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "Sky Sport",
+          "free": false
+        }
+      ],
+      "description": "Venezia e Roma si affrontano nella 18ª giornata di Serie A. Turno infrasettimanale a cavallo dell'Epifania.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2027-01-05",
+      "time": "20:45",
+      "title": "Milan – Fiorentina",
+      "home": "Milan",
+      "away": "Fiorentina",
+      "phase": "18ª giornata",
+      "venue": "Stadio Giuseppe Meazza (San Siro), Milano",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "Sky Sport",
+          "free": false
+        }
+      ],
+      "description": "Milan e Fiorentina si affrontano nella 18ª giornata di Serie A. Turno infrasettimanale a cavallo dell'Epifania.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2027-01-06",
+      "time": "12:30",
+      "title": "Juventus – Torino",
+      "home": "Juventus",
+      "away": "Torino",
+      "phase": "18ª giornata",
+      "venue": "Allianz Stadium, Torino",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Derby della Mole nel giorno dell'Epifania, valido per la 18ª giornata di Serie A.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2027-01-06",
+      "time": "15:00",
+      "title": "Frosinone – Bologna",
+      "home": "Frosinone",
+      "away": "Bologna",
+      "phase": "18ª giornata",
+      "venue": "Stadio Benito Stirpe, Frosinone",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "Sky Sport",
+          "free": false
+        }
+      ],
+      "description": "Frosinone e Bologna si affrontano nella 18ª giornata di Serie A. Turno infrasettimanale a cavallo dell'Epifania.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2027-01-06",
+      "time": "15:00",
+      "title": "Lecce – Parma",
+      "home": "Lecce",
+      "away": "Parma",
+      "phase": "18ª giornata",
+      "venue": "Stadio Via del Mare, Lecce",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Lecce e Parma si affrontano nella 18ª giornata di Serie A. Turno infrasettimanale a cavallo dell'Epifania.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2027-01-06",
+      "time": "18:00",
+      "title": "Atalanta – Como",
+      "home": "Atalanta",
+      "away": "Como",
+      "phase": "18ª giornata",
+      "venue": "New Balance Arena, Bergamo",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Atalanta e Como si affrontano nella 18ª giornata di Serie A. Turno infrasettimanale a cavallo dell'Epifania.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2027-01-06",
+      "time": "20:45",
+      "title": "Lazio – Inter",
+      "home": "Lazio",
+      "away": "Inter",
+      "phase": "18ª giornata",
+      "venue": "Stadio Olimpico, Roma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Posticipo serale dell'Epifania all'Olimpico, valido per la 18ª giornata di Serie A.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2027-01-07",
+      "time": "18:30",
+      "title": "Sassuolo – Udinese",
+      "home": "Sassuolo",
+      "away": "Udinese",
+      "phase": "18ª giornata",
+      "venue": "Mapei Stadium – Città del Tricolore, Reggio Emilia",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Sassuolo e Udinese si affrontano nella 18ª giornata di Serie A. Turno infrasettimanale a cavallo dell'Epifania.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2027-01-07",
+      "time": "20:45",
+      "title": "Napoli – Cagliari",
+      "home": "Napoli",
+      "away": "Cagliari",
+      "phase": "18ª giornata",
+      "venue": "Stadio Diego Armando Maradona, Napoli",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Napoli e Cagliari si affrontano nella 18ª giornata di Serie A. Turno infrasettimanale a cavallo dell'Epifania.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2027-01-09",
+      "time": "15:00",
+      "title": "Monza – Frosinone",
+      "home": "Monza",
+      "away": "Frosinone",
+      "phase": "19ª giornata",
+      "venue": "Stadio Brianteo, Monza",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Monza e Frosinone si affrontano nella 19ª giornata di Serie A. Ultima giornata del girone d'andata.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2027-01-09",
+      "time": "18:00",
+      "title": "Roma – Milan",
+      "home": "Roma",
+      "away": "Milan",
+      "phase": "19ª giornata",
+      "venue": "Stadio Olimpico, Roma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Sfida di alta classifica all'Olimpico nel sabato della 19ª giornata, l'ultima del girone d'andata.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2027-01-09",
+      "time": "20:45",
+      "title": "Bologna – Genoa",
+      "home": "Bologna",
+      "away": "Genoa",
+      "phase": "19ª giornata",
+      "venue": "Stadio Renato Dall'Ara, Bologna",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "Sky Sport",
+          "free": false
+        }
+      ],
+      "description": "Bologna e Genoa si affrontano nella 19ª giornata di Serie A. Ultima giornata del girone d'andata.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2027-01-10",
+      "time": "12:30",
+      "title": "Como – Lazio",
+      "home": "Como",
+      "away": "Lazio",
+      "phase": "19ª giornata",
+      "venue": "Stadio Giuseppe Sinigaglia, Como",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Como e Lazio si affrontano nella 19ª giornata di Serie A. Ultima giornata del girone d'andata.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2027-01-10",
+      "time": "15:00",
+      "title": "Fiorentina – Lecce",
+      "home": "Fiorentina",
+      "away": "Lecce",
+      "phase": "19ª giornata",
+      "venue": "Stadio Artemio Franchi, Firenze",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Fiorentina e Lecce si affrontano nella 19ª giornata di Serie A. Ultima giornata del girone d'andata.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2027-01-10",
+      "time": "15:00",
+      "title": "Parma – Venezia",
+      "home": "Parma",
+      "away": "Venezia",
+      "phase": "19ª giornata",
+      "venue": "Stadio Ennio Tardini, Parma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Parma e Venezia si affrontano nella 19ª giornata di Serie A. Ultima giornata del girone d'andata.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2027-01-10",
+      "time": "18:00",
+      "title": "Torino – Atalanta",
+      "home": "Torino",
+      "away": "Atalanta",
+      "phase": "19ª giornata",
+      "venue": "Stadio Olimpico Grande Torino, Torino",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "Sky Sport",
+          "free": false
+        }
+      ],
+      "description": "Torino e Atalanta si affrontano nella 19ª giornata di Serie A. Ultima giornata del girone d'andata.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "serie-a",
+      "date": "2027-01-10",
+      "time": "20:45",
+      "title": "Inter – Juventus",
+      "home": "Inter",
+      "away": "Juventus",
+      "phase": "19ª giornata",
+      "venue": "Stadio Giuseppe Meazza (San Siro), Milano",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Derby d'Italia a San Siro che chiude il programma domenicale dell'ultima giornata del girone d'andata.",
+      "sources": [
+        {
+          "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
+          "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        }
+      ],
+      "result": null
+    }
+  ]
+}

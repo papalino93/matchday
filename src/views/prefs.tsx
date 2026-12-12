@@ -1,0 +1,163 @@
+"use client";
+
+import Link from "next/link";
+import { use, useEffect, useRef, useState, type ReactNode } from "react";
+import { browser } from "react-dom";
+import { usePrefs, setPrefs } from "@/lib/store";
+import { defaultPrefs, encodePrefs, type Prefs } from "@/lib/prefs";
+import { FavoritesPicker, SportList, Toggle } from "@/components/pref-controls";
+
+function Card({ id, title, intro, children }: { id: string; title: string; intro?: ReactNode; children: ReactNode }) {
+  return (
+    <section id={id} aria-labelledby={`${id}-t`} className="scroll-mt-24 rounded-[var(--radius-card)] border border-line bg-navy-900/60 p-5 sm:p-7">
+      <h2 id={`${id}-t`} className="text-xl sm:text-2xl font-black">{title}</h2>
+      {intro && <p className="text-sm text-muted mt-1.5 mb-4 max-w-2xl leading-relaxed">{intro}</p>}
+      <div className={intro ? "" : "mt-4"}>{children}</div>
+    </section>
+  );
+}
+
+export function CalendarFeed({ prefs }: { prefs: Prefs }) {
+  const [copied, setCopied] = useState(false);
+  const https = `${window.location.origin}/api/calendario?p=${encodePrefs(prefs)}`;
+  const webcal = https.replace(/^https?:/, "webcal:");
+  const google = `https://calendar.google.com/calendar/r?cid=${encodeURIComponent(webcal)}`;
+  return (
+    <div className="space-y-3">
+      <div className="flex flex-wrap gap-2">
+        <a href={webcal} className="rounded-full bg-gold text-navy-950 font-display font-bold px-4 py-2.5 text-sm hover:bg-gold-hi">
+           Apple / iPhone / Outlook
+        </a>
+        <a href={google} target="_blank" rel="noopener noreferrer" className="rounded-full border border-line-strong font-display font-bold px-4 py-2.5 text-sm hover:bg-white/5">
+          📅 Google Calendar
+        </a>
+        <button type="button" onClick={async () => { await navigator.clipboard.writeText(https); setCopied(true); setTimeout(() => setCopied(false), 2000); }}
+          className="rounded-full border border-line-strong font-display font-bold px-4 py-2.5 text-sm hover:bg-white/5">
+          {copied ? "✓ Copiato" : "🔗 Copia link"}
+        </button>
+      </div>
+      <p className="text-xs text-muted leading-relaxed">
+        Il calendario contiene i tuoi eventi dei prossimi 30 giorni e si aggiorna da solo (ogni 6 ore circa; Google può
+        impiegare fino a 24 ore). Avviso {prefs.reminderMinutes} minuti prima sugli eventi preferiti e su quelli con la
+        campanella. Se cambi le preferenze, crea di nuovo il link: è legato alle impostazioni di adesso.
+      </p>
+    </div>
+  );
+}
+
+function DataTools() {
+  const [prefs] = usePrefs();
+  const fileRef = useRef<HTMLInputElement>(null);
+  const [msg, setMsg] = useState("");
+  const exportPrefs = () => {
+    const blob = new Blob([JSON.stringify(prefs, null, 2)], { type: "application/json" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "matchday-preferenze.json";
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  };
+  const importPrefs = async (f: File) => {
+    try {
+      const data = JSON.parse(await f.text()) as Partial<Prefs>;
+      if (typeof data !== "object" || !data || data.version !== 1) throw new Error();
+      setPrefs({ ...defaultPrefs(), ...data, onboarded: true });
+      setMsg("✓ Preferenze importate.");
+    } catch {
+      setMsg("File non valido: usa un file esportato da matchday.");
+    }
+  };
+  return (
+    <div className="flex flex-wrap gap-2 items-center">
+      <button type="button" onClick={exportPrefs} className="rounded-full border border-line-strong px-4 py-2 text-sm font-semibold hover:bg-white/5">⬇️ Esporta</button>
+      <button type="button" onClick={() => fileRef.current?.click()} className="rounded-full border border-line-strong px-4 py-2 text-sm font-semibold hover:bg-white/5">⬆️ Importa</button>
+      <input ref={fileRef} type="file" accept="application/json,.json" className="hidden" onChange={(e) => e.target.files?.[0] && importPrefs(e.target.files[0])} />
+      <button type="button" onClick={() => { if (confirm("Ripristinare tutte le preferenze? Perderai preferiti e promemoria salvati su questo dispositivo.")) { setPrefs(defaultPrefs()); setMsg("Preferenze ripristinate."); } }}
+        className="rounded-full border border-claret-hi/50 text-rose-soft px-4 py-2 text-sm font-semibold hover:bg-claret-hi/10">
+        Ripristina tutto
+      </button>
+      {msg && <p role="status" className="text-sm text-muted w-full">{msg}</p>}
+    </div>
+  );
+}
+
+const SECTIONS = [
+  ["preferiti", "Preferiti"],
+  ["sport", "Sport"],
+  ["opzioni", "Opzioni"],
+  ["calendario", "Calendario"],
+  ["dati", "I tuoi dati"],
+] as const;
+
+export function PrefsView() {
+  use(browser("Le preferenze sono salvate nel browser."));
+  const [prefs, update] = usePrefs();
+  const [q, setQ] = useState("");
+  const [hash] = useState(() => window.location.hash.replace("#", ""));
+  const openId = hash.startsWith("sport-") ? hash.slice(6) : undefined;
+
+  useEffect(() => {
+    if (!hash) return;
+    const t = setTimeout(() => document.getElementById(hash)?.scrollIntoView({ block: "start" }), 50);
+    return () => clearTimeout(t);
+  }, [hash]);
+
+  return (
+    <div className="pt-6">
+      <p className="tag text-gold-hi">Preferenze</p>
+      <h1 className="text-3xl sm:text-4xl font-black mt-1">La tua matchday</h1>
+      <p className="text-muted mt-2 max-w-2xl">
+        Tutto si salva da solo su questo dispositivo.{" "}
+        <Link href="/account" className="underline hover:text-white">Accedi</Link> per ritrovarle su telefono, tablet e PC e
+        ricevere i promemoria.
+      </p>
+
+      <nav aria-label="Sezioni" className="sticky top-16 z-20 -mx-4 px-4 sm:mx-0 sm:px-0 py-3 mt-4 bg-navy-950/85 backdrop-blur flex gap-2 overflow-x-auto scrollbar-none">
+        {SECTIONS.map(([id, l]) => (
+          <a key={id} href={`#${id}`} className="shrink-0 rounded-full border border-line px-3.5 py-1.5 text-[13px] font-semibold text-muted hover:text-white">{l}</a>
+        ))}
+      </nav>
+
+      <div className="space-y-6 mt-4">
+        <Card id="preferiti" title="Squadre, atleti e competizioni" intro="I loro eventi compaiono sempre, qualunque sia il livello scelto per lo sport. Ci sono anche squadre femminili e giovanili (es. Fiorentina Primavera).">
+          <FavoritesPicker />
+          <div className="mt-4 border-t border-line">
+            <Toggle id="italy" checked={prefs.italyNational} onChange={(v) => update((p) => ({ ...p, italyNational: v }))}
+              label="🇮🇹 Segui tutte le nazionali italiane" hint="Partite e gare delle nazionali in ogni sport, maschili e femminili." />
+          </div>
+        </Card>
+
+        <Card id="sport" title="Sport" intro={<>Per ogni sport scegli <b className="text-white">Sempre</b>, <b className="text-white">Grandi eventi</b> o <b className="text-white">Mai</b>. Le competizioni hanno tre fasce: ★★★ Olimpiadi, Mondiali, Europei · ★★ i grandi appuntamenti dello sport (Slam, grandi giri, Monumenti come il Lombardia, Gran Premi) · ★ stagione regolare. Apri uno sport per le eccezioni.</>}>
+          <label htmlFor="sport-q" className="sr-only">Cerca uno sport</label>
+          <input id="sport-q" type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Cerca uno sport…"
+            className="w-full sm:max-w-xs rounded-xl border border-line bg-navy-900 px-4 py-2.5 mb-5 placeholder:text-muted focus:border-gold outline-none" />
+          <SportList query={q} openId={openId} />
+        </Card>
+
+        <Card id="opzioni" title="Opzioni">
+          <div className="divide-y divide-line">
+            <Toggle id="weekend" checked={prefs.weekendAll} onChange={(v) => update((p) => ({ ...p, weekendAll: v }))}
+              label="Nel weekend mostra tutti gli sport" hint="Sabato e domenica la sezione «tutto il resto» è già aperta; i tuoi eventi restano in evidenza." />
+            <Toggle id="spoiler" checked={prefs.noSpoiler} onChange={(v) => update((p) => ({ ...p, noSpoiler: v }))}
+              label="Modalità no-spoiler" hint="I risultati restano nascosti finché non tocchi «Mostra risultato»." />
+            <div className="flex flex-wrap items-center justify-between gap-3 py-3">
+              <label htmlFor="rem-min" className="font-semibold">Promemoria: quanto prima?</label>
+              <select id="rem-min" value={prefs.reminderMinutes} onChange={(e) => update((p) => ({ ...p, reminderMinutes: Number(e.target.value) }))}
+                className="rounded-xl border border-line bg-navy-900 px-3 py-2 text-sm">
+                {[5, 10, 15, 30, 60, 120].map((m) => <option key={m} value={m}>{m < 60 ? `${m} minuti` : `${m / 60} ${m === 60 ? "ora" : "ore"}`} prima</option>)}
+              </select>
+            </div>
+          </div>
+        </Card>
+
+        <Card id="calendario" title="Abbonati al calendario" intro="Aggiungi i tuoi eventi al calendario del telefono: le notifiche arrivano dal calendario stesso, anche ad app chiusa.">
+          <CalendarFeed prefs={prefs} />
+        </Card>
+
+        <Card id="dati" title="I tuoi dati" intro="Esporta le preferenze in un file per conservarle o spostarle su un altro dispositivo.">
+          <DataTools />
+        </Card>
+      </div>
+    </div>
+  );
+}

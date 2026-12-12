@@ -1,0 +1,3010 @@
+{
+  "generatedAt": "2026-12-12T21:00:00+01:00",
+  "notes": "Periodo 11/01/2027-12/12/2027, sport olimpici estivi 'minori' (programma LA 2028). Orari mai noti a questa distanza: time null + timeTbd. TV non indicate (nessun accordo 2027 verificato). sportId 'multisport' per cerimonie di Giochi Europei e Universiadi. dateApprox=true dove le date provengono da calendari non ufficiali o provvisori: Mondiali pugilato Astana (aprile), Mondiali/Europei pesistica, Mondiali taekwondo Astana, Mondiali tennistavolo Astana, Mondiali pentathlon Budapest, Mondiali artistica Chengdu (fonti discordi 23/28/29 set-6/7/8 ott), Europei salto ostacoli Waregem, Mondiali slalom La Seu, Europei scherma (date interne ai Giochi Europei). Ryder Cup: si gioca nel 2027 (17-19 settembre, Adare Manor), quindi inclusa. Majors 2027: The Open è a St Andrews (non Carnoustie). LACUNE (dati non trovati o non verificabili, eventi omessi): Mondiali canoa velocità a Szeged (date non pubblicate); Europei canottaggio 2027 (sede non trovata); Europei lotta (5-11 aprile secondo un calendario, sede ignota); Europei tiro a segno 10m Granada (date discordanti) e 25/50m e shotgun (sede/date non confermate); Finale CdM arco (sede da annunciare); CdM pentathlon (Cairo, Kaunas, Pazardzhik, West Hollywood, senza date); skateboard (calendario WST 2027 non pubblicato); Europei di baseball a Regensburg (date non trovate), softball, flag football (Italia argento mondiale 2026, nessun evento 2027 trovato), lacrosse (Mondiali maschili 2027 in Giappone senza date), squash (presente ai Giochi Europei; Mondiali 2027 non trovati); Europei badminton/tennistavolo/taekwondo/pugilato 2027 non trovati (taekwondo, pugilato - qualificazione continentale - e altri si disputano ai Giochi Europei); Piazza di Siena 2027 e Finali di Coppa del Mondo FEI a Göteborg (date non trovate); Coppa del Mondo e Grand Slam judo oltre Parigi (date IJF non ufficiali); Giochi Panamericani Lima 2027 (non inclusi, nessun azzurro). Budget di ricerche web esaurito prima di completare baseball/softball, flag football, lacrosse, squash, skateboard: da integrare.",
+  "newCompetitions": [
+    {
+      "id": "giochi-europei-2027",
+      "name": "Giochi Europei Istanbul 2027",
+      "sportId": null,
+      "tier": 2
+    },
+    {
+      "id": "universiadi-2027",
+      "name": "Universiadi estive Chungcheong 2027",
+      "sportId": null,
+      "tier": 1
+    },
+    {
+      "id": "americas-cup",
+      "name": "America's Cup e Louis Vuitton Cup",
+      "sportId": "vela",
+      "tier": 3
+    },
+    {
+      "id": "major-golf",
+      "name": "Major di golf",
+      "sportId": "golf",
+      "tier": 2
+    },
+    {
+      "id": "ryder-cup",
+      "name": "Ryder Cup",
+      "sportId": "golf",
+      "tier": 3
+    },
+    {
+      "id": "open-italia-golf",
+      "name": "Open d'Italia di golf",
+      "sportId": "golf",
+      "tier": 1
+    },
+    {
+      "id": "dp-world-tour",
+      "name": "DP World Tour",
+      "sportId": "golf",
+      "tier": 1
+    },
+    {
+      "id": "ijf-world-tour",
+      "name": "IJF World Tour · Grand Slam di judo",
+      "sportId": "judo",
+      "tier": 1
+    },
+    {
+      "id": "cdm-tiro-a-segno",
+      "name": "Coppa del Mondo ISSF carabina e pistola",
+      "sportId": "tiro-a-segno",
+      "tier": 1
+    },
+    {
+      "id": "cdm-tiro-a-volo",
+      "name": "Coppa del Mondo ISSF di tiro a volo",
+      "sportId": "tiro-a-volo",
+      "tier": 1
+    },
+    {
+      "id": "cdm-tiro-con-l-arco",
+      "name": "Coppa del Mondo di tiro con l'arco",
+      "sportId": "tiro-con-l-arco",
+      "tier": 1
+    },
+    {
+      "id": "cdm-arrampicata",
+      "name": "Coppa del Mondo di arrampicata",
+      "sportId": "arrampicata",
+      "tier": 1
+    }
+  ],
+  "events": [
+    {
+      "sportId": "scherma",
+      "competitionId": "cdm-scherma",
+      "date": "2027-01-15",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di fioretto maschile",
+      "home": null,
+      "away": null,
+      "phase": "Parigi",
+      "venue": "Parigi (Francia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa di Coppa del Mondo di fioretto maschile dal 15 al 17 gennaio, prima prova del 2027 per l'arma.",
+      "sources": [
+        {
+          "label": "OA Sport – calendario scherma 2026-27",
+          "url": "https://www.oasport.it/2026/09/scherma-inizio-di-stagione-2026-27-anticipato-mondiali-in-uzbekistan-due-tappa-in-italia-tra-gp-e-coppa-del-mondo-tutte-le-date/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "scherma",
+      "competitionId": "cdm-scherma",
+      "date": "2027-01-15",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di fioretto femminile",
+      "home": null,
+      "away": null,
+      "phase": "Singapore",
+      "venue": "Singapore",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa di Coppa del Mondo di fioretto femminile dal 15 al 17 gennaio.",
+      "sources": [
+        {
+          "label": "OA Sport – calendario scherma 2026-27",
+          "url": "https://www.oasport.it/2026/09/scherma-inizio-di-stagione-2026-27-anticipato-mondiali-in-uzbekistan-due-tappa-in-italia-tra-gp-e-coppa-del-mondo-tutte-le-date/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "scherma",
+      "competitionId": "cdm-scherma",
+      "date": "2027-01-15",
+      "time": null,
+      "timeTbd": true,
+      "title": "Grand Prix di sciabola",
+      "home": null,
+      "away": null,
+      "phase": "Tunisi",
+      "venue": "Tunisi (Tunisia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Grand Prix FIE di sciabola dal 15 al 17 gennaio.",
+      "sources": [
+        {
+          "label": "OA Sport – calendario scherma 2026-27",
+          "url": "https://www.oasport.it/2026/09/scherma-inizio-di-stagione-2026-27-anticipato-mondiali-in-uzbekistan-due-tappa-in-italia-tra-gp-e-coppa-del-mondo-tutte-le-date/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "vela",
+      "competitionId": "mondiali-vela",
+      "date": "2027-01-15",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di vela classi olimpiche (singoli) – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Fortaleza",
+      "venue": "Fortaleza (Brasile)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Prima parte dei Mondiali World Sailing (15-23 gennaio) con le discipline olimpiche in singolo: windsurf iQFoil, kite e deriva. Primo evento di qualificazione per Los Angeles 2028.",
+      "sources": [
+        {
+          "label": "World Sailing – date dei Mondiali 2027",
+          "url": "https://www.sailing.org/2026/04/01/world-sailing-championship-dates-confirmed-to-set-up-a-great-year-of-sailing/"
+        },
+        {
+          "label": "Sail-World – date World Sailing Championships 2027",
+          "url": "https://www.sail-world.com/news/294923/2027-World-Sailing-Championship-dates-confirmed"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "vela",
+      "competitionId": "mondiali-vela",
+      "date": "2027-01-23",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di vela classi olimpiche (singoli) – ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Fortaleza",
+      "venue": "Fortaleza (Brasile)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata della tappa di Fortaleza dei Mondiali World Sailing.",
+      "sources": [
+        {
+          "label": "World Sailing – date dei Mondiali 2027",
+          "url": "https://www.sailing.org/2026/04/01/world-sailing-championship-dates-confirmed-to-set-up-a-great-year-of-sailing/"
+        },
+        {
+          "label": "Sail-World – date World Sailing Championships 2027",
+          "url": "https://www.sail-world.com/news/294923/2027-World-Sailing-Championship-dates-confirmed"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "scherma",
+      "competitionId": "cdm-scherma",
+      "date": "2027-01-29",
+      "time": null,
+      "timeTbd": true,
+      "title": "Grand Prix di spada",
+      "home": null,
+      "away": null,
+      "phase": "Doha",
+      "venue": "Doha (Qatar)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Grand Prix FIE di spada dal 29 al 31 gennaio.",
+      "sources": [
+        {
+          "label": "OA Sport – calendario scherma 2026-27",
+          "url": "https://www.oasport.it/2026/09/scherma-inizio-di-stagione-2026-27-anticipato-mondiali-in-uzbekistan-due-tappa-in-italia-tra-gp-e-coppa-del-mondo-tutte-le-date/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "judo",
+      "competitionId": "ijf-world-tour",
+      "date": "2027-02-05",
+      "time": null,
+      "timeTbd": true,
+      "title": "Grand Slam di Parigi",
+      "home": null,
+      "away": null,
+      "phase": "Parigi",
+      "venue": "Accor Arena, Parigi (Francia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Il Grand Slam più prestigioso del circuito IJF si allarga per la prima volta a tre giorni (5-7 febbraio); torneo nel periodo di qualificazione olimpica a Los Angeles 2028.",
+      "sources": [
+        {
+          "label": "Idman.biz – calendario judo 2027",
+          "url": "https://www.idman.biz/en/news/judo/141284"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "scherma",
+      "competitionId": "cdm-scherma",
+      "date": "2027-02-18",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di spada maschile",
+      "home": null,
+      "away": null,
+      "phase": "Heidenheim",
+      "venue": "Heidenheim (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa di Coppa del Mondo di spada maschile dal 18 al 20 febbraio.",
+      "sources": [
+        {
+          "label": "OA Sport – calendario scherma 2026-27",
+          "url": "https://www.oasport.it/2026/09/scherma-inizio-di-stagione-2026-27-anticipato-mondiali-in-uzbekistan-due-tappa-in-italia-tra-gp-e-coppa-del-mondo-tutte-le-date/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "scherma",
+      "competitionId": "cdm-scherma",
+      "date": "2027-02-19",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di sciabola maschile",
+      "home": null,
+      "away": null,
+      "phase": "Padova",
+      "venue": "Padova",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa italiana di Coppa del Mondo di sciabola maschile dal 19 al 21 febbraio, una delle due prove internazionali ospitate in Italia nella stagione.",
+      "sources": [
+        {
+          "label": "OA Sport – calendario scherma 2026-27",
+          "url": "https://www.oasport.it/2026/09/scherma-inizio-di-stagione-2026-27-anticipato-mondiali-in-uzbekistan-due-tappa-in-italia-tra-gp-e-coppa-del-mondo-tutte-le-date/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "scherma",
+      "competitionId": "cdm-scherma",
+      "date": "2027-02-26",
+      "time": null,
+      "timeTbd": true,
+      "title": "Grand Prix di fioretto",
+      "home": null,
+      "away": null,
+      "phase": "Torino",
+      "venue": "Torino",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Grand Prix FIE di fioretto a Torino dal 26 al 28 febbraio, appuntamento di casa per il fioretto azzurro.",
+      "sources": [
+        {
+          "label": "OA Sport – calendario scherma 2026-27",
+          "url": "https://www.oasport.it/2026/09/scherma-inizio-di-stagione-2026-27-anticipato-mondiali-in-uzbekistan-due-tappa-in-italia-tra-gp-e-coppa-del-mondo-tutte-le-date/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "scherma",
+      "competitionId": "cdm-scherma",
+      "date": "2027-03-11",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di fioretto maschile e femminile",
+      "home": null,
+      "away": null,
+      "phase": "Istanbul",
+      "venue": "Istanbul (Turchia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa di Coppa del Mondo di fioretto maschile e femminile dall'11 al 14 marzo.",
+      "sources": [
+        {
+          "label": "OA Sport – calendario scherma 2026-27",
+          "url": "https://www.oasport.it/2026/09/scherma-inizio-di-stagione-2026-27-anticipato-mondiali-in-uzbekistan-due-tappa-in-italia-tra-gp-e-coppa-del-mondo-tutte-le-date/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tiro-a-volo",
+      "competitionId": "cdm-tiro-a-volo",
+      "date": "2027-03-11",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo ISSF di tiro a volo",
+      "home": null,
+      "away": null,
+      "phase": "Acapulco",
+      "venue": "Acapulco (Messico)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Prima tappa stagionale di Coppa del Mondo shotgun (11-20 marzo).",
+      "sources": [
+        {
+          "label": "ISSF – calendario competizioni 2027",
+          "url": "https://www.issf-sports.org/news/4846"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "scherma",
+      "competitionId": "cdm-scherma",
+      "date": "2027-03-12",
+      "time": null,
+      "timeTbd": true,
+      "title": "Grand Prix di spada",
+      "home": null,
+      "away": null,
+      "phase": "Budapest",
+      "venue": "Budapest (Ungheria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Grand Prix FIE di spada dal 12 al 14 marzo.",
+      "sources": [
+        {
+          "label": "OA Sport – calendario scherma 2026-27",
+          "url": "https://www.oasport.it/2026/09/scherma-inizio-di-stagione-2026-27-anticipato-mondiali-in-uzbekistan-due-tappa-in-italia-tra-gp-e-coppa-del-mondo-tutte-le-date/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "scherma",
+      "competitionId": "cdm-scherma",
+      "date": "2027-03-26",
+      "time": null,
+      "timeTbd": true,
+      "title": "Grand Prix di fioretto",
+      "home": null,
+      "away": null,
+      "phase": "Lima",
+      "venue": "Lima (Perù)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Grand Prix FIE di fioretto dal 26 al 28 marzo.",
+      "sources": [
+        {
+          "label": "OA Sport – calendario scherma 2026-27",
+          "url": "https://www.oasport.it/2026/09/scherma-inizio-di-stagione-2026-27-anticipato-mondiali-in-uzbekistan-due-tappa-in-italia-tra-gp-e-coppa-del-mondo-tutte-le-date/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "golf",
+      "competitionId": "major-golf",
+      "date": "2027-04-08",
+      "time": null,
+      "timeTbd": true,
+      "title": "Masters – primo giro",
+      "home": null,
+      "away": null,
+      "phase": "Augusta",
+      "venue": "Augusta National Golf Club, Augusta (USA)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Primo giro di Masters 2027, uno dei quattro major del golf maschile.",
+      "sources": [
+        {
+          "label": "Sky Sports – calendario major 2027",
+          "url": "https://www.skysports.com/golf/news/12040/13563739/golf-majors-in-2027-schedule-dates-venues-for-the-open-us-open-ryder-cup-and-more"
+        },
+        {
+          "label": "PGA Tour – calendario 2027",
+          "url": "https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "arrampicata",
+      "competitionId": "cdm-arrampicata",
+      "date": "2027-04-09",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di arrampicata – boulder",
+      "home": null,
+      "away": null,
+      "phase": "Tokyo",
+      "venue": "Tokyo (Giappone)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa di Coppa del Mondo (9-11 aprile). Gara d'apertura della stagione di Coppa del Mondo.",
+      "sources": [
+        {
+          "label": "Lacrux – calendario World Climbing 2027",
+          "url": "https://www.lacrux.com/en/competition/World-Cups--World-Championships--Olympic-qualification%3A-World-Climbing-presents-its-2027-season-calendar./"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "golf",
+      "competitionId": "major-golf",
+      "date": "2027-04-11",
+      "time": null,
+      "timeTbd": true,
+      "title": "Masters – giro finale",
+      "home": null,
+      "away": null,
+      "phase": "Augusta",
+      "venue": "Augusta National Golf Club, Augusta (USA)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Giro finale di Masters 2027.",
+      "sources": [
+        {
+          "label": "Sky Sports – calendario major 2027",
+          "url": "https://www.skysports.com/golf/news/12040/13563739/golf-majors-in-2027-schedule-dates-venues-for-the-open-us-open-ryder-cup-and-more"
+        },
+        {
+          "label": "PGA Tour – calendario 2027",
+          "url": "https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sollevamento-pesi",
+      "competitionId": "europei-sollevamento-pesi",
+      "date": "2027-04-11",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": true,
+      "title": "Europei di sollevamento pesi – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Turchia",
+      "venue": "Turchia (Antalya secondo i calendari di settore)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Europei senior assegnati alla Turchia; date indicative 11-18 aprile, da confermare.",
+      "sources": [
+        {
+          "label": "Rest Property – Europei di pesistica 2027 in Turchia",
+          "url": "https://restproperty.com/news-en/european-weightlifting-championships-2027-turkiye/"
+        },
+        {
+          "label": "AllSportDB – Europei di pesistica 2027",
+          "url": "https://allsportdb.com/Events/2027-European-Weightlifting-Championships-21005"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "pugilato",
+      "competitionId": "mondiali-pugilato",
+      "date": "2027-04-12",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": true,
+      "title": "Mondiali di pugilato World Boxing – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Astana",
+      "venue": "Astana (Kazakistan)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali élite maschili e femminili riuniti per la prima volta in un unico torneo, in 14 categorie: assegnano le prime quote olimpiche dirette per Los Angeles 2028. Previsti ad aprile; date indicative (12-25 aprile) da calendari non ufficiali.",
+      "sources": [
+        {
+          "label": "24.kz – Mondiali di pugilato 2027 ad Astana",
+          "url": "https://24.kz/en/805319-astana-to-host-2027-world-boxing-championships-with-olympic-quotas-at-stake"
+        },
+        {
+          "label": "AllSportDB – Mondiali di pugilato 2027",
+          "url": "https://allsportdb.com/Events/2027-World-Boxing-Championships-21314"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tiro-con-l-arco",
+      "competitionId": "cdm-tiro-con-l-arco",
+      "date": "2027-04-13",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di tiro con l'arco – 1ª tappa",
+      "home": null,
+      "away": null,
+      "phase": "Shanghai",
+      "venue": "Shanghai (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "1ª tappa della Hyundai Archery World Cup (13-18 aprile), arco olimpico e compound.",
+      "sources": [
+        {
+          "label": "World Archery – calendario internazionale 2027",
+          "url": "https://www.worldarchery.sport/fr/node/202517"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "judo",
+      "competitionId": "europei-judo",
+      "date": "2027-04-15",
+      "time": null,
+      "timeTbd": true,
+      "title": "Europei di judo – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Apeldoorn",
+      "venue": "Omnisport, Apeldoorn (Paesi Bassi)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Al via gli Europei individuali (15-18 aprile), evento valido per la qualificazione olimpica a Los Angeles 2028.",
+      "sources": [
+        {
+          "label": "EJU – Europei 2027 ad Apeldoorn",
+          "url": "https://www.eju.net/royal-welcome-for-european-judo-championships-2027-in-apeldoorn/"
+        },
+        {
+          "label": "AllSportDB – Europei di judo 2027",
+          "url": "https://allsportdb.com/Events/2027-European-Judo-Championships-20273"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "judo",
+      "competitionId": "europei-judo",
+      "date": "2027-04-18",
+      "time": null,
+      "timeTbd": true,
+      "title": "Europei di judo – ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Apeldoorn",
+      "venue": "Omnisport, Apeldoorn (Paesi Bassi)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata degli Europei individuali di Apeldoorn.",
+      "sources": [
+        {
+          "label": "EJU – Europei 2027 ad Apeldoorn",
+          "url": "https://www.eju.net/royal-welcome-for-european-judo-championships-2027-in-apeldoorn/"
+        },
+        {
+          "label": "AllSportDB – Europei di judo 2027",
+          "url": "https://allsportdb.com/Events/2027-European-Judo-Championships-20273"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tiro-a-segno",
+      "competitionId": "cdm-tiro-a-segno",
+      "date": "2027-04-21",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo ISSF carabina, pistola e shotgun",
+      "home": null,
+      "away": null,
+      "phase": "Nuova Delhi",
+      "venue": "Nuova Delhi (India)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa di Coppa del Mondo per tutte le specialità (21-30 aprile).",
+      "sources": [
+        {
+          "label": "ISSF – calendario competizioni 2027",
+          "url": "https://www.issf-sports.org/news/4846"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "ginnastica",
+      "competitionId": "europei-ginnastica",
+      "date": "2027-04-27",
+      "time": null,
+      "timeTbd": true,
+      "title": "Europei di ginnastica artistica – qualificazioni maschili",
+      "home": null,
+      "away": null,
+      "phase": "Yerevan",
+      "venue": "Karen Demirtchyan Sport Complex, Yerevan (Armenia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Al via gli Europei di artistica maschile e femminile: il 27 aprile qualificazioni maschili, il 28 femminili.",
+      "sources": [
+        {
+          "label": "European Gymnastics – Europei artistica Yerevan 2027",
+          "url": "https://www.europeangymnastics.com/event/2027-mens-and-womens-artistic-gymnastics-european-championships-yerevan-arm/overview"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "ginnastica",
+      "competitionId": "europei-ginnastica",
+      "date": "2027-04-29",
+      "time": null,
+      "timeTbd": true,
+      "title": "Europei di ginnastica artistica – finali all-around",
+      "home": null,
+      "away": null,
+      "phase": "Yerevan",
+      "venue": "Karen Demirtchyan Sport Complex, Yerevan (Armenia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Giornata delle finali del concorso generale individuale maschile e femminile.",
+      "sources": [
+        {
+          "label": "European Gymnastics – Europei artistica Yerevan 2027",
+          "url": "https://www.europeangymnastics.com/event/2027-mens-and-womens-artistic-gymnastics-european-championships-yerevan-arm/overview"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "ginnastica",
+      "competitionId": "europei-ginnastica",
+      "date": "2027-04-30",
+      "time": null,
+      "timeTbd": true,
+      "title": "Europei di ginnastica artistica – finali di specialità (1ª giornata)",
+      "home": null,
+      "away": null,
+      "phase": "Yerevan",
+      "venue": "Karen Demirtchyan Sport Complex, Yerevan (Armenia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Prima giornata delle finali ai singoli attrezzi.",
+      "sources": [
+        {
+          "label": "European Gymnastics – Europei artistica Yerevan 2027",
+          "url": "https://www.europeangymnastics.com/event/2027-mens-and-womens-artistic-gymnastics-european-championships-yerevan-arm/overview"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "scherma",
+      "competitionId": "cdm-scherma",
+      "date": "2027-04-30",
+      "time": null,
+      "timeTbd": true,
+      "title": "Grand Prix di sciabola",
+      "home": null,
+      "away": null,
+      "phase": "Seul",
+      "venue": "Seul (Corea del Sud)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Grand Prix FIE di sciabola dal 30 aprile al 2 maggio, nel pieno del periodo di qualificazione olimpica per Los Angeles 2028 (che parte ad aprile 2027).",
+      "sources": [
+        {
+          "label": "OA Sport – calendario scherma 2026-27",
+          "url": "https://www.oasport.it/2026/09/scherma-inizio-di-stagione-2026-27-anticipato-mondiali-in-uzbekistan-due-tappa-in-italia-tra-gp-e-coppa-del-mondo-tutte-le-date/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "ginnastica",
+      "competitionId": "europei-ginnastica",
+      "date": "2027-05-01",
+      "time": null,
+      "timeTbd": true,
+      "title": "Europei di ginnastica artistica – finali di specialità (2ª giornata)",
+      "home": null,
+      "away": null,
+      "phase": "Yerevan",
+      "venue": "Karen Demirtchyan Sport Complex, Yerevan (Armenia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Seconda giornata delle finali ai singoli attrezzi.",
+      "sources": [
+        {
+          "label": "European Gymnastics – Europei artistica Yerevan 2027",
+          "url": "https://www.europeangymnastics.com/event/2027-mens-and-womens-artistic-gymnastics-european-championships-yerevan-arm/overview"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "ginnastica",
+      "competitionId": "europei-ginnastica",
+      "date": "2027-05-02",
+      "time": null,
+      "timeTbd": true,
+      "title": "Europei di ginnastica artistica – finale a squadre miste",
+      "home": null,
+      "away": null,
+      "phase": "Yerevan",
+      "venue": "Karen Demirtchyan Sport Complex, Yerevan (Armenia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Chiusura degli Europei con la finale a squadre miste.",
+      "sources": [
+        {
+          "label": "European Gymnastics – Europei artistica Yerevan 2027",
+          "url": "https://www.europeangymnastics.com/event/2027-mens-and-womens-artistic-gymnastics-european-championships-yerevan-arm/overview"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tiro-con-l-arco",
+      "competitionId": "cdm-tiro-con-l-arco",
+      "date": "2027-05-04",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di tiro con l'arco – 2ª tappa",
+      "home": null,
+      "away": null,
+      "phase": "Antalya",
+      "venue": "Antalya (Turchia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "2ª tappa della Hyundai Archery World Cup (4-9 maggio), arco olimpico e compound.",
+      "sources": [
+        {
+          "label": "World Archery – calendario internazionale 2027",
+          "url": "https://www.worldarchery.sport/fr/node/202517"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "scherma",
+      "competitionId": "cdm-scherma",
+      "date": "2027-05-07",
+      "time": null,
+      "timeTbd": true,
+      "title": "Grand Prix di fioretto",
+      "home": null,
+      "away": null,
+      "phase": "Hong Kong",
+      "venue": "Hong Kong",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Grand Prix FIE di fioretto dal 7 al 9 maggio.",
+      "sources": [
+        {
+          "label": "OA Sport – calendario scherma 2026-27",
+          "url": "https://www.oasport.it/2026/09/scherma-inizio-di-stagione-2026-27-anticipato-mondiali-in-uzbekistan-due-tappa-in-italia-tra-gp-e-coppa-del-mondo-tutte-le-date/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "ginnastica",
+      "competitionId": "europei-ginnastica",
+      "date": "2027-05-12",
+      "time": null,
+      "timeTbd": true,
+      "title": "Europei di ginnastica ritmica – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Pamplona",
+      "venue": "Pamplona (Spagna)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Si aprono gli Europei di ritmica (12-16 maggio), con individualiste e squadre.",
+      "sources": [
+        {
+          "label": "European Gymnastics – Europei ritmica Pamplona 2027",
+          "url": "https://www.europeangymnastics.com/event/2027-european-championships-rhythmic-gymnastics-pamplona-esp"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "scherma",
+      "competitionId": "cdm-scherma",
+      "date": "2027-05-14",
+      "time": null,
+      "timeTbd": true,
+      "title": "Grand Prix di spada",
+      "home": null,
+      "away": null,
+      "phase": "Medellín",
+      "venue": "Medellín (Colombia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Grand Prix FIE di spada dal 14 al 16 maggio.",
+      "sources": [
+        {
+          "label": "OA Sport – calendario scherma 2026-27",
+          "url": "https://www.oasport.it/2026/09/scherma-inizio-di-stagione-2026-27-anticipato-mondiali-in-uzbekistan-due-tappa-in-italia-tra-gp-e-coppa-del-mondo-tutte-le-date/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "ginnastica",
+      "competitionId": "europei-ginnastica",
+      "date": "2027-05-16",
+      "time": null,
+      "timeTbd": true,
+      "title": "Europei di ginnastica ritmica – ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Pamplona",
+      "venue": "Pamplona (Spagna)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata degli Europei di ritmica di Pamplona.",
+      "sources": [
+        {
+          "label": "European Gymnastics – Europei ritmica Pamplona 2027",
+          "url": "https://www.europeangymnastics.com/event/2027-european-championships-rhythmic-gymnastics-pamplona-esp"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "canoa",
+      "competitionId": "europei-canoa",
+      "date": "2027-05-20",
+      "time": null,
+      "timeTbd": true,
+      "title": "Europei di canoa slalom – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Cracovia",
+      "venue": "Kraków-Kolna, Cracovia (Polonia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Europei senior di canoa slalom dal 20 al 23 maggio.",
+      "sources": [
+        {
+          "label": "Paddle Europe – Europei slalom 2027",
+          "url": "https://paddle-europe.eu/calendar/2027-eca-canoe-slalom-european-championships-591"
+        },
+        {
+          "label": "Paddle UK – calendario internazionale slalom (10/8/2026)",
+          "url": "https://www.canoeslalom.co.uk/wp-content/uploads/2026/08/Paddle-UK-Canoe-Slalom-Kayak-Cross-International-Panel-Statement-10.8.26.pdf"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "golf",
+      "competitionId": "major-golf",
+      "date": "2027-05-20",
+      "time": null,
+      "timeTbd": true,
+      "title": "PGA Championship – primo giro",
+      "home": null,
+      "away": null,
+      "phase": "Frisco",
+      "venue": "PGA Frisco – Fields Ranch East, Frisco (USA)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Primo giro di PGA Championship 2027, uno dei quattro major del golf maschile.",
+      "sources": [
+        {
+          "label": "Sky Sports – calendario major 2027",
+          "url": "https://www.skysports.com/golf/news/12040/13563739/golf-majors-in-2027-schedule-dates-venues-for-the-open-us-open-ryder-cup-and-more"
+        },
+        {
+          "label": "PGA Tour – calendario 2027",
+          "url": "https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "surf",
+      "competitionId": "mondiali-surf",
+      "date": "2027-05-22",
+      "time": null,
+      "timeTbd": true,
+      "title": "ISA World Surfing Games – inizio",
+      "home": null,
+      "away": null,
+      "phase": "El Salvador",
+      "venue": "La Bocana ed El Sunzal (El Salvador)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali ISA (22-30 maggio): primo evento che qualifica nominativamente surfisti per Los Angeles 2028.",
+      "sources": [
+        {
+          "label": "The Inertia – date World Surfing Games 2027",
+          "url": "https://www.theinertia.com/surf/isa-sets-dates-for-2027-world-surfing-games/"
+        },
+        {
+          "label": "AllSportDB – World Surfing Games 2027",
+          "url": "https://allsportdb.com/Events/2027-World-Surfing-Games-21534"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tiro-a-segno",
+      "competitionId": "cdm-tiro-a-segno",
+      "date": "2027-05-22",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo ISSF carabina e pistola",
+      "home": null,
+      "away": null,
+      "phase": "Monaco di Baviera",
+      "venue": "Monaco di Baviera (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa di Coppa del Mondo di carabina e pistola (22-29 maggio).",
+      "sources": [
+        {
+          "label": "ISSF – calendario competizioni 2027",
+          "url": "https://www.issf-sports.org/news/4846"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "vela",
+      "competitionId": "americas-cup",
+      "date": "2027-05-22",
+      "time": null,
+      "timeTbd": true,
+      "title": "Louis Vuitton Cup – regate di flotta",
+      "home": null,
+      "away": null,
+      "phase": "Napoli",
+      "venue": "Golfo di Napoli (Bagnoli)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Si apre la 38ª America's Cup, la prima in Italia: weekend di regate di flotta (22-23 maggio) con Luna Rossa tra gli sfidanti.",
+      "sources": [
+        {
+          "label": "OA Sport – calendario America's Cup 2027",
+          "url": "https://www.oasport.it/2026/09/calendario-americas-cup-2027-quando-iniziano-round-robin-semifinale-e-finale-a-napoli/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "golf",
+      "competitionId": "major-golf",
+      "date": "2027-05-23",
+      "time": null,
+      "timeTbd": true,
+      "title": "PGA Championship – giro finale",
+      "home": null,
+      "away": null,
+      "phase": "Frisco",
+      "venue": "PGA Frisco – Fields Ranch East, Frisco (USA)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Giro finale di PGA Championship 2027.",
+      "sources": [
+        {
+          "label": "Sky Sports – calendario major 2027",
+          "url": "https://www.skysports.com/golf/news/12040/13563739/golf-majors-in-2027-schedule-dates-venues-for-the-open-us-open-ryder-cup-and-more"
+        },
+        {
+          "label": "PGA Tour – calendario 2027",
+          "url": "https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennistavolo",
+      "competitionId": "mondiali-tennistavolo",
+      "date": "2027-05-23",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": true,
+      "title": "Mondiali individuali di tennistavolo – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Astana",
+      "venue": "Astana (Kazakistan)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Prima volta dei Mondiali ITTF in Asia centrale. Date indicative (23-30 maggio) da calendari non ufficiali.",
+      "sources": [
+        {
+          "label": "Astana Times – Mondiali di tennistavolo 2027",
+          "url": "https://astanatimes.com/2025/06/astana-to-host-2027-world-table-tennis-championships/"
+        },
+        {
+          "label": "AllSportDB – Mondiali individuali 2027",
+          "url": "https://allsportdb.com/Events/2027-World-Table-Tennis-Championships-Individual-19287"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "vela",
+      "competitionId": "americas-cup",
+      "date": "2027-05-26",
+      "time": null,
+      "timeTbd": true,
+      "title": "Louis Vuitton Cup – 1° round robin",
+      "home": null,
+      "away": null,
+      "phase": "Napoli",
+      "venue": "Golfo di Napoli (Bagnoli)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Primo round robin di match race (26-28 maggio); seguono il secondo (29-31 maggio) e il terzo (9-11 giugno). Team New Zealand partecipa ma i suoi risultati non contano.",
+      "sources": [
+        {
+          "label": "OA Sport – calendario America's Cup 2027",
+          "url": "https://www.oasport.it/2026/09/calendario-americas-cup-2027-quando-iniziano-round-robin-semifinale-e-finale-a-napoli/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "arrampicata",
+      "competitionId": "cdm-arrampicata",
+      "date": "2027-05-28",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di arrampicata – boulder",
+      "home": null,
+      "away": null,
+      "phase": "Berna",
+      "venue": "Berna (Svizzera)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa di Coppa del Mondo (28-30 maggio).",
+      "sources": [
+        {
+          "label": "Lacrux – calendario World Climbing 2027",
+          "url": "https://www.lacrux.com/en/competition/World-Cups--World-Championships--Olympic-qualification%3A-World-Climbing-presents-its-2027-season-calendar./"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "surf",
+      "competitionId": "mondiali-surf",
+      "date": "2027-05-30",
+      "time": null,
+      "timeTbd": true,
+      "title": "ISA World Surfing Games – finali",
+      "home": null,
+      "away": null,
+      "phase": "El Salvador",
+      "venue": "La Bocana ed El Sunzal (El Salvador)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Giornata conclusiva dei World Surfing Games.",
+      "sources": [
+        {
+          "label": "The Inertia – date World Surfing Games 2027",
+          "url": "https://www.theinertia.com/surf/isa-sets-dates-for-2027-world-surfing-games/"
+        },
+        {
+          "label": "AllSportDB – World Surfing Games 2027",
+          "url": "https://allsportdb.com/Events/2027-World-Surfing-Games-21534"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tiro-a-volo",
+      "competitionId": "cdm-tiro-a-volo",
+      "date": "2027-06-03",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo ISSF di tiro a volo",
+      "home": null,
+      "away": null,
+      "phase": "Lonato",
+      "venue": "Lonato del Garda (BS)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa italiana di Coppa del Mondo di fossa e skeet (3-13 giugno), appuntamento di casa per gli azzurri del tiro a volo.",
+      "sources": [
+        {
+          "label": "ISSF – calendario competizioni 2027",
+          "url": "https://www.issf-sports.org/news/4846"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "judo",
+      "competitionId": "mondiali-judo",
+      "date": "2027-06-07",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di judo – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Astana",
+      "venue": "Astana (Kazakistan)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Si aprono i Mondiali 2027 (7-14 giugno), con punti pesanti per il ranking olimpico verso Los Angeles 2028.",
+      "sources": [
+        {
+          "label": "Qazinform – Astana sede dei Mondiali di judo 2027",
+          "url": "https://qazinform.com/news/kazakh-capital-to-host-2027-world-judo-championships-f45b41"
+        },
+        {
+          "label": "Idman.biz – calendario judo 2027",
+          "url": "https://www.idman.biz/en/news/judo/141284"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tiro-con-l-arco",
+      "competitionId": "cdm-tiro-con-l-arco",
+      "date": "2027-06-08",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di tiro con l'arco – 3ª tappa",
+      "home": null,
+      "away": null,
+      "phase": "Tijuana",
+      "venue": "Tijuana (Messico)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "3ª tappa della Hyundai Archery World Cup (8-13 giugno), arco olimpico e compound.",
+      "sources": [
+        {
+          "label": "World Archery – calendario internazionale 2027",
+          "url": "https://www.worldarchery.sport/fr/node/202517"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "arrampicata",
+      "competitionId": "cdm-arrampicata",
+      "date": "2027-06-09",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di arrampicata – boulder e lead",
+      "home": null,
+      "away": null,
+      "phase": "Innsbruck",
+      "venue": "Innsbruck (Austria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa di Coppa del Mondo (9-13 giugno).",
+      "sources": [
+        {
+          "label": "Lacrux – calendario World Climbing 2027",
+          "url": "https://www.lacrux.com/en/competition/World-Cups--World-Championships--Olympic-qualification%3A-World-Climbing-presents-its-2027-season-calendar./"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "triathlon",
+      "competitionId": "europei-triathlon",
+      "date": "2027-06-11",
+      "time": null,
+      "timeTbd": true,
+      "title": "Europei di triathlon – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Kitzbühel",
+      "venue": "Kitzbühel (Austria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Europei élite di triathlon (11-13 giugno), terza volta a Kitzbühel dopo 2014 e 2017.",
+      "sources": [
+        {
+          "label": "Europe Triathlon – calendario campionati 2027",
+          "url": "https://triathlon.org/news/europe-triathlon-announces-2027-championship-calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "judo",
+      "competitionId": "mondiali-judo",
+      "date": "2027-06-14",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di judo – ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Astana",
+      "venue": "Astana (Kazakistan)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata dei Mondiali di Astana.",
+      "sources": [
+        {
+          "label": "Qazinform – Astana sede dei Mondiali di judo 2027",
+          "url": "https://qazinform.com/news/kazakh-capital-to-host-2027-world-judo-championships-f45b41"
+        },
+        {
+          "label": "Idman.biz – calendario judo 2027",
+          "url": "https://www.idman.biz/en/news/judo/141284"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "multisport",
+      "competitionId": "giochi-europei-2027",
+      "date": "2027-06-16",
+      "time": null,
+      "timeTbd": true,
+      "title": "Giochi Europei – cerimonia di apertura",
+      "home": null,
+      "away": null,
+      "phase": "Istanbul",
+      "venue": "Istanbul (Turchia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Si aprono i IV Giochi Europei (16-27 giugno) con 27 sport, di cui 22 del programma di Los Angeles 2028: in palio quote olimpiche dirette in tiro con l'arco, arrampicata, pentathlon moderno, tiro, squash e triathlon; ci sono anche gli Europei di scherma e di judo a squadre miste.",
+      "sources": [
+        {
+          "label": "Wikipedia – Giochi Europei 2027",
+          "url": "https://en.wikipedia.org/wiki/2027_European_Games"
+        },
+        {
+          "label": "ANOC – Istanbul 2027 con 26 sport",
+          "url": "https://www.anocolympic.org/olympic-movement/4th-european-games-istanbul-2027-confirmed-with-26-sports-in-the-programme/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "scherma",
+      "competitionId": "europei-scherma",
+      "date": "2027-06-16",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": true,
+      "title": "Europei di scherma (Giochi Europei)",
+      "home": null,
+      "away": null,
+      "phase": "Istanbul",
+      "venue": "Istanbul (Turchia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Gli Europei 2027 si disputano all'interno dei Giochi Europei di Istanbul (16-27 giugno); il programma giornaliero delle gare di scherma non è ancora noto.",
+      "sources": [
+        {
+          "label": "OA Sport – calendario scherma 2026-27",
+          "url": "https://www.oasport.it/2026/09/scherma-inizio-di-stagione-2026-27-anticipato-mondiali-in-uzbekistan-due-tappa-in-italia-tra-gp-e-coppa-del-mondo-tutte-le-date/"
+        },
+        {
+          "label": "Wikipedia – Giochi Europei 2027",
+          "url": "https://en.wikipedia.org/wiki/2027_European_Games"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "vela",
+      "competitionId": "americas-cup",
+      "date": "2027-06-16",
+      "time": null,
+      "timeTbd": true,
+      "title": "Louis Vuitton Cup – semifinali",
+      "home": null,
+      "away": null,
+      "phase": "Napoli",
+      "venue": "Golfo di Napoli (Bagnoli)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Semifinali degli sfidanti al meglio delle nove regate (16-20 giugno); le prime tre del round robin vi accedono direttamente, la quarta esce dallo spareggio del 12-13 giugno.",
+      "sources": [
+        {
+          "label": "OA Sport – calendario America's Cup 2027",
+          "url": "https://www.oasport.it/2026/09/calendario-americas-cup-2027-quando-iniziano-round-robin-semifinale-e-finale-a-napoli/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "golf",
+      "competitionId": "major-golf",
+      "date": "2027-06-17",
+      "time": null,
+      "timeTbd": true,
+      "title": "US Open – primo giro",
+      "home": null,
+      "away": null,
+      "phase": "Pebble Beach",
+      "venue": "Pebble Beach Golf Links, Pebble Beach (USA)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Primo giro di US Open 2027, uno dei quattro major del golf maschile.",
+      "sources": [
+        {
+          "label": "Sky Sports – calendario major 2027",
+          "url": "https://www.skysports.com/golf/news/12040/13563739/golf-majors-in-2027-schedule-dates-venues-for-the-open-us-open-ryder-cup-and-more"
+        },
+        {
+          "label": "PGA Tour – calendario 2027",
+          "url": "https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "golf",
+      "competitionId": "major-golf",
+      "date": "2027-06-20",
+      "time": null,
+      "timeTbd": true,
+      "title": "US Open – giro finale",
+      "home": null,
+      "away": null,
+      "phase": "Pebble Beach",
+      "venue": "Pebble Beach Golf Links, Pebble Beach (USA)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Giro finale di US Open 2027.",
+      "sources": [
+        {
+          "label": "Sky Sports – calendario major 2027",
+          "url": "https://www.skysports.com/golf/news/12040/13563739/golf-majors-in-2027-schedule-dates-venues-for-the-open-us-open-ryder-cup-and-more"
+        },
+        {
+          "label": "PGA Tour – calendario 2027",
+          "url": "https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "golf",
+      "competitionId": "open-italia-golf",
+      "date": "2027-06-24",
+      "time": null,
+      "timeTbd": true,
+      "title": "Open d'Italia – primo giro",
+      "home": null,
+      "away": null,
+      "phase": "Italia (sede da definire)",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "84° Open d'Italia (24-27 giugno), torneo del DP World Tour; la sede non è ancora stata annunciata.",
+      "sources": [
+        {
+          "label": "Golf News Net – calendario DP World Tour 2027",
+          "url": "https://thegolfnewsnet.com/golfnewsnetteam/2026/09/17/2027-dp-world-tour-schedule-tournaments-dates-purses-and-venues-144833/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "vela",
+      "competitionId": "americas-cup",
+      "date": "2027-06-26",
+      "time": null,
+      "timeTbd": true,
+      "title": "Louis Vuitton Cup – finale",
+      "home": null,
+      "away": null,
+      "phase": "Napoli",
+      "venue": "Golfo di Napoli (Bagnoli)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Finale degli sfidanti (26 giugno-4 luglio): vince chi arriva per primo a 7 punti e conquista il diritto di sfidare Team New Zealand.",
+      "sources": [
+        {
+          "label": "OA Sport – calendario America's Cup 2027",
+          "url": "https://www.oasport.it/2026/09/calendario-americas-cup-2027-quando-iniziano-round-robin-semifinale-e-finale-a-napoli/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "golf",
+      "competitionId": "open-italia-golf",
+      "date": "2027-06-27",
+      "time": null,
+      "timeTbd": true,
+      "title": "Open d'Italia – giro finale",
+      "home": null,
+      "away": null,
+      "phase": "Italia (sede da definire)",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Giro finale dell'Open d'Italia.",
+      "sources": [
+        {
+          "label": "Golf News Net – calendario DP World Tour 2027",
+          "url": "https://thegolfnewsnet.com/golfnewsnetteam/2026/09/17/2027-dp-world-tour-schedule-tournaments-dates-purses-and-venues-144833/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "multisport",
+      "competitionId": "giochi-europei-2027",
+      "date": "2027-06-27",
+      "time": null,
+      "timeTbd": true,
+      "title": "Giochi Europei – cerimonia di chiusura",
+      "home": null,
+      "away": null,
+      "phase": "Istanbul",
+      "venue": "Istanbul (Turchia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata dei Giochi Europei di Istanbul.",
+      "sources": [
+        {
+          "label": "Wikipedia – Giochi Europei 2027",
+          "url": "https://en.wikipedia.org/wiki/2027_European_Games"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tiro-con-l-arco",
+      "competitionId": "cdm-tiro-con-l-arco",
+      "date": "2027-07-06",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di tiro con l'arco – 4ª tappa",
+      "home": null,
+      "away": null,
+      "phase": "Madrid",
+      "venue": "Madrid (Spagna)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "4ª tappa della Hyundai Archery World Cup (6-11 luglio), arco olimpico e compound.",
+      "sources": [
+        {
+          "label": "World Archery – calendario internazionale 2027",
+          "url": "https://www.worldarchery.sport/fr/node/202517"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "taekwondo",
+      "competitionId": "mondiali-taekwondo",
+      "date": "2027-07-07",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": true,
+      "title": "Mondiali di taekwondo – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Astana",
+      "venue": "Astana (Kazakistan)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Primi Mondiali di taekwondo in Asia centrale. Date indicative (7-13 luglio secondo i calendari di settore), non ancora pubblicate da World Taekwondo.",
+      "sources": [
+        {
+          "label": "Astana Times – Mondiali di taekwondo 2027",
+          "url": "https://astanatimes.com/?p=107919"
+        },
+        {
+          "label": "AllSportDB – Mondiali di taekwondo 2027",
+          "url": "https://allsportdb.com/Events/2027-World-Taekwondo-Championships-21024"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "arrampicata",
+      "competitionId": "cdm-arrampicata",
+      "date": "2027-07-09",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di arrampicata – lead e speed",
+      "home": null,
+      "away": null,
+      "phase": "Chamonix",
+      "venue": "Chamonix (Francia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa di Coppa del Mondo (9-11 luglio).",
+      "sources": [
+        {
+          "label": "Lacrux – calendario World Climbing 2027",
+          "url": "https://www.lacrux.com/en/competition/World-Cups--World-Championships--Olympic-qualification%3A-World-Climbing-presents-its-2027-season-calendar./"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "vela",
+      "competitionId": "americas-cup",
+      "date": "2027-07-10",
+      "time": null,
+      "timeTbd": true,
+      "title": "America's Cup – Match, prima regata",
+      "home": null,
+      "away": null,
+      "phase": "Napoli",
+      "venue": "Golfo di Napoli (Bagnoli)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Prima regata del Match tra il defender Emirates Team New Zealand e il vincitore della Louis Vuitton Cup, al meglio delle 13 regate (vince chi arriva a 7).",
+      "sources": [
+        {
+          "label": "OA Sport – calendario America's Cup 2027",
+          "url": "https://www.oasport.it/2026/09/calendario-americas-cup-2027-quando-iniziano-round-robin-semifinale-e-finale-a-napoli/"
+        },
+        {
+          "label": "Fanpage – prima regata del Match il 10 luglio 2027",
+          "url": "https://www.fanpage.it/napoli/americas-cup-a-napoli-la-prima-regata-il-10-luglio-2027/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "badminton",
+      "competitionId": "mondiali-badminton",
+      "date": "2027-07-14",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di badminton – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Mississauga",
+      "venue": "Mississauga (Canada)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali BWF (14-25 luglio), per la prima volta con formula olimpica: fase a gironi e poi eliminazione diretta in tutte e cinque le specialità.",
+      "sources": [
+        {
+          "label": "MyKhel – Mondiali BWF 2027 a Mississauga",
+          "url": "https://www.mykhel.com/badminton/new-delhi-to-host-thomas-and-uber-cup-finals-2028-canada-to-host-bwf-wc-2027-460081.html"
+        },
+        {
+          "label": "Bernama – sedi BWF 2027",
+          "url": "https://bernama.com/en/news.php?id=2639823"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "golf",
+      "competitionId": "major-golf",
+      "date": "2027-07-15",
+      "time": null,
+      "timeTbd": true,
+      "title": "The Open Championship – primo giro",
+      "home": null,
+      "away": null,
+      "phase": "St Andrews",
+      "venue": "Old Course, St Andrews (Scozia)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Primo giro di The Open Championship 2027, uno dei quattro major del golf maschile.",
+      "sources": [
+        {
+          "label": "Sky Sports – calendario major 2027",
+          "url": "https://www.skysports.com/golf/news/12040/13563739/golf-majors-in-2027-schedule-dates-venues-for-the-open-us-open-ryder-cup-and-more"
+        },
+        {
+          "label": "PGA Tour – calendario 2027",
+          "url": "https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tiro-a-segno",
+      "competitionId": "cdm-tiro-a-segno",
+      "date": "2027-07-15",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo ISSF carabina e pistola",
+      "home": null,
+      "away": null,
+      "phase": "Baku",
+      "venue": "Baku (Azerbaigian)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa di Coppa del Mondo di carabina e pistola (15-23 luglio).",
+      "sources": [
+        {
+          "label": "ISSF – calendario competizioni 2027",
+          "url": "https://www.issf-sports.org/news/4846"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "golf",
+      "competitionId": "major-golf",
+      "date": "2027-07-18",
+      "time": null,
+      "timeTbd": true,
+      "title": "The Open Championship – giro finale",
+      "home": null,
+      "away": null,
+      "phase": "St Andrews",
+      "venue": "Old Course, St Andrews (Scozia)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Giro finale di The Open Championship 2027.",
+      "sources": [
+        {
+          "label": "Sky Sports – calendario major 2027",
+          "url": "https://www.skysports.com/golf/news/12040/13563739/golf-majors-in-2027-schedule-dates-venues-for-the-open-us-open-ryder-cup-and-more"
+        },
+        {
+          "label": "PGA Tour – calendario 2027",
+          "url": "https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "vela",
+      "competitionId": "americas-cup",
+      "date": "2027-07-18",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": true,
+      "title": "America's Cup – Match, ultima giornata in programma",
+      "home": null,
+      "away": null,
+      "phase": "Napoli",
+      "venue": "Golfo di Napoli (Bagnoli)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata prevista del Match (la conclusione dipende dal punteggio).",
+      "sources": [
+        {
+          "label": "OA Sport – calendario America's Cup 2027",
+          "url": "https://www.oasport.it/2026/09/calendario-americas-cup-2027-quando-iniziano-round-robin-semifinale-e-finale-a-napoli/"
+        },
+        {
+          "label": "Fanpage – prima regata del Match il 10 luglio 2027",
+          "url": "https://www.fanpage.it/napoli/americas-cup-a-napoli-la-prima-regata-il-10-luglio-2027/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "scherma",
+      "competitionId": "mondiali-scherma",
+      "date": "2027-07-20",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di scherma – inizio (qualificazioni)",
+      "home": null,
+      "away": null,
+      "phase": "Tashkent",
+      "venue": "Tashkent (Uzbekistan)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Si aprono i Mondiali 2027 in Uzbekistan: i primi tre giorni (20-22 luglio) sono dedicati alle qualificazioni.",
+      "sources": [
+        {
+          "label": "OA Sport – calendario scherma 2026-27",
+          "url": "https://www.oasport.it/2026/09/scherma-inizio-di-stagione-2026-27-anticipato-mondiali-in-uzbekistan-due-tappa-in-italia-tra-gp-e-coppa-del-mondo-tutte-le-date/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "vela",
+      "competitionId": "mondiali-vela",
+      "date": "2027-07-22",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di vela classi olimpiche (doppi) – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Gdynia",
+      "venue": "Gdynia (Polonia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Seconda parte dei Mondiali World Sailing (22 luglio-1 agosto) con le discipline in doppio: 49er, 49erFX, 470 misto e Nacra 17.",
+      "sources": [
+        {
+          "label": "World Sailing – date dei Mondiali 2027",
+          "url": "https://www.sailing.org/2026/04/01/world-sailing-championship-dates-confirmed-to-set-up-a-great-year-of-sailing/"
+        },
+        {
+          "label": "Sail-World – date World Sailing Championships 2027",
+          "url": "https://www.sail-world.com/news/294923/2027-World-Sailing-Championship-dates-confirmed"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "scherma",
+      "competitionId": "mondiali-scherma",
+      "date": "2027-07-23",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di scherma – prime finali",
+      "home": null,
+      "away": null,
+      "phase": "Tashkent",
+      "venue": "Tashkent (Uzbekistan)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Dal 23 luglio iniziano le giornate di finali individuali e a squadre, valide anche per la qualificazione olimpica a Los Angeles 2028.",
+      "sources": [
+        {
+          "label": "OA Sport – calendario scherma 2026-27",
+          "url": "https://www.oasport.it/2026/09/scherma-inizio-di-stagione-2026-27-anticipato-mondiali-in-uzbekistan-due-tappa-in-italia-tra-gp-e-coppa-del-mondo-tutte-le-date/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "badminton",
+      "competitionId": "mondiali-badminton",
+      "date": "2027-07-25",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di badminton – finali",
+      "home": null,
+      "away": null,
+      "phase": "Mississauga",
+      "venue": "Mississauga (Canada)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Giornata conclusiva dei Mondiali di Mississauga.",
+      "sources": [
+        {
+          "label": "MyKhel – Mondiali BWF 2027 a Mississauga",
+          "url": "https://www.mykhel.com/badminton/new-delhi-to-host-thomas-and-uber-cup-finals-2028-canada-to-host-bwf-wc-2027-460081.html"
+        },
+        {
+          "label": "Bernama – sedi BWF 2027",
+          "url": "https://bernama.com/en/news.php?id=2639823"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "scherma",
+      "competitionId": "mondiali-scherma",
+      "date": "2027-07-28",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di scherma – ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Tashkent",
+      "venue": "Tashkent (Uzbekistan)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata di medaglie dei Mondiali di Tashkent.",
+      "sources": [
+        {
+          "label": "OA Sport – calendario scherma 2026-27",
+          "url": "https://www.oasport.it/2026/09/scherma-inizio-di-stagione-2026-27-anticipato-mondiali-in-uzbekistan-due-tappa-in-italia-tra-gp-e-coppa-del-mondo-tutte-le-date/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "equitazione",
+      "competitionId": "europei-equitazione",
+      "date": "2027-08-01",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": true,
+      "title": "Europei di salto ostacoli – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Waregem",
+      "venue": "Waregem (Belgio)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Europei di salto ostacoli assegnati dalla FEI a Waregem per la prima metà di agosto; date indicative (1-8 agosto) da confermare.",
+      "sources": [
+        {
+          "label": "Horsesport – assegnazioni FEI 2027-2028",
+          "url": "https://horsesport.com/horse-news/major-finals-championships-allocated-2027-2028/"
+        },
+        {
+          "label": "AllSportDB – Europei salto ostacoli 2027",
+          "url": "https://allsportdb.com/Events/2027-Equestrian-European-Championships-Show-Jumping-19324"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "multisport",
+      "competitionId": "universiadi-2027",
+      "date": "2027-08-01",
+      "time": null,
+      "timeTbd": true,
+      "title": "Universiadi – cerimonia di apertura",
+      "home": null,
+      "away": null,
+      "phase": "Daejeon",
+      "venue": "Daejeon World Cup Stadium, Daejeon (Corea del Sud)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Al via i FISU World University Games di Chungcheong (1-12 agosto): 18 sport in quattro città e province coreane.",
+      "sources": [
+        {
+          "label": "Wikipedia – Universiadi 2027",
+          "url": "https://en.wikipedia.org/wiki/2027_Summer_World_University_Games"
+        },
+        {
+          "label": "FISU – un anno a Chungcheong 2027",
+          "url": "https://www.fisu.net/2026/07/31/one-year-to-go-until-chungcheong-opens-the-fisu-summer-games/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "vela",
+      "competitionId": "mondiali-vela",
+      "date": "2027-08-01",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di vela classi olimpiche (doppi) – ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Gdynia",
+      "venue": "Gdynia (Polonia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata della tappa di Gdynia dei Mondiali World Sailing.",
+      "sources": [
+        {
+          "label": "World Sailing – date dei Mondiali 2027",
+          "url": "https://www.sailing.org/2026/04/01/world-sailing-championship-dates-confirmed-to-set-up-a-great-year-of-sailing/"
+        },
+        {
+          "label": "Sail-World – date World Sailing Championships 2027",
+          "url": "https://www.sail-world.com/news/294923/2027-World-Sailing-Championship-dates-confirmed"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "multisport",
+      "competitionId": "universiadi-2027",
+      "date": "2027-08-12",
+      "time": null,
+      "timeTbd": true,
+      "title": "Universiadi – cerimonia di chiusura",
+      "home": null,
+      "away": null,
+      "phase": "Sejong",
+      "venue": "Sejong Central Park, Sejong (Corea del Sud)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Chiusura delle Universiadi estive 2027.",
+      "sources": [
+        {
+          "label": "Wikipedia – Universiadi 2027",
+          "url": "https://en.wikipedia.org/wiki/2027_Summer_World_University_Games"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "arrampicata",
+      "competitionId": "mondiali-arrampicata",
+      "date": "2027-08-13",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di arrampicata – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Brno",
+      "venue": "Arena Brno, Brno (Repubblica Ceca)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali di boulder, lead e speed (e paraclimbing), evento di qualificazione olimpica a Los Angeles 2028.",
+      "sources": [
+        {
+          "label": "Lacrux – calendario World Climbing 2027",
+          "url": "https://www.lacrux.com/en/competition/World-Cups--World-Championships--Olympic-qualification%3A-World-Climbing-presents-its-2027-season-calendar./"
+        },
+        {
+          "label": "World Climbing – Mondiali 2027 a Brno",
+          "url": "https://www.worldclimbing.com/news/2027-world-championships-to-be-held-in-brno-czechia"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "pentathlon-moderno",
+      "competitionId": "mondiali-pentathlon-moderno",
+      "date": "2027-08-17",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": true,
+      "title": "Mondiali di pentathlon moderno – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Budapest",
+      "venue": "Budapest (Ungheria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "I Mondiali UIPM tornano a Budapest, che ospita anche la finale di Coppa del Mondo. Date indicative (17-23 agosto) non ancora ufficializzate dalla UIPM.",
+      "sources": [
+        {
+          "label": "UIPM – sedi 2027 (Mondiali a Budapest)",
+          "url": "https://www.uipmworld.org/node/197921"
+        },
+        {
+          "label": "AllSportDB – Mondiali pentathlon 2027",
+          "url": "https://allsportdb.com/Events/2027-Modern-Pentathlon-World-Championships-21222"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "equitazione",
+      "competitionId": "europei-equitazione",
+      "date": "2027-08-18",
+      "time": null,
+      "timeTbd": true,
+      "title": "Europei di dressage – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Vejle",
+      "venue": "Randbøl Dressage Academy, Vejle (Danimarca)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Europei di dressage e para-dressage dal 18 al 22 agosto.",
+      "sources": [
+        {
+          "label": "Eurodressage – Europei dressage Vejle 2027",
+          "url": "https://eurodressage.com/2026/08/19/european-dressage-championships-vejle-2027-opens-registration-exclusive-ticket-presale"
+        },
+        {
+          "label": "Horsesport – assegnazioni FEI 2027-2028",
+          "url": "https://horsesport.com/horse-news/major-finals-championships-allocated-2027-2028/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "arrampicata",
+      "competitionId": "mondiali-arrampicata",
+      "date": "2027-08-21",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": true,
+      "title": "Mondiali di arrampicata – ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Brno",
+      "venue": "Arena Brno, Brno (Repubblica Ceca)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Giornata conclusiva dei Mondiali di Brno (la data di chiusura è indicata tra il 21 e il 22 agosto).",
+      "sources": [
+        {
+          "label": "Lacrux – calendario World Climbing 2027",
+          "url": "https://www.lacrux.com/en/competition/World-Cups--World-Championships--Olympic-qualification%3A-World-Climbing-presents-its-2027-season-calendar./"
+        },
+        {
+          "label": "World Climbing – Mondiali 2027 a Brno",
+          "url": "https://www.worldclimbing.com/news/2027-world-championships-to-be-held-in-brno-czechia"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "canottaggio",
+      "competitionId": "mondiali-canottaggio",
+      "date": "2027-08-23",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di canottaggio – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Lucerna",
+      "venue": "Rotsee, Lucerna (Svizzera)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Al via i Mondiali sul Rotsee (23-29 agosto), principale evento di qualificazione per Los Angeles 2028: qui si assegna gran parte delle carte olimpiche.",
+      "sources": [
+        {
+          "label": "Lucerne Regatta – Mondiali di canottaggio 2027",
+          "url": "https://www.lucerneregatta.com/en/world-rowing-championships-2027"
+        },
+        {
+          "label": "World Rowing – Mondiali 2027 a Lucerna",
+          "url": "https://worldrowing.com/2024/11/16/the-world-rowing-congress-attributes-the-2027-world-rowing-championships-to-lucerne-switzerland/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "canottaggio",
+      "competitionId": "mondiali-canottaggio",
+      "date": "2027-08-29",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di canottaggio – finali",
+      "home": null,
+      "away": null,
+      "phase": "Lucerna",
+      "venue": "Rotsee, Lucerna (Svizzera)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata di finali dei Mondiali di Lucerna.",
+      "sources": [
+        {
+          "label": "Lucerne Regatta – Mondiali di canottaggio 2027",
+          "url": "https://www.lucerneregatta.com/en/world-rowing-championships-2027"
+        },
+        {
+          "label": "World Rowing – Mondiali 2027 a Lucerna",
+          "url": "https://worldrowing.com/2024/11/16/the-world-rowing-congress-attributes-the-2027-world-rowing-championships-to-lucerne-switzerland/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tiro-a-volo",
+      "competitionId": "cdm-tiro-a-volo",
+      "date": "2027-09-03",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo ISSF di tiro a volo",
+      "home": null,
+      "away": null,
+      "phase": "Hangzhou",
+      "venue": "Hangzhou (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima tappa di Coppa del Mondo shotgun (3-12 settembre) prima dei Mondiali.",
+      "sources": [
+        {
+          "label": "ISSF – calendario competizioni 2027",
+          "url": "https://www.issf-sports.org/news/4846"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "arrampicata",
+      "competitionId": "cdm-arrampicata",
+      "date": "2027-09-07",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di arrampicata – boulder e speed",
+      "home": null,
+      "away": null,
+      "phase": "Los Angeles",
+      "venue": "Los Angeles (USA)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa di Coppa del Mondo (7-12 settembre). Tappa nella città olimpica del 2028.",
+      "sources": [
+        {
+          "label": "Lacrux – calendario World Climbing 2027",
+          "url": "https://www.lacrux.com/en/competition/World-Cups--World-Championships--Olympic-qualification%3A-World-Climbing-presents-its-2027-season-calendar./"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "canoa",
+      "competitionId": "mondiali-canoa",
+      "date": "2027-09-08",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": true,
+      "title": "Mondiali di canoa slalom – inizio",
+      "home": null,
+      "away": null,
+      "phase": "La Seu d'Urgell",
+      "venue": "Parc Olímpic del Segre, La Seu d'Urgell (Spagna)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali senior di canoa slalom, indicati dall'8 al 12 settembre in un calendario ancora provvisorio.",
+      "sources": [
+        {
+          "label": "Paddle UK – calendario internazionale slalom (10/8/2026)",
+          "url": "https://www.canoeslalom.co.uk/wp-content/uploads/2026/08/Paddle-UK-Canoe-Slalom-Kayak-Cross-International-Panel-Statement-10.8.26.pdf"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "triathlon",
+      "competitionId": "mondiali-triathlon",
+      "date": "2027-09-08",
+      "time": null,
+      "timeTbd": true,
+      "title": "Finali mondiali di triathlon (WTCS Grand Final) – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Amburgo",
+      "venue": "Amburgo (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Settimana delle finali mondiali (8-12 settembre): la Grand Final WTCS assegna i titoli élite su distanza sprint, olimpica e staffetta mista.",
+      "sources": [
+        {
+          "label": "World Triathlon – Finali mondiali Amburgo 2027",
+          "url": "https://triathlon.org/news/save-the-date-2027-hamburg-world-triathlon-championship-finals-scheduled"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "lotta",
+      "competitionId": "mondiali-lotta",
+      "date": "2027-09-11",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di lotta – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Las Vegas",
+      "venue": "Thomas & Mack Center, Las Vegas (USA)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Al via i Mondiali senior (11-19 settembre) nella città che un anno dopo vedrà le Olimpiadi: primo evento di qualificazione olimpica a Los Angeles 2028.",
+      "sources": [
+        {
+          "label": "National Wrestling Hall of Fame – Mondiali Las Vegas 11-19 settembre 2027",
+          "url": "https://nwhof.org/news/u-s-to-host-world-championships-in-las-vegas-september-11-19-2027"
+        },
+        {
+          "label": "UWW – Las Vegas sede dei Mondiali 2027",
+          "url": "https://uww.org/article/las-vegas-host-2027-world-championships"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "triathlon",
+      "competitionId": "mondiali-triathlon",
+      "date": "2027-09-12",
+      "time": null,
+      "timeTbd": true,
+      "title": "Finali mondiali di triathlon (WTCS Grand Final) – ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Amburgo",
+      "venue": "Amburgo (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata delle finali mondiali di Amburgo.",
+      "sources": [
+        {
+          "label": "World Triathlon – Finali mondiali Amburgo 2027",
+          "url": "https://triathlon.org/news/save-the-date-2027-hamburg-world-triathlon-championship-finals-scheduled"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "equitazione",
+      "competitionId": "europei-equitazione",
+      "date": "2027-09-15",
+      "time": null,
+      "timeTbd": true,
+      "title": "Europei di concorso completo – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Avenches",
+      "venue": "Avenches (Svizzera)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Europei senior di completo dal 15 al 19 settembre.",
+      "sources": [
+        {
+          "label": "An Eventful Life – Europei completo 2027",
+          "url": "https://www.an-eventful-life.com.au/ukeurope/fei-eventing-european-championships-2027-confirmed"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "ginnastica",
+      "competitionId": "mondiali-ginnastica",
+      "date": "2027-09-15",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di ginnastica ritmica – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Baku",
+      "venue": "Baku (Azerbaigian)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Al via i Mondiali di ritmica (15-19 settembre), terza edizione organizzata in Azerbaigian, nell'anno che precede Los Angeles 2028.",
+      "sources": [
+        {
+          "label": "World Gymnastics – calendario",
+          "url": "https://www.gymnastics.sport/site/?id=17924"
+        },
+        {
+          "label": "AZTV – Baku ospita i Mondiali di ritmica 2027",
+          "url": "https://aztv.az/en/news/24740/baku-to-host-rhythmic-gymnastics-world-championships-in-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "golf",
+      "competitionId": "ryder-cup",
+      "date": "2027-09-17",
+      "time": null,
+      "timeTbd": true,
+      "title": "Ryder Cup – prima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Adare Manor",
+      "venue": "Adare Manor, Limerick (Irlanda)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Edizione del centenario della sfida Europa-Stati Uniti (gare 17-19 settembre), per la prima volta nella Repubblica d'Irlanda dal 2006.",
+      "sources": [
+        {
+          "label": "Ryder Cup – Adare Manor 2027",
+          "url": "https://www.rydercup.com/future-venues/2027"
+        },
+        {
+          "label": "Irish Times – date Ryder Cup 2027",
+          "url": "https://www.irishtimes.com/sport/golf/2025/05/28/dates-for-the-2027-ryder-cup-in-adare-manor-confirmed"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "ginnastica",
+      "competitionId": "mondiali-ginnastica",
+      "date": "2027-09-19",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di ginnastica ritmica – ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Baku",
+      "venue": "Baku (Azerbaigian)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata dei Mondiali di ritmica di Baku.",
+      "sources": [
+        {
+          "label": "World Gymnastics – calendario",
+          "url": "https://www.gymnastics.sport/site/?id=17924"
+        },
+        {
+          "label": "AZTV – Baku ospita i Mondiali di ritmica 2027",
+          "url": "https://aztv.az/en/news/24740/baku-to-host-rhythmic-gymnastics-world-championships-in-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "golf",
+      "competitionId": "ryder-cup",
+      "date": "2027-09-19",
+      "time": null,
+      "timeTbd": true,
+      "title": "Ryder Cup – singoli",
+      "home": null,
+      "away": null,
+      "phase": "Adare Manor",
+      "venue": "Adare Manor, Limerick (Irlanda)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Giornata conclusiva con i singoli della Ryder Cup del centenario.",
+      "sources": [
+        {
+          "label": "Ryder Cup – Adare Manor 2027",
+          "url": "https://www.rydercup.com/future-venues/2027"
+        },
+        {
+          "label": "Irish Times – date Ryder Cup 2027",
+          "url": "https://www.irishtimes.com/sport/golf/2025/05/28/dates-for-the-2027-ryder-cup-in-adare-manor-confirmed"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "lotta",
+      "competitionId": "mondiali-lotta",
+      "date": "2027-09-19",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di lotta – ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Las Vegas",
+      "venue": "Thomas & Mack Center, Las Vegas (USA)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata dei Mondiali di Las Vegas.",
+      "sources": [
+        {
+          "label": "National Wrestling Hall of Fame – Mondiali Las Vegas 11-19 settembre 2027",
+          "url": "https://nwhof.org/news/u-s-to-host-world-championships-in-las-vegas-september-11-19-2027"
+        },
+        {
+          "label": "UWW – Las Vegas sede dei Mondiali 2027",
+          "url": "https://uww.org/article/las-vegas-host-2027-world-championships"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sollevamento-pesi",
+      "competitionId": "mondiali-sollevamento-pesi",
+      "date": "2027-09-20",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": true,
+      "title": "Mondiali di sollevamento pesi – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Yerevan",
+      "venue": "Yerevan (Armenia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali IWF 2027 assegnati a Yerevan, nel ciclo di qualificazione verso Los Angeles 2028. Date indicative (20 settembre-3 ottobre) da calendari non ufficiali.",
+      "sources": [
+        {
+          "label": "IWF – Mondiali 2027 assegnati all'Armenia",
+          "url": "https://iwf.sport/2024/03/29/iwf-allocates-its-world-championships-in-2027-to-armenia-and-in-2028-to-venezuela/"
+        },
+        {
+          "label": "AllSportDB – Mondiali di pesistica 2027",
+          "url": "https://allsportdb.com/Events/2027-World-Weightlifting-Championships-21517"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tiro-con-l-arco",
+      "competitionId": "mondiali-tiro-con-l-arco",
+      "date": "2027-09-20",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di tiro con l'arco – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Medellín",
+      "venue": "Medellín (Colombia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Primi Mondiali di tiro con l'arco in Sud America (20-27 settembre).",
+      "sources": [
+        {
+          "label": "World Archery – calendario internazionale 2027",
+          "url": "https://www.worldarchery.sport/fr/node/202517"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tiro-a-volo",
+      "competitionId": "mondiali-tiro-a-volo",
+      "date": "2027-09-23",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di tiro a volo – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Il Cairo",
+      "venue": "Il Cairo (Egitto)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Al via il Mondiale shotgun (23 settembre-2 ottobre), valido come evento di qualificazione olimpica per Los Angeles 2028.",
+      "sources": [
+        {
+          "label": "ISSF – calendario competizioni 2027",
+          "url": "https://www.issf-sports.org/news/4846"
+        },
+        {
+          "label": "ISSF – Mondiale Daegu 2027",
+          "url": "https://issf-sports.org/news/5176"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "arrampicata",
+      "competitionId": "cdm-arrampicata",
+      "date": "2027-09-24",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di arrampicata – boulder",
+      "home": null,
+      "away": null,
+      "phase": "Parigi",
+      "venue": "Parigi (Francia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa di Coppa del Mondo (24-26 settembre). Ultima tappa della stagione.",
+      "sources": [
+        {
+          "label": "Lacrux – calendario World Climbing 2027",
+          "url": "https://www.lacrux.com/en/competition/World-Cups--World-Championships--Olympic-qualification%3A-World-Climbing-presents-its-2027-season-calendar./"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tiro-con-l-arco",
+      "competitionId": "mondiali-tiro-con-l-arco",
+      "date": "2027-09-27",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di tiro con l'arco – ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Medellín",
+      "venue": "Medellín (Colombia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata dei Mondiali di Medellín.",
+      "sources": [
+        {
+          "label": "World Archery – calendario internazionale 2027",
+          "url": "https://www.worldarchery.sport/fr/node/202517"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "ginnastica",
+      "competitionId": "mondiali-ginnastica",
+      "date": "2027-09-28",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": true,
+      "title": "Mondiali di ginnastica artistica – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Chengdu",
+      "venue": "Chengdu (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Iniziano i 55i Mondiali di artistica a Chengdu. Le fonti riportano date leggermente diverse (28 settembre-6 ottobre secondo Xinhua/Chengdu; il calendario FIG indica fine settembre-inizio ottobre).",
+      "sources": [
+        {
+          "label": "GoChengdu – Mondiali di artistica 2027",
+          "url": "https://www.gochengdu.cn/article/news/4243"
+        },
+        {
+          "label": "ASOIF – Cina sede dei Mondiali di artistica 2027",
+          "url": "https://www.asoif.com/news/china-will-host-2027-artistic-gymnastics-world-championships"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "cricket",
+      "competitionId": "mondiali-cricket",
+      "date": "2027-10-02",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di cricket ODI – partita inaugurale",
+      "home": null,
+      "away": null,
+      "phase": "Windhoek",
+      "venue": "Namibia Cricket Ground, Windhoek (Namibia)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Si apre la Coppa del Mondo ODI 2027 (2 ottobre-21 novembre) ospitata da Sudafrica, Zimbabwe e Namibia.",
+      "sources": [
+        {
+          "label": "Wikipedia – 2027 Cricket World Cup",
+          "url": "https://en.wikipedia.org/wiki/2027_Cricket_World_Cup"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tiro-a-volo",
+      "competitionId": "mondiali-tiro-a-volo",
+      "date": "2027-10-02",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di tiro a volo – ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Il Cairo",
+      "venue": "Il Cairo (Egitto)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata del Mondiale shotgun del Cairo.",
+      "sources": [
+        {
+          "label": "ISSF – calendario competizioni 2027",
+          "url": "https://www.issf-sports.org/news/4846"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tiro-a-segno",
+      "competitionId": "cdm-tiro-a-segno",
+      "date": "2027-10-05",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo ISSF carabina e pistola",
+      "home": null,
+      "away": null,
+      "phase": "Roma",
+      "venue": "Roma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa italiana di Coppa del Mondo di carabina e pistola (5-14 ottobre).",
+      "sources": [
+        {
+          "label": "ISSF – calendario competizioni 2027",
+          "url": "https://www.issf-sports.org/news/4846"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "ginnastica",
+      "competitionId": "mondiali-ginnastica",
+      "date": "2027-10-06",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": true,
+      "title": "Mondiali di ginnastica artistica – ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Chengdu",
+      "venue": "Chengdu (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata dei Mondiali di artistica di Chengdu (data da confermare in via definitiva dalla FIG).",
+      "sources": [
+        {
+          "label": "GoChengdu – Mondiali di artistica 2027",
+          "url": "https://www.gochengdu.cn/article/news/4243"
+        },
+        {
+          "label": "ASOIF – Cina sede dei Mondiali di artistica 2027",
+          "url": "https://www.asoif.com/news/china-will-host-2027-artistic-gymnastics-world-championships"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tiro-a-segno",
+      "competitionId": "mondiali-tiro-a-segno",
+      "date": "2027-10-28",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di tiro a segno – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Daegu",
+      "venue": "Daegu (Corea del Sud)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Al via il Mondiale carabina/pistola/bersaglio mobile (28 ottobre-9 novembre), che comprende anche le gare a 300 metri ed è valido per la qualificazione olimpica a Los Angeles 2028.",
+      "sources": [
+        {
+          "label": "ISSF – calendario competizioni 2027",
+          "url": "https://www.issf-sports.org/news/4846"
+        },
+        {
+          "label": "ISSF – Mondiale Daegu 2027",
+          "url": "https://issf-sports.org/news/5176"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tiro-a-segno",
+      "competitionId": "mondiali-tiro-a-segno",
+      "date": "2027-11-09",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di tiro a segno – ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Daegu",
+      "venue": "Daegu (Corea del Sud)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata del Mondiale carabina e pistola di Daegu.",
+      "sources": [
+        {
+          "label": "ISSF – calendario competizioni 2027",
+          "url": "https://www.issf-sports.org/news/4846"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "golf",
+      "competitionId": "dp-world-tour",
+      "date": "2027-11-14",
+      "time": null,
+      "timeTbd": true,
+      "title": "DP World Tour Championship – giro finale",
+      "home": null,
+      "away": null,
+      "phase": "Dubai",
+      "venue": "Jumeirah Golf Estates (Earth Course), Dubai (EAU)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Giro finale del torneo conclusivo della stagione del DP World Tour (11-14 novembre), che assegna la Race to Dubai.",
+      "sources": [
+        {
+          "label": "Golf News Net – calendario DP World Tour 2027",
+          "url": "https://thegolfnewsnet.com/golfnewsnetteam/2026/09/17/2027-dp-world-tour-schedule-tournaments-dates-purses-and-venues-144833/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "cricket",
+      "competitionId": "mondiali-cricket",
+      "date": "2027-11-21",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di cricket ODI – finale",
+      "home": null,
+      "away": null,
+      "phase": "Johannesburg",
+      "venue": "Wanderers Stadium, Johannesburg (Sudafrica)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Finale della Coppa del Mondo ODI 2027.",
+      "sources": [
+        {
+          "label": "Wikipedia – 2027 Cricket World Cup",
+          "url": "https://en.wikipedia.org/wiki/2027_Cricket_World_Cup"
+        }
+      ],
+      "result": null
+    }
+  ]
+}

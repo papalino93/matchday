@@ -1,0 +1,4901 @@
+{
+  "generatedAt": "2026-12-12T21:00:00+01:00",
+  "notes": "Dati presi soprattutto dai calendari ufficiali: API LBA, API EuroLeague/EuroCup, legavolley.it, legavolleyfemminile.it, CEV. Le 4 gare LBA del 12/12 e Chieri-Scandicci (A1F, 12/12 20:45) erano in corso alla generazione: result null. Il budget di ricerca web si è esaurito durante il lavoro, per cui alcune verifiche (canali TV di Champions volley e Mondiale per club) non sono state completate. Lacune: (1) NBA Natale: orari convertiti da ET (+6h); canali italiani non pubblicati per partita (in stagione l'NBA è su Sky Sport/NOW), tv vuota. Altre partite NBA con italiani (Fontecchio, Miami Heat) non incluse perché poco rilevanti. (2) Champions League volley: tv vuota; la pagina broadcaster CEV indica per l'Italia sia DAZN sia Sky senza dettaglio per partita. Fase a gironi femminile: nel periodo solo la 3ª giornata (16-17/12); maschile: 2ª giornata (5-7/1). CEV Cup/Challenge Cup (Piacenza, Modena) escluse. (3) Mondiale per club maschile (Polonia, 15-20/12): Corriere dello Sport indicava 10-15/12, ma Lega Volley e Tuttosport (più recenti) danno 15-20/12, e si sono usate queste date; tv non verificata; semifinale di Perugia senza orario (15:00 o 18:30). Il Mondiale per club femminile 2026 non è stato trovato/verificato; Cuneo-Conegliano di A1 (1ª ritorno) è rinviata al 20/01/2027. (4) Coppa Italia SuperLega 2026/27: calendario non ancora definito dalla Lega. (5) Superlega/A1: per gli italiani nelle squadre la Lega elenca anche streaming esteri, omessi; inclusi solo DAZN, VBTV, Rai. (6) Nessuna partita delle Nazionali di basket o volley nel periodo. (7) EuroCup: incluse tutte le gare delle 6 italiane; TV Sky/NOW come da accordo di esclusiva (le italiane sono in diretta su Sky e NOW), senza canale specifico per partita.",
+  "newCompetitions": [
+    {
+      "id": "eurocup",
+      "name": "EuroCup",
+      "sportId": "basket",
+      "tier": 1
+    },
+    {
+      "id": "coppa-italia-volley-femminile",
+      "name": "Coppa Italia A1 femminile volley",
+      "sportId": "volley",
+      "tier": 1
+    },
+    {
+      "id": "mondiale-club-volley",
+      "name": "Mondiale per club di volley",
+      "sportId": "volley",
+      "tier": 1
+    }
+  ],
+  "events": [
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2026-12-12",
+      "time": "20:00",
+      "title": "Trento – Tortona",
+      "home": "Trento",
+      "away": "Tortona",
+      "phase": "11ª giornata",
+      "venue": "BTS Arena, Trento",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "11ª giornata della Serie A di basket: Trento ospita Tortona (BTS Arena, Trento).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25444"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2026-12-12",
+      "time": "20:30",
+      "title": "BC Roma – Napoli",
+      "home": "BC Roma",
+      "away": "Napoli",
+      "phase": "11ª giornata",
+      "venue": "Palazzetto dello Sport, Roma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "11ª giornata della Serie A di basket: BC Roma ospita Napoli (Palazzetto dello Sport, Roma).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25441"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2026-12-12",
+      "time": "20:30",
+      "title": "Verona – Cantù",
+      "home": "Verona",
+      "away": "Cantù",
+      "phase": "11ª giornata",
+      "venue": "Pala MAGIS, Verona",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "11ª giornata della Serie A di basket: Verona ospita Cantù (Pala MAGIS, Verona).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25442"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2026-12-12",
+      "time": "20:45",
+      "title": "Scafati – Reyer Venezia",
+      "home": "Scafati",
+      "away": "Reyer Venezia",
+      "phase": "11ª giornata",
+      "venue": "Beta Ricambi Arena PalaMangano, Scafati",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "11ª giornata della Serie A di basket: Scafati ospita Reyer Venezia (Beta Ricambi Arena PalaMangano, Scafati).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25446"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2026-12-12",
+      "time": "20:45",
+      "title": "Chieri – Scandicci",
+      "home": "Chieri",
+      "away": "Scandicci",
+      "phase": "1ª giornata di ritorno",
+      "venue": "Palafenera, Chieri",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Prima giornata del girone di ritorno della Serie A1 femminile: Chieri ospita Scandicci.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748073/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2026-12-13",
+      "time": "12:00",
+      "title": "Olimpia Milano – Reggio Emilia",
+      "home": "Olimpia Milano",
+      "away": "Reggio Emilia",
+      "phase": "11ª giornata",
+      "venue": "Unipol Forum, Assago",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        },
+        {
+          "name": "Sky Sport Basket",
+          "free": false
+        },
+        {
+          "name": "Sky Sport Uno",
+          "free": false
+        }
+      ],
+      "description": "11ª giornata della Serie A di basket: Olimpia Milano ospita Reggio Emilia (Unipol Forum, Assago). Partita scelta per la diretta su Sky Sport Basket.",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25443"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2026-12-13",
+      "time": "12:00",
+      "title": "Varese – Maxima Roma",
+      "home": "Varese",
+      "away": "Maxima Roma",
+      "phase": "11ª giornata",
+      "venue": "Itelyum Arena, Varese",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "11ª giornata della Serie A di basket: Varese ospita Maxima Roma (Itelyum Arena, Varese).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25447"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2026-12-13",
+      "time": "16:00",
+      "title": "Macerata – Bergamo",
+      "home": "Macerata",
+      "away": "Bergamo",
+      "phase": "1ª giornata di ritorno",
+      "venue": "Fontescodella, Macerata",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Prima giornata del girone di ritorno della Serie A1 femminile: Macerata ospita Bergamo.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748077/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "superlega",
+      "date": "2026-12-13",
+      "time": "16:00",
+      "title": "Verona – Padova",
+      "home": "Verona",
+      "away": "Padova",
+      "phase": "10ª giornata di andata",
+      "venue": "Pala MAGIS, Verona",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "10ª giornata di andata di SuperLega: Verona ospita Padova.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – calendario SuperLega",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=1&IdSquadra=0"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2026-12-13",
+      "time": "17:00",
+      "title": "Il Bisonte Firenze – Vero Volley Milano",
+      "home": "Il Bisonte Firenze",
+      "away": "Vero Volley Milano",
+      "phase": "1ª giornata di ritorno",
+      "venue": "Pala BigMat, Firenze",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Prima giornata del girone di ritorno della Serie A1 femminile: Il Bisonte Firenze ospita Vero Volley Milano.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748074/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "superlega",
+      "date": "2026-12-13",
+      "time": "17:00",
+      "title": "Modena – Prata di Pordenone",
+      "home": "Modena",
+      "away": "Prata di Pordenone",
+      "phase": "10ª giornata di andata",
+      "venue": "PalaSport G.Panini, Modena",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "10ª giornata di andata di SuperLega: Modena ospita Prata di Pordenone.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – calendario SuperLega",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=1&IdSquadra=0"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2026-12-13",
+      "time": "17:00",
+      "title": "Novara – Uyba Busto Arsizio",
+      "home": "Novara",
+      "away": "Uyba Busto Arsizio",
+      "phase": "1ª giornata di ritorno",
+      "venue": "Pala Igor, Novara",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Prima giornata del girone di ritorno della Serie A1 femminile: Novara ospita Uyba Busto Arsizio.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748076/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2026-12-13",
+      "time": "17:00",
+      "title": "Talmassons – Brescia",
+      "home": "Talmassons",
+      "away": "Brescia",
+      "phase": "1ª giornata di ritorno",
+      "venue": "Palazzetto Dello Sport, Latisana",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Prima giornata del girone di ritorno della Serie A1 femminile: Talmassons ospita Brescia.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748079/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2026-12-13",
+      "time": "18:00",
+      "title": "Trieste – Treviso",
+      "home": "Trieste",
+      "away": "Treviso",
+      "phase": "11ª giornata",
+      "venue": "Generali Arena, Trieste",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "11ª giornata della Serie A di basket: Trieste ospita Treviso (Generali Arena, Trieste).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25445"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "superlega",
+      "date": "2026-12-13",
+      "time": "18:00",
+      "title": "Allianz Milano – Piacenza",
+      "home": "Allianz Milano",
+      "away": "Piacenza",
+      "phase": "10ª giornata di andata",
+      "venue": "Allianz Cloud (Palalido), Milano",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "10ª giornata di andata di SuperLega: Allianz Milano ospita Piacenza.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – calendario SuperLega",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=1&IdSquadra=0"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "superlega",
+      "date": "2026-12-13",
+      "time": "18:00",
+      "title": "Cisterna – Cuneo",
+      "home": "Cisterna",
+      "away": "Cuneo",
+      "phase": "10ª giornata di andata",
+      "venue": "Palasport di Cisterna di Latina, Cisterna di Latina",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "10ª giornata di andata di SuperLega: Cisterna ospita Cuneo.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – calendario SuperLega",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=1&IdSquadra=0"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2026-12-13",
+      "time": "18:00",
+      "title": "Omag Consolini – Vallefoglia",
+      "home": "Omag Consolini",
+      "away": "Vallefoglia",
+      "phase": "1ª giornata di ritorno",
+      "venue": "Palasport Di Cervia, Cervia",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Prima giornata del girone di ritorno della Serie A1 femminile: Omag Consolini ospita Vallefoglia.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748075/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2026-12-13",
+      "time": "18:15",
+      "title": "Virtus Bologna – Udine",
+      "home": "Virtus Bologna",
+      "away": "Udine",
+      "phase": "11ª giornata",
+      "venue": "Unipol Hall, Bologna",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        },
+        {
+          "name": "Sky Sport Basket",
+          "free": false
+        },
+        {
+          "name": "Cielo",
+          "free": true
+        }
+      ],
+      "description": "11ª giornata della Serie A di basket: Virtus Bologna ospita Udine (Unipol Hall, Bologna). Partita scelta per la diretta su Sky Sport Basket e in chiaro su Cielo.",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25440"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "superlega",
+      "date": "2026-12-13",
+      "time": "19:00",
+      "title": "Trento – Monza",
+      "home": "Trento",
+      "away": "Monza",
+      "phase": "10ª giornata di andata",
+      "venue": "BTS Arena, Trento",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "10ª giornata di andata di SuperLega: Trento ospita Monza.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – calendario SuperLega",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=1&IdSquadra=0"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurocup",
+      "date": "2026-12-15",
+      "time": "18:00",
+      "title": "Balkan Botevgrad – BC Roma",
+      "home": "Balkan Botevgrad",
+      "away": "BC Roma",
+      "phase": "Regular season · Gruppo D · 10ª giornata",
+      "venue": "Arena Botevgrad, Botevgrad",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "10ª giornata del gruppo D di EuroCup: BC Roma in trasferta contro Balkan Botevgrad. Alla fase finale accedono le migliori 16 dei quattro gironi.",
+      "sources": [
+        {
+          "label": "EuroCup – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
+        },
+        {
+          "label": "Sky Sport – EuroCup 2026-27, le squadre",
+          "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurocup",
+      "date": "2026-12-15",
+      "time": "19:30",
+      "title": "Tortona – Aris Salonicco",
+      "home": "Tortona",
+      "away": "Aris Salonicco",
+      "phase": "Regular season · Gruppo A · 10ª giornata",
+      "venue": "Nova Arena, Tortona",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "10ª giornata del gruppo A di EuroCup: Tortona riceve Aris Salonicco. Alla fase finale accedono le migliori 16 dei quattro gironi.",
+      "sources": [
+        {
+          "label": "EuroCup – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
+        },
+        {
+          "label": "Sky Sport – EuroCup 2026-27, le squadre",
+          "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurocup",
+      "date": "2026-12-15",
+      "time": "20:00",
+      "title": "Napoli – Slask Wroclaw",
+      "home": "Napoli",
+      "away": "Slask Wroclaw",
+      "phase": "Regular season · Gruppo C · 10ª giornata",
+      "venue": "Alcott Arena, Napoli",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "10ª giornata del gruppo C di EuroCup: Napoli riceve Slask Wroclaw. Alla fase finale accedono le migliori 16 dei quattro gironi.",
+      "sources": [
+        {
+          "label": "EuroCup – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
+        },
+        {
+          "label": "Sky Sport – EuroCup 2026-27, le squadre",
+          "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurolega",
+      "date": "2026-12-15",
+      "time": "20:30",
+      "title": "Virtus Bologna – ASVEL Villeurbanne",
+      "home": "Virtus Bologna",
+      "away": "ASVEL Villeurbanne",
+      "phase": "Regular season · 17ª giornata",
+      "venue": "Unipol Hall, Bologna",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "17ª giornata di regular season di Eurolega: Virtus Bologna in casa contro ASVEL Villeurbanne.",
+      "sources": [
+        {
+          "label": "Sky Sport – calendario Eurolega 2026-27 di Milano e Virtus",
+          "url": "https://sport.sky.it/basket/eurolega/eurolega-2026-2027-calendario-milano-virtus-bologna"
+        },
+        {
+          "label": "EuroLeague – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/E/seasons/E2026/games"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "mondiale-club-volley",
+      "date": "2026-12-15",
+      "time": "20:30",
+      "title": "Perugia – Sada Cruzeiro (Mondiale per club)",
+      "home": "Perugia",
+      "away": "Sada Cruzeiro",
+      "phase": "Fase a gironi · Pool B",
+      "venue": "Arena Katowice, Katowice (Polonia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Debutto di Perugia, campione in carica, nel Pool B del Mondiale per club in Polonia contro i brasiliani del Sada Cruzeiro.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A",
+          "url": "https://www.legavolley.it/2026/si-avvicina-il-mondiale-per-club-lorenzetti-un-match-alla-volta/"
+        },
+        {
+          "label": "Tuttosport",
+          "url": "https://www.tuttosport.com/news/pallavolo/coppe/2026/12/11-153219333/mondiale_per_club_perugia_in_polonia_per_difendere_il_titolo"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurocup",
+      "date": "2026-12-16",
+      "time": "17:30",
+      "title": "Türk Telekom – Reyer Venezia",
+      "home": "Türk Telekom",
+      "away": "Reyer Venezia",
+      "phase": "Regular season · Gruppo B · 10ª giornata",
+      "venue": "Ankara Spor Salonu, Ankara",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "10ª giornata del gruppo B di EuroCup: Reyer Venezia in trasferta contro Türk Telekom. Alla fase finale accedono le migliori 16 dei quattro gironi.",
+      "sources": [
+        {
+          "label": "EuroCup – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
+        },
+        {
+          "label": "Sky Sport – EuroCup 2026-27, le squadre",
+          "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurolega",
+      "date": "2026-12-16",
+      "time": "18:00",
+      "title": "Besiktas – Olimpia Milano",
+      "home": "Besiktas",
+      "away": "Olimpia Milano",
+      "phase": "Regular season · 17ª giornata",
+      "venue": "Istanbul",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "17ª giornata di regular season di Eurolega: Olimpia Milano in trasferta sul campo di Besiktas.",
+      "sources": [
+        {
+          "label": "Sky Sport – calendario Eurolega 2026-27 di Milano e Virtus",
+          "url": "https://sport.sky.it/basket/eurolega/eurolega-2026-2027-calendario-milano-virtus-bologna"
+        },
+        {
+          "label": "EuroLeague – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/E/seasons/E2026/games"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "champions-volley",
+      "date": "2026-12-16",
+      "time": "18:00",
+      "title": "Developres Rzeszów – Conegliano (Champions League femminile)",
+      "home": "Developres Rzeszów",
+      "away": "Conegliano",
+      "phase": "Fase a gironi · Pool B · 3ª giornata",
+      "venue": "RCWS Podpromie, Rzeszów",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Terza giornata della fase a gironi della Champions League femminile: Conegliano in trasferta contro Developres Rzeszów.",
+      "sources": [
+        {
+          "label": "CEV – match centre",
+          "url": "https://cev.eu/match-centres/2027-european-cups-7/cev-champions-league-volley-2027-women/clvw-29-ks-developres-rzeszow-v-a-carraro-prosecco-doc-conegliano/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurocup",
+      "date": "2026-12-16",
+      "time": "19:00",
+      "title": "Niners Chemnitz – Trento",
+      "home": "Niners Chemnitz",
+      "away": "Trento",
+      "phase": "Regular season · Gruppo C · 10ª giornata",
+      "venue": "Messe Chemnitz, Chemnitz",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "10ª giornata del gruppo C di EuroCup: Trento in trasferta contro Niners Chemnitz. Alla fase finale accedono le migliori 16 dei quattro gironi.",
+      "sources": [
+        {
+          "label": "EuroCup – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
+        },
+        {
+          "label": "Sky Sport – EuroCup 2026-27, le squadre",
+          "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurocup",
+      "date": "2026-12-16",
+      "time": "20:30",
+      "title": "Maxima Roma – Tenerife",
+      "home": "Maxima Roma",
+      "away": "Tenerife",
+      "phase": "Regular season · Gruppo B · 10ª giornata",
+      "venue": "Palazzetto dello Sport, Roma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "10ª giornata del gruppo B di EuroCup: Maxima Roma riceve Tenerife. Alla fase finale accedono le migliori 16 dei quattro gironi.",
+      "sources": [
+        {
+          "label": "EuroCup – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
+        },
+        {
+          "label": "Sky Sport – EuroCup 2026-27, le squadre",
+          "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "champions-volley",
+      "date": "2026-12-16",
+      "time": "20:30",
+      "title": "Novara – Dresdner SC (Champions League femminile)",
+      "home": "Novara",
+      "away": "Dresdner SC",
+      "phase": "Fase a gironi · Pool B · 3ª giornata",
+      "venue": "Pala Igor Gorgonzola, Novara",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Terza giornata della fase a gironi della Champions League femminile: Novara in casa contro Dresdner SC.",
+      "sources": [
+        {
+          "label": "CEV – match centre",
+          "url": "https://cev.eu/match-centres/2027-european-cups-7/cev-champions-league-volley-2027-women/clvw-30-igor-gorgonzola-novara-v-dresdner-sc/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "mondiale-club-volley",
+      "date": "2026-12-16",
+      "time": "20:30",
+      "title": "Perugia – Al Ahly (Mondiale per club)",
+      "home": "Perugia",
+      "away": "Al Ahly",
+      "phase": "Fase a gironi · Pool B",
+      "venue": "Arena Katowice, Katowice (Polonia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Seconda partita del Pool B del Mondiale per club per Perugia, opposta agli egiziani dell'Al Ahly.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A",
+          "url": "https://www.legavolley.it/2026/si-avvicina-il-mondiale-per-club-lorenzetti-un-match-alla-volta/"
+        },
+        {
+          "label": "Tuttosport",
+          "url": "https://www.tuttosport.com/news/pallavolo/coppe/2026/12/11-153219333/mondiale_per_club_perugia_in_polonia_per_difendere_il_titolo"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "champions-volley",
+      "date": "2026-12-17",
+      "time": "18:00",
+      "title": "Eczacıbaşı Istanbul – Scandicci (Champions League femminile)",
+      "home": "Eczacıbaşı Istanbul",
+      "away": "Scandicci",
+      "phase": "Fase a gironi · Pool D · 3ª giornata",
+      "venue": "Eczacıbaşı Spor Salonu, Istanbul",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Terza giornata della fase a gironi della Champions League femminile: Scandicci in trasferta contro Eczacıbaşı Istanbul.",
+      "sources": [
+        {
+          "label": "CEV – match centre",
+          "url": "https://cev.eu/match-centres/2027-european-cups-7/cev-champions-league-volley-2027-women/clvw-53-eczacibasi-peron-istanbul-v-savino-del-bene-scandicci/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "mondiale-club-volley",
+      "date": "2026-12-17",
+      "time": "20:30",
+      "title": "Perugia – Jakarta Bhayangkara Presisi (Mondiale per club)",
+      "home": "Perugia",
+      "away": "Jakarta Bhayangkara Presisi",
+      "phase": "Fase a gironi · Pool B",
+      "venue": "Arena Katowice, Katowice (Polonia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata del Pool B per Perugia contro gli indonesiani del Jakarta Bhayangkara Presisi: le prime due del girone vanno in semifinale.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A",
+          "url": "https://www.legavolley.it/2026/si-avvicina-il-mondiale-per-club-lorenzetti-un-match-alla-volta/"
+        },
+        {
+          "label": "Tuttosport",
+          "url": "https://www.tuttosport.com/news/pallavolo/coppe/2026/12/11-153219333/mondiale_per_club_perugia_in_polonia_per_difendere_il_titolo"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "champions-volley",
+      "date": "2026-12-17",
+      "time": "20:30",
+      "title": "Vero Volley Milano – Fenerbahçe Istanbul (Champions League femminile)",
+      "home": "Vero Volley Milano",
+      "away": "Fenerbahçe Istanbul",
+      "phase": "Fase a gironi · Pool C · 3ª giornata",
+      "venue": "Allianz Cloud, Milano",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Terza giornata della fase a gironi della Champions League femminile: Vero Volley Milano in casa contro Fenerbahçe Istanbul.",
+      "sources": [
+        {
+          "label": "CEV – match centre",
+          "url": "https://cev.eu/match-centres/2027-european-cups-7/cev-champions-league-volley-2027-women/clvw-41-numia-vero-volley-milano-v-fenerbahce-medicana-istanbul/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurolega",
+      "date": "2026-12-18",
+      "time": "18:30",
+      "title": "Anadolu Efes – Olimpia Milano",
+      "home": "Anadolu Efes",
+      "away": "Olimpia Milano",
+      "phase": "Regular season · 18ª giornata",
+      "venue": "Istanbul",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "18ª giornata di regular season di Eurolega: Olimpia Milano in trasferta sul campo di Anadolu Efes.",
+      "sources": [
+        {
+          "label": "Sky Sport – calendario Eurolega 2026-27 di Milano e Virtus",
+          "url": "https://sport.sky.it/basket/eurolega/eurolega-2026-2027-calendario-milano-virtus-bologna"
+        },
+        {
+          "label": "EuroLeague – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/E/seasons/E2026/games"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurolega",
+      "date": "2026-12-18",
+      "time": "20:45",
+      "title": "Barcellona – Virtus Bologna",
+      "home": "Barcellona",
+      "away": "Virtus Bologna",
+      "phase": "Regular season · 18ª giornata",
+      "venue": "Palau Blaugrana, Barcellona",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "18ª giornata di regular season di Eurolega: Virtus Bologna in trasferta sul campo di Barcellona.",
+      "sources": [
+        {
+          "label": "Sky Sport – calendario Eurolega 2026-27 di Milano e Virtus",
+          "url": "https://sport.sky.it/basket/eurolega/eurolega-2026-2027-calendario-milano-virtus-bologna"
+        },
+        {
+          "label": "EuroLeague – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/E/seasons/E2026/games"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2026-12-19",
+      "time": "17:00",
+      "title": "Napoli – Varese",
+      "home": "Napoli",
+      "away": "Varese",
+      "phase": "12ª giornata",
+      "venue": "Alcott Arena, Napoli",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "12ª giornata della Serie A di basket: Napoli ospita Varese (Alcott Arena, Napoli).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25451"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2026-12-19",
+      "time": "20:00",
+      "title": "Tortona – Scafati",
+      "home": "Tortona",
+      "away": "Scafati",
+      "phase": "12ª giornata",
+      "venue": "Nova Arena, Tortona",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "12ª giornata della Serie A di basket: Tortona ospita Scafati (Nova Arena, Tortona).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25448"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2026-12-19",
+      "time": "20:00",
+      "title": "Udine – BC Roma",
+      "home": "Udine",
+      "away": "BC Roma",
+      "phase": "12ª giornata",
+      "venue": "PalaCarnera Credifriuli, Udine",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "12ª giornata della Serie A di basket: Udine ospita BC Roma (PalaCarnera Credifriuli, Udine).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25455"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2026-12-19",
+      "time": "20:30",
+      "title": "Cantù – Trento",
+      "home": "Cantù",
+      "away": "Trento",
+      "phase": "12ª giornata",
+      "venue": "PalaDesio, Desio",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "12ª giornata della Serie A di basket: Cantù ospita Trento (PalaDesio, Desio).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25454"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2026-12-19",
+      "time": "20:30",
+      "title": "Brescia – Chieri",
+      "home": "Brescia",
+      "away": "Chieri",
+      "phase": "2ª giornata di ritorno",
+      "venue": "Palasport Jimmy George, Montichiari",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "Rai Sport",
+          "free": true
+        }
+      ],
+      "description": "2ª giornata di ritorno della Serie A1 femminile: Brescia ospita Chieri.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748080/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "mondiale-club-volley",
+      "date": "2026-12-19",
+      "time": null,
+      "title": "Mondiale per club maschile · Semifinali",
+      "home": null,
+      "away": null,
+      "phase": "Semifinali",
+      "venue": "Częstochowa (Polonia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Semifinali incrociate tra le prime due dei gironi del Mondiale per club, in programma alle 15:00 e alle 18:30; Perugia vi accede se tra le prime due del Pool B.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A",
+          "url": "https://www.legavolley.it/2026/si-avvicina-il-mondiale-per-club-lorenzetti-un-match-alla-volta/"
+        },
+        {
+          "label": "Tuttosport",
+          "url": "https://www.tuttosport.com/news/pallavolo/coppe/2026/12/11-153219333/mondiale_per_club_perugia_in_polonia_per_difendere_il_titolo"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2026-12-20",
+      "time": "12:00",
+      "title": "Maxima Roma – Trieste",
+      "home": "Maxima Roma",
+      "away": "Trieste",
+      "phase": "12ª giornata",
+      "venue": "Palazzetto dello Sport, Roma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "12ª giornata della Serie A di basket: Maxima Roma ospita Trieste (Palazzetto dello Sport, Roma).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25452"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2026-12-20",
+      "time": "15:00",
+      "title": "Uyba Busto Arsizio – Conegliano",
+      "home": "Uyba Busto Arsizio",
+      "away": "Conegliano",
+      "phase": "2ª giornata di ritorno",
+      "venue": "E-Work Biella Forum, Biella",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "2ª giornata di ritorno della Serie A1 femminile: Uyba Busto Arsizio ospita Conegliano.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748083/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2026-12-20",
+      "time": "16:00",
+      "title": "Reyer Venezia – Olimpia Milano",
+      "home": "Reyer Venezia",
+      "away": "Olimpia Milano",
+      "phase": "12ª giornata",
+      "venue": "Palasport Taliercio, Venezia",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        },
+        {
+          "name": "Sky Sport Basket",
+          "free": false
+        },
+        {
+          "name": "Cielo",
+          "free": true
+        }
+      ],
+      "description": "12ª giornata della Serie A di basket: Reyer Venezia ospita Olimpia Milano (Palasport Taliercio, Venezia). Partita scelta per la diretta su Sky Sport Basket e in chiaro su Cielo.",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25450"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2026-12-20",
+      "time": "16:00",
+      "title": "Scandicci – Vallefoglia",
+      "home": "Scandicci",
+      "away": "Vallefoglia",
+      "phase": "2ª giornata di ritorno",
+      "venue": "Pala BigMat, Firenze",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "2ª giornata di ritorno della Serie A1 femminile: Scandicci ospita Vallefoglia.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748082/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "superlega",
+      "date": "2026-12-20",
+      "time": "16:00",
+      "title": "Trento – Cuneo",
+      "home": "Trento",
+      "away": "Cuneo",
+      "phase": "11ª giornata di andata",
+      "venue": "BTS Arena, Trento",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "Ultima giornata del girone d'andata di SuperLega: Trento – Cuneo.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – calendario SuperLega",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=1&IdSquadra=0"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2026-12-20",
+      "time": "16:00",
+      "title": "Vero Volley Milano – Macerata",
+      "home": "Vero Volley Milano",
+      "away": "Macerata",
+      "phase": "2ª giornata di ritorno",
+      "venue": "Allianz Cloud, Milano",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "2ª giornata di ritorno della Serie A1 femminile: Vero Volley Milano ospita Macerata.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748081/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2026-12-20",
+      "time": "17:00",
+      "title": "Cuneo Granda – Talmassons",
+      "home": "Cuneo Granda",
+      "away": "Talmassons",
+      "phase": "2ª giornata di ritorno",
+      "venue": "Palazzo Dello Sport, Cuneo",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "2ª giornata di ritorno della Serie A1 femminile: Cuneo Granda ospita Talmassons.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748085/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2026-12-20",
+      "time": "17:00",
+      "title": "Omag Consolini – Il Bisonte Firenze",
+      "home": "Omag Consolini",
+      "away": "Il Bisonte Firenze",
+      "phase": "2ª giornata di ritorno",
+      "venue": "Palasport Di Cervia, Cervia",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "2ª giornata di ritorno della Serie A1 femminile: Omag Consolini ospita Il Bisonte Firenze.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748086/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2026-12-20",
+      "time": "18:00",
+      "title": "Treviso – Verona",
+      "home": "Treviso",
+      "away": "Verona",
+      "phase": "12ª giornata",
+      "venue": "Palaverde, Villorba",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "12ª giornata della Serie A di basket: Treviso ospita Verona (Palaverde, Villorba).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25449"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2026-12-20",
+      "time": "18:00",
+      "title": "Bergamo – Novara",
+      "home": "Bergamo",
+      "away": "Novara",
+      "phase": "2ª giornata di ritorno",
+      "venue": "Pala Facchetti, Treviglio",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "2ª giornata di ritorno della Serie A1 femminile: Bergamo ospita Novara.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748084/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "superlega",
+      "date": "2026-12-20",
+      "time": "18:00",
+      "title": "Modena – Allianz Milano",
+      "home": "Modena",
+      "away": "Allianz Milano",
+      "phase": "11ª giornata di andata",
+      "venue": "PalaSport G.Panini, Modena",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "Ultima giornata del girone d'andata di SuperLega: Modena – Allianz Milano.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – calendario SuperLega",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=1&IdSquadra=0"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "mondiale-club-volley",
+      "date": "2026-12-20",
+      "time": "18:00",
+      "title": "Mondiale per club maschile · Finale",
+      "home": null,
+      "away": null,
+      "phase": "Finale",
+      "venue": "Częstochowa (Polonia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Finale per il titolo mondiale per club (la finale per il terzo posto è alle 14:30); Perugia difende il titolo vinto nel 2025 a Belém.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A",
+          "url": "https://www.legavolley.it/2026/si-avvicina-il-mondiale-per-club-lorenzetti-un-match-alla-volta/"
+        },
+        {
+          "label": "Tuttosport",
+          "url": "https://www.tuttosport.com/news/pallavolo/coppe/2026/12/11-153219333/mondiale_per_club_perugia_in_polonia_per_difendere_il_titolo"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "superlega",
+      "date": "2026-12-20",
+      "time": "18:00",
+      "title": "Piacenza – Prata di Pordenone",
+      "home": "Piacenza",
+      "away": "Prata di Pordenone",
+      "phase": "11ª giornata di andata",
+      "venue": "PalabancaSport, Piacenza",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "Ultima giornata del girone d'andata di SuperLega: Piacenza – Prata di Pordenone.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – calendario SuperLega",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=1&IdSquadra=0"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "superlega",
+      "date": "2026-12-20",
+      "time": "18:00",
+      "title": "Verona – Cisterna",
+      "home": "Verona",
+      "away": "Cisterna",
+      "phase": "11ª giornata di andata",
+      "venue": "Pala MAGIS, Verona",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "Ultima giornata del girone d'andata di SuperLega: Verona – Cisterna.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – calendario SuperLega",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=1&IdSquadra=0"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "superlega",
+      "date": "2026-12-20",
+      "time": "19:00",
+      "title": "Monza – Lube Civitanova",
+      "home": "Monza",
+      "away": "Lube Civitanova",
+      "phase": "11ª giornata di andata",
+      "venue": "OpiquadArena, Monza",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "Ultima giornata del girone d'andata di SuperLega: Monza – Lube Civitanova.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – calendario SuperLega",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=1&IdSquadra=0"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2026-12-20",
+      "time": "19:30",
+      "title": "Reggio Emilia – Virtus Bologna",
+      "home": "Reggio Emilia",
+      "away": "Virtus Bologna",
+      "phase": "12ª giornata",
+      "venue": "PalaBigi, Reggio nell'Emilia",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        },
+        {
+          "name": "Sky Sport Basket",
+          "free": false
+        }
+      ],
+      "description": "12ª giornata della Serie A di basket: Reggio Emilia ospita Virtus Bologna (PalaBigi, Reggio nell'Emilia). Partita scelta per la diretta su Sky Sport Basket.",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25453"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurocup",
+      "date": "2026-12-22",
+      "time": "19:00",
+      "title": "Trento – Bourg-en-Bresse",
+      "home": "Trento",
+      "away": "Bourg-en-Bresse",
+      "phase": "Regular season · Gruppo C · 11ª giornata",
+      "venue": "BTS Arena, Trento",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "11ª giornata del gruppo C di EuroCup: Trento riceve Bourg-en-Bresse. Alla fase finale accedono le migliori 16 dei quattro gironi.",
+      "sources": [
+        {
+          "label": "EuroCup – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
+        },
+        {
+          "label": "Sky Sport – EuroCup 2026-27, le squadre",
+          "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurocup",
+      "date": "2026-12-22",
+      "time": "20:30",
+      "title": "San Pablo Burgos – Tortona",
+      "home": "San Pablo Burgos",
+      "away": "Tortona",
+      "phase": "Regular season · Gruppo A · 11ª giornata",
+      "venue": "Coliseum Burgos, Burgos",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "11ª giornata del gruppo A di EuroCup: Tortona in trasferta contro San Pablo Burgos. Alla fase finale accedono le migliori 16 dei quattro gironi.",
+      "sources": [
+        {
+          "label": "EuroCup – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
+        },
+        {
+          "label": "Sky Sport – EuroCup 2026-27, le squadre",
+          "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurolega",
+      "date": "2026-12-22",
+      "time": "20:30",
+      "title": "Virtus Bologna – Real Madrid",
+      "home": "Virtus Bologna",
+      "away": "Real Madrid",
+      "phase": "Regular season · 19ª giornata",
+      "venue": "Unipol Hall, Bologna",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "19ª giornata di regular season di Eurolega: Virtus Bologna in casa contro Real Madrid.",
+      "sources": [
+        {
+          "label": "Sky Sport – calendario Eurolega 2026-27 di Milano e Virtus",
+          "url": "https://sport.sky.it/basket/eurolega/eurolega-2026-2027-calendario-milano-virtus-bologna"
+        },
+        {
+          "label": "EuroLeague – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/E/seasons/E2026/games"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurocup",
+      "date": "2026-12-22",
+      "time": "21:00",
+      "title": "BC Roma – Manresa",
+      "home": "BC Roma",
+      "away": "Manresa",
+      "phase": "Regular season · Gruppo D · 11ª giornata",
+      "venue": "Palazzetto dello Sport, Roma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "11ª giornata del gruppo D di EuroCup: BC Roma riceve Manresa. Alla fase finale accedono le migliori 16 dei quattro gironi.",
+      "sources": [
+        {
+          "label": "EuroCup – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
+        },
+        {
+          "label": "Sky Sport – EuroCup 2026-27, le squadre",
+          "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurocup",
+      "date": "2026-12-23",
+      "time": "18:00",
+      "title": "Tofas Bursa – Napoli",
+      "home": "Tofas Bursa",
+      "away": "Napoli",
+      "phase": "Regular season · Gruppo C · 11ª giornata",
+      "venue": "Tofas Spor Salonu, Bursa",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "11ª giornata del gruppo C di EuroCup: Napoli in trasferta contro Tofas Bursa. Alla fase finale accedono le migliori 16 dei quattro gironi.",
+      "sources": [
+        {
+          "label": "EuroCup – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
+        },
+        {
+          "label": "Sky Sport – EuroCup 2026-27, le squadre",
+          "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurocup",
+      "date": "2026-12-23",
+      "time": "20:00",
+      "title": "Reyer Venezia – Maxima Roma",
+      "home": "Reyer Venezia",
+      "away": "Maxima Roma",
+      "phase": "Regular season · Gruppo B · 11ª giornata",
+      "venue": "Palasport Taliercio, Venezia",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "11ª giornata del gruppo B di EuroCup: Reyer Venezia riceve Maxima Roma. Alla fase finale accedono le migliori 16 dei quattro gironi.",
+      "sources": [
+        {
+          "label": "EuroCup – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
+        },
+        {
+          "label": "Sky Sport – EuroCup 2026-27, le squadre",
+          "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "coppa-italia-volley-femminile",
+      "date": "2026-12-23",
+      "time": "20:00",
+      "title": "Chieri – Novara",
+      "home": "Chieri",
+      "away": "Novara",
+      "phase": "Quarti di finale",
+      "venue": "Palafenera, Chieri",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Quarti di finale della Coppa Italia di Serie A1 femminile: Chieri ospita Novara.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748477/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "coppa-italia-volley-femminile",
+      "date": "2026-12-23",
+      "time": "20:00",
+      "title": "Vero Volley Milano – Bergamo",
+      "home": "Vero Volley Milano",
+      "away": "Bergamo",
+      "phase": "Quarti di finale",
+      "venue": "Allianz Cloud, Milano",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Quarti di finale della Coppa Italia di Serie A1 femminile: Vero Volley Milano ospita Bergamo.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748476/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurolega",
+      "date": "2026-12-23",
+      "time": "20:30",
+      "title": "Olimpia Milano – Paris Basketball",
+      "home": "Olimpia Milano",
+      "away": "Paris Basketball",
+      "phase": "Regular season · 19ª giornata",
+      "venue": "Unipol Forum, Assago (Milano)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "19ª giornata di regular season di Eurolega: Olimpia Milano in casa contro Paris Basketball.",
+      "sources": [
+        {
+          "label": "Sky Sport – calendario Eurolega 2026-27 di Milano e Virtus",
+          "url": "https://sport.sky.it/basket/eurolega/eurolega-2026-2027-calendario-milano-virtus-bologna"
+        },
+        {
+          "label": "EuroLeague – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/E/seasons/E2026/games"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "coppa-italia-volley-femminile",
+      "date": "2026-12-23",
+      "time": "20:30",
+      "title": "Conegliano – Omag Consolini",
+      "home": "Conegliano",
+      "away": "Omag Consolini",
+      "phase": "Quarti di finale",
+      "venue": "Palaverde, Villorba",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Quarti di finale della Coppa Italia di Serie A1 femminile: Conegliano ospita Omag Consolini.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748471/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "coppa-italia-volley-femminile",
+      "date": "2026-12-23",
+      "time": "20:30",
+      "title": "Vallefoglia – Scandicci",
+      "home": "Vallefoglia",
+      "away": "Scandicci",
+      "phase": "Quarti di finale",
+      "venue": "Pala Megabox, Pesaro",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Quarti di finale della Coppa Italia di Serie A1 femminile: Vallefoglia ospita Scandicci.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748475/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "nba",
+      "date": "2026-12-25",
+      "time": "18:00",
+      "title": "New York Knicks – San Antonio Spurs",
+      "home": "New York Knicks",
+      "away": "San Antonio Spurs",
+      "phase": "Regular season · Christmas Day",
+      "venue": "Madison Square Garden, New York",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Rivincita delle Finali NBA 2026 al Madison Square Garden: apre il programma del Christmas Day.",
+      "sources": [
+        {
+          "label": "NBA.com – Christmas Day 2026",
+          "url": "https://www.nba.com/news/nba-on-christmas-day-schedule-2026-27"
+        },
+        {
+          "label": "NBC New York – NBA Christmas schedule 2026",
+          "url": "https://www.nbcnewyork.com/nba/nba-christmas-schedule-2026-games-matchups-times/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "nba",
+      "date": "2026-12-25",
+      "time": "20:30",
+      "title": "Boston Celtics – Miami Heat",
+      "home": "Boston Celtics",
+      "away": "Miami Heat",
+      "phase": "Regular season · Christmas Day",
+      "venue": "Boston",
+      "athletes": [
+        "Simone Fontecchio"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Classica rivalità della Eastern Conference nel giorno di Natale; nei Miami Heat gioca l'azzurro Simone Fontecchio.",
+      "sources": [
+        {
+          "label": "NBA.com – Christmas Day 2026",
+          "url": "https://www.nba.com/news/nba-on-christmas-day-schedule-2026-27"
+        },
+        {
+          "label": "NBC New York – NBA Christmas schedule 2026",
+          "url": "https://www.nbcnewyork.com/nba/nba-christmas-schedule-2026-games-matchups-times/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "nba",
+      "date": "2026-12-25",
+      "time": "23:00",
+      "title": "Los Angeles Lakers – Philadelphia 76ers",
+      "home": "Los Angeles Lakers",
+      "away": "Philadelphia 76ers",
+      "phase": "Regular season · Christmas Day",
+      "venue": "Los Angeles",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "LeBron James torna a Los Angeles da avversario con i Philadelphia 76ers nel giorno di Natale.",
+      "sources": [
+        {
+          "label": "NBA.com – Christmas Day 2026",
+          "url": "https://www.nba.com/news/nba-on-christmas-day-schedule-2026-27"
+        },
+        {
+          "label": "NBC New York – NBA Christmas schedule 2026",
+          "url": "https://www.nbcnewyork.com/nba/nba-christmas-schedule-2026-games-matchups-times/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "nba",
+      "date": "2026-12-26",
+      "time": "02:00",
+      "title": "Minnesota Timberwolves – Oklahoma City Thunder",
+      "home": "Minnesota Timberwolves",
+      "away": "Oklahoma City Thunder",
+      "phase": "Regular season · Christmas Day",
+      "venue": "Minneapolis",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Quarta partita del Christmas Day (le 20 ET del 25 dicembre): prima gara natalizia in casa nella storia dei Timberwolves.",
+      "sources": [
+        {
+          "label": "NBA.com – Christmas Day 2026",
+          "url": "https://www.nba.com/news/nba-on-christmas-day-schedule-2026-27"
+        },
+        {
+          "label": "NBC New York – NBA Christmas schedule 2026",
+          "url": "https://www.nbcnewyork.com/nba/nba-christmas-schedule-2026-games-matchups-times/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "nba",
+      "date": "2026-12-26",
+      "time": "04:30",
+      "title": "Golden State Warriors – Denver Nuggets",
+      "home": "Golden State Warriors",
+      "away": "Denver Nuggets",
+      "phase": "Regular season · Christmas Day",
+      "venue": "San Francisco",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Chiude il Christmas Day NBA (le 22:30 ET del 25 dicembre) la sfida tra i Warriors di Stephen Curry e i Nuggets di Nikola Jokić.",
+      "sources": [
+        {
+          "label": "NBA.com – Christmas Day 2026",
+          "url": "https://www.nba.com/news/nba-on-christmas-day-schedule-2026-27"
+        },
+        {
+          "label": "NBC New York – NBA Christmas schedule 2026",
+          "url": "https://www.nbcnewyork.com/nba/nba-christmas-schedule-2026-games-matchups-times/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2026-12-26",
+      "time": "16:00",
+      "title": "Macerata – Omag Consolini",
+      "home": "Macerata",
+      "away": "Omag Consolini",
+      "phase": "3ª giornata di ritorno",
+      "venue": "Fontescodella, Macerata",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "3ª giornata di ritorno della Serie A1 femminile: Macerata ospita Omag Consolini.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748091/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2026-12-26",
+      "time": "17:00",
+      "title": "Conegliano – Talmassons",
+      "home": "Conegliano",
+      "away": "Talmassons",
+      "phase": "3ª giornata di ritorno",
+      "venue": "Palaverde, Villorba",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "3ª giornata di ritorno della Serie A1 femminile: Conegliano ospita Talmassons.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748093/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "superlega",
+      "date": "2026-12-26",
+      "time": "17:00",
+      "title": "Prata di Pordenone – Padova",
+      "home": "Prata di Pordenone",
+      "away": "Padova",
+      "phase": "1ª giornata di ritorno (12ª)",
+      "venue": "Palasport \"Crisafulli\", Pordenone",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "Prima giornata del girone di ritorno di SuperLega, nel turno delle feste: Prata di Pordenone ospita Padova.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – calendario SuperLega",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "superlega",
+      "date": "2026-12-26",
+      "time": "18:00",
+      "title": "Cisterna – Perugia",
+      "home": "Cisterna",
+      "away": "Perugia",
+      "phase": "1ª giornata di ritorno (12ª)",
+      "venue": "Palasport di Cisterna di Latina, Cisterna di Latina",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "Prima giornata del girone di ritorno di SuperLega, nel turno delle feste: Cisterna ospita Perugia.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – calendario SuperLega",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "superlega",
+      "date": "2026-12-26",
+      "time": "18:00",
+      "title": "Cuneo – Modena",
+      "home": "Cuneo",
+      "away": "Modena",
+      "phase": "1ª giornata di ritorno (12ª)",
+      "venue": "Palasport di Cuneo, Cuneo",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "Prima giornata del girone di ritorno di SuperLega, nel turno delle feste: Cuneo ospita Modena.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – calendario SuperLega",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2026-12-26",
+      "time": "18:00",
+      "title": "Novara – Vero Volley Milano",
+      "home": "Novara",
+      "away": "Vero Volley Milano",
+      "phase": "3ª giornata di ritorno",
+      "venue": "Unipol Forum, Assago",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "3ª giornata di ritorno della Serie A1 femminile: Novara ospita Vero Volley Milano.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748088/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "superlega",
+      "date": "2026-12-26",
+      "time": "18:30",
+      "title": "Lube Civitanova – Verona",
+      "home": "Lube Civitanova",
+      "away": "Verona",
+      "phase": "1ª giornata di ritorno (12ª)",
+      "venue": "Eurosuole Forum, Civitanova Marche",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "Prima giornata del girone di ritorno di SuperLega, nel turno delle feste: Lube Civitanova ospita Verona.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – calendario SuperLega",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "superlega",
+      "date": "2026-12-26",
+      "time": "19:00",
+      "title": "Piacenza – Trento",
+      "home": "Piacenza",
+      "away": "Trento",
+      "phase": "1ª giornata di ritorno (12ª)",
+      "venue": "PalabancaSport, Piacenza",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "Prima giornata del girone di ritorno di SuperLega, nel turno delle feste: Piacenza ospita Trento.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – calendario SuperLega",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2026-12-26",
+      "time": "20:00",
+      "title": "Virtus Bologna – Tortona",
+      "home": "Virtus Bologna",
+      "away": "Tortona",
+      "phase": "13ª giornata",
+      "venue": "Unipol Hall, Bologna",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        },
+        {
+          "name": "Sky Sport Basket",
+          "free": false
+        }
+      ],
+      "description": "13ª giornata della Serie A di basket: Virtus Bologna ospita Tortona (Unipol Hall, Bologna). Partita scelta per la diretta su Sky Sport Basket.",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25456"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2026-12-26",
+      "time": "20:00",
+      "title": "Bergamo – Uyba Busto Arsizio",
+      "home": "Bergamo",
+      "away": "Uyba Busto Arsizio",
+      "phase": "3ª giornata di ritorno",
+      "venue": "Choruslife Arena, Bergamo",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "3ª giornata di ritorno della Serie A1 femminile: Bergamo ospita Uyba Busto Arsizio.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748090/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2026-12-26",
+      "time": "20:30",
+      "title": "Verona – Reyer Venezia",
+      "home": "Verona",
+      "away": "Reyer Venezia",
+      "phase": "13ª giornata",
+      "venue": "Pala MAGIS, Verona",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "13ª giornata della Serie A di basket: Verona ospita Reyer Venezia (Pala MAGIS, Verona).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25458"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2026-12-27",
+      "time": "12:00",
+      "title": "BC Roma – Cantù",
+      "home": "BC Roma",
+      "away": "Cantù",
+      "phase": "13ª giornata",
+      "venue": "Palazzetto dello Sport, Roma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "13ª giornata della Serie A di basket: BC Roma ospita Cantù (Palazzetto dello Sport, Roma).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25457"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2026-12-27",
+      "time": "12:00",
+      "title": "Udine – Napoli",
+      "home": "Udine",
+      "away": "Napoli",
+      "phase": "13ª giornata",
+      "venue": "PalaCarnera Credifriuli, Udine",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "13ª giornata della Serie A di basket: Udine ospita Napoli (PalaCarnera Credifriuli, Udine).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25463"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2026-12-27",
+      "time": "15:30",
+      "title": "Il Bisonte Firenze – Scandicci",
+      "home": "Il Bisonte Firenze",
+      "away": "Scandicci",
+      "phase": "3ª giornata di ritorno",
+      "venue": "Pala BigMat, Firenze",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "Rai Sport",
+          "free": true
+        }
+      ],
+      "description": "3ª giornata di ritorno della Serie A1 femminile: Il Bisonte Firenze ospita Scandicci.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748092/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2026-12-27",
+      "time": "16:00",
+      "title": "Olimpia Milano – Maxima Roma",
+      "home": "Olimpia Milano",
+      "away": "Maxima Roma",
+      "phase": "13ª giornata",
+      "venue": "Unipol Forum, Assago",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        },
+        {
+          "name": "Sky Sport Basket",
+          "free": false
+        }
+      ],
+      "description": "13ª giornata della Serie A di basket: Olimpia Milano ospita Maxima Roma (Unipol Forum, Assago). Partita scelta per la diretta su Sky Sport Basket.",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25459"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2026-12-27",
+      "time": "17:00",
+      "title": "Trieste – Trento",
+      "home": "Trieste",
+      "away": "Trento",
+      "phase": "13ª giornata",
+      "venue": "Generali Arena, Trieste",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "13ª giornata della Serie A di basket: Trieste ospita Trento (Generali Arena, Trieste).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25460"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2026-12-27",
+      "time": "17:00",
+      "title": "Vallefoglia – Brescia",
+      "home": "Vallefoglia",
+      "away": "Brescia",
+      "phase": "3ª giornata di ritorno",
+      "venue": "Pala Megabox, Pesaro",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "3ª giornata di ritorno della Serie A1 femminile: Vallefoglia ospita Brescia.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748089/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2026-12-27",
+      "time": "17:30",
+      "title": "Varese – Treviso",
+      "home": "Varese",
+      "away": "Treviso",
+      "phase": "13ª giornata",
+      "venue": "Itelyum Arena, Varese",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "13ª giornata della Serie A di basket: Varese ospita Treviso (Itelyum Arena, Varese).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25462"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "superlega",
+      "date": "2026-12-27",
+      "time": "18:00",
+      "title": "Allianz Milano – Monza",
+      "home": "Allianz Milano",
+      "away": "Monza",
+      "phase": "1ª giornata di ritorno (12ª)",
+      "venue": "Allianz Cloud (Palalido), Milano",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "Prima giornata del girone di ritorno di SuperLega, nel turno delle feste: Allianz Milano ospita Monza.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – calendario SuperLega",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2026-12-27",
+      "time": "18:00",
+      "title": "Chieri – Cuneo Granda",
+      "home": "Chieri",
+      "away": "Cuneo Granda",
+      "phase": "3ª giornata di ritorno",
+      "venue": "Palafenera, Chieri",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "3ª giornata di ritorno della Serie A1 femminile: Chieri ospita Cuneo Granda.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748087/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2026-12-27",
+      "time": "18:30",
+      "title": "Scafati – Reggio Emilia",
+      "home": "Scafati",
+      "away": "Reggio Emilia",
+      "phase": "13ª giornata",
+      "venue": "Beta Ricambi Arena PalaMangano, Scafati",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "13ª giornata della Serie A di basket: Scafati ospita Reggio Emilia (Beta Ricambi Arena PalaMangano, Scafati).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25461"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurocup",
+      "date": "2026-12-29",
+      "time": "19:00",
+      "title": "Buducnost – Trento",
+      "home": "Buducnost",
+      "away": "Trento",
+      "phase": "Regular season · Gruppo C · 12ª giornata",
+      "venue": "Morača, Podgorica",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "12ª giornata del gruppo C di EuroCup: Trento in trasferta contro Buducnost. Alla fase finale accedono le migliori 16 dei quattro gironi.",
+      "sources": [
+        {
+          "label": "EuroCup – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
+        },
+        {
+          "label": "Sky Sport – EuroCup 2026-27, le squadre",
+          "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurocup",
+      "date": "2026-12-29",
+      "time": "20:00",
+      "title": "Reyer Venezia – Tenerife",
+      "home": "Reyer Venezia",
+      "away": "Tenerife",
+      "phase": "Regular season · Gruppo B · 12ª giornata",
+      "venue": "Palasport Taliercio, Venezia",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "12ª giornata del gruppo B di EuroCup: Reyer Venezia riceve Tenerife. Alla fase finale accedono le migliori 16 dei quattro gironi.",
+      "sources": [
+        {
+          "label": "EuroCup – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
+        },
+        {
+          "label": "Sky Sport – EuroCup 2026-27, le squadre",
+          "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurocup",
+      "date": "2026-12-29",
+      "time": "20:00",
+      "title": "Rostock Seawolves – Tortona",
+      "home": "Rostock Seawolves",
+      "away": "Tortona",
+      "phase": "Regular season · Gruppo A · 12ª giornata",
+      "venue": "Stadthalle Rostock, Rostock",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "12ª giornata del gruppo A di EuroCup: Tortona in trasferta contro Rostock Seawolves. Alla fase finale accedono le migliori 16 dei quattro gironi.",
+      "sources": [
+        {
+          "label": "EuroCup – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
+        },
+        {
+          "label": "Sky Sport – EuroCup 2026-27, le squadre",
+          "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurocup",
+      "date": "2026-12-29",
+      "time": "20:30",
+      "title": "Maxima Roma – Siauliai",
+      "home": "Maxima Roma",
+      "away": "Siauliai",
+      "phase": "Regular season · Gruppo B · 12ª giornata",
+      "venue": "Palazzetto dello Sport, Roma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "12ª giornata del gruppo B di EuroCup: Maxima Roma riceve Siauliai. Alla fase finale accedono le migliori 16 dei quattro gironi.",
+      "sources": [
+        {
+          "label": "EuroCup – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
+        },
+        {
+          "label": "Sky Sport – EuroCup 2026-27, le squadre",
+          "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurocup",
+      "date": "2026-12-30",
+      "time": "19:30",
+      "title": "Bosna Sarajevo – BC Roma",
+      "home": "Bosna Sarajevo",
+      "away": "BC Roma",
+      "phase": "Regular season · Gruppo D · 12ª giornata",
+      "venue": "Zetra Arena, Sarajevo",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "12ª giornata del gruppo D di EuroCup: BC Roma in trasferta contro Bosna Sarajevo. Alla fase finale accedono le migliori 16 dei quattro gironi.",
+      "sources": [
+        {
+          "label": "EuroCup – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
+        },
+        {
+          "label": "Sky Sport – EuroCup 2026-27, le squadre",
+          "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurocup",
+      "date": "2026-12-30",
+      "time": "20:00",
+      "title": "Napoli – Neptunas Klaipeda",
+      "home": "Napoli",
+      "away": "Neptunas Klaipeda",
+      "phase": "Regular season · Gruppo C · 12ª giornata",
+      "venue": "Alcott Arena, Napoli",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "12ª giornata del gruppo C di EuroCup: Napoli riceve Neptunas Klaipeda. Alla fase finale accedono le migliori 16 dei quattro gironi.",
+      "sources": [
+        {
+          "label": "EuroCup – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
+        },
+        {
+          "label": "Sky Sport – EuroCup 2026-27, le squadre",
+          "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurolega",
+      "date": "2026-12-30",
+      "time": "20:30",
+      "title": "Virtus Bologna – Olimpia Milano",
+      "home": "Virtus Bologna",
+      "away": "Olimpia Milano",
+      "phase": "Regular season · 20ª giornata",
+      "venue": "Unipol Hall, Bologna",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Derby italiano di Eurolega alla 20ª giornata di regular season: la Virtus Bologna riceve l'Olimpia Milano alla Unipol Hall.",
+      "sources": [
+        {
+          "label": "Sky Sport – calendario Eurolega 2026-27 di Milano e Virtus",
+          "url": "https://sport.sky.it/basket/eurolega/eurolega-2026-2027-calendario-milano-virtus-bologna"
+        },
+        {
+          "label": "EuroLeague – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/E/seasons/E2026/games"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2027-01-02",
+      "time": "17:00",
+      "title": "Olimpia Milano – Varese",
+      "home": "Olimpia Milano",
+      "away": "Varese",
+      "phase": "14ª giornata",
+      "venue": "Unipol Forum, Assago",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "14ª giornata della Serie A di basket: Olimpia Milano ospita Varese (Unipol Forum, Assago).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25464"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2027-01-02",
+      "time": "20:00",
+      "title": "Trento – Verona",
+      "home": "Trento",
+      "away": "Verona",
+      "phase": "14ª giornata",
+      "venue": "BTS Arena, Trento",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "14ª giornata della Serie A di basket: Trento ospita Verona (BTS Arena, Trento).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25465"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2027-01-02",
+      "time": "20:30",
+      "title": "Maxima Roma – Scafati",
+      "home": "Maxima Roma",
+      "away": "Scafati",
+      "phase": "14ª giornata",
+      "venue": "Palazzetto dello Sport, Roma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "14ª giornata della Serie A di basket: Maxima Roma ospita Scafati (Palazzetto dello Sport, Roma).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25469"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "superlega",
+      "date": "2027-01-02",
+      "time": "20:30",
+      "title": "Perugia – Allianz Milano",
+      "home": "Perugia",
+      "away": "Allianz Milano",
+      "phase": "2ª giornata di ritorno (13ª)",
+      "venue": "Pala Barton Energy, Perugia",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "2ª giornata di ritorno (13ª) di SuperLega: Perugia ospita Allianz Milano.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – calendario SuperLega",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2027-01-03",
+      "time": "12:00",
+      "title": "Napoli – Virtus Bologna",
+      "home": "Napoli",
+      "away": "Virtus Bologna",
+      "phase": "14ª giornata",
+      "venue": "Alcott Arena, Napoli",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        },
+        {
+          "name": "Sky Sport Basket",
+          "free": false
+        },
+        {
+          "name": "Cielo",
+          "free": true
+        }
+      ],
+      "description": "14ª giornata della Serie A di basket: Napoli ospita Virtus Bologna (Alcott Arena, Napoli). Partita scelta per la diretta su Sky Sport Basket e in chiaro su Cielo.",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25468"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2027-01-03",
+      "time": "17:00",
+      "title": "Tortona – Trieste",
+      "home": "Tortona",
+      "away": "Trieste",
+      "phase": "14ª giornata",
+      "venue": "Nova Arena, Tortona",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "14ª giornata della Serie A di basket: Tortona ospita Trieste (Nova Arena, Tortona).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25466"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "superlega",
+      "date": "2027-01-03",
+      "time": "17:00",
+      "title": "Padova – Cisterna",
+      "home": "Padova",
+      "away": "Cisterna",
+      "phase": "2ª giornata di ritorno (13ª)",
+      "venue": "Kioene Arena, Padova",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "2ª giornata di ritorno (13ª) di SuperLega: Padova ospita Cisterna.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – calendario SuperLega",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2027-01-03",
+      "time": "17:30",
+      "title": "Cantù – Treviso",
+      "home": "Cantù",
+      "away": "Treviso",
+      "phase": "14ª giornata",
+      "venue": "PalaDesio, Desio",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "14ª giornata della Serie A di basket: Cantù ospita Treviso (PalaDesio, Desio).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25471"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2027-01-03",
+      "time": "18:00",
+      "title": "Reyer Venezia – Udine",
+      "home": "Reyer Venezia",
+      "away": "Udine",
+      "phase": "14ª giornata",
+      "venue": "Palasport Taliercio, Venezia",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "14ª giornata della Serie A di basket: Reyer Venezia ospita Udine (Palasport Taliercio, Venezia).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25467"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "superlega",
+      "date": "2027-01-03",
+      "time": "18:00",
+      "title": "Lube Civitanova – Cuneo",
+      "home": "Lube Civitanova",
+      "away": "Cuneo",
+      "phase": "2ª giornata di ritorno (13ª)",
+      "venue": "Eurosuole Forum, Civitanova Marche",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "2ª giornata di ritorno (13ª) di SuperLega: Lube Civitanova ospita Cuneo.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – calendario SuperLega",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "superlega",
+      "date": "2027-01-03",
+      "time": "18:00",
+      "title": "Monza – Prata di Pordenone",
+      "home": "Monza",
+      "away": "Prata di Pordenone",
+      "phase": "2ª giornata di ritorno (13ª)",
+      "venue": "OpiquadArena, Monza",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "2ª giornata di ritorno (13ª) di SuperLega: Monza ospita Prata di Pordenone.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – calendario SuperLega",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "superlega",
+      "date": "2027-01-03",
+      "time": "18:30",
+      "title": "Trento – Verona",
+      "home": "Trento",
+      "away": "Verona",
+      "phase": "2ª giornata di ritorno (13ª)",
+      "venue": "BTS Arena, Trento",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "2ª giornata di ritorno (13ª) di SuperLega: Trento ospita Verona.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – calendario SuperLega",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "superlega",
+      "date": "2027-01-03",
+      "time": "19:00",
+      "title": "Modena – Piacenza",
+      "home": "Modena",
+      "away": "Piacenza",
+      "phase": "2ª giornata di ritorno (13ª)",
+      "venue": "PalaSport G.Panini, Modena",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "2ª giornata di ritorno (13ª) di SuperLega: Modena ospita Piacenza.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – calendario SuperLega",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2027-01-03",
+      "time": "19:30",
+      "title": "Reggio Emilia – BC Roma",
+      "home": "Reggio Emilia",
+      "away": "BC Roma",
+      "phase": "14ª giornata",
+      "venue": "PalaBigi, Reggio nell'Emilia",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        },
+        {
+          "name": "Sky Sport Basket",
+          "free": false
+        }
+      ],
+      "description": "14ª giornata della Serie A di basket: Reggio Emilia ospita BC Roma (PalaBigi, Reggio nell'Emilia). Partita scelta per la diretta su Sky Sport Basket.",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25470"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2027-01-05",
+      "time": "19:00",
+      "title": "Scandicci – Macerata",
+      "home": "Scandicci",
+      "away": "Macerata",
+      "phase": "4ª giornata di ritorno",
+      "venue": "Pala BigMat, Firenze",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "4ª giornata di ritorno della Serie A1 femminile: Scandicci ospita Macerata.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748099/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurocup",
+      "date": "2027-01-05",
+      "time": "20:00",
+      "title": "Trento – Napoli",
+      "home": "Trento",
+      "away": "Napoli",
+      "phase": "Regular season · Gruppo C · 13ª giornata",
+      "venue": "BTS Arena, Trento",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "13ª giornata del gruppo C di EuroCup: Trento riceve Napoli. Alla fase finale accedono le migliori 16 dei quattro gironi.",
+      "sources": [
+        {
+          "label": "EuroCup – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
+        },
+        {
+          "label": "Sky Sport – EuroCup 2026-27, le squadre",
+          "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurocup",
+      "date": "2027-01-05",
+      "time": "20:30",
+      "title": "London Lions – Maxima Roma",
+      "home": "London Lions",
+      "away": "Maxima Roma",
+      "phase": "Regular season · Gruppo B · 13ª giornata",
+      "venue": "Copper Box Arena, Londra",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "13ª giornata del gruppo B di EuroCup: Maxima Roma in trasferta contro London Lions. Alla fase finale accedono le migliori 16 dei quattro gironi.",
+      "sources": [
+        {
+          "label": "EuroCup – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
+        },
+        {
+          "label": "Sky Sport – EuroCup 2026-27, le squadre",
+          "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "champions-volley",
+      "date": "2027-01-05",
+      "time": "21:00",
+      "title": "Montpellier – Perugia (Champions League maschile)",
+      "home": "Montpellier",
+      "away": "Perugia",
+      "phase": "Fase a gironi · Pool B · 2ª giornata",
+      "venue": "Palais des Sports Jacques Chaban-Delmas, Castelnau-le-Lez",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Seconda giornata della fase a gironi della Champions League maschile: Perugia in trasferta contro Montpellier. Perugia difende il titolo europeo vinto nel 2026.",
+      "sources": [
+        {
+          "label": "CEV – match centre",
+          "url": "https://cev.eu/match-centres/2027-european-cups-6/cev-xtb-champions-league-volley-2027-men/clvm-35-montpellier-hsc-vb-v-sir-sicoma-monini-perugia/"
+        },
+        {
+          "label": "Lega Pallavolo Serie A – calendario coppe europee",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=1007"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2027-01-06",
+      "time": "16:00",
+      "title": "Brescia – Il Bisonte Firenze",
+      "home": "Brescia",
+      "away": "Il Bisonte Firenze",
+      "phase": "4ª giornata di ritorno",
+      "venue": "Palasport Jimmy George, Montichiari",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "4ª giornata di ritorno della Serie A1 femminile: Brescia ospita Il Bisonte Firenze.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748100/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2027-01-06",
+      "time": "17:00",
+      "title": "Cuneo Granda – Vallefoglia",
+      "home": "Cuneo Granda",
+      "away": "Vallefoglia",
+      "phase": "4ª giornata di ritorno",
+      "venue": "Palazzo Dello Sport, Cuneo",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "4ª giornata di ritorno della Serie A1 femminile: Cuneo Granda ospita Vallefoglia.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748096/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2027-01-06",
+      "time": "17:00",
+      "title": "Talmassons – Uyba Busto Arsizio",
+      "home": "Talmassons",
+      "away": "Uyba Busto Arsizio",
+      "phase": "4ª giornata di ritorno",
+      "venue": "Palazzetto Dello Sport, Latisana",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "4ª giornata di ritorno della Serie A1 femminile: Talmassons ospita Uyba Busto Arsizio.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748097/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurocup",
+      "date": "2027-01-06",
+      "time": "17:30",
+      "title": "Siauliai – Reyer Venezia",
+      "home": "Siauliai",
+      "away": "Reyer Venezia",
+      "phase": "Regular season · Gruppo B · 13ª giornata",
+      "venue": "Šiauliai Arena, Šiauliai",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "13ª giornata del gruppo B di EuroCup: Reyer Venezia in trasferta contro Siauliai. Alla fase finale accedono le migliori 16 dei quattro gironi.",
+      "sources": [
+        {
+          "label": "EuroCup – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
+        },
+        {
+          "label": "Sky Sport – EuroCup 2026-27, le squadre",
+          "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2027-01-06",
+      "time": "18:00",
+      "title": "Vero Volley Milano – Bergamo",
+      "home": "Vero Volley Milano",
+      "away": "Bergamo",
+      "phase": "4ª giornata di ritorno",
+      "venue": "Allianz Cloud, Milano",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "4ª giornata di ritorno della Serie A1 femminile: Vero Volley Milano ospita Bergamo.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748095/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2027-01-06",
+      "time": "19:00",
+      "title": "Conegliano – Chieri",
+      "home": "Conegliano",
+      "away": "Chieri",
+      "phase": "4ª giornata di ritorno",
+      "venue": "Palaverde, Villorba",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "Rai Sport",
+          "free": true
+        }
+      ],
+      "description": "4ª giornata di ritorno della Serie A1 femminile: Conegliano ospita Chieri.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748094/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "champions-volley",
+      "date": "2027-01-06",
+      "time": "19:00",
+      "title": "Mladost Zagabria – Verona (Champions League maschile)",
+      "home": "Mladost Zagabria",
+      "away": "Verona",
+      "phase": "Fase a gironi · Pool E · 2ª giornata",
+      "venue": "Dom Odbojke Bojan Stranić, Zagabria",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Seconda giornata della fase a gironi della Champions League maschile: Verona in trasferta contro Mladost Zagabria.",
+      "sources": [
+        {
+          "label": "CEV – match centre",
+          "url": "https://cev.eu/match-centres/2027-european-cups-6/cev-xtb-champions-league-volley-2027-men/clvm-72-mladost-zagreb-v-rana-verona/"
+        },
+        {
+          "label": "Lega Pallavolo Serie A – calendario coppe europee",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=1007"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurocup",
+      "date": "2027-01-06",
+      "time": "19:30",
+      "title": "Tortona – Cedevita Olimpija",
+      "home": "Tortona",
+      "away": "Cedevita Olimpija",
+      "phase": "Regular season · Gruppo A · 13ª giornata",
+      "venue": "Nova Arena, Tortona",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "13ª giornata del gruppo A di EuroCup: Tortona riceve Cedevita Olimpija. Alla fase finale accedono le migliori 16 dei quattro gironi.",
+      "sources": [
+        {
+          "label": "EuroCup – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
+        },
+        {
+          "label": "Sky Sport – EuroCup 2026-27, le squadre",
+          "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurocup",
+      "date": "2027-01-06",
+      "time": "20:00",
+      "title": "BC Roma – PAOK Salonicco",
+      "home": "BC Roma",
+      "away": "PAOK Salonicco",
+      "phase": "Regular season · Gruppo D · 13ª giornata",
+      "venue": "Palazzetto dello Sport, Roma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "13ª giornata del gruppo D di EuroCup: BC Roma riceve PAOK Salonicco. Alla fase finale accedono le migliori 16 dei quattro gironi.",
+      "sources": [
+        {
+          "label": "EuroCup – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
+        },
+        {
+          "label": "Sky Sport – EuroCup 2026-27, le squadre",
+          "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "champions-volley",
+      "date": "2027-01-06",
+      "time": "20:30",
+      "title": "Maaseik – Lube Civitanova (Champions League maschile)",
+      "home": "Maaseik",
+      "away": "Lube Civitanova",
+      "phase": "Fase a gironi · Pool D · 2ª giornata",
+      "venue": "Steengoed Arena, Maaseik",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Seconda giornata della fase a gironi della Champions League maschile: Lube Civitanova in trasferta contro Maaseik.",
+      "sources": [
+        {
+          "label": "CEV – match centre",
+          "url": "https://cev.eu/match-centres/2027-european-cups-6/cev-xtb-champions-league-volley-2027-men/clvm-59-greenyard-maaseik-v-lube-jp-myne-civitanova/"
+        },
+        {
+          "label": "Lega Pallavolo Serie A – calendario coppe europee",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=1007"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2027-01-07",
+      "time": "20:00",
+      "title": "Omag Consolini – Novara",
+      "home": "Omag Consolini",
+      "away": "Novara",
+      "phase": "4ª giornata di ritorno",
+      "venue": "Palasport Di Cervia, Cervia",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "4ª giornata di ritorno della Serie A1 femminile: Omag Consolini ospita Novara.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748098/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurolega",
+      "date": "2027-01-07",
+      "time": "20:30",
+      "title": "Olimpia Milano – Hapoel Tel Aviv",
+      "home": "Olimpia Milano",
+      "away": "Hapoel Tel Aviv",
+      "phase": "Regular season · 21ª giornata",
+      "venue": "Unipol Forum, Assago (Milano)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "21ª giornata di regular season di Eurolega: Olimpia Milano in casa contro Hapoel Tel Aviv.",
+      "sources": [
+        {
+          "label": "Sky Sport – calendario Eurolega 2026-27 di Milano e Virtus",
+          "url": "https://sport.sky.it/basket/eurolega/eurolega-2026-2027-calendario-milano-virtus-bologna"
+        },
+        {
+          "label": "EuroLeague – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/E/seasons/E2026/games"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "champions-volley",
+      "date": "2027-01-07",
+      "time": "20:30",
+      "title": "Trento – Projekt Varsavia (Champions League maschile)",
+      "home": "Trento",
+      "away": "Projekt Varsavia",
+      "phase": "Fase a gironi · Pool D · 2ª giornata",
+      "venue": "BTS Arena, Trento",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Seconda giornata della fase a gironi della Champions League maschile: Trento in casa contro Projekt Varsavia.",
+      "sources": [
+        {
+          "label": "CEV – match centre",
+          "url": "https://cev.eu/match-centres/2027-european-cups-6/cev-xtb-champions-league-volley-2027-men/clvm-60-trentino-itas-v-pge-projekt-warszawa/"
+        },
+        {
+          "label": "Lega Pallavolo Serie A – calendario coppe europee",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=1007"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "eurolega",
+      "date": "2027-01-08",
+      "time": "20:30",
+      "title": "Baskonia – Virtus Bologna",
+      "home": "Baskonia",
+      "away": "Virtus Bologna",
+      "phase": "Regular season · 21ª giornata",
+      "venue": "Buesa Arena, Vitoria-Gasteiz",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "21ª giornata di regular season di Eurolega: Virtus Bologna in trasferta sul campo di Baskonia.",
+      "sources": [
+        {
+          "label": "Sky Sport – calendario Eurolega 2026-27 di Milano e Virtus",
+          "url": "https://sport.sky.it/basket/eurolega/eurolega-2026-2027-calendario-milano-virtus-bologna"
+        },
+        {
+          "label": "EuroLeague – dati ufficiali partite 2026-27",
+          "url": "https://api-live.euroleague.net/v2/competitions/E/seasons/E2026/games"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2027-01-09",
+      "time": "18:00",
+      "title": "Il Bisonte Firenze – Cuneo Granda",
+      "home": "Il Bisonte Firenze",
+      "away": "Cuneo Granda",
+      "phase": "5ª giornata di ritorno",
+      "venue": "Pala BigMat, Firenze",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "Rai Sport",
+          "free": true
+        }
+      ],
+      "description": "5ª giornata di ritorno della Serie A1 femminile: Il Bisonte Firenze ospita Cuneo Granda.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748105/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2027-01-09",
+      "time": "20:00",
+      "title": "Trento – Reyer Venezia",
+      "home": "Trento",
+      "away": "Reyer Venezia",
+      "phase": "15ª giornata",
+      "venue": "BTS Arena, Trento",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "15ª giornata della Serie A di basket: Trento ospita Reyer Venezia (BTS Arena, Trento).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25475"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2027-01-09",
+      "time": "20:00",
+      "title": "Varese – Tortona",
+      "home": "Varese",
+      "away": "Tortona",
+      "phase": "15ª giornata",
+      "venue": "Itelyum Arena, Varese",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "15ª giornata della Serie A di basket: Varese ospita Tortona (Itelyum Arena, Varese).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25478"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2027-01-09",
+      "time": "20:30",
+      "title": "Udine – Reggio Emilia",
+      "home": "Udine",
+      "away": "Reggio Emilia",
+      "phase": "15ª giornata",
+      "venue": "PalaCarnera Credifriuli, Udine",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "15ª giornata della Serie A di basket: Udine ospita Reggio Emilia (PalaCarnera Credifriuli, Udine).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25479"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2027-01-09",
+      "time": "20:30",
+      "title": "Verona – Maxima Roma",
+      "home": "Verona",
+      "away": "Maxima Roma",
+      "phase": "15ª giornata",
+      "venue": "Pala MAGIS, Verona",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "15ª giornata della Serie A di basket: Verona ospita Maxima Roma (Pala MAGIS, Verona).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25474"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2027-01-10",
+      "time": "12:00",
+      "title": "BC Roma – Olimpia Milano",
+      "home": "BC Roma",
+      "away": "Olimpia Milano",
+      "phase": "15ª giornata",
+      "venue": "Palazzetto dello Sport, Roma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        },
+        {
+          "name": "Sky Sport Basket",
+          "free": false
+        }
+      ],
+      "description": "15ª giornata della Serie A di basket: BC Roma ospita Olimpia Milano (Palazzetto dello Sport, Roma). Partita scelta per la diretta su Sky Sport Basket.",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25473"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2027-01-10",
+      "time": "15:00",
+      "title": "Chieri – Talmassons",
+      "home": "Chieri",
+      "away": "Talmassons",
+      "phase": "5ª giornata di ritorno",
+      "venue": "Palafenera, Chieri",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "5ª giornata di ritorno della Serie A1 femminile: Chieri ospita Talmassons.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748101/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2027-01-10",
+      "time": "16:00",
+      "title": "Macerata – Brescia",
+      "home": "Macerata",
+      "away": "Brescia",
+      "phase": "5ª giornata di ritorno",
+      "venue": "Fontescodella, Macerata",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "5ª giornata di ritorno della Serie A1 femminile: Macerata ospita Brescia.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748106/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2027-01-10",
+      "time": "16:00",
+      "title": "Novara – Scandicci",
+      "home": "Novara",
+      "away": "Scandicci",
+      "phase": "5ª giornata di ritorno",
+      "venue": "Pala Igor, Novara",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "5ª giornata di ritorno della Serie A1 femminile: Novara ospita Scandicci.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748107/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "superlega",
+      "date": "2027-01-10",
+      "time": "16:00",
+      "title": "Piacenza – Lube Civitanova",
+      "home": "Piacenza",
+      "away": "Lube Civitanova",
+      "phase": "3ª giornata di ritorno (14ª)",
+      "venue": "PalabancaSport, Piacenza",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "3ª giornata di ritorno (14ª) di SuperLega: Piacenza ospita Lube Civitanova.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – calendario SuperLega",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2027-01-10",
+      "time": "17:00",
+      "title": "Treviso – Napoli",
+      "home": "Treviso",
+      "away": "Napoli",
+      "phase": "15ª giornata",
+      "venue": "Palaverde, Villorba",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "15ª giornata della Serie A di basket: Treviso ospita Napoli (Palaverde, Villorba).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25477"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2027-01-10",
+      "time": "17:00",
+      "title": "Bergamo – Omag Consolini",
+      "home": "Bergamo",
+      "away": "Omag Consolini",
+      "phase": "5ª giornata di ritorno",
+      "venue": "Pala Facchetti, Treviglio",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "5ª giornata di ritorno della Serie A1 femminile: Bergamo ospita Omag Consolini.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748104/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2027-01-10",
+      "time": "17:00",
+      "title": "Vallefoglia – Conegliano",
+      "home": "Vallefoglia",
+      "away": "Conegliano",
+      "phase": "5ª giornata di ritorno",
+      "venue": "Vitrifrigo Arena, Pesaro",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "5ª giornata di ritorno della Serie A1 femminile: Vallefoglia ospita Conegliano.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748103/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2027-01-10",
+      "time": "18:00",
+      "title": "Trieste – Scafati",
+      "home": "Trieste",
+      "away": "Scafati",
+      "phase": "15ª giornata",
+      "venue": "Generali Arena, Trieste",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        }
+      ],
+      "description": "15ª giornata della Serie A di basket: Trieste ospita Scafati (Generali Arena, Trieste).",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25476"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "superlega",
+      "date": "2027-01-10",
+      "time": "18:00",
+      "title": "Cuneo – Allianz Milano",
+      "home": "Cuneo",
+      "away": "Allianz Milano",
+      "phase": "3ª giornata di ritorno (14ª)",
+      "venue": "Palasport di Cuneo, Cuneo",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "3ª giornata di ritorno (14ª) di SuperLega: Cuneo ospita Allianz Milano.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – calendario SuperLega",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "superlega",
+      "date": "2027-01-10",
+      "time": "18:00",
+      "title": "Padova – Trento",
+      "home": "Padova",
+      "away": "Trento",
+      "phase": "3ª giornata di ritorno (14ª)",
+      "venue": "Kioene Arena, Padova",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "3ª giornata di ritorno (14ª) di SuperLega: Padova ospita Trento.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – calendario SuperLega",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "superlega",
+      "date": "2027-01-10",
+      "time": "18:00",
+      "title": "Prata di Pordenone – Perugia",
+      "home": "Prata di Pordenone",
+      "away": "Perugia",
+      "phase": "3ª giornata di ritorno (14ª)",
+      "venue": "Palasport \"Crisafulli\", Pordenone",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "3ª giornata di ritorno (14ª) di SuperLega: Prata di Pordenone ospita Perugia.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – calendario SuperLega",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "serie-a1-femminile-volley",
+      "date": "2027-01-10",
+      "time": "18:00",
+      "title": "Uyba Busto Arsizio – Vero Volley Milano",
+      "home": "Uyba Busto Arsizio",
+      "away": "Vero Volley Milano",
+      "phase": "5ª giornata di ritorno",
+      "venue": "E-Work Biella Forum, Biella",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "5ª giornata di ritorno della Serie A1 femminile: Uyba Busto Arsizio ospita Vero Volley Milano.",
+      "sources": [
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748102/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "superlega",
+      "date": "2027-01-10",
+      "time": "18:00",
+      "title": "Verona – Modena",
+      "home": "Verona",
+      "away": "Modena",
+      "phase": "3ª giornata di ritorno (14ª)",
+      "venue": "Pala MAGIS, Verona",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "3ª giornata di ritorno (14ª) di SuperLega: Verona ospita Modena.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – calendario SuperLega",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2027-01-10",
+      "time": "19:00",
+      "title": "Virtus Bologna – Cantù",
+      "home": "Virtus Bologna",
+      "away": "Cantù",
+      "phase": "15ª giornata",
+      "venue": "Unipol Hall, Bologna",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        },
+        {
+          "name": "Sky Sport Basket",
+          "free": false
+        }
+      ],
+      "description": "15ª giornata della Serie A di basket: Virtus Bologna ospita Cantù (Unipol Hall, Bologna). Partita scelta per la diretta su Sky Sport Basket.",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25472"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "superlega",
+      "date": "2027-01-10",
+      "time": "19:00",
+      "title": "Cisterna – Monza",
+      "home": "Cisterna",
+      "away": "Monza",
+      "phase": "3ª giornata di ritorno (14ª)",
+      "venue": "Palasport di Cisterna di Latina, Cisterna di Latina",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        },
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "3ª giornata di ritorno (14ª) di SuperLega: Cisterna ospita Monza.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – calendario SuperLega",
+          "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
+        }
+      ],
+      "result": null
+    }
+  ]
+}

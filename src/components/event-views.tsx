@@ -1,0 +1,220 @@
+"use client";
+
+import Link from "next/link";
+import type { SportEvent } from "@/lib/types";
+import { competitionOf } from "@/data/competitions";
+import { sportOf } from "@/data/sports";
+import { TEAM_BY_ID } from "@/data/entities";
+import { eventTier, isItalyNational, matchReason, type Prefs } from "@/lib/prefs";
+import { athletesOf, statusOf, timeLabel } from "@/lib/events";
+import { BellButton, Chip, LiveBadge, Result, SportIcon, Stars, TvChips } from "./ui";
+
+const href = (e: SportEvent) => `/evento/${encodeURIComponent(e.id)}`;
+
+function Reasons({ e, prefs }: { e: SportEvent; prefs: Prefs }) {
+  const r = matchReason(prefs, e);
+  const favTeam = [e.homeId, e.awayId].find((id) => id && prefs.teams.includes(id));
+  const favAth = e.athleteIds?.find((id) => prefs.athletes.includes(id));
+  return (
+    <>
+      {r === "team" && favTeam && <Chip tone="fav">♥ {TEAM_BY_ID[favTeam]?.name}</Chip>}
+      {r === "athlete" && favAth && <Chip tone="fav">♥ {athletesOf(e).find((a) => a.id === favAth)?.name}</Chip>}
+      {r === "competition" && <Chip tone="fav">♥ {competitionOf(e.competitionId).short ?? competitionOf(e.competitionId).name}</Chip>}
+      {isItalyNational(e) && <Chip tone="it">🇮🇹 Nazionale</Chip>}
+      {eventTier(e) >= 2 && <Chip tone="gold"><Stars tier={eventTier(e)} /> Grande evento</Chip>}
+      {e.italians && !isItalyNational(e) && e.athleteIds?.length ? <Chip tone="it">🇮🇹 Italiani in gara</Chip> : null}
+    </>
+  );
+}
+
+function Crest({ id }: { id?: string }) {
+  const t = id ? TEAM_BY_ID[id] : undefined;
+  const short = t?.short ?? "—";
+  const light = t ? isLight(t.color) : false;
+  return (
+    <span
+      className="size-14 sm:size-16 rounded-full grid place-items-center font-display font-black text-sm sm:text-base ring-2 ring-white/15"
+      style={{ background: t?.color ?? "#2B3E5E", color: light ? "#0D1628" : "#fff" }}
+      aria-hidden
+    >
+      {short}
+    </span>
+  );
+}
+
+function isLight(hex: string) {
+  const n = parseInt(hex.slice(1), 16);
+  const r = (n >> 16) & 255, g = (n >> 8) & 255, b = n & 255;
+  return 0.299 * r + 0.587 * g + 0.114 * b > 170;
+}
+
+/** Card grande in evidenza (match del giorno). */
+export function FeatureCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; now: number }) {
+  const st = statusOf(e, now);
+  const comp = competitionOf(e.competitionId);
+  const isMatch = !!(e.homeId && e.awayId);
+  return (
+    <Link
+      href={href(e)}
+      className="group relative flex flex-col justify-between gap-5 rounded-[28px] p-6 sm:p-7 min-h-[260px] overflow-hidden bg-claret text-white transition-transform hover:-translate-y-0.5"
+      style={{ backgroundImage: "radial-gradient(500px 300px at 110% -20%, rgba(194,24,91,.55), transparent 60%), linear-gradient(160deg, rgba(255,255,255,.06), transparent)" }}
+    >
+      <div className="flex items-center justify-between gap-3">
+        <span className="tag flex items-center gap-2">
+          {st === "live" ? <LiveBadge /> : st === "finished" ? "Concluso" : "In evidenza"} · {comp.short ?? comp.name}
+        </span>
+        {matchReason(prefs, e) === "team" || matchReason(prefs, e) === "athlete" ? <span className="tag text-gold-hi">★ Preferito</span> : <Stars tier={eventTier(e)} className="text-sm" />}
+      </div>
+
+      {isMatch ? (
+        <div className="flex items-center justify-between gap-2">
+          <div className="flex-1 flex flex-col items-center gap-2 text-center min-w-0">
+            <Crest id={e.homeId} />
+            <b className="font-display text-sm sm:text-[15px] leading-tight">{TEAM_BY_ID[e.homeId!]?.name}</b>
+          </div>
+          <div className="text-center">
+            {st === "finished" && e.result ? (
+              <Result e={e} now={now} className="!text-2xl sm:!text-3xl !bg-black/20" />
+            ) : (
+              <span className="font-display font-black text-4xl sm:text-5xl tabular-nums">{timeLabel(e, true)}</span>
+            )}
+          </div>
+          <div className="flex-1 flex flex-col items-center gap-2 text-center min-w-0">
+            <Crest id={e.awayId} />
+            <b className="font-display text-sm sm:text-[15px] leading-tight">{TEAM_BY_ID[e.awayId!]?.name}</b>
+          </div>
+        </div>
+      ) : (
+        <div>
+          <div className="flex items-center gap-3 mb-2">
+            <span className="text-3xl" aria-hidden>{sportOf(e.sportId).emoji}</span>
+            <span className="font-display font-black text-4xl tabular-nums">{timeLabel(e, true)}</span>
+          </div>
+          <h3 className="text-2xl sm:text-[28px] font-black leading-tight">{e.title}</h3>
+          {athletesOf(e).length > 0 && (
+            <p className="text-sm text-white/80 mt-1">{athletesOf(e).map((a) => a.name).join(", ")}</p>
+          )}
+        </div>
+      )}
+
+      <div className="flex items-center justify-between gap-3 text-[13px] text-white/90">
+        <span className="truncate">{e.tv.length ? `📺 ${e.tv.map((t) => t.name).join(" · ")}` : sportOf(e.sportId).name}</span>
+        <span className="truncate text-right">{e.venue ?? e.phase ?? ""}</span>
+      </div>
+    </Link>
+  );
+}
+
+/** Card editoriale. */
+export function EventCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; now: number }) {
+  const st = statusOf(e, now);
+  const comp = competitionOf(e.competitionId);
+  const big = eventTier(e) >= 2;
+  return (
+    <article
+      className={`relative group rounded-[var(--radius-card)] border p-5 flex flex-col gap-3 transition-all hover:-translate-y-0.5 ${
+        big
+          ? "border-gold/40 bg-[linear-gradient(180deg,rgba(173,150,101,.10),transparent_60%)] bg-navy-900"
+          : "border-line bg-navy-900 hover:border-line-strong"
+      }`}
+    >
+      <div className="flex items-center justify-between gap-2">
+        <div className="flex items-center gap-2 min-w-0 text-xs font-semibold text-muted">
+          <SportIcon sportId={e.sportId} />
+          <span className="truncate">{sportOf(e.sportId).name} · {comp.short ?? comp.name}</span>
+        </div>
+        <span className={`font-display font-extrabold text-xl tabular-nums ${st === "live" ? "text-rose-soft" : ""}`}>
+          {timeLabel(e, true)}
+        </span>
+      </div>
+      <h3 className="text-lg font-extrabold leading-snug">
+        <Link href={href(e)} className="after:absolute after:inset-0 after:rounded-[var(--radius-card)]">
+          {e.title}
+        </Link>
+      </h3>
+      {e.description && <p className="text-sm text-[#b4bdcd] leading-relaxed line-clamp-3">{e.description}</p>}
+      <div className="flex flex-wrap gap-1.5">
+        <Reasons e={e} prefs={prefs} />
+        <TvChips e={e} />
+      </div>
+      <div className="mt-auto flex items-center justify-between gap-3 border-t border-line pt-3 text-xs text-muted">
+        <span className="truncate flex items-center gap-2">
+          {st === "live" && <LiveBadge />}
+          {st === "finished" && !e.result && "Concluso"}
+          {st !== "live" && (e.venue ?? e.phase ?? "")}
+        </span>
+        <span className="relative z-10 flex items-center gap-2">
+          <Result e={e} now={now} />
+          <BellButton e={e} now={now} />
+        </span>
+      </div>
+    </article>
+  );
+}
+
+/** Riga compatta stile tabellone. */
+export function EventRow({ e, prefs, now, showSport = false }: { e: SportEvent; prefs: Prefs; now: number; showSport?: boolean }) {
+  const st = statusOf(e, now);
+  const mine = matchReason(prefs, e);
+  const fav = mine === "team" || mine === "athlete" || mine === "competition";
+  const italiansCount = athletesOf(e).filter((a) => a.italian).length;
+  return (
+    <div className="relative grid grid-cols-[56px_1fr_auto] sm:grid-cols-[64px_1fr_auto_auto] items-center gap-3 sm:gap-4 px-3.5 sm:px-4 py-3 border-t border-line first:border-t-0 bg-navy-900 hover:bg-navy-800 transition-colors">
+      <span className={`font-display font-extrabold text-sm tabular-nums flex items-center gap-1.5 ${st === "live" ? "text-rose-soft" : ""}`}>
+        {st === "live" && <span className="live-dot" />}
+        {timeLabel(e, true)}
+      </span>
+      <span className="min-w-0">
+        <Link href={href(e)} className={`font-semibold text-[14px] leading-snug after:absolute after:inset-0 ${fav ? "text-rose-soft" : ""}`}>
+          {fav && "♥ "}
+          {showSport && <span aria-hidden>{sportOf(e.sportId).emoji} </span>}
+          {e.title}
+        </Link>
+        <small className="block text-xs text-muted mt-0.5 truncate">
+          {[
+            e.phase,
+            e.italians && (italiansCount ? `🇮🇹 ${italiansCount === 1 ? athletesOf(e).find((a) => a.italian)!.name : `${italiansCount} italiani`}` : "🇮🇹"),
+            eventTier(e) >= 2 && "★".repeat(eventTier(e)),
+          ]
+            .filter(Boolean)
+            .join(" · ")}
+        </small>
+      </span>
+      <span className="hidden sm:block text-[11px] text-muted text-right max-w-[160px] truncate">
+        {e.tv.map((t) => t.name).join(" · ")}
+      </span>
+      <span className="relative z-10 flex items-center gap-2 justify-end">
+        <Result e={e} now={now} className="text-sm" />
+        <BellButton e={e} now={now} compact />
+      </span>
+    </div>
+  );
+}
+
+/** Gruppo di righe per competizione. */
+export function CompetitionGroup({ events, prefs, now }: { events: SportEvent[]; prefs: Prefs; now: number }) {
+  const e0 = events[0];
+  const comp = competitionOf(e0.competitionId);
+  const tier = Math.max(...events.map(eventTier));
+  return (
+    <section className="rounded-2xl border border-line overflow-hidden">
+      <header className="flex items-center gap-2.5 px-4 py-2.5 bg-navy-800 font-display font-bold text-[13px]">
+        <span aria-hidden>{sportOf(e0.sportId).emoji}</span>
+        <span className="truncate">{sportOf(e0.sportId).name} · {comp.name}</span>
+        {tier >= 2 && <span className="ml-auto tag text-gold-hi whitespace-nowrap">{"★".repeat(tier)} Grande evento</span>}
+      </header>
+      {events.map((e) => (
+        <EventRow key={e.id} e={e} prefs={prefs} now={now} />
+      ))}
+    </section>
+  );
+}
+
+export function groupByCompetition(events: SportEvent[]): SportEvent[][] {
+  const map = new Map<string, SportEvent[]>();
+  for (const e of events) {
+    const k = `${e.sportId}|${e.competitionId}`;
+    map.set(k, [...(map.get(k) ?? []), e]);
+  }
+  return [...map.values()].sort((a, b) => a[0].start.localeCompare(b[0].start));
+}

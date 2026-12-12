@@ -1,0 +1,6509 @@
+{
+  "generatedAt": "2026-12-12T21:00:00+01:00",
+  "notes": "Periodo 11/01/2027-12/12/2027. F1: calendario ufficiale 24 GP (formula1.com) e orari italiani da Sky Sport (articolo del 9/12/2026), verificati a campione sugli orari UTC di formula1.com (Australia, Canada, Monaco, Las Vegas); le sessioni Sprint Qualifying sono nella descrizione dell'evento Sprint. Las Vegas: qualifiche e gara il sabato e la domenica alle 05:00 italiane (venerdì/sabato sera locali). TV F1: tutte le sessioni su Sky Sport F1 e NOW (diritti Sky fino al 2032); TV8 trasmetterà 'alcuni appuntamenti' in chiaro ma il palinsesto 2027 non è pubblicato (nel 2026 in diretta su TV8 c'erano Monza e le Sprint), quindi TV8 non è indicata sui singoli eventi F1. MotoGP: calendario provvisorio di 22 GP (motogp.com 25/9/2026); Sprint al sabato e gara la domenica, orari 2027 non pubblicati; Sky Sport MotoGP e NOW (diritti fino al 2027), TV8 solo una selezione di gare non ancora specificata. Piloti italiani da Wikipedia (line-up 2027). Superbike: calendario provvisorio di 12 round (1/10/2026); Most 4-6 giugno (crash.net; moto.it riporta 2-4 giugno, incoerente con un weekend); Gara 1 al sabato e Gara 2 la domenica, orari non pubblicati; Sky, NOW e TV8 in chiaro (accordo 2026-2027). Tennis: date di inizio da Tennis Majors (4/12/2026) e calendario ATP; date delle finali ricavate dalla durata dei tornei e dalle settimane del calendario ATP (finale femminile Slam al sabato, maschile la domenica); Toronto, Cincinnati, finale femminile di Roma e Coppa Davis hanno data indicativa (dateApprox). Canali TV del tennis 2027 non verificati: 'tv' lasciato vuoto. Lacune: United Cup 2027 (1-10 gennaio circa) conclusa prima del periodo; date e sede delle Billie Jean King Cup Finals 2027 non annunciate; sede della Final 8 di Coppa Davis non ufficiale (fonti discordanti tra Bologna e Torino); calendario Premier Padel 2027 (incluso Italy Major) non reperito, nessun evento padel inserito; WTA Finals e WTA 1000 non combinati esclusi perché fuori ambito richiesto.",
+  "newCompetitions": [],
+  "events": [
+    {
+      "sportId": "tennis",
+      "competitionId": "slam",
+      "date": "2027-01-17",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Australian Open · inizio tabellone principale",
+      "home": null,
+      "away": null,
+      "phase": "Melbourne",
+      "venue": "Melbourne Park, Melbourne",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Primo Slam della stagione sul cemento di Melbourne (Opening Week con le qualificazioni dall'11 gennaio). Il torneo si chiude il 31 gennaio.",
+      "sources": [
+        {
+          "label": "Australian Open – date 2027",
+          "url": "https://ausopen.com/node/261931"
+        },
+        {
+          "label": "Melbourne Park – Australian Open 2027",
+          "url": "https://www.melbournepark.com.au/event/australian-open-2027/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "slam",
+      "date": "2027-01-30",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Australian Open · finale singolare femminile",
+      "home": null,
+      "away": null,
+      "phase": "Melbourne",
+      "venue": "Melbourne Park, Melbourne",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 3,
+      "tv": [],
+      "description": "Finale del singolare femminile, nel sabato conclusivo del torneo.",
+      "sources": [
+        {
+          "label": "Australian Open – date 2027",
+          "url": "https://ausopen.com/node/261931"
+        },
+        {
+          "label": "Melbourne Park – Australian Open 2027",
+          "url": "https://www.melbournepark.com.au/event/australian-open-2027/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "slam",
+      "date": "2027-01-31",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Australian Open · finale singolare maschile",
+      "home": null,
+      "away": null,
+      "phase": "Melbourne",
+      "venue": "Melbourne Park, Melbourne",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 3,
+      "tv": [],
+      "description": "Finale del singolare maschile, ultimo atto del torneo.",
+      "sources": [
+        {
+          "label": "Australian Open – date 2027",
+          "url": "https://ausopen.com/node/261931"
+        },
+        {
+          "label": "Melbourne Park – Australian Open 2027",
+          "url": "https://www.melbournepark.com.au/event/australian-open-2027/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "superbike",
+      "competitionId": "wsbk",
+      "date": "2027-02-20",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Superbike · Round Australia · Gara 1",
+      "home": null,
+      "away": null,
+      "phase": "Phillip Island",
+      "venue": "Phillip Island Grand Prix Circuit",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        },
+        {
+          "name": "TV8",
+          "free": true
+        }
+      ],
+      "description": "Apertura del Mondiale Superbike 2027, ultima edizione prevista a Phillip Island. Gara 1 del 1° round; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "Crash.net – Calendario WorldSBK 2027",
+          "url": "https://www.crash.net/wsbk/news/1105926/1/worldsbk-reveals-2027-calendar-old-motogp-track-final-round"
+        },
+        {
+          "label": "Moto.it – SBK, il calendario 2027",
+          "url": "https://www.moto.it/superbike/sbk-ecco-il-calendario-2027.html"
+        },
+        {
+          "label": "Sky Sport – Superbike su Sky e TV8 fino al 2027",
+          "url": "https://sport.sky.it/motogp/2026/02/06/sbk-su-sky-2026-2027-news"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "superbike",
+      "competitionId": "wsbk",
+      "date": "2027-02-21",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Superbike · Round Australia · Gara 2",
+      "home": null,
+      "away": null,
+      "phase": "Phillip Island",
+      "venue": "Phillip Island Grand Prix Circuit",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        },
+        {
+          "name": "TV8",
+          "free": true
+        }
+      ],
+      "description": "Gara 2 del 1° round del Mondiale Superbike 2027 (la domenica si corre anche la Superpole Race); orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "Crash.net – Calendario WorldSBK 2027",
+          "url": "https://www.crash.net/wsbk/news/1105926/1/worldsbk-reveals-2027-calendar-old-motogp-track-final-round"
+        },
+        {
+          "label": "Moto.it – SBK, il calendario 2027",
+          "url": "https://www.moto.it/superbike/sbk-ecco-il-calendario-2027.html"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "masters-1000",
+      "date": "2027-03-03",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "BNP Paribas Open · inizio",
+      "home": null,
+      "away": null,
+      "phase": "Indian Wells",
+      "venue": "Indian Wells Tennis Garden, Indian Wells",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Primo Masters 1000 della stagione, in formato da 12 giorni e tabellone a 96, insieme al WTA 1000.",
+      "sources": [
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        },
+        {
+          "label": "Wikipedia – 2027 ATP Tour (calendario)",
+          "url": "https://en.wikipedia.org/wiki/2027_ATP_Tour"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-03-06",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio di Thailandia · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Buriram",
+      "venue": "Buriram International Circuit, Buriram",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Sprint del sabato del 1° round del Mondiale MotoGP 2027; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-03-07",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio di Thailandia · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Buriram",
+      "venue": "Buriram International Circuit, Buriram",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Apertura del Mondiale 2027, il primo con motori 850 cc e gomme Pirelli. Orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-03-13",
+      "time": "13:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio del Bahrain · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Sakhir",
+      "venue": "Bahrain International Circuit, Sakhir",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Gara Sprint del 1° round; la Sprint Qualifying si corre venerdì 12 alle 16:30.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-03-13",
+      "time": "17:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio del Bahrain · Qualifiche",
+      "home": null,
+      "away": null,
+      "phase": "Sakhir",
+      "venue": "Bahrain International Circuit, Sakhir",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Qualifiche del 1° round del Mondiale 2027: si decide la griglia di partenza del GP.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-03-13",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio del Qatar · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Lusail",
+      "venue": "Lusail International Circuit, Lusail",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Sprint del sabato del 2° round del Mondiale MotoGP 2027; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-03-14",
+      "time": "16:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio del Bahrain · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Sakhir",
+      "venue": "Bahrain International Circuit, Sakhir",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Apertura del Mondiale 2027 di Formula 1 e primo dei 10 weekend con la Sprint. Antonelli e la Mercedes si presentano da campioni del mondo in carica.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Wikipedia – 2027 Formula One World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_Formula_One_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-03-14",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio del Qatar · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Lusail",
+      "venue": "Lusail International Circuit, Lusail",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Secondo round sotto i riflettori di Lusail. Orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "masters-1000",
+      "date": "2027-03-14",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "BNP Paribas Open · finale maschile",
+      "home": null,
+      "away": null,
+      "phase": "Indian Wells",
+      "venue": "Indian Wells Tennis Garden, Indian Wells",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Finale del singolare maschile del Masters 1000.",
+      "sources": [
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        },
+        {
+          "label": "Wikipedia – 2027 ATP Tour (calendario)",
+          "url": "https://en.wikipedia.org/wiki/2027_ATP_Tour"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "masters-1000",
+      "date": "2027-03-17",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Miami Open · inizio",
+      "home": null,
+      "away": null,
+      "phase": "Miami",
+      "venue": "Hard Rock Stadium, Miami Gardens",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Secondo Masters 1000 del 'Sunshine Double', combinato con il WTA 1000.",
+      "sources": [
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        },
+        {
+          "label": "Wikipedia – 2027 ATP Tour (calendario)",
+          "url": "https://en.wikipedia.org/wiki/2027_ATP_Tour"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-03-20",
+      "time": "18:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio dell'Arabia Saudita · Qualifiche",
+      "home": null,
+      "away": null,
+      "phase": "Gedda",
+      "venue": "Jeddah Corniche Circuit, Gedda",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Qualifiche del 2° round del Mondiale 2027: si decide la griglia di partenza del GP.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "superbike",
+      "competitionId": "wsbk",
+      "date": "2027-03-20",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Superbike · Round Portogallo · Gara 1",
+      "home": null,
+      "away": null,
+      "phase": "Portimão",
+      "venue": "Autódromo Internacional do Algarve, Portimão",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        },
+        {
+          "name": "TV8",
+          "free": true
+        }
+      ],
+      "description": "Primo round europeo della stagione. Gara 1 del 2° round; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "Crash.net – Calendario WorldSBK 2027",
+          "url": "https://www.crash.net/wsbk/news/1105926/1/worldsbk-reveals-2027-calendar-old-motogp-track-final-round"
+        },
+        {
+          "label": "Moto.it – SBK, il calendario 2027",
+          "url": "https://www.moto.it/superbike/sbk-ecco-il-calendario-2027.html"
+        },
+        {
+          "label": "Sky Sport – Superbike su Sky e TV8 fino al 2027",
+          "url": "https://sport.sky.it/motogp/2026/02/06/sbk-su-sky-2026-2027-news"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-03-21",
+      "time": "19:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio dell'Arabia Saudita · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Gedda",
+      "venue": "Jeddah Corniche Circuit, Gedda",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Secondo round della stagione sul cittadino notturno di Gedda.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "superbike",
+      "competitionId": "wsbk",
+      "date": "2027-03-21",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Superbike · Round Portogallo · Gara 2",
+      "home": null,
+      "away": null,
+      "phase": "Portimão",
+      "venue": "Autódromo Internacional do Algarve, Portimão",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        },
+        {
+          "name": "TV8",
+          "free": true
+        }
+      ],
+      "description": "Gara 2 del 2° round del Mondiale Superbike 2027 (la domenica si corre anche la Superpole Race); orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "Crash.net – Calendario WorldSBK 2027",
+          "url": "https://www.crash.net/wsbk/news/1105926/1/worldsbk-reveals-2027-calendar-old-motogp-track-final-round"
+        },
+        {
+          "label": "Moto.it – SBK, il calendario 2027",
+          "url": "https://www.moto.it/superbike/sbk-ecco-il-calendario-2027.html"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "masters-1000",
+      "date": "2027-03-28",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Miami Open · finale maschile",
+      "home": null,
+      "away": null,
+      "phase": "Miami",
+      "venue": "Hard Rock Stadium, Miami Gardens",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Finale del singolare maschile del Masters 1000.",
+      "sources": [
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        },
+        {
+          "label": "Wikipedia – 2027 ATP Tour (calendario)",
+          "url": "https://en.wikipedia.org/wiki/2027_ATP_Tour"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-04-03",
+      "time": "03:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio d'Australia · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Melbourne",
+      "venue": "Albert Park Circuit, Melbourne",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Gara Sprint del 3° round; la Sprint Qualifying si corre venerdì 2 alle 07:30.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-04-03",
+      "time": "07:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio d'Australia · Qualifiche",
+      "home": null,
+      "away": null,
+      "phase": "Melbourne",
+      "venue": "Albert Park Circuit, Melbourne",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Qualifiche del 3° round del Mondiale 2027: si decide la griglia di partenza del GP.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-04-03",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio del Brasile · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Goiânia",
+      "venue": "Autódromo Internacional Ayrton Senna, Goiânia",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Sprint del sabato del 3° round del Mondiale MotoGP 2027; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "superbike",
+      "competitionId": "wsbk",
+      "date": "2027-04-03",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Superbike · Round Spagna · Gara 1",
+      "home": null,
+      "away": null,
+      "phase": "Valencia",
+      "venue": "Circuit Ricardo Tormo, Cheste (Valencia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        },
+        {
+          "name": "TV8",
+          "free": true
+        }
+      ],
+      "description": "Valencia torna nel calendario Superbike al posto di Jerez, in ristrutturazione. Gara 1 del 3° round; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "Crash.net – Calendario WorldSBK 2027",
+          "url": "https://www.crash.net/wsbk/news/1105926/1/worldsbk-reveals-2027-calendar-old-motogp-track-final-round"
+        },
+        {
+          "label": "Moto.it – SBK, il calendario 2027",
+          "url": "https://www.moto.it/superbike/sbk-ecco-il-calendario-2027.html"
+        },
+        {
+          "label": "Sky Sport – Superbike su Sky e TV8 fino al 2027",
+          "url": "https://sport.sky.it/motogp/2026/02/06/sbk-su-sky-2026-2027-news"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-04-04",
+      "time": "07:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio d'Australia · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Melbourne",
+      "venue": "Albert Park Circuit, Melbourne",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Terzo round all'Albert Park di Melbourne, per la prima volta con il formato Sprint.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-04-04",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio del Brasile · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Goiânia",
+      "venue": "Autódromo Internacional Ayrton Senna, Goiânia",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Seconda visita della MotoGP a Goiânia. Orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "superbike",
+      "competitionId": "wsbk",
+      "date": "2027-04-04",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Superbike · Round Spagna · Gara 2",
+      "home": null,
+      "away": null,
+      "phase": "Valencia",
+      "venue": "Circuit Ricardo Tormo, Cheste (Valencia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        },
+        {
+          "name": "TV8",
+          "free": true
+        }
+      ],
+      "description": "Gara 2 del 3° round del Mondiale Superbike 2027 (la domenica si corre anche la Superpole Race); orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "Crash.net – Calendario WorldSBK 2027",
+          "url": "https://www.crash.net/wsbk/news/1105926/1/worldsbk-reveals-2027-calendar-old-motogp-track-final-round"
+        },
+        {
+          "label": "Moto.it – SBK, il calendario 2027",
+          "url": "https://www.moto.it/superbike/sbk-ecco-il-calendario-2027.html"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "masters-1000",
+      "date": "2027-04-04",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Rolex Monte-Carlo Masters · inizio",
+      "home": null,
+      "away": null,
+      "phase": "Monte Carlo",
+      "venue": "Monte-Carlo Country Club, Roquebrune-Cap-Martin",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Primo Masters 1000 sulla terra battuta, sul formato tradizionale di una settimana.",
+      "sources": [
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        },
+        {
+          "label": "Wikipedia – 2027 ATP Tour (calendario)",
+          "url": "https://en.wikipedia.org/wiki/2027_ATP_Tour"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-04-10",
+      "time": "04:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio del Giappone · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Suzuka",
+      "venue": "Suzuka Circuit, Suzuka",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Gara Sprint del 4° round; la Sprint Qualifying si corre venerdì 9 alle 08:30.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-04-10",
+      "time": "08:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio del Giappone · Qualifiche",
+      "home": null,
+      "away": null,
+      "phase": "Suzuka",
+      "venue": "Suzuka Circuit, Suzuka",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Qualifiche del 4° round del Mondiale 2027: si decide la griglia di partenza del GP.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-04-10",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio d'Argentina · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Buenos Aires",
+      "venue": "Autódromo Oscar y Juan Gálvez, Buenos Aires",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Sprint del sabato del 4° round del Mondiale MotoGP 2027; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-04-11",
+      "time": "08:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio del Giappone · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Suzuka",
+      "venue": "Suzuka Circuit, Suzuka",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Quarto round a Suzuka, weekend con la Sprint.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-04-11",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio d'Argentina · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Buenos Aires",
+      "venue": "Autódromo Oscar y Juan Gálvez, Buenos Aires",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Il GP d'Argentina si sposta a Buenos Aires, dove la classe regina non correva dal 1999. Orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "masters-1000",
+      "date": "2027-04-11",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Rolex Monte-Carlo Masters · finale maschile",
+      "home": null,
+      "away": null,
+      "phase": "Monte Carlo",
+      "venue": "Monte-Carlo Country Club, Roquebrune-Cap-Martin",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Finale del singolare maschile del Masters 1000.",
+      "sources": [
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        },
+        {
+          "label": "Wikipedia – 2027 ATP Tour (calendario)",
+          "url": "https://en.wikipedia.org/wiki/2027_ATP_Tour"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-04-17",
+      "time": "10:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio di Cina · Qualifiche",
+      "home": null,
+      "away": null,
+      "phase": "Shanghai",
+      "venue": "Shanghai International Circuit, Shanghai",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Qualifiche del 5° round del Mondiale 2027: si decide la griglia di partenza del GP.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "superbike",
+      "competitionId": "wsbk",
+      "date": "2027-04-17",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Superbike · Round Paesi Bassi · Gara 1",
+      "home": null,
+      "away": null,
+      "phase": "Assen",
+      "venue": "TT Circuit Assen, Assen",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        },
+        {
+          "name": "TV8",
+          "free": true
+        }
+      ],
+      "description": "Quarto round ad Assen. Gara 1 del 4° round; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "Crash.net – Calendario WorldSBK 2027",
+          "url": "https://www.crash.net/wsbk/news/1105926/1/worldsbk-reveals-2027-calendar-old-motogp-track-final-round"
+        },
+        {
+          "label": "Moto.it – SBK, il calendario 2027",
+          "url": "https://www.moto.it/superbike/sbk-ecco-il-calendario-2027.html"
+        },
+        {
+          "label": "Sky Sport – Superbike su Sky e TV8 fino al 2027",
+          "url": "https://sport.sky.it/motogp/2026/02/06/sbk-su-sky-2026-2027-news"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-04-18",
+      "time": "09:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio di Cina · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Shanghai",
+      "venue": "Shanghai International Circuit, Shanghai",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Quinto round a Shanghai, con formato tradizionale.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "superbike",
+      "competitionId": "wsbk",
+      "date": "2027-04-18",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Superbike · Round Paesi Bassi · Gara 2",
+      "home": null,
+      "away": null,
+      "phase": "Assen",
+      "venue": "TT Circuit Assen, Assen",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        },
+        {
+          "name": "TV8",
+          "free": true
+        }
+      ],
+      "description": "Gara 2 del 4° round del Mondiale Superbike 2027 (la domenica si corre anche la Superpole Race); orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "Crash.net – Calendario WorldSBK 2027",
+          "url": "https://www.crash.net/wsbk/news/1105926/1/worldsbk-reveals-2027-calendar-old-motogp-track-final-round"
+        },
+        {
+          "label": "Moto.it – SBK, il calendario 2027",
+          "url": "https://www.moto.it/superbike/sbk-ecco-il-calendario-2027.html"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "masters-1000",
+      "date": "2027-04-21",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Mutua Madrid Open · inizio",
+      "home": null,
+      "away": null,
+      "phase": "Madrid",
+      "venue": "Caja Mágica, Madrid",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Masters 1000 sulla terra di Madrid in formato da 12 giorni, combinato con il WTA 1000 (dal 20 aprile).",
+      "sources": [
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        },
+        {
+          "label": "Wikipedia – 2027 ATP Tour (calendario)",
+          "url": "https://en.wikipedia.org/wiki/2027_ATP_Tour"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-04-24",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio degli Stati Uniti · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Austin",
+      "venue": "Circuit of the Americas, Austin",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Sprint del sabato del 5° round del Mondiale MotoGP 2027; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-04-25",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio degli Stati Uniti · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Austin",
+      "venue": "Circuit of the Americas, Austin",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Ad Austin si chiude la prima tranche extraeuropea della stagione. Orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-05-01",
+      "time": "22:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio di Miami · Qualifiche",
+      "home": null,
+      "away": null,
+      "phase": "Miami",
+      "venue": "Miami International Autodrome, Miami Gardens",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Qualifiche del 6° round del Mondiale 2027: si decide la griglia di partenza del GP.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-05-02",
+      "time": "22:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio di Miami · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Miami",
+      "venue": "Miami International Autodrome, Miami Gardens",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Sesto round sul circuito di Miami, in orario serale italiano.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "masters-1000",
+      "date": "2027-05-02",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Mutua Madrid Open · finale maschile",
+      "home": null,
+      "away": null,
+      "phase": "Madrid",
+      "venue": "Caja Mágica, Madrid",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Finale del singolare maschile del Masters 1000.",
+      "sources": [
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        },
+        {
+          "label": "Wikipedia – 2027 ATP Tour (calendario)",
+          "url": "https://en.wikipedia.org/wiki/2027_ATP_Tour"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "masters-1000",
+      "date": "2027-05-04",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Internazionali BNL d'Italia · inizio",
+      "home": null,
+      "away": null,
+      "phase": "Roma",
+      "venue": "Foro Italico, Roma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Il torneo di casa al Foro Italico: tabellone femminile (WTA 1000) dal 4 maggio, maschile (Masters 1000) dal 5 maggio, in formato da 12 giorni.",
+      "sources": [
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        },
+        {
+          "label": "Wikipedia – 2027 ATP Tour (calendario)",
+          "url": "https://en.wikipedia.org/wiki/2027_ATP_Tour"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-05-08",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio di Spagna · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Jerez",
+      "venue": "Circuito de Jerez, Jerez de la Frontera",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Sprint del sabato del 6° round del Mondiale MotoGP 2027; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-05-09",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio di Spagna · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Jerez",
+      "venue": "Circuito de Jerez, Jerez de la Frontera",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Primo appuntamento europeo dell'anno a Jerez. Orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-05-15",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio di Francia · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Le Mans",
+      "venue": "Circuito Bugatti, Le Mans",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Sprint del sabato del 7° round del Mondiale MotoGP 2027; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "masters-1000",
+      "date": "2027-05-15",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": true,
+      "title": "Internazionali BNL d'Italia · finale femminile",
+      "home": null,
+      "away": null,
+      "phase": "Roma",
+      "venue": "Foro Italico, Roma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Finale del singolare femminile del WTA 1000 di Roma: data indicativa (sabato conclusivo del torneo femminile).",
+      "sources": [
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        },
+        {
+          "label": "Wikipedia – 2027 ATP Tour (calendario)",
+          "url": "https://en.wikipedia.org/wiki/2027_ATP_Tour"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-05-16",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio di Francia · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Le Mans",
+      "venue": "Circuito Bugatti, Le Mans",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Settimo round sul circuito Bugatti di Le Mans. Orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "masters-1000",
+      "date": "2027-05-16",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Internazionali BNL d'Italia · finale maschile",
+      "home": null,
+      "away": null,
+      "phase": "Roma",
+      "venue": "Foro Italico, Roma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Finale del singolare maschile del Masters 1000 di Roma, ultimo grande appuntamento sulla terra prima del Roland Garros.",
+      "sources": [
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        },
+        {
+          "label": "Wikipedia – 2027 ATP Tour (calendario)",
+          "url": "https://en.wikipedia.org/wiki/2027_ATP_Tour"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-05-22",
+      "time": "18:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio del Canada · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Montréal",
+      "venue": "Circuit Gilles Villeneuve, Montréal",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Gara Sprint del 7° round; la Sprint Qualifying si corre venerdì 21 alle 22:30.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-05-22",
+      "time": "22:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio del Canada · Qualifiche",
+      "home": null,
+      "away": null,
+      "phase": "Montréal",
+      "venue": "Circuit Gilles Villeneuve, Montréal",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Qualifiche del 7° round del Mondiale 2027: si decide la griglia di partenza del GP.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "superbike",
+      "competitionId": "wsbk",
+      "date": "2027-05-22",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Superbike · Round Aragona · Gara 1",
+      "home": null,
+      "away": null,
+      "phase": "Aragón",
+      "venue": "MotorLand Aragón, Alcañiz",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        },
+        {
+          "name": "TV8",
+          "free": true
+        }
+      ],
+      "description": "Secondo round spagnolo della stagione. Gara 1 del 5° round; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "Crash.net – Calendario WorldSBK 2027",
+          "url": "https://www.crash.net/wsbk/news/1105926/1/worldsbk-reveals-2027-calendar-old-motogp-track-final-round"
+        },
+        {
+          "label": "Moto.it – SBK, il calendario 2027",
+          "url": "https://www.moto.it/superbike/sbk-ecco-il-calendario-2027.html"
+        },
+        {
+          "label": "Sky Sport – Superbike su Sky e TV8 fino al 2027",
+          "url": "https://sport.sky.it/motogp/2026/02/06/sbk-su-sky-2026-2027-news"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-05-23",
+      "time": "21:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio del Canada · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Montréal",
+      "venue": "Circuit Gilles Villeneuve, Montréal",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Settimo round sul Circuit Gilles Villeneuve, weekend con la Sprint.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "superbike",
+      "competitionId": "wsbk",
+      "date": "2027-05-23",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Superbike · Round Aragona · Gara 2",
+      "home": null,
+      "away": null,
+      "phase": "Aragón",
+      "venue": "MotorLand Aragón, Alcañiz",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        },
+        {
+          "name": "TV8",
+          "free": true
+        }
+      ],
+      "description": "Gara 2 del 5° round del Mondiale Superbike 2027 (la domenica si corre anche la Superpole Race); orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "Crash.net – Calendario WorldSBK 2027",
+          "url": "https://www.crash.net/wsbk/news/1105926/1/worldsbk-reveals-2027-calendar-old-motogp-track-final-round"
+        },
+        {
+          "label": "Moto.it – SBK, il calendario 2027",
+          "url": "https://www.moto.it/superbike/sbk-ecco-il-calendario-2027.html"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "slam",
+      "date": "2027-05-23",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Roland Garros · inizio tabellone principale",
+      "home": null,
+      "away": null,
+      "phase": "Parigi",
+      "venue": "Stade Roland-Garros, Parigi",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Lo Slam sulla terra battuta di Parigi. Il torneo si chiude il 6 giugno.",
+      "sources": [
+        {
+          "label": "Tennisnerd – calendario ATP 2027",
+          "url": "https://www.tennisnerd.net/news/atp-unveils-2027-calendar-all-the-key-dates/62689"
+        },
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-05-29",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio d'Italia · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Mugello",
+      "venue": "Autodromo Internazionale del Mugello, Scarperia e San Piero",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Sprint del sabato del 8° round del Mondiale MotoGP 2027; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-05-30",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio d'Italia · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Mugello",
+      "venue": "Autodromo Internazionale del Mugello, Scarperia e San Piero",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": 3,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Il GP di casa al Mugello, appuntamento clou per piloti e costruttori italiani. Orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-06-05",
+      "time": "12:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio di Monaco · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Monte Carlo",
+      "venue": "Circuit de Monaco, Monte Carlo",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Gara Sprint del 8° round; la Sprint Qualifying si corre venerdì 4 alle 16:30.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-06-05",
+      "time": "16:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio di Monaco · Qualifiche",
+      "home": null,
+      "away": null,
+      "phase": "Monte Carlo",
+      "venue": "Circuit de Monaco, Monte Carlo",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Qualifiche del 8° round del Mondiale 2027: si decide la griglia di partenza del GP.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "superbike",
+      "competitionId": "wsbk",
+      "date": "2027-06-05",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Superbike · Round Repubblica Ceca · Gara 1",
+      "home": null,
+      "away": null,
+      "phase": "Most",
+      "venue": "Autodrom Most, Most",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        },
+        {
+          "name": "TV8",
+          "free": true
+        }
+      ],
+      "description": "Sesto round all'Autodrom Most. Gara 1 del 6° round; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "Crash.net – Calendario WorldSBK 2027",
+          "url": "https://www.crash.net/wsbk/news/1105926/1/worldsbk-reveals-2027-calendar-old-motogp-track-final-round"
+        },
+        {
+          "label": "Moto.it – SBK, il calendario 2027",
+          "url": "https://www.moto.it/superbike/sbk-ecco-il-calendario-2027.html"
+        },
+        {
+          "label": "Sky Sport – Superbike su Sky e TV8 fino al 2027",
+          "url": "https://sport.sky.it/motogp/2026/02/06/sbk-su-sky-2026-2027-news"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "slam",
+      "date": "2027-06-05",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Roland Garros · finale singolare femminile",
+      "home": null,
+      "away": null,
+      "phase": "Parigi",
+      "venue": "Stade Roland-Garros, Parigi",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 3,
+      "tv": [],
+      "description": "Finale del singolare femminile, nel sabato conclusivo del torneo.",
+      "sources": [
+        {
+          "label": "Tennisnerd – calendario ATP 2027",
+          "url": "https://www.tennisnerd.net/news/atp-unveils-2027-calendar-all-the-key-dates/62689"
+        },
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-06-06",
+      "time": "15:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio di Monaco · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Monte Carlo",
+      "venue": "Circuit de Monaco, Monte Carlo",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Ottavo round nel Principato, che per la prima volta ospita la Sprint.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "superbike",
+      "competitionId": "wsbk",
+      "date": "2027-06-06",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Superbike · Round Repubblica Ceca · Gara 2",
+      "home": null,
+      "away": null,
+      "phase": "Most",
+      "venue": "Autodrom Most, Most",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        },
+        {
+          "name": "TV8",
+          "free": true
+        }
+      ],
+      "description": "Gara 2 del 6° round del Mondiale Superbike 2027 (la domenica si corre anche la Superpole Race); orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "Crash.net – Calendario WorldSBK 2027",
+          "url": "https://www.crash.net/wsbk/news/1105926/1/worldsbk-reveals-2027-calendar-old-motogp-track-final-round"
+        },
+        {
+          "label": "Moto.it – SBK, il calendario 2027",
+          "url": "https://www.moto.it/superbike/sbk-ecco-il-calendario-2027.html"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "slam",
+      "date": "2027-06-06",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Roland Garros · finale singolare maschile",
+      "home": null,
+      "away": null,
+      "phase": "Parigi",
+      "venue": "Stade Roland-Garros, Parigi",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 3,
+      "tv": [],
+      "description": "Finale del singolare maschile, ultimo atto del torneo.",
+      "sources": [
+        {
+          "label": "Tennisnerd – calendario ATP 2027",
+          "url": "https://www.tennisnerd.net/news/atp-unveils-2027-calendar-all-the-key-dates/62689"
+        },
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-06-12",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio di Catalogna · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Barcellona",
+      "venue": "Circuit de Barcelona-Catalunya, Montmeló",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Sprint del sabato del 9° round del Mondiale MotoGP 2027; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-06-13",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio di Catalogna · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Barcellona",
+      "venue": "Circuit de Barcelona-Catalunya, Montmeló",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Nono round sul circuito di Montmeló. Orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-06-19",
+      "time": "16:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio del Portogallo · Qualifiche",
+      "home": null,
+      "away": null,
+      "phase": "Portimão",
+      "venue": "Autódromo Internacional do Algarve, Portimão",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Qualifiche del 9° round del Mondiale 2027: si decide la griglia di partenza del GP.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "superbike",
+      "competitionId": "wsbk",
+      "date": "2027-06-19",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Superbike · Round Emilia-Romagna · Gara 1",
+      "home": null,
+      "away": null,
+      "phase": "Misano",
+      "venue": "Misano World Circuit Marco Simoncelli, Misano Adriatico",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        },
+        {
+          "name": "TV8",
+          "free": true
+        }
+      ],
+      "description": "Primo dei due round italiani della stagione. Gara 1 del 7° round; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "Crash.net – Calendario WorldSBK 2027",
+          "url": "https://www.crash.net/wsbk/news/1105926/1/worldsbk-reveals-2027-calendar-old-motogp-track-final-round"
+        },
+        {
+          "label": "Moto.it – SBK, il calendario 2027",
+          "url": "https://www.moto.it/superbike/sbk-ecco-il-calendario-2027.html"
+        },
+        {
+          "label": "Sky Sport – Superbike su Sky e TV8 fino al 2027",
+          "url": "https://sport.sky.it/motogp/2026/02/06/sbk-su-sky-2026-2027-news"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-06-20",
+      "time": "15:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio del Portogallo · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Portimão",
+      "venue": "Autódromo Internacional do Algarve, Portimão",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Il GP del Portogallo torna a Portimão per la prima volta dal 2021.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "superbike",
+      "competitionId": "wsbk",
+      "date": "2027-06-20",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Superbike · Round Emilia-Romagna · Gara 2",
+      "home": null,
+      "away": null,
+      "phase": "Misano",
+      "venue": "Misano World Circuit Marco Simoncelli, Misano Adriatico",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        },
+        {
+          "name": "TV8",
+          "free": true
+        }
+      ],
+      "description": "Gara 2 del 7° round del Mondiale Superbike 2027 (la domenica si corre anche la Superpole Race); orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "Crash.net – Calendario WorldSBK 2027",
+          "url": "https://www.crash.net/wsbk/news/1105926/1/worldsbk-reveals-2027-calendar-old-motogp-track-final-round"
+        },
+        {
+          "label": "Moto.it – SBK, il calendario 2027",
+          "url": "https://www.moto.it/superbike/sbk-ecco-il-calendario-2027.html"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-06-26",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio d'Olanda · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Assen",
+      "venue": "TT Circuit Assen, Assen",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Sprint del sabato del 10° round del Mondiale MotoGP 2027; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-06-27",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio d'Olanda · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Assen",
+      "venue": "TT Circuit Assen, Assen",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "La 'cattedrale' di Assen ospita il decimo round. Orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "slam",
+      "date": "2027-06-28",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Wimbledon · inizio tabellone principale",
+      "home": null,
+      "away": null,
+      "phase": "Londra",
+      "venue": "All England Lawn Tennis and Croquet Club, Londra",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Lo Slam sull'erba di Church Road. Il torneo si chiude il 11 luglio.",
+      "sources": [
+        {
+          "label": "Tennisnerd – calendario ATP 2027",
+          "url": "https://www.tennisnerd.net/news/atp-unveils-2027-calendar-all-the-key-dates/62689"
+        },
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-07-03",
+      "time": "13:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio di Gran Bretagna · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Silverstone",
+      "venue": "Silverstone Circuit, Silverstone",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Gara Sprint del 10° round; la Sprint Qualifying si corre venerdì 2 alle 17:30.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-07-03",
+      "time": "17:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio di Gran Bretagna · Qualifiche",
+      "home": null,
+      "away": null,
+      "phase": "Silverstone",
+      "venue": "Silverstone Circuit, Silverstone",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Qualifiche del 10° round del Mondiale 2027: si decide la griglia di partenza del GP.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-07-04",
+      "time": "16:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio di Gran Bretagna · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Silverstone",
+      "venue": "Silverstone Circuit, Silverstone",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Decimo round a Silverstone, weekend con la Sprint.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-07-10",
+      "time": "16:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio d'Austria · Qualifiche",
+      "home": null,
+      "away": null,
+      "phase": "Spielberg",
+      "venue": "Red Bull Ring, Spielberg",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Qualifiche del 11° round del Mondiale 2027: si decide la griglia di partenza del GP.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-07-10",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio di Germania · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Sachsenring",
+      "venue": "Sachsenring, Hohenstein-Ernstthal",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Sprint del sabato del 11° round del Mondiale MotoGP 2027; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "superbike",
+      "competitionId": "wsbk",
+      "date": "2027-07-10",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Superbike · Round Regno Unito · Gara 1",
+      "home": null,
+      "away": null,
+      "phase": "Donington",
+      "venue": "Donington Park, Castle Donington",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        },
+        {
+          "name": "TV8",
+          "free": true
+        }
+      ],
+      "description": "Ultimo round prima della pausa estiva. Gara 1 del 8° round; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "Crash.net – Calendario WorldSBK 2027",
+          "url": "https://www.crash.net/wsbk/news/1105926/1/worldsbk-reveals-2027-calendar-old-motogp-track-final-round"
+        },
+        {
+          "label": "Moto.it – SBK, il calendario 2027",
+          "url": "https://www.moto.it/superbike/sbk-ecco-il-calendario-2027.html"
+        },
+        {
+          "label": "Sky Sport – Superbike su Sky e TV8 fino al 2027",
+          "url": "https://sport.sky.it/motogp/2026/02/06/sbk-su-sky-2026-2027-news"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "slam",
+      "date": "2027-07-10",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Wimbledon · finale singolare femminile",
+      "home": null,
+      "away": null,
+      "phase": "Londra",
+      "venue": "All England Lawn Tennis and Croquet Club, Londra",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 3,
+      "tv": [],
+      "description": "Finale del singolare femminile, nel sabato conclusivo del torneo.",
+      "sources": [
+        {
+          "label": "Tennisnerd – calendario ATP 2027",
+          "url": "https://www.tennisnerd.net/news/atp-unveils-2027-calendar-all-the-key-dates/62689"
+        },
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-07-11",
+      "time": "15:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio d'Austria · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Spielberg",
+      "venue": "Red Bull Ring, Spielberg",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Undicesimo round al Red Bull Ring.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-07-11",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio di Germania · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Sachsenring",
+      "venue": "Sachsenring, Hohenstein-Ernstthal",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Undicesimo round al Sachsenring. Orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "superbike",
+      "competitionId": "wsbk",
+      "date": "2027-07-11",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Superbike · Round Regno Unito · Gara 2",
+      "home": null,
+      "away": null,
+      "phase": "Donington",
+      "venue": "Donington Park, Castle Donington",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        },
+        {
+          "name": "TV8",
+          "free": true
+        }
+      ],
+      "description": "Gara 2 del 8° round del Mondiale Superbike 2027 (la domenica si corre anche la Superpole Race); orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "Crash.net – Calendario WorldSBK 2027",
+          "url": "https://www.crash.net/wsbk/news/1105926/1/worldsbk-reveals-2027-calendar-old-motogp-track-final-round"
+        },
+        {
+          "label": "Moto.it – SBK, il calendario 2027",
+          "url": "https://www.moto.it/superbike/sbk-ecco-il-calendario-2027.html"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "slam",
+      "date": "2027-07-11",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Wimbledon · finale singolare maschile",
+      "home": null,
+      "away": null,
+      "phase": "Londra",
+      "venue": "All England Lawn Tennis and Croquet Club, Londra",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 3,
+      "tv": [],
+      "description": "Finale del singolare maschile, ultimo atto del torneo.",
+      "sources": [
+        {
+          "label": "Tennisnerd – calendario ATP 2027",
+          "url": "https://www.tennisnerd.net/news/atp-unveils-2027-calendar-all-the-key-dates/62689"
+        },
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-07-17",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio della Repubblica Ceca · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Brno",
+      "venue": "Automotodrom Brno, Brno",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Sprint del sabato del 12° round del Mondiale MotoGP 2027; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-07-18",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio della Repubblica Ceca · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Brno",
+      "venue": "Automotodrom Brno, Brno",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Ultima gara prima della pausa estiva. Orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-07-24",
+      "time": "16:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio del Belgio · Qualifiche",
+      "home": null,
+      "away": null,
+      "phase": "Spa-Francorchamps",
+      "venue": "Circuit de Spa-Francorchamps",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Qualifiche del 12° round del Mondiale 2027: si decide la griglia di partenza del GP.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-07-25",
+      "time": "15:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio del Belgio · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Spa-Francorchamps",
+      "venue": "Circuit de Spa-Francorchamps",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Dodicesimo round a Spa-Francorchamps.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-07-31",
+      "time": "16:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio d'Ungheria · Qualifiche",
+      "home": null,
+      "away": null,
+      "phase": "Budapest",
+      "venue": "Hungaroring, Mogyoród (Budapest)",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Qualifiche del 13° round del Mondiale 2027: si decide la griglia di partenza del GP.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-08-01",
+      "time": "15:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio d'Ungheria · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Budapest",
+      "venue": "Hungaroring, Mogyoród (Budapest)",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Ultimo appuntamento prima della pausa estiva all'Hungaroring.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "masters-1000",
+      "date": "2027-08-01",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "National Bank Open · inizio",
+      "home": null,
+      "away": null,
+      "phase": "Toronto",
+      "venue": "Sobeys Stadium, Toronto",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Masters 1000 canadese, a Toronto per gli uomini (il WTA 1000 si gioca a Montréal), in formato da 12 giorni.",
+      "sources": [
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        },
+        {
+          "label": "Wikipedia – 2027 ATP Tour (calendario)",
+          "url": "https://en.wikipedia.org/wiki/2027_ATP_Tour"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "masters-1000",
+      "date": "2027-08-12",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": true,
+      "title": "National Bank Open · finale maschile",
+      "home": null,
+      "away": null,
+      "phase": "Toronto",
+      "venue": "Sobeys Stadium, Toronto",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Finale del singolare maschile: data indicativa, attesa intorno al 12 agosto (12° giorno di torneo).",
+      "sources": [
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        },
+        {
+          "label": "Wikipedia – 2027 ATP Tour (calendario)",
+          "url": "https://en.wikipedia.org/wiki/2027_ATP_Tour"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "masters-1000",
+      "date": "2027-08-12",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Cincinnati Open · inizio",
+      "home": null,
+      "away": null,
+      "phase": "Cincinnati",
+      "venue": "Lindner Family Tennis Center, Mason",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultimo Masters 1000 prima dello US Open, combinato con il WTA 1000.",
+      "sources": [
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        },
+        {
+          "label": "Wikipedia – 2027 ATP Tour (calendario)",
+          "url": "https://en.wikipedia.org/wiki/2027_ATP_Tour"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-08-14",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio di Gran Bretagna · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Silverstone",
+      "venue": "Silverstone Circuit, Silverstone",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Sprint del sabato del 13° round del Mondiale MotoGP 2027; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-08-15",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio di Gran Bretagna · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Silverstone",
+      "venue": "Silverstone Circuit, Silverstone",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Ripartenza dopo la pausa estiva a Silverstone, a Ferragosto. Orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "masters-1000",
+      "date": "2027-08-22",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": true,
+      "title": "Cincinnati Open · finale maschile",
+      "home": null,
+      "away": null,
+      "phase": "Cincinnati",
+      "venue": "Lindner Family Tennis Center, Mason",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Finale del singolare maschile: data indicativa, nella settimana del 16 agosto secondo il calendario ATP (possibile il 22 o il 23 agosto).",
+      "sources": [
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        },
+        {
+          "label": "Wikipedia – 2027 ATP Tour (calendario)",
+          "url": "https://en.wikipedia.org/wiki/2027_ATP_Tour"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-08-28",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio d'Austria · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Spielberg",
+      "venue": "Red Bull Ring, Spielberg",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Sprint del sabato del 14° round del Mondiale MotoGP 2027; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-08-29",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio d'Austria · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Spielberg",
+      "venue": "Red Bull Ring, Spielberg",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Il GP d'Austria anticipato di alcune settimane rispetto al passato. Orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "slam",
+      "date": "2027-08-29",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "US Open · inizio tabellone principale",
+      "home": null,
+      "away": null,
+      "phase": "New York",
+      "venue": "USTA Billie Jean King National Tennis Center, New York",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultimo Slam della stagione sul cemento di Flushing Meadows. Il torneo si chiude il 12 settembre.",
+      "sources": [
+        {
+          "label": "Tennisnerd – calendario ATP 2027",
+          "url": "https://www.tennisnerd.net/news/atp-unveils-2027-calendar-all-the-key-dates/62689"
+        },
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-09-04",
+      "time": "12:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio d'Italia · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Monza",
+      "venue": "Autodromo Nazionale Monza",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Gara Sprint del 14° round; la Sprint Qualifying si corre venerdì 3 alle 16:30.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-09-04",
+      "time": "16:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio d'Italia · Qualifiche",
+      "home": null,
+      "away": null,
+      "phase": "Monza",
+      "venue": "Autodromo Nazionale Monza",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Qualifiche del 14° round del Mondiale 2027: si decide la griglia di partenza del GP.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "superbike",
+      "competitionId": "wsbk",
+      "date": "2027-09-04",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Superbike · Round Francia · Gara 1",
+      "home": null,
+      "away": null,
+      "phase": "Magny-Cours",
+      "venue": "Circuit de Nevers Magny-Cours",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        },
+        {
+          "name": "TV8",
+          "free": true
+        }
+      ],
+      "description": "Ripresa della stagione dopo l'estate. Gara 1 del 9° round; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "Crash.net – Calendario WorldSBK 2027",
+          "url": "https://www.crash.net/wsbk/news/1105926/1/worldsbk-reveals-2027-calendar-old-motogp-track-final-round"
+        },
+        {
+          "label": "Moto.it – SBK, il calendario 2027",
+          "url": "https://www.moto.it/superbike/sbk-ecco-il-calendario-2027.html"
+        },
+        {
+          "label": "Sky Sport – Superbike su Sky e TV8 fino al 2027",
+          "url": "https://sport.sky.it/motogp/2026/02/06/sbk-su-sky-2026-2027-news"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-09-05",
+      "time": "15:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio d'Italia · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Monza",
+      "venue": "Autodromo Nazionale Monza",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": 3,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Il GP di casa per Ferrari e per i tifosi italiani; Monza ospita per la prima volta la Sprint.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "superbike",
+      "competitionId": "wsbk",
+      "date": "2027-09-05",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Superbike · Round Francia · Gara 2",
+      "home": null,
+      "away": null,
+      "phase": "Magny-Cours",
+      "venue": "Circuit de Nevers Magny-Cours",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        },
+        {
+          "name": "TV8",
+          "free": true
+        }
+      ],
+      "description": "Gara 2 del 9° round del Mondiale Superbike 2027 (la domenica si corre anche la Superpole Race); orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "Crash.net – Calendario WorldSBK 2027",
+          "url": "https://www.crash.net/wsbk/news/1105926/1/worldsbk-reveals-2027-calendar-old-motogp-track-final-round"
+        },
+        {
+          "label": "Moto.it – SBK, il calendario 2027",
+          "url": "https://www.moto.it/superbike/sbk-ecco-il-calendario-2027.html"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-09-11",
+      "time": "16:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio di Spagna · Qualifiche",
+      "home": null,
+      "away": null,
+      "phase": "Madrid",
+      "venue": "Madring, Madrid",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Qualifiche del 15° round del Mondiale 2027: si decide la griglia di partenza del GP.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-09-11",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio di San Marino e della Riviera di Rimini · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Misano",
+      "venue": "Misano World Circuit Marco Simoncelli, Misano Adriatico",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Sprint del sabato del 15° round del Mondiale MotoGP 2027; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "slam",
+      "date": "2027-09-11",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "US Open · finale singolare femminile",
+      "home": null,
+      "away": null,
+      "phase": "New York",
+      "venue": "USTA Billie Jean King National Tennis Center, New York",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 3,
+      "tv": [],
+      "description": "Finale del singolare femminile, nel sabato conclusivo del torneo.",
+      "sources": [
+        {
+          "label": "Tennisnerd – calendario ATP 2027",
+          "url": "https://www.tennisnerd.net/news/atp-unveils-2027-calendar-all-the-key-dates/62689"
+        },
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-09-12",
+      "time": "15:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio di Spagna · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Madrid",
+      "venue": "Madring, Madrid",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Il GP di Spagna si corre sul circuito cittadino di Madrid (Madring); Barcellona non è in calendario nel 2027.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-09-12",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio di San Marino e della Riviera di Rimini · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Misano",
+      "venue": "Misano World Circuit Marco Simoncelli, Misano Adriatico",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Il secondo GP italiano della stagione, sulla Riviera romagnola. Orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "slam",
+      "date": "2027-09-12",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "US Open · finale singolare maschile",
+      "home": null,
+      "away": null,
+      "phase": "New York",
+      "venue": "USTA Billie Jean King National Tennis Center, New York",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 3,
+      "tv": [],
+      "description": "Finale del singolare maschile, ultimo atto del torneo.",
+      "sources": [
+        {
+          "label": "Tennisnerd – calendario ATP 2027",
+          "url": "https://www.tennisnerd.net/news/atp-unveils-2027-calendar-all-the-key-dates/62689"
+        },
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-09-18",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio d'Aragona · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Aragón",
+      "venue": "MotorLand Aragón, Alcañiz",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Sprint del sabato del 16° round del Mondiale MotoGP 2027; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-09-19",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio d'Aragona · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Aragón",
+      "venue": "MotorLand Aragón, Alcañiz",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Sedicesimo round al MotorLand Aragón. Orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-09-25",
+      "time": "14:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio dell'Azerbaigian · Qualifiche",
+      "home": null,
+      "away": null,
+      "phase": "Baku",
+      "venue": "Baku City Circuit, Baku",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Qualifiche del 16° round del Mondiale 2027: si decide la griglia di partenza del GP.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "superbike",
+      "competitionId": "wsbk",
+      "date": "2027-09-25",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Superbike · Round Italia · Gara 1",
+      "home": null,
+      "away": null,
+      "phase": "Cremona",
+      "venue": "Cremona Circuit, San Martino del Lago",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        },
+        {
+          "name": "TV8",
+          "free": true
+        }
+      ],
+      "description": "Secondo round italiano, al Cremona Circuit. Gara 1 del 10° round; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "Crash.net – Calendario WorldSBK 2027",
+          "url": "https://www.crash.net/wsbk/news/1105926/1/worldsbk-reveals-2027-calendar-old-motogp-track-final-round"
+        },
+        {
+          "label": "Moto.it – SBK, il calendario 2027",
+          "url": "https://www.moto.it/superbike/sbk-ecco-il-calendario-2027.html"
+        },
+        {
+          "label": "Sky Sport – Superbike su Sky e TV8 fino al 2027",
+          "url": "https://sport.sky.it/motogp/2026/02/06/sbk-su-sky-2026-2027-news"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-09-26",
+      "time": "13:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio dell'Azerbaigian · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Baku",
+      "venue": "Baku City Circuit, Baku",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Sedicesimo round sul cittadino di Baku.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "superbike",
+      "competitionId": "wsbk",
+      "date": "2027-09-26",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Superbike · Round Italia · Gara 2",
+      "home": null,
+      "away": null,
+      "phase": "Cremona",
+      "venue": "Cremona Circuit, San Martino del Lago",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        },
+        {
+          "name": "TV8",
+          "free": true
+        }
+      ],
+      "description": "Gara 2 del 10° round del Mondiale Superbike 2027 (la domenica si corre anche la Superpole Race); orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "Crash.net – Calendario WorldSBK 2027",
+          "url": "https://www.crash.net/wsbk/news/1105926/1/worldsbk-reveals-2027-calendar-old-motogp-track-final-round"
+        },
+        {
+          "label": "Moto.it – SBK, il calendario 2027",
+          "url": "https://www.moto.it/superbike/sbk-ecco-il-calendario-2027.html"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-10-02",
+      "time": "15:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio di Turchia · Qualifiche",
+      "home": null,
+      "away": null,
+      "phase": "Istanbul",
+      "venue": "Istanbul Park, Istanbul",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Qualifiche del 17° round del Mondiale 2027: si decide la griglia di partenza del GP.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-10-02",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio del Portogallo · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Portimão",
+      "venue": "Autódromo Internacional do Algarve, Portimão",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Sprint del sabato del 17° round del Mondiale MotoGP 2027; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-10-03",
+      "time": "14:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio di Turchia · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Istanbul",
+      "venue": "Istanbul Park, Istanbul",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Torna il GP di Turchia a Istanbul Park, assente dal 2021.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-10-03",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio del Portogallo · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Portimão",
+      "venue": "Autódromo Internacional do Algarve, Portimão",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Ultimo round europeo prima della trasferta asiatica e oceanica. Orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "masters-1000",
+      "date": "2027-10-06",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Rolex Shanghai Masters · inizio",
+      "home": null,
+      "away": null,
+      "phase": "Shanghai",
+      "venue": "Qizhong Forest Sports City Arena, Shanghai",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Masters 1000 della trasferta asiatica d'autunno, in formato da 12 giorni.",
+      "sources": [
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        },
+        {
+          "label": "Wikipedia – 2027 ATP Tour (calendario)",
+          "url": "https://en.wikipedia.org/wiki/2027_ATP_Tour"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-10-09",
+      "time": "15:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio di Singapore · Qualifiche",
+      "home": null,
+      "away": null,
+      "phase": "Singapore",
+      "venue": "Marina Bay Street Circuit, Singapore",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Qualifiche del 18° round del Mondiale 2027: si decide la griglia di partenza del GP.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-10-10",
+      "time": "14:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio di Singapore · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Singapore",
+      "venue": "Marina Bay Street Circuit, Singapore",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Gara in notturna a Marina Bay.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-10-16",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio del Giappone · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Motegi",
+      "venue": "Mobility Resort Motegi, Motegi",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Sprint del sabato del 18° round del Mondiale MotoGP 2027; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "superbike",
+      "competitionId": "wsbk",
+      "date": "2027-10-16",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Superbike · Round Portogallo (Estoril) · Gara 1",
+      "home": null,
+      "away": null,
+      "phase": "Estoril",
+      "venue": "Circuito do Estoril, Estoril",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        },
+        {
+          "name": "TV8",
+          "free": true
+        }
+      ],
+      "description": "Penultimo round della stagione. Gara 1 del 11° round; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "Crash.net – Calendario WorldSBK 2027",
+          "url": "https://www.crash.net/wsbk/news/1105926/1/worldsbk-reveals-2027-calendar-old-motogp-track-final-round"
+        },
+        {
+          "label": "Moto.it – SBK, il calendario 2027",
+          "url": "https://www.moto.it/superbike/sbk-ecco-il-calendario-2027.html"
+        },
+        {
+          "label": "Sky Sport – Superbike su Sky e TV8 fino al 2027",
+          "url": "https://sport.sky.it/motogp/2026/02/06/sbk-su-sky-2026-2027-news"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-10-17",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio del Giappone · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Motegi",
+      "venue": "Mobility Resort Motegi, Motegi",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Inizio della trasferta asiatica a Motegi. Orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "superbike",
+      "competitionId": "wsbk",
+      "date": "2027-10-17",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Superbike · Round Portogallo (Estoril) · Gara 2",
+      "home": null,
+      "away": null,
+      "phase": "Estoril",
+      "venue": "Circuito do Estoril, Estoril",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        },
+        {
+          "name": "TV8",
+          "free": true
+        }
+      ],
+      "description": "Gara 2 del 11° round del Mondiale Superbike 2027 (la domenica si corre anche la Superpole Race); orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "Crash.net – Calendario WorldSBK 2027",
+          "url": "https://www.crash.net/wsbk/news/1105926/1/worldsbk-reveals-2027-calendar-old-motogp-track-final-round"
+        },
+        {
+          "label": "Moto.it – SBK, il calendario 2027",
+          "url": "https://www.moto.it/superbike/sbk-ecco-il-calendario-2027.html"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "masters-1000",
+      "date": "2027-10-17",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Rolex Shanghai Masters · finale maschile",
+      "home": null,
+      "away": null,
+      "phase": "Shanghai",
+      "venue": "Qizhong Forest Sports City Arena, Shanghai",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Finale del singolare maschile del Masters 1000.",
+      "sources": [
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        },
+        {
+          "label": "Wikipedia – 2027 ATP Tour (calendario)",
+          "url": "https://en.wikipedia.org/wiki/2027_ATP_Tour"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-10-23",
+      "time": "23:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio degli Stati Uniti · Qualifiche",
+      "home": null,
+      "away": null,
+      "phase": "Austin",
+      "venue": "Circuit of the Americas, Austin",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Qualifiche del 19° round del Mondiale 2027: si decide la griglia di partenza del GP.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-10-23",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio della Malesia · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Sepang",
+      "venue": "Sepang International Circuit, Sepang",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Sprint del sabato del 19° round del Mondiale MotoGP 2027; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-10-24",
+      "time": "22:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio degli Stati Uniti · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Austin",
+      "venue": "Circuit of the Americas, Austin",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Diciannovesimo round al Circuit of the Americas di Austin.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-10-24",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio della Malesia · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Sepang",
+      "venue": "Sepang International Circuit, Sepang",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Diciannovesimo round a Sepang. Orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-10-30",
+      "time": "23:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio di Città del Messico · Qualifiche",
+      "home": null,
+      "away": null,
+      "phase": "Città del Messico",
+      "venue": "Autódromo Hermanos Rodríguez, Città del Messico",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Qualifiche del 20° round del Mondiale 2027: si decide la griglia di partenza del GP.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-10-30",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio d'Indonesia · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Mandalika",
+      "venue": "Mandalika International Street Circuit, Lombok",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Sprint del sabato del 20° round del Mondiale MotoGP 2027; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "superbike",
+      "competitionId": "wsbk",
+      "date": "2027-10-30",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Superbike · Round Cina · Gara 1",
+      "home": null,
+      "away": null,
+      "phase": "Shanghai",
+      "venue": "Shanghai International Circuit, Shanghai",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        },
+        {
+          "name": "TV8",
+          "free": true
+        }
+      ],
+      "description": "Gran finale e prima volta della Superbike in Cina (sede indicata come provvisoria). Gara 1 del 12° round; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "Crash.net – Calendario WorldSBK 2027",
+          "url": "https://www.crash.net/wsbk/news/1105926/1/worldsbk-reveals-2027-calendar-old-motogp-track-final-round"
+        },
+        {
+          "label": "Moto.it – SBK, il calendario 2027",
+          "url": "https://www.moto.it/superbike/sbk-ecco-il-calendario-2027.html"
+        },
+        {
+          "label": "Sky Sport – Superbike su Sky e TV8 fino al 2027",
+          "url": "https://sport.sky.it/motogp/2026/02/06/sbk-su-sky-2026-2027-news"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-10-31",
+      "time": "21:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio di Città del Messico · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Città del Messico",
+      "venue": "Autódromo Hermanos Rodríguez, Città del Messico",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Ventesimo round all'Autódromo Hermanos Rodríguez.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-10-31",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio d'Indonesia · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Mandalika",
+      "venue": "Mandalika International Street Circuit, Lombok",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Ventesimo round sull'isola di Lombok. Orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "superbike",
+      "competitionId": "wsbk",
+      "date": "2027-10-31",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Superbike · Round Cina · Gara 2",
+      "home": null,
+      "away": null,
+      "phase": "Shanghai",
+      "venue": "Shanghai International Circuit, Shanghai",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        },
+        {
+          "name": "TV8",
+          "free": true
+        }
+      ],
+      "description": "Gara 2 del 12° round del Mondiale Superbike 2027 (la domenica si corre anche la Superpole Race); orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "Crash.net – Calendario WorldSBK 2027",
+          "url": "https://www.crash.net/wsbk/news/1105926/1/worldsbk-reveals-2027-calendar-old-motogp-track-final-round"
+        },
+        {
+          "label": "Moto.it – SBK, il calendario 2027",
+          "url": "https://www.moto.it/superbike/sbk-ecco-il-calendario-2027.html"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "masters-1000",
+      "date": "2027-11-01",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Rolex Paris Masters · inizio",
+      "home": null,
+      "away": null,
+      "phase": "Parigi",
+      "venue": "Paris La Défense Arena, Nanterre",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultimo Masters 1000 della stagione, decisivo per la corsa alle ATP Finals.",
+      "sources": [
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        },
+        {
+          "label": "Wikipedia – 2027 ATP Tour (calendario)",
+          "url": "https://en.wikipedia.org/wiki/2027_ATP_Tour"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-11-06",
+      "time": "15:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio di San Paolo · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "San Paolo",
+      "venue": "Autódromo José Carlos Pace (Interlagos), San Paolo",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Gara Sprint del 21° round; la Sprint Qualifying si corre venerdì 5 alle 19:30.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-11-06",
+      "time": "19:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio di San Paolo · Qualifiche",
+      "home": null,
+      "away": null,
+      "phase": "San Paolo",
+      "venue": "Autódromo José Carlos Pace (Interlagos), San Paolo",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Qualifiche del 21° round del Mondiale 2027: si decide la griglia di partenza del GP.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-11-07",
+      "time": "18:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio di San Paolo · Gara",
+      "home": null,
+      "away": null,
+      "phase": "San Paolo",
+      "venue": "Autódromo José Carlos Pace (Interlagos), San Paolo",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Ventunesimo round a Interlagos, weekend con la Sprint.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "masters-1000",
+      "date": "2027-11-07",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Rolex Paris Masters · finale maschile",
+      "home": null,
+      "away": null,
+      "phase": "Parigi",
+      "venue": "Paris La Défense Arena, Nanterre",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Finale del singolare maschile del Masters 1000.",
+      "sources": [
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        },
+        {
+          "label": "Wikipedia – 2027 ATP Tour (calendario)",
+          "url": "https://en.wikipedia.org/wiki/2027_ATP_Tour"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-11-13",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio d'Australia · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Adelaide",
+      "venue": "Adelaide Street Circuit, Adelaide",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Sprint del sabato del 21° round del Mondiale MotoGP 2027; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-11-14",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio d'Australia · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Adelaide",
+      "venue": "Adelaide Street Circuit, Adelaide",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Debutto del cittadino di Adelaide, che sostituisce Phillip Island; penultima prova. Orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "atp-finals",
+      "date": "2027-11-14",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Nitto ATP Finals · inizio",
+      "home": null,
+      "away": null,
+      "phase": "Torino",
+      "venue": "Inalpi Arena, Torino",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Al via a Torino il torneo dei migliori otto giocatori e delle migliori otto coppie della stagione; i qualificati saranno noti a fine stagione.",
+      "sources": [
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        },
+        {
+          "label": "Wikipedia – 2027 ATP Tour (calendario)",
+          "url": "https://en.wikipedia.org/wiki/2027_ATP_Tour"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-11-20",
+      "time": "05:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio di Las Vegas · Qualifiche",
+      "home": null,
+      "away": null,
+      "phase": "Las Vegas",
+      "venue": "Las Vegas Strip Circuit, Las Vegas",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Qualifiche del 22° round del Mondiale 2027: si decide la griglia di partenza del GP.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-11-21",
+      "time": "05:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio di Las Vegas · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Las Vegas",
+      "venue": "Las Vegas Strip Circuit, Las Vegas",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Gara in notturna sulla Strip: si corre sabato sera locale, cioè domenica mattina in Italia.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "atp-finals",
+      "date": "2027-11-21",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Nitto ATP Finals · finale",
+      "home": null,
+      "away": null,
+      "phase": "Torino",
+      "venue": "Inalpi Arena, Torino",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 3,
+      "tv": [],
+      "description": "Finale del singolare delle ATP Finals, ultimo atto della stagione ATP.",
+      "sources": [
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        },
+        {
+          "label": "Wikipedia – 2027 ATP Tour (calendario)",
+          "url": "https://en.wikipedia.org/wiki/2027_ATP_Tour"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-11-27",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio della Comunità Valenciana · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Valencia",
+      "venue": "Circuit Ricardo Tormo, Cheste (Valencia)",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Sprint del sabato del 22° round del Mondiale MotoGP 2027; orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "motogp",
+      "competitionId": "motogp-gp",
+      "date": "2027-11-28",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "MotoGP · Gran Premio della Comunità Valenciana · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Valencia",
+      "venue": "Circuit Ricardo Tormo, Cheste (Valencia)",
+      "athletes": [
+        "Francesco Bagnaia",
+        "Marco Bezzecchi",
+        "Fabio Di Giannantonio",
+        "Nicolò Bulega",
+        "Luca Marini",
+        "Enea Bastianini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport MotoGP",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Gran finale della stagione a Valencia. Orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "MotoGP.com – Calendario 2027",
+          "url": "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589"
+        },
+        {
+          "label": "Wikipedia – 2027 MotoGP World Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_MotoGP_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "davis-cup",
+      "date": "2027-11-28",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": true,
+      "title": "Coppa Davis · Final 8",
+      "home": null,
+      "away": null,
+      "phase": "Italia",
+      "venue": "Italia (sede da confermare)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 3,
+      "tv": [],
+      "description": "Fase finale a otto squadre in Italia, nella settimana del 22-28 novembre; l'Italia partecipa di diritto come paese ospitante. Sede e date esatte non ancora ufficiali.",
+      "sources": [
+        {
+          "label": "Wikipedia – 2027 Davis Cup",
+          "url": "https://en.wikipedia.org/wiki/2027_Davis_Cup"
+        },
+        {
+          "label": "Tennis Majors – Calendari ATP e WTA 2027",
+          "url": "https://www.tennismajors.com/atp/atp-and-wta-2027-calendars-all-the-tournaments-and-dates-of-the-season-868131.html"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-12-04",
+      "time": "15:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio del Qatar · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Lusail",
+      "venue": "Lusail International Circuit, Lusail",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Gara Sprint del 23° round; la Sprint Qualifying si corre venerdì 3 alle 18:30.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-12-04",
+      "time": "19:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio del Qatar · Qualifiche",
+      "home": null,
+      "away": null,
+      "phase": "Lusail",
+      "venue": "Lusail International Circuit, Lusail",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Qualifiche del 23° round del Mondiale 2027: si decide la griglia di partenza del GP.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-12-05",
+      "time": "17:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio del Qatar · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Lusail",
+      "venue": "Lusail International Circuit, Lusail",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Penultimo round della stagione a Lusail, weekend con la Sprint.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-12-11",
+      "time": "11:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio di Abu Dhabi · Sprint",
+      "home": null,
+      "away": null,
+      "phase": "Abu Dhabi",
+      "venue": "Yas Marina Circuit, Abu Dhabi",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Gara Sprint del 24° round; la Sprint Qualifying si corre venerdì 10 alle 14:30.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-12-11",
+      "time": "15:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio di Abu Dhabi · Qualifiche",
+      "home": null,
+      "away": null,
+      "phase": "Abu Dhabi",
+      "venue": "Yas Marina Circuit, Abu Dhabi",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Qualifiche del 24° round del Mondiale 2027: si decide la griglia di partenza del GP.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "f1",
+      "competitionId": "f1-gp",
+      "date": "2027-12-12",
+      "time": "14:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gran Premio di Abu Dhabi · Gara",
+      "home": null,
+      "away": null,
+      "phase": "Abu Dhabi",
+      "venue": "Yas Marina Circuit, Abu Dhabi",
+      "athletes": [
+        "Andrea Kimi Antonelli"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Sky Sport F1",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
+      "description": "Gran finale del Mondiale 2027 a Yas Marina, con la Sprint.",
+      "sources": [
+        {
+          "label": "Sky Sport – Calendario F1 2027 con orari",
+          "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+        },
+        {
+          "label": "Formula1.com – Calendario 2027",
+          "url": "https://www.formula1.com/en/racing/2027"
+        }
+      ],
+      "result": null
+    }
+  ]
+}

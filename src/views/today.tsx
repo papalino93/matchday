@@ -1,0 +1,166 @@
+"use client";
+
+import Link from "next/link";
+import { use, useState } from "react";
+import { browser } from "react-dom";
+import { useSearchParams } from "next/navigation";
+import { usePrefs } from "@/lib/store";
+import { useNow } from "@/lib/clock";
+import { dayKey, isValidDayKey, isWeekend, longDate, relativeLabel, addDays } from "@/lib/time";
+import { matchReason } from "@/lib/prefs";
+import { describeDay, pickHighlight } from "@/lib/describe";
+import { dayNote, eventsOfDay, type DayNote } from "@/data/events";
+import { DayStrip } from "@/components/day-strip";
+import { CompetitionGroup, EventCard, FeatureCard, groupByCompetition } from "@/components/event-views";
+import { EmptyState, SectionTitle } from "@/components/ui";
+import { DataNotice, WelcomeCard } from "@/components/notices";
+
+type RestFilter = "all" | "free" | "it";
+
+export function TodayView() {
+  use(browser("Le preferenze sono salvate nel browser."));
+  const [prefs] = usePrefs();
+  const now = useNow();
+  const params = useSearchParams();
+  const today = dayKey(new Date(now));
+  const qd = params.get("d");
+  const day = isValidDayKey(qd) ? qd : today;
+  const [showRest, setShowRest] = useState<string | null>(null);
+  const [restFilter, setRestFilter] = useState<RestFilter>("all");
+
+  const all = eventsOfDay(day);
+  const mine = all.filter((e) => matchReason(prefs, e));
+  const rest = all.filter((e) => !matchReason(prefs, e));
+  const highlight = pickHighlight(prefs, mine);
+  const note = dayNote(day);
+  const auto = describeDay(day, mine, all, prefs);
+  const story: DayNote = mine.length && note ? note : auto;
+  const weekendOpen = prefs.weekendAll && isWeekend(day);
+  const restOpen = weekendOpen || showRest === day;
+  const restShown = rest.filter((e) =>
+    restFilter === "free" ? e.tv.some((t) => t.free) : restFilter === "it" ? e.italians : true,
+  );
+  const counts = (k: string) => eventsOfDay(k).filter((e) => matchReason(prefs, e)).length;
+  const others = mine.filter((e) => e.id !== highlight?.id);
+
+  return (
+    <div className="pt-5">
+      <DayStrip today={today} selected={day} hrefFor={(k) => (k === today ? "/" : `/?d=${k}`)} counts={counts} />
+      <DataNotice day={day} />
+
+      {!prefs.onboarded && (
+        <div className="mt-6">
+          <WelcomeCard />
+        </div>
+      )}
+
+      <section className={`grid gap-5 mt-6 ${highlight ? "lg:grid-cols-[1.35fr_1fr]" : ""}`}>
+        <div className="relative overflow-hidden rounded-[28px] border border-line p-6 sm:p-8 bg-[linear-gradient(135deg,#1e2d45_0%,#16223a_100%)]">
+          <span aria-hidden className="absolute -right-16 -top-16 size-64 rounded-full border-[40px] border-gold/[0.07]" />
+          <p className="tag text-gold-hi relative">
+            {relativeLabel(day, today) === longDate(day) ? longDate(day) : `${relativeLabel(day, today)} · ${longDate(day)}`} · La giornata
+          </p>
+          <h1 className="relative text-[28px] sm:text-4xl lg:text-[42px] font-black leading-[1.07] tracking-tight mt-3 mb-4 text-balance">
+            {story.headline}
+          </h1>
+          <p className="relative text-[#c5cddc] leading-relaxed max-w-[60ch]">{story.text}</p>
+          {story.sources?.length ? (
+            <p className="relative text-xs text-muted mt-4">
+              Fonti:{" "}
+              {story.sources.map((s, i) => (
+                <span key={s.url}>
+                  {i > 0 && " · "}
+                  <a href={s.url} target="_blank" rel="noopener noreferrer" className="underline hover:text-white">{s.label}</a>
+                </span>
+              ))}
+            </p>
+          ) : null}
+          <div className="relative flex flex-wrap gap-2 mt-5 text-xs">
+            <span className="rounded-full bg-white/[0.07] px-3 py-1.5"><b>{mine.length}</b> per te</span>
+            <span className="rounded-full bg-white/[0.07] px-3 py-1.5"><b>{all.length}</b> in totale</span>
+            {mine.some((e) => e.italians) && <span className="rounded-full bg-brunswick/70 text-mint px-3 py-1.5">🇮🇹 {mine.filter((e) => e.italians).length} con italiani</span>}
+          </div>
+        </div>
+        {highlight && <FeatureCard e={highlight} prefs={prefs} now={now} />}
+      </section>
+
+      {others.length > 0 && (
+        <>
+          <SectionTitle count={others.length}>{highlight ? "Gli altri tuoi eventi" : "I tuoi eventi"}</SectionTitle>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {others.map((e) => (
+              <EventCard key={e.id} e={e} prefs={prefs} now={now} />
+            ))}
+          </div>
+        </>
+      )}
+
+      {rest.length > 0 && (
+        <>
+          <SectionTitle
+            count={rest.length}
+            action={
+              !weekendOpen && (
+                <button
+                  type="button"
+                  onClick={() => setShowRest(restOpen ? null : day)}
+                  className="font-display font-bold text-xs rounded-full border border-line-strong px-3.5 py-1.5 hover:bg-white/5"
+                  aria-expanded={restOpen}
+                >
+                  {restOpen ? "Nascondi" : "Mostra tutto"}
+                </button>
+              )
+            }
+          >
+            {weekendOpen ? "Weekend · tutto il resto" : "Tutto il resto"}
+          </SectionTitle>
+          {restOpen ? (
+            <>
+              <div className="flex gap-2 mb-4 overflow-x-auto scrollbar-none" role="group" aria-label="Filtra">
+                {([
+                  ["all", "Tutti"],
+                  ["free", "📺 In chiaro"],
+                  ["it", "🇮🇹 Italiani in gara"],
+                ] as [RestFilter, string][]).map(([k, label]) => (
+                  <button
+                    key={k}
+                    type="button"
+                    aria-pressed={restFilter === k}
+                    onClick={() => setRestFilter(k)}
+                    className={`shrink-0 text-xs font-semibold rounded-full px-3.5 py-1.5 border transition-colors ${
+                      restFilter === k ? "bg-white text-navy-900 border-transparent" : "border-line text-muted hover:text-white"
+                    }`}
+                  >
+                    {label}
+                  </button>
+                ))}
+              </div>
+              {restShown.length ? (
+                <div className="grid gap-3 lg:grid-cols-2 items-start">
+                  {groupByCompetition(restShown).map((g) => (
+                    <CompetitionGroup key={g[0].id} events={g} prefs={prefs} now={now} />
+                  ))}
+                </div>
+              ) : (
+                <EmptyState title="Nessun evento con questo filtro." />
+              )}
+            </>
+          ) : (
+            <p className="text-sm text-muted">
+              Altri {rest.length} eventi fuori dalle tue preferenze. Nel weekend li vedi già aperti
+              {prefs.weekendAll ? "" : " se attivi l'opzione nelle Preferenze"}.
+            </p>
+          )}
+        </>
+      )}
+
+      {!all.length && (
+        <div className="mt-8">
+          <EmptyState title="Nessun evento in questa giornata.">
+            <Link href={`/?d=${addDays(day, 1)}`} className="underline">Vai al giorno dopo →</Link>
+          </EmptyState>
+        </div>
+      )}
+    </div>
+  );
+}

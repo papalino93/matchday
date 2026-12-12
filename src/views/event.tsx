@@ -1,0 +1,210 @@
+"use client";
+
+import Link from "next/link";
+import { use, useState } from "react";
+import { browser } from "react-dom";
+import { useParams, useRouter } from "next/navigation";
+import { toggleIn, usePrefs } from "@/lib/store";
+import { useNow } from "@/lib/clock";
+import { dayKey, longDate } from "@/lib/time";
+import { eventTier, isItalyNational, matchReason } from "@/lib/prefs";
+import { athletesOf, dateNote, googleCalendarUrl, statusOf, timeLabel } from "@/lib/events";
+import { buildIcs } from "@/lib/ics";
+import { eventById } from "@/data/events";
+import { sportOf } from "@/data/sports";
+import { competitionOf } from "@/data/competitions";
+import { TEAM_BY_ID } from "@/data/entities";
+import { BellButton, Chip, EmptyState, LiveBadge, Result, SportIcon, Stars } from "@/components/ui";
+
+const REASON_TEXT: Record<string, string> = {
+  team: "Segui una delle squadre",
+  athlete: "Segui uno degli atleti",
+  competition: "Segui questa competizione",
+  italy: "Segui le nazionali italiane",
+  reminder: "Hai attivato il promemoria",
+  included: "Hai aggiunto questa competizione",
+  always: "Segui sempre questo sport",
+  big: "È un grande evento di uno sport che segui",
+};
+
+function FollowButton({ on, onClick, label }: { on: boolean; onClick: () => void; label: string }) {
+  return (
+    <button type="button" onClick={onClick} aria-pressed={on}
+      className={`text-xs font-display font-bold rounded-full px-3 py-1.5 border transition-colors ${
+        on ? "bg-claret-hi/20 text-rose-soft border-claret-hi/40" : "border-line-strong hover:bg-white/5"
+      }`}>
+      {on ? `♥ Segui ${label}` : `+ Segui ${label}`}
+    </button>
+  );
+}
+
+export function EventView() {
+  use(browser("Le preferenze sono salvate nel browser."));
+  const { id } = useParams<{ id: string }>();
+  const router = useRouter();
+  const [prefs, update] = usePrefs();
+  const now = useNow();
+  const [copied, setCopied] = useState(false);
+  const e = eventById(decodeURIComponent(id));
+
+  if (!e)
+    return (
+      <div className="pt-10">
+        <EmptyState title="Evento non trovato.">
+          Potrebbe essere stato spostato o rimosso dal calendario. <Link href="/" className="underline">Torna a Oggi</Link>
+        </EmptyState>
+      </div>
+    );
+
+  const comp = competitionOf(e.competitionId);
+  const sport = sportOf(e.sportId);
+  const st = statusOf(e, now);
+  const reason = matchReason(prefs, e);
+  const tier = eventTier(e);
+  const teams = [e.homeId, e.awayId].filter((x): x is string => !!x && !!TEAM_BY_ID[x]);
+  const athletes = athletesOf(e);
+  const k = dayKey(new Date(e.start));
+  const origin = window.location.origin;
+
+  const downloadIcs = () => {
+    const blob = new Blob([buildIcs([e], { origin, alarmMinutes: prefs.reminderMinutes })], { type: "text/calendar" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `matchday-${e.id}.ics`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  };
+  const share = async () => {
+    const url = `${origin}/evento/${encodeURIComponent(e.id)}`;
+    const text = `${sport.emoji} ${e.title} · ${longDate(k)} ore ${timeLabel(e)}`;
+    if (navigator.share) {
+      try {
+        await navigator.share({ title: e.title, text, url });
+      } catch {
+        /* annullato */
+      }
+    } else {
+      await navigator.clipboard.writeText(`${text}\n${url}`);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    }
+  };
+
+  return (
+    <article className="pt-6 max-w-3xl mx-auto">
+      <button type="button" onClick={() => (history.length > 1 ? router.back() : router.push("/"))} className="text-sm text-muted hover:text-white mb-4">
+        ← Indietro
+      </button>
+
+      <header className={`rounded-[28px] p-6 sm:p-8 border ${tier >= 2 ? "border-gold/40" : "border-line"} bg-[linear-gradient(135deg,#1e2d45_0%,#16223a_100%)]`}>
+        <div className="flex items-center gap-3 flex-wrap">
+          <SportIcon sportId={e.sportId} size="lg" />
+          <div className="min-w-0">
+            <p className="text-sm text-muted">{sport.name}</p>
+            <p className="font-display font-bold">{comp.name}{e.phase ? ` · ${e.phase}` : ""}</p>
+          </div>
+          <Stars tier={tier} className="ml-auto text-lg" />
+        </div>
+        <h1 className="text-3xl sm:text-[40px] font-black leading-tight mt-6 text-balance">{e.title}</h1>
+        <div className="flex flex-wrap items-center gap-x-5 gap-y-2 mt-4">
+          <span className="font-display font-extrabold text-2xl tabular-nums">{timeLabel(e)}</span>
+          <span className="text-[#c5cddc]">{longDate(k)}</span>
+          {st === "live" && <LiveBadge />}
+          {st === "finished" && <span className="tag text-muted">Concluso</span>}
+          <Result e={e} now={now} className="text-lg" />
+        </div>
+        {dateNote(e) && <p className="text-sm text-gold-hi mt-2">ⓘ {dateNote(e)}</p>}
+        <div className="flex flex-wrap gap-1.5 mt-5">
+          {reason && <Chip tone="fav">✓ {REASON_TEXT[reason]}</Chip>}
+          {isItalyNational(e) && <Chip tone="it">🇮🇹 Nazionale italiana</Chip>}
+          {e.italians && !isItalyNational(e) && <Chip tone="it">🇮🇹 Italiani in gara</Chip>}
+          {tier >= 2 && <Chip tone="gold">Grande evento</Chip>}
+        </div>
+      </header>
+
+      <div className="flex flex-wrap gap-2 mt-5">
+        {st !== "finished" && (
+          <div className="flex items-center gap-2 rounded-full border border-line pl-4 pr-1 py-1">
+            <span className="text-sm font-semibold">{prefs.reminders.includes(e.id) ? "Promemoria attivo" : "Promemoria"}</span>
+            <BellButton e={e} now={now} compact />
+          </div>
+        )}
+        <a href={googleCalendarUrl(e, origin)} target="_blank" rel="noopener noreferrer" className="rounded-full border border-line px-4 py-2 text-sm font-semibold hover:bg-white/5">
+          📅 Google Calendar
+        </a>
+        <button type="button" onClick={downloadIcs} className="rounded-full border border-line px-4 py-2 text-sm font-semibold hover:bg-white/5">
+          ⬇️ File .ics (Apple, Outlook)
+        </button>
+        <button type="button" onClick={share} className="rounded-full border border-line px-4 py-2 text-sm font-semibold hover:bg-white/5">
+          {copied ? "✓ Link copiato" : "↗ Condividi"}
+        </button>
+      </div>
+
+      <div className="grid sm:grid-cols-2 gap-4 mt-6">
+        <section className="rounded-2xl border border-line bg-navy-900 p-5">
+          <h2 className="tag text-gold-hi mb-3">Dove vederlo</h2>
+          {e.tv.length ? (
+            <ul className="space-y-2">
+              {e.tv.map((t) => (
+                <li key={t.name} className="flex items-center justify-between gap-2">
+                  <span className="font-semibold">📺 {t.name}</span>
+                  {t.free ? <Chip tone="free">In chiaro</Chip> : <Chip>Abbonamento</Chip>}
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p className="text-sm text-muted">Canale non ancora comunicato.</p>
+          )}
+        </section>
+        <section className="rounded-2xl border border-line bg-navy-900 p-5">
+          <h2 className="tag text-gold-hi mb-3">Dove si gioca</h2>
+          <p className="font-semibold">{e.venue ?? e.phase ?? "Sede non indicata"}</p>
+          <p className="text-sm text-muted mt-1">Orario in ora italiana.</p>
+        </section>
+      </div>
+
+      {e.description && (
+        <section className="mt-6">
+          <h2 className="tag text-gold-hi mb-2">Il contesto</h2>
+          <p className="text-[17px] leading-relaxed text-[#d5dbe6]">{e.description}</p>
+        </section>
+      )}
+
+      {(teams.length > 0 || athletes.length > 0) && (
+        <section className="mt-6">
+          <h2 className="tag text-gold-hi mb-3">In gara</h2>
+          <div className="flex flex-wrap gap-2">
+            {teams.map((t) => (
+              <FollowButton key={t} label={TEAM_BY_ID[t].name} on={prefs.teams.includes(t)}
+                onClick={() => update((p) => ({ ...p, teams: toggleIn(p.teams, t) }))} />
+            ))}
+            {athletes.map((a) => (
+              <FollowButton key={a.id} label={a.name} on={prefs.athletes.includes(a.id)}
+                onClick={() => update((p) => ({ ...p, athletes: toggleIn(p.athletes, a.id) }))} />
+            ))}
+          </div>
+        </section>
+      )}
+
+      <section className="mt-6 flex flex-wrap gap-2 items-center">
+        <FollowButton label={comp.short ?? comp.name} on={prefs.favCompetitions.includes(comp.id)}
+          onClick={() => update((p) => ({ ...p, favCompetitions: toggleIn(p.favCompetitions, comp.id) }))} />
+        <Link href={`/preferenze#sport-${e.sportId}`} className="text-xs text-muted hover:text-white underline">
+          Preferenze per {sport.name.toLowerCase()}
+        </Link>
+      </section>
+
+      {e.sources?.length ? (
+        <p className="text-xs text-muted mt-8">
+          Fonti:{" "}
+          {e.sources.map((s, i) => (
+            <span key={s.url}>
+              {i > 0 && " · "}
+              <a href={s.url} target="_blank" rel="noopener noreferrer" className="underline hover:text-white">{s.label}</a>
+            </span>
+          ))}
+        </p>
+      ) : null}
+    </article>
+  );
+}
