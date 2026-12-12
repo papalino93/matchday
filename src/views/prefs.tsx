@@ -144,12 +144,14 @@ export function PrefsView() {
               <Toggle id="italy-youth" checked={prefs.italyYouth} onChange={(v) => update((p) => ({ ...p, italyYouth: v }))}
                 label="Anche le giovanili" hint="Under 21, Under 19, Under 17 e juniores: finali mondiali ed europee comprese." />
             )}
+            <Toggle id="hot" checked={prefs.hotMoments !== false} onChange={(v) => update((p) => ({ ...p, hotMoments: v }))}
+              label="🔥 Momenti caldi per l'Italia" hint="Quando un italiano si gioca qualcosa di grosso (una finale, la maglia di leader, un titolo) l'evento compare tra i tuoi, anche se quello sport lo segui solo per i grandi eventi. Gli sport su «Mai» restano nascosti." />
             <Toggle id="laqual" checked={prefs.laQualifiers} onChange={(v) => update((p) => ({ ...p, laQualifiers: v }))}
               label="🎟️ Qualificazioni per LA 2028" hint="Le gare che assegnano i posti per le Olimpiadi di Los Angeles, in tutti gli sport olimpici, anche quelli che di solito non segui." />
           </div>
         </Card>
 
-        <Card id="sport" title="Sport" intro={<>Per ogni sport scegli <b className="text-fg">Sempre</b>, <b className="text-fg">Grandi eventi</b> o <b className="text-fg">Mai</b>. Gli eventi hanno tre livelli: <b className="text-fg">🏆 Mondiali, Europei, Olimpiadi</b> · <b className="text-fg">⭐ Grandi eventi</b> dello sport (Slam, grandi giri, Champions, Gran Premi, Sei Nazioni) · la <b className="text-fg">stagione regolare</b> (campionati e coppe). «Grandi eventi» mostra i primi due. Apri uno sport per decidere competizione per competizione.</>}>
+        <Card id="sport" title="Sport" intro={<>Per ogni sport scegli <b className="text-fg">Sempre</b>, <b className="text-fg">Grandi eventi</b> o <b className="text-fg">Mai</b>. Gli eventi hanno tre livelli: <b className="text-fg">🏆 Mondiali, Europei, Olimpiadi</b> · <b className="text-fg">⭐ Grandi eventi</b> dello sport (Super Bowl, Sei Nazioni, Slam, grandi giri, Champions, Gran Premi) · la <b className="text-fg">stagione regolare</b> (campionati e coppe). «Grandi eventi» mostra i primi due. Apri uno sport per decidere competizione per competizione.</>}>
           <label htmlFor="sport-q" className="sr-only">Cerca uno sport</label>
           <input id="sport-q" type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Cerca uno sport…"
             className="w-full sm:max-w-xs rounded-xl border border-line bg-navy-900 px-4 py-2.5 mb-5 placeholder:text-muted focus:border-gold outline-none" />
@@ -179,7 +181,7 @@ export function PrefsView() {
           </div>
         </Card>
 
-        <Card id="calendario" title="Abbonati al calendario" intro="Aggiungi i tuoi eventi al calendario del telefono: le notifiche arrivano dal calendario stesso, anche ad app chiusa.">
+        <Card id="calendario" title="Eventi nel calendario del telefono" intro="Collega matchday al calendario del telefono o di Google (è gratis): i tuoi eventi compaiono lì e gli avvisi arrivano anche ad app chiusa.">
           <CalendarFeed prefs={prefs} />
         </Card>
 

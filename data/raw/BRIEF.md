@@ -20,6 +20,8 @@ Oggi è sabato 12 dicembre 2026, ore ~21 italiane.
   "mondiali-<sport>" / "europei-<sport>" se pertinente, altrimenti proponi un id nuovo
   in kebab-case e aggiungilo in "newCompetitions".
 - "tier" (opzionale) solo per sovrascrivere la fascia della competizione su eventi speciali
+- "laQual" (opzionale): gara che assegna posti per LA 2028, cosa c'è in palio (≤ 90 caratteri)
+- "hot" (opzionale): perché OGGI l'evento è caldo per gli italiani, in ≤ 60 caratteri (es. "Ciccone in maglia rossa", "Italia in corsa per il titolo", "Brignone può vincere la Coppa di gigante"). Solo se verificato; toglilo quando non è più vero. Italiani in finale/semifinale vengono riconosciuti da soli dal campo "phase": non serve "hot".
   (es. una classica di sci come Bormio/Kitzbühel/Wengen = 2; una finale = 2/3).
 
 ## Formato di output

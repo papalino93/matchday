@@ -1,5 +1,6 @@
 "use client";
 
+import { hotReason } from "@/lib/hot";
 import Link from "next/link";
 import { use, useMemo, useState } from "react";
 import { browser } from "react-dom";
@@ -17,11 +18,12 @@ import { OlympicCountdown, UpcomingReminders } from "@/components/side";
 import { statusOf } from "@/lib/events";
 
 type Scope = "mine" | "all";
-type Quick = "none" | "fav" | "it" | "big" | "free";
+type Quick = "none" | "fav" | "it" | "hot" | "big" | "free";
 const QUICK: [Quick, string][] = [
   ["none", "Tutto"],
   ["fav", "♥ Preferiti"],
   ["it", "🇮🇹 Italiani in gara"],
+  ["hot", "🔥 Momenti caldi"],
   ["big", "⭐ Grandi eventi"],
   ["free", "📺 In chiaro"],
 ];
@@ -46,6 +48,7 @@ export function AgendaView() {
     if (sport && e.sportId !== sport) return false;
     if (quick === "fav") return isFavorite(prefs, e);
     if (quick === "it") return e.italians;
+    if (quick === "hot") return !!hotReason(e);
     if (quick === "big") return eventTier(e) >= 2;
     if (quick === "free") return e.tv.some((t) => t.free);
     return true;
@@ -60,7 +63,7 @@ export function AgendaView() {
   const quickCount = (q: Quick) =>
     scoped.filter((e) =>
       (!sport || e.sportId === sport) &&
-      (q === "fav" ? isFavorite(prefs, e) : q === "it" ? e.italians : q === "big" ? eventTier(e) >= 2 : q === "free" ? e.tv.some((t) => t.free) : true),
+      (q === "fav" ? isFavorite(prefs, e) : q === "it" ? e.italians : q === "hot" ? !!hotReason(e) : q === "big" ? eventTier(e) >= 2 : q === "free" ? e.tv.some((t) => t.free) : true),
     ).length;
 
   return (
@@ -92,7 +95,7 @@ export function AgendaView() {
       <div className="grid lg:grid-cols-[220px_1fr] xl:grid-cols-[220px_1fr_280px] gap-6 mt-6">
         <aside aria-label="Filtri" className="lg:sticky lg:top-24 self-start">
           <div className="flex lg:flex-col gap-2 overflow-x-auto scrollbar-none -mx-4 px-4 lg:mx-0 lg:px-0" role="group" aria-label="Filtri rapidi">
-            {QUICK.map(([k, l]) => (
+            {QUICK.filter(([k]) => k !== "hot" || quick === k || quickCount(k) > 0).map(([k, l]) => (
               <button key={k} type="button" aria-pressed={quick === k} onClick={() => setQuick(k)}
                 className={`shrink-0 flex justify-between gap-3 items-center rounded-xl px-3 py-2 text-[13px] font-semibold border lg:border-transparent transition-colors ${
                   quick === k ? "bg-indigo-600 text-fg border-transparent" : "text-ink-soft border-line hover:bg-fg/5"

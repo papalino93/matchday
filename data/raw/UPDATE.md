@@ -17,6 +17,10 @@ Obiettivo: i prossimi 3 giorni perfetti, più i risultati degli ultimi 2 giorni.
 2. Per gli eventi **già giocati**: aggiungi `result` (es. "2-1", "1° Brignone", "Italia campione") nel file raw di provenienza, solo se verificato.
 3. Per gli eventi dei **prossimi 3 giorni**: controlla e correggi orari (togli `timeTbd` quando l'orario è ufficiale), canali TV (in chiaro sì/no), sedi, rinvii, italiani convocati.
 4. Aggiungi eventi nuovi dei prossimi 3 giorni che mancano (es. turni di coppa appena sorteggiati, finali giovanili con l'Italia).
+4b. **Momenti caldi (fondamentale: è ciò che rende matchday diverso)**. Per i prossimi 3 giorni chiediti, sport per sport: dove un italiano si gioca qualcosa di grosso?
+   - Tornei a eliminazione (tennis, padel, scherma, judo, boxe, coppe): appena un italiano passa il turno, aggiungi o aggiorna gli eventi di **semifinale e finale** con `phase` ("Semifinale"/"Finale"), `athletes` (o `home`/`away`), `italians: true`, orario e canale TV. Gli italiani in finale o in semifinale vengono evidenziati in automatico (🔥) anche a chi segue lo sport solo per i grandi eventi.
+   - Corse a tappe e classifiche (Giro, Tour, Vuelta, Coppa del Mondo, MotoGP/F1 a fine stagione, Sei Nazioni): se un italiano è leader, sul podio a poche tappe dalla fine o può vincere un titolo, metti nel campo `"hot"` la frase (≤ 60 caratteri), es. "Ciccone in maglia rossa", "Bezzecchi si gioca il Mondiale", "Italia per il Grande Slam". Togli `"hot"` quando non è più vero.
+   - Mai inventare: solo situazioni verificate oggi su fonti affidabili.
 5. Le modifiche vanno nei file `data/raw/*.json` (cerca l'evento per data + competizione + titolo). Eventi nuovi senza file adatto: `data/raw/aggiornamenti.json` (stesso formato).
 6. `node scripts/build-data.mjs` → controlla gli avvisi (sport sconosciuti, competizioni create d'ufficio: correggi l'id invece di crearne di nuove).
 7. `npm ci` (se serve) e `npm run build`: deve passare. Se fallisce, correggi i dati, non il codice dell'app.

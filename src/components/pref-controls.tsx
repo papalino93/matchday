@@ -1,8 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import type { Sport } from "@/lib/types";
-import { SPORTS, SPORT_GROUPS, sportOf } from "@/data/sports";
+import type { Competition, Sport } from "@/lib/types";
+import { OTHER_SPORTS, SPORTS, TOP_SPORTS, sportOf } from "@/data/sports";
 import { competitionsOfSport, COMPETITIONS } from "@/data/competitions";
 import { ATHLETES, TEAMS } from "@/data/entities";
 import { defaultSportPref, sportPref, type Level, type Prefs, type SportPref } from "@/lib/prefs";
@@ -65,6 +65,17 @@ export function LevelPicker({ value, onChange, name }: { value: Level; onChange:
   );
 }
 
+/** Cosa vuol dire «Grandi eventi» per questo sport, con i nomi veri. */
+function bigSummary(comps: Competition[], minTier: 2 | 3): string {
+  const pick = comps
+    .filter((c) => c.tier >= minTier)
+    .sort((a, b) => a.tier - b.tier) // prima i grandi eventi propri dello sport, poi Mondiali ed Europei
+    .map((c) => (c.name.length > 24 && c.short ? c.short : c.name));
+  const names = [...new Set(pick)];
+  if (!names.length) return minTier === 3 ? "Solo Mondiali, Europei, Olimpiadi" : "Grandi eventi e Olimpiadi";
+  return `Grandi eventi: ${names.slice(0, 3).join(", ")}${names.length > 3 ? "…" : ""}`;
+}
+
 /** Senza eccezioni, la competizione si vede con il livello scelto per lo sport? */
 function autoVisible(sp: SportPref, tier: number): boolean {
   return sp.level === "always" || (sp.level === "big" && tier >= sp.minTier);
@@ -92,9 +103,7 @@ export function SportRow({ sport, defaultOpen = false }: { sport: Sport; default
               ? "Non lo segui"
               : sp.level === "always"
                 ? "Tutti gli eventi"
-                : sp.minTier === 3
-                  ? "Solo Mondiali, Europei, Olimpiadi"
-                  : "Grandi eventi, Mondiali, Europei, Olimpiadi"}
+                : bigSummary(comps, sp.minTier)}
             {sp.italiansOnly && sp.level !== "never" ? " · solo con italiani" : ""}
             {overrides ? ` · ${overrides} eccezioni` : ""}
             <span> · {open ? "chiudi" : "dettagli"}</span>
@@ -196,12 +205,16 @@ export function SportRow({ sport, defaultOpen = false }: { sport: Sport; default
 export function SportList({ query = "", openId }: { query?: string; openId?: string }) {
   const [prefs, update] = usePrefs();
   const q = query.trim().toLowerCase();
-  const initial = SPORTS.find((s) => s.id === openId)?.group ?? "popolari";
+  const groups = [
+    { id: "top", label: "I più seguiti", sports: TOP_SPORTS },
+    { id: "az", label: "Tutti gli altri, dalla A alla Z", sports: OTHER_SPORTS },
+  ];
+  const initial = OTHER_SPORTS.some((s) => s.id === openId) ? "az" : "top";
   const [openGroups, setOpenGroups] = useState<string[]>([initial]);
   return (
     <div className="space-y-4">
-      {SPORT_GROUPS.map((g) => {
-        const list = SPORTS.filter((s) => s.group === g.id && (!q || s.name.toLowerCase().includes(q)));
+      {groups.map((g) => {
+        const list = g.sports.filter((s) => !q || s.name.toLowerCase().includes(q));
         if (!list.length) return null;
         const open = !!q || openGroups.includes(g.id);
         const counts = { always: 0, big: 0, never: 0 };

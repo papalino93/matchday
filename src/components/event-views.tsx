@@ -1,5 +1,6 @@
 "use client";
 
+import { hotReason } from "@/lib/hot";
 import Link from "next/link";
 import type { SportEvent } from "@/lib/types";
 import { competitionOf } from "@/data/competitions";
@@ -15,8 +16,10 @@ function Reasons({ e, prefs }: { e: SportEvent; prefs: Prefs }) {
   const r = matchReason(prefs, e);
   const favTeam = [e.homeId, e.awayId].find((id) => id && prefs.teams.includes(id));
   const favAth = e.athleteIds?.find((id) => prefs.athletes.includes(id));
+  const hot = hotReason(e);
   return (
     <>
+      {hot && r !== null && prefs.hotMoments !== false && <Chip tone="fav">🔥 {hot}</Chip>}
       {r === "team" && favTeam && <Chip tone="fav">♥ {TEAM_BY_ID[favTeam]?.name}</Chip>}
       {r === "athlete" && favAth && <Chip tone="fav">♥ {athletesOf(e).find((a) => a.id === favAth)?.name}</Chip>}
       {r === "competition" && <Chip tone="fav">♥ {competitionOf(e.competitionId).short ?? competitionOf(e.competitionId).name}</Chip>}
@@ -66,6 +69,9 @@ export function FeatureCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; no
         </span>
         {matchReason(prefs, e) === "team" || matchReason(prefs, e) === "athlete" ? <span className="tag text-gold-tx shrink-0">♥ Preferito</span> : <TierBadge tier={eventTier(e)} name={comp.name} className="text-xs shrink-0" />}
       </div>
+      {st !== "finished" && prefs.hotMoments !== false && hotReason(e) && (
+        <span className="-mt-2 self-start rounded-full bg-white/15 px-3 py-1 text-[13px] font-display font-bold">🔥 {hotReason(e)}</span>
+      )}
 
       {isMatch ? (
         <div className="flex items-center justify-between gap-2">
@@ -160,6 +166,7 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
   const mine = matchReason(prefs, e);
   const fav = mine === "team" || mine === "athlete" || mine === "competition";
   const italiansCount = athletesOf(e).filter((a) => a.italian).length;
+  const hot = prefs.hotMoments !== false ? hotReason(e) : null;
   return (
     <div className="relative grid grid-cols-[56px_1fr_auto] sm:grid-cols-[64px_1fr_auto_auto] items-center gap-3 sm:gap-4 px-3.5 sm:px-4 py-3 border-t border-line first:border-t-0 bg-navy-900 hover:bg-navy-800 transition-colors">
       <span className={`font-display font-extrabold text-sm tabular-nums flex items-center gap-1.5 ${st === "live" ? "text-rose-soft" : st === "finished" ? "text-muted" : ""}`}>
@@ -172,6 +179,7 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
           {showSport && <span aria-hidden>{sportOf(e.sportId).emoji} </span>}
           {inGroup ? rowTitle(e.title, competitionOf(e.competitionId).name) : e.title}
         </Link>
+        {hot && st !== "finished" && <small className="block text-xs font-semibold text-rose-soft mt-0.5 truncate">🔥 {hot}</small>}
         <small className="block text-xs text-muted mt-0.5 truncate">
           {[
             e.phase,

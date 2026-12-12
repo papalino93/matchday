@@ -85,4 +85,6 @@ export interface SportEvent {
   result?: string;
   /** Gara che assegna posti per Los Angeles 2028: cosa c'è in palio. */
   laQual?: string;
+  /** Momento caldo deciso dall'aggiornamento dei dati (es. "Ciccone in maglia rossa"). */
+  hot?: string;
 }

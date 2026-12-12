@@ -1,6 +1,7 @@
 import type { SportEvent, Tier } from "./types";
 import { competitionOf } from "@/data/competitions";
 import { TEAM_BY_ID } from "@/data/entities";
+import { hotReason } from "./hot";
 
 export type Level = "always" | "big" | "never";
 
@@ -26,6 +27,8 @@ export interface Prefs {
   italyYouth: boolean;
   /** Mostra tra i propri eventi le gare che assegnano posti per LA 2028. */
   laQualifiers: boolean;
+  /** Momenti caldi: italiani in finale, in testa alla classifica… anche negli sport seguiti solo per i grandi eventi. */
+  hotMoments: boolean;
   /** Nel weekend mostra tutti gli sport. */
   weekendAll: boolean;
   /** Nascondi i risultati finché non li apri. */
@@ -45,7 +48,7 @@ const POPULAR = new Set([
   "atletica", "nuoto", "biathlon",
 ]);
 
-export const DEFAULT_SPORT_PREF: SportPref = { level: "big", minTier: 3, italiansOnly: false };
+export const DEFAULT_SPORT_PREF: SportPref = { level: "big", minTier: 2, italiansOnly: false };
 
 export function defaultSportPref(sportId: string): SportPref {
   return POPULAR.has(sportId)
@@ -64,6 +67,7 @@ export function defaultPrefs(): Prefs {
     italyNational: true,
     italyYouth: true,
     laQualifiers: false,
+    hotMoments: true,
     weekendAll: true,
     noSpoiler: false,
     reminders: [],
@@ -87,6 +91,7 @@ export type MatchReason =
   | "competition"
   | "italy"
   | "laqual"
+  | "hot"
   | "reminder"
   | "included"
   | "always"
@@ -104,9 +109,10 @@ export function matchReason(p: Prefs, e: SportEvent): MatchReason | null {
 
   const override = p.competitions[e.competitionId];
   if (override === "exclude") return null;
+  const sp = sportPref(p, e.sportId);
+  if (p.hotMoments !== false && sp.level !== "never" && hotReason(e)) return "hot";
   if (p.laQualifiers && e.laQual) return "laqual";
 
-  const sp = sportPref(p, e.sportId);
   if (override === "include") {
     if (sp.italiansOnly && !e.italians) return null;
     return "included";
@@ -144,6 +150,7 @@ interface CompactPrefs {
   i?: 0 | 1;
   y?: 0 | 1;
   q?: 1;
+  h?: 0;
   r?: string[];
   m?: number;
 }
@@ -165,6 +172,7 @@ export function compactPrefs(p: Prefs): CompactPrefs {
   if (!p.italyNational) out.i = 0;
   if (!p.italyYouth) out.y = 0;
   if (p.laQualifiers) out.q = 1;
+  if (p.hotMoments === false) out.h = 0;
   if (p.reminders.length) out.r = p.reminders;
   if (p.reminderMinutes !== 15) out.m = p.reminderMinutes;
   return out;
@@ -182,6 +190,7 @@ export function expandPrefs(cp: CompactPrefs): Prefs {
   p.italyNational = cp.i !== 0;
   p.italyYouth = cp.y !== 0;
   p.laQualifiers = cp.q === 1;
+  p.hotMoments = cp.h !== 0;
   p.reminders = cp.r ?? [];
   p.reminderMinutes = typeof cp.m === "number" ? cp.m : 15;
   return p;

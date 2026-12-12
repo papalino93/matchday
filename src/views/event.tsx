@@ -1,5 +1,6 @@
 "use client";
 
+import { hotReason } from "@/lib/hot";
 import { showToast } from "@/components/toast";
 import Link from "next/link";
 import { use, useState } from "react";
@@ -27,6 +28,7 @@ const REASON_TEXT: Record<string, string> = {
   always: "Segui sempre questo sport",
   big: "È un grande evento di uno sport che segui",
   laqual: "Segui le qualificazioni per LA 2028",
+  hot: "È un momento caldo per l'Italia",
 };
 
 function FollowButton({ on, onClick, label }: { on: boolean; onClick: () => void; label: string }) {
@@ -118,6 +120,7 @@ export function EventView() {
         </div>
         {dateNote(e) && <p className="text-sm text-gold-tx mt-2">ⓘ {dateNote(e)}</p>}
         <div className="flex flex-wrap gap-1.5 mt-5">
+          {hotReason(e) && st !== "finished" && <Chip tone="live">🔥 {hotReason(e)}</Chip>}
           {reason && <Chip tone="fav">✓ {REASON_TEXT[reason]}</Chip>}
           {isItalyNational(e) && <Chip tone="it">🇮🇹 Nazionale italiana</Chip>}
           {e.italians && !isItalyNational(e) && <Chip tone="it">🇮🇹 Italiani in gara</Chip>}

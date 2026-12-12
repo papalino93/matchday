@@ -4,7 +4,7 @@ import { use, useState } from "react";
 import { browser } from "react-dom";
 import { useRouter } from "next/navigation";
 import { usePrefs } from "@/lib/store";
-import { SPORTS } from "@/data/sports";
+import { OTHER_SPORTS, TOP_SPORTS } from "@/data/sports";
 import { sportPref } from "@/lib/prefs";
 import { FavoritesPicker, LevelPicker, Toggle } from "@/components/pref-controls";
 
@@ -16,8 +16,8 @@ export function OnboardingView() {
   const [step, setStep] = useState(0);
   const [showAll, setShowAll] = useState(false);
   const router = useRouter();
-  const popular = SPORTS.filter((s) => s.group === "popolari");
-  const others = SPORTS.filter((s) => s.group !== "popolari");
+  const popular = TOP_SPORTS;
+  const others = OTHER_SPORTS;
 
   const finish = () => {
     update((p) => ({ ...p, onboarded: true }));
@@ -30,7 +30,7 @@ export function OnboardingView() {
     } else finish();
   };
 
-  const row = (s: (typeof SPORTS)[number]) => (
+  const row = (s: (typeof TOP_SPORTS)[number]) => (
     <li key={s.id} className="flex flex-wrap items-center gap-x-3 gap-y-2 py-3 border-t border-line first:border-t-0">
       <span className="text-xl w-7 text-center" aria-hidden>{s.emoji}</span>
       <span className="flex-1 min-w-[110px] font-semibold">{s.name}</span>
@@ -58,18 +58,19 @@ export function OnboardingView() {
         <section>
           <h1 className="text-3xl sm:text-4xl font-black leading-tight">Quali sport segui?</h1>
           <p className="text-muted mt-2 leading-relaxed">
-            <b className="text-fg">Sempre</b>: tutti gli eventi. <b className="text-fg">Grandi eventi</b>: solo i
-            momenti che contano (Slam, grandi giri, Olimpiadi, Mondiali…). <b className="text-fg">Mai</b>: non lo
-            vedi. Potrai affinare tutto dopo.
+            <b className="text-fg">Sempre</b>: tutti gli eventi. <b className="text-fg">Grandi eventi</b>: i momenti
+            clou di ogni sport (Super Bowl, Sei Nazioni, Slam, grandi giri, Mondiali, Olimpiadi…) e, in automatico,
+            ogni volta che un italiano si gioca qualcosa di grosso. <b className="text-fg">Mai</b>: non lo vedi. Potrai
+            affinare tutto dopo.
           </p>
           <ul className="mt-5 rounded-2xl border border-line bg-navy-900 px-4">{popular.map(row)}</ul>
           <button type="button" onClick={() => setShowAll(!showAll)} aria-expanded={showAll}
             className="mt-4 text-sm font-semibold text-gold-tx hover:underline">
-            {showAll ? "Nascondi gli altri sport" : `Mostra altri ${others.length} sport (olimpici e non) →`}
+            {showAll ? "Nascondi gli altri sport" : `Mostra gli altri ${others.length} sport, dalla A alla Z →`}
           </button>
           {showAll && (
             <>
-              <p className="text-sm text-muted mt-3">Di base li vedi solo a Olimpiadi, Mondiali ed Europei.</p>
+              <p className="text-sm text-muted mt-3">Di base ne vedi solo i grandi eventi: Mondiali, Olimpiadi e i momenti clou di ogni sport.</p>
               <ul className="mt-3 rounded-2xl border border-line bg-navy-900 px-4">{others.map(row)}</ul>
             </>
           )}

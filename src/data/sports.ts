@@ -79,6 +79,13 @@ export const SPORTS: Sport[] = [
   { id: "football-americano", name: "Football americano", emoji: "🏈", group: "altri" },
 ];
 
+/** I più seguiti in Italia, in quest'ordine; poi tutti gli altri dalla A alla Z. */
+export const TOP_SPORT_IDS = ["calcio", "tennis", "f1", "motogp", "ciclismo", "volley"];
+export const TOP_SPORTS: Sport[] = TOP_SPORT_IDS.map((id) => SPORTS.find((s) => s.id === id)!);
+export const OTHER_SPORTS: Sport[] = SPORTS.filter((s) => !TOP_SPORT_IDS.includes(s.id)).sort((a, b) =>
+  a.name.localeCompare(b.name, "it"),
+);
+
 export const SPORT_BY_ID: Record<string, Sport> = Object.fromEntries(
   SPORTS.map((s) => [s.id, s]),
 );

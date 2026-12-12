@@ -172,6 +172,7 @@ for (const f of files) {
       ...(r.sources?.length ? { sources: r.sources.filter((s) => s?.url).map((s) => ({ label: s.label || new URL(s.url).hostname, url: s.url })) } : {}),
       ...(r.result ? { result: String(r.result) } : {}),
       ...(r.laQual ? { laQual: String(r.laQual).trim().slice(0, 140) } : {}),
+      ...(r.hot ? { hot: String(r.hot).trim().slice(0, 70) } : {}),
     };
     const prev = events.get(id);
     if (!prev || JSON.stringify(ev).length > JSON.stringify(prev).length) events.set(id, ev);
