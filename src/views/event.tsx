@@ -157,7 +157,7 @@ export function EventView() {
           )}
         </section>
         <section className="rounded-2xl border border-line bg-navy-900 p-5">
-          <h2 className="tag text-gold-hi mb-3">Dove si gioca</h2>
+          <h2 className="tag text-gold-hi mb-3">{e.homeId && e.awayId ? "Dove si gioca" : "Dove"}</h2>
           <p className="font-semibold">{e.venue ?? e.phase ?? "Sede non indicata"}</p>
           <p className="text-sm text-muted mt-1">Orario in ora italiana.</p>
         </section>

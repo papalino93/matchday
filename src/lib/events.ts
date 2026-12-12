@@ -75,6 +75,6 @@ export function timeLabel(e: SportEvent, short = false): string {
 
 export function dateNote(e: SportEvent): string | null {
   if (e.dateApprox) return "Data indicativa: si gioca nel weekend del turno, giorno e ora da definire";
-  if (e.timeTbd) return "Orario non ancora comunicato";
+  if (e.timeTbd) return "Gli organizzatori non l'hanno ancora comunicato: lo aggiorniamo appena è ufficiale.";
   return null;
 }

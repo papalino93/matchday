@@ -7,8 +7,9 @@ import { useSearchParams } from "next/navigation";
 import { usePrefs } from "@/lib/store";
 import { useNow } from "@/lib/clock";
 import { dayKey, isValidDayKey, isWeekend, longDate, relativeLabel, addDays } from "@/lib/time";
-import { matchReason } from "@/lib/prefs";
-import { describeDay, pickHighlight } from "@/lib/describe";
+import { matchReason, type Prefs } from "@/lib/prefs";
+import type { SportEvent } from "@/lib/types";
+import { describeDay, pickHighlight, weight } from "@/lib/describe";
 import { dayNote, eventsOfDay, type DayNote } from "@/data/events";
 import { DayStrip } from "@/components/day-strip";
 import { CompetitionGroup, EventCard, FeatureCard, groupByCompetition } from "@/components/event-views";
@@ -43,6 +44,8 @@ export function TodayView() {
   );
   const counts = (k: string) => eventsOfDay(k).filter((e) => matchReason(prefs, e)).length;
   const others = mine.filter((e) => e.id !== highlight?.id);
+  const cards = topCards(others, prefs);
+  const rowsAfter = others.filter((e) => !cards.includes(e));
 
   return (
     <div className="pt-5">
@@ -61,7 +64,7 @@ export function TodayView() {
         <div className="relative overflow-hidden rounded-[28px] border border-line p-6 sm:p-8 bg-[linear-gradient(135deg,#1e2d45_0%,#16223a_100%)]">
           <span aria-hidden className="absolute -right-16 -top-16 size-64 rounded-full border-[40px] border-gold/[0.07]" />
           <p className="tag text-gold-hi relative">
-            {relativeLabel(day, today) === longDate(day) ? longDate(day) : `${relativeLabel(day, today)} · ${longDate(day)}`} · La giornata
+            {relativeLabel(day, today) === longDate(day) ? longDate(day) : `${relativeLabel(day, today)} · ${longDate(day)}`}
           </p>
           <h1 className="relative text-[28px] sm:text-4xl lg:text-[42px] font-black leading-[1.07] tracking-tight mt-3 mb-4 text-balance">
             {story.headline}
@@ -96,11 +99,22 @@ export function TodayView() {
               <CompetitionGroup key={g[0].id} events={g} prefs={prefs} now={now} />
             ))}
           </div>
+          {/* tablet e computer: le card per i più importanti, il resto in righe */}
           <div className="hidden sm:grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {others.map((e) => (
+            {cards.map((e) => (
               <EventCard key={e.id} e={e} prefs={prefs} now={now} />
             ))}
           </div>
+          {rowsAfter.length > 0 && (
+            <div className="hidden sm:block mt-6">
+              <h3 className="tag text-muted mb-3">E poi, sempre per te</h3>
+              <div className="lg:columns-2 gap-4 [&>section]:mb-4 [&>section]:break-inside-avoid">
+                {groupByCompetition(rowsAfter).map((g) => (
+                  <CompetitionGroup key={g[0].id} events={g} prefs={prefs} now={now} />
+                ))}
+              </div>
+            </div>
+          )}
         </>
       )}
 
@@ -172,4 +186,19 @@ export function TodayView() {
       )}
     </div>
   );
+}
+
+/** Fino a 6 card, al massimo 2 per competizione, scelte per importanza e rimesse in ordine di orario. */
+function topCards(events: SportEvent[], prefs: Prefs): SportEvent[] {
+  if (events.length <= 6) return events;
+  const perComp = new Map<string, number>();
+  const picked: SportEvent[] = [];
+  for (const e of [...events].sort((a, b) => weight(prefs, b) - weight(prefs, a))) {
+    const n = perComp.get(e.competitionId) ?? 0;
+    if (n >= 2) continue;
+    perComp.set(e.competitionId, n + 1);
+    picked.push(e);
+    if (picked.length === 6) break;
+  }
+  return picked.sort((a, b) => a.start.localeCompare(b.start));
 }

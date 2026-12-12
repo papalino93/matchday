@@ -98,8 +98,8 @@ export function FeatureCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; no
       )}
 
       <div className="flex items-center justify-between gap-3 text-[13px] text-white/90">
-        <span className="truncate">{e.tv.length ? `📺 ${e.tv.map((t) => t.name).join(" · ")}` : sportOf(e.sportId).name}</span>
-        <span className="truncate text-right">{e.venue ?? e.phase ?? ""}</span>
+        <span className="shrink-0 max-w-[70%] truncate">{e.tv.length ? `📺 ${e.tv.map((t) => t.name).join(" · ")}` : sportOf(e.sportId).name}</span>
+        <span className="min-w-0 truncate text-right">{e.venue ?? e.phase ?? ""}</span>
       </div>
     </Link>
   );

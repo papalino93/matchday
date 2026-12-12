@@ -28,8 +28,8 @@ export function FollowingBar({ prefs, className = "" }: { prefs: Prefs; classNam
         ) : (
           <span className="text-[#dfe5ef]">
             {shown.slice(0, 4).join(" · ")}
-            {shown.length > 4 && <span className="text-muted"> e altri {shown.length - 4}</span>}
-            {never > 0 && <span className="text-muted"> · {never} sport nascosti</span>}
+            {shown.length > 4 && <span className="text-muted"> {shown.length === 5 ? "e un altro" : `e altri ${shown.length - 4}`}</span>}
+            {never > 0 && <span className="text-muted"> · {never} sport {never === 1 ? "nascosto" : "nascosti"}</span>}
           </span>
         )}
       </div>
