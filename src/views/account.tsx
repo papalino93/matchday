@@ -421,7 +421,7 @@ function Avatar({ user }: { user: AccountUser }) {
   if (user.telegram?.photo)
     // eslint-disable-next-line @next/next/no-img-element
     return <img src={user.telegram.photo} alt="" className="size-16 rounded-full object-cover border border-line" />;
-  return <span className="size-16 rounded-full grid place-items-center bg-claret font-display font-black text-2xl">{initial}</span>;
+  return <span className="size-16 rounded-full grid place-items-center bg-claret text-white font-display font-black text-2xl">{initial}</span>;
 }
 
 function LoggedOut({ features }: { features: Features }) {
