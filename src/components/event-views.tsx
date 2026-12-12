@@ -9,7 +9,8 @@ import { TEAM_BY_ID } from "@/data/entities";
 import { eventTier, isItalyNational, matchReason, type Prefs } from "@/lib/prefs";
 import { athletesOf, statusOf, timeLabel } from "@/lib/events";
 import { dayKey, hhmm, shortDay } from "@/lib/time";
-import { BellButton, Chip, isLongResult, LiveBadge, Result, SportIcon, TierBadge, tierIcon, tierLabel, TvChips, TvLabel } from "./ui";
+import { flagOf } from "@/lib/flags";
+import { BellButton, Chip, Flag, isLongResult, LiveBadge, Result, SportIcon, TierBadge, tierIcon, tierLabel, TvChips, TvLabel } from "./ui";
 
 const href = (e: SportEvent) => `/evento/${encodeURIComponent(e.id)}`;
 
@@ -33,6 +34,8 @@ function Reasons({ e, prefs }: { e: SportEvent; prefs: Prefs }) {
 }
 
 function Crest({ id }: { id?: string }) {
+  const flag = flagOf(id);
+  if (flag) return <Flag code={flag} className="size-14 sm:size-16 !ring-2 ring-fg/15" />;
   const t = id ? TEAM_BY_ID[id] : undefined;
   const short = t?.short ?? "—";
   const light = t ? isLight(t.color) : false;
@@ -168,6 +171,8 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
   const fav = mine === "team" || mine === "athlete" || mine === "competition";
   const italiansCount = athletesOf(e).filter((a) => a.italian).length;
   const hot = prefs.hotMoments !== false ? hotReason(e) : null;
+  const fh = flagOf(e.homeId), fa = flagOf(e.awayId);
+  const flags = fh && fa ? [fh, fa] : null;
   return (
     <div className="relative grid grid-cols-[56px_1fr_auto] sm:grid-cols-[64px_1fr_auto_auto] items-center gap-3 sm:gap-4 px-3.5 sm:px-4 py-3 border-t border-line first:border-t-0 bg-navy-900 hover:bg-navy-800 transition-colors">
       <span className={`font-display font-extrabold text-sm tabular-nums flex items-center gap-1.5 ${st === "live" ? "text-rose-soft" : st === "finished" ? "text-muted" : ""}`}>
@@ -185,6 +190,12 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
         <Link href={href(e)} className={`font-semibold text-[14px] leading-snug after:absolute after:inset-0 ${fav ? "text-rose-soft" : ""} ${st === "finished" ? "opacity-70" : ""}`}>
           {fav && "♥ "}
           {showSport && <span aria-hidden>{sportOf(e.sportId).emoji} </span>}
+          {flags && (
+            <span className="inline-flex -space-x-1 align-[-2px] mr-1.5" aria-hidden>
+              <Flag code={flags[0]} />
+              <Flag code={flags[1]} />
+            </span>
+          )}
           {inGroup ? rowTitle(e.title, competitionOf(e.competitionId).name) : e.title}
         </Link>
         {hot && st !== "finished" && <small className="block text-xs font-semibold text-rose-soft mt-0.5 truncate">🔥 {hot}</small>}

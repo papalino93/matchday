@@ -65,6 +65,15 @@ export function Chip({ children, tone = "default", className = "" }: { children:
   );
 }
 
+/** Bandiera rotonda di una nazionale (SVG di flag-icons, MIT). */
+export function Flag({ code, className = "size-4" }: { code: string; className?: string }) {
+  return (
+    // eslint-disable-next-line @next/next/no-img-element -- SVG statici minuscoli, niente ottimizzazione
+    <img src={`/flags/${code}.svg`} alt="" aria-hidden width={16} height={16} loading="lazy" decoding="async"
+      className={`inline-block shrink-0 rounded-full object-cover ring-1 ring-fg/20 ${className}`} />
+  );
+}
+
 /** Icona TV allineata al testo (l'emoji 📺 sta più in alto della riga). */
 export function TvIcon({ className = "" }: { className?: string }) {
   return (
