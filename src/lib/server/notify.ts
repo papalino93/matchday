@@ -38,10 +38,12 @@ function ensureVapid() {
 }
 
 /** Notifica push a tutti i dispositivi dell'utente; rimuove le iscrizioni scadute. */
-export async function sendPush(userId: string, n: Note, tag?: string) {
+export async function sendPush(userId: string, n: Note, tag?: string, onlyEndpoint?: string) {
   if (!pushConfigured()) return 0;
   ensureVapid();
-  const subs = (await sql()`select endpoint, p256dh, auth from push_subscriptions where user_id = ${userId}`) as {
+  const subs = (onlyEndpoint
+    ? await sql()`select endpoint, p256dh, auth from push_subscriptions where user_id = ${userId} and endpoint = ${onlyEndpoint}`
+    : await sql()`select endpoint, p256dh, auth from push_subscriptions where user_id = ${userId}`) as {
     endpoint: string; p256dh: string; auth: string;
   }[];
   let sent = 0;

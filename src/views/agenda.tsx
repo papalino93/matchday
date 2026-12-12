@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { use, useMemo, useState } from "react";
 import { browser } from "react-dom";
 import { usePrefs } from "@/lib/store";
@@ -11,6 +12,7 @@ import { SPORT_BY_ID } from "@/data/sports";
 import { CompetitionGroup, groupByCompetition } from "@/components/event-views";
 import { EmptyState } from "@/components/ui";
 import { DataNotice } from "@/components/notices";
+import { FollowingBar } from "@/components/following";
 import { OlympicCountdown, UpcomingReminders } from "@/components/side";
 import { statusOf } from "@/lib/events";
 
@@ -85,6 +87,7 @@ export function AgendaView() {
         </div>
       </div>
       <DataNotice day={addDays(today, range - 1)} />
+      {scope === "mine" && <FollowingBar prefs={prefs} className="mt-4" />}
 
       <div className="grid lg:grid-cols-[220px_1fr] xl:grid-cols-[220px_1fr_280px] gap-6 mt-6">
         <aside aria-label="Filtri" className="lg:sticky lg:top-24 self-start">
@@ -101,7 +104,7 @@ export function AgendaView() {
           </div>
           {sportsInScope.length > 1 && (
             <div className="mt-3 lg:mt-5">
-              <label htmlFor="sport" className="tag text-muted block mb-2">Sport</label>
+              <label htmlFor="sport" className="tag text-muted block mb-2">{scope === "mine" ? "Sport dei tuoi eventi" : "Sport"}</label>
               <select id="sport" value={sport} onChange={(e) => setSport(e.target.value)}
                 className="w-full rounded-xl border border-line bg-navy-900 px-3 py-2 text-[13px]">
                 <option value="">Tutti gli sport</option>
@@ -109,6 +112,13 @@ export function AgendaView() {
                   <option key={s} value={s}>{SPORT_BY_ID[s]?.emoji} {SPORT_BY_ID[s]?.name ?? s}</option>
                 ))}
               </select>
+              {scope === "mine" && (
+                <p className="text-xs text-muted mt-2 leading-snug">
+                  Qui ci sono solo gli sport dei tuoi eventi. Per gli altri tocca{" "}
+                  <button type="button" className="underline hover:text-white" onClick={() => setScope("all")}>Tutti</button>{" "}
+                  o <Link href="/preferenze#sport" className="underline hover:text-white">scegli cosa seguire</Link>.
+                </p>
+              )}
             </div>
           )}
         </aside>

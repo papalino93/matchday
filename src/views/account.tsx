@@ -311,6 +311,36 @@ function usePushSupport() {
   return info;
 }
 
+/** Prova su un solo canale; dopo l'invio resta bloccato un minuto (niente raffiche di notifiche). */
+function TestButton({ channel }: { channel: "telegram" | "push" }) {
+  const [state, setState] = useState<"" | "sending" | "done" | "wait" | "error">("");
+  async function send() {
+    if (state === "sending" || state === "done") return;
+    setState("sending");
+    let endpoint: string | undefined;
+    if (channel === "push") {
+      const reg = await navigator.serviceWorker.ready;
+      endpoint = (await reg.pushManager.getSubscription())?.endpoint;
+    }
+    const r = await api<{ ok?: boolean; error?: string }>("/api/push/test", "POST", { channel, endpoint });
+    const next = r.ok && r.data.ok ? "done" : r.status === 429 ? "wait" : "error";
+    setState(next);
+    setTimeout(() => setState(""), next === "done" ? 60000 : 8000);
+  }
+  return (
+    <span className="inline-flex flex-wrap items-center gap-2">
+      <button type="button" className={btnGhost} onClick={send} disabled={state === "sending" || state === "done"}>
+        {state === "sending" ? "Invio…" : state === "done" ? "✓ Inviata" : "Prova"}
+      </button>
+      <span role="status" className="text-xs text-muted">
+        {state === "done" ? (channel === "telegram" ? "Controlla la chat del bot." : "Dovrebbe arrivare tra pochi secondi.")
+          : state === "wait" ? "Hai appena fatto una prova: riprova tra un minuto."
+          : state === "error" ? "Non riuscita, riprova tra poco." : ""}
+      </span>
+    </span>
+  );
+}
+
 function PushControl({ features, onChange }: { features: Features; onChange: () => void }) {
   const { ios, standalone, supported } = usePushSupport();
   const [on, setOn] = useState<boolean | null>(null);
@@ -372,7 +402,8 @@ function PushControl({ features, onChange }: { features: Features; onChange: () 
       {on ? (
         <>
           <span className="text-sm font-semibold text-[#cfeedd]">✓ Attive su questo dispositivo</span>
-          <button type="button" className={btnGhost} onClick={disable} disabled={busy}>Disattiva qui</button>
+          <TestButton channel="push" />
+          <button type="button" className="text-sm text-muted underline hover:text-white" onClick={disable} disabled={busy}>Disattiva qui</button>
         </>
       ) : (
         <button type="button" className={btnPrimary} onClick={enable} disabled={busy || on === null}>
@@ -429,19 +460,12 @@ function LoggedIn({ user, features, syncedAt }: { user: AccountUser; features: F
   const router = useRouter();
   const [prefs, update] = usePrefs();
   const [linkingEmail, setLinkingEmail] = useState(false);
-  const [test, setTest] = useState<"" | "sending" | "done" | "none" | "error">("");
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [deleteText, setDeleteText] = useState("");
-  const hasChannel = (user.telegram && user.telegramNotify) || user.pushDevices > 0;
 
   async function setTgNotify(v: boolean) {
     await api("/api/me", "PATCH", { telegramNotify: v });
     refreshAccount();
-  }
-  async function sendTest() {
-    setTest("sending");
-    const r = await api<{ push: number; telegram: boolean }>("/api/push/test", "POST", {});
-    setTest(!r.ok ? "error" : r.data.push > 0 || r.data.telegram ? "done" : "none");
   }
   async function logout() {
     await api("/api/auth/logout", "POST", {});
@@ -489,7 +513,10 @@ function LoggedIn({ user, features, syncedAt }: { user: AccountUser; features: F
           <div className="py-4">
             <p className="font-semibold mb-1">Telegram</p>
             {user.telegram ? (
-              <Toggle id="tg-notify" checked={user.telegramNotify} onChange={setTgNotify} label="Messaggi da @matchday_it_bot" hint="Arrivano nella chat del bot, su tutti i tuoi dispositivi." />
+              <>
+                <Toggle id="tg-notify" checked={user.telegramNotify} onChange={setTgNotify} label="Messaggi da @matchday_it_bot" hint="Arrivano nella chat del bot, su tutti i tuoi dispositivi." />
+                {user.telegramNotify && <TestButton channel="telegram" />}
+              </>
             ) : (
               <div className="space-y-2">
                 <p className="text-sm text-muted">Collega Telegram per ricevere i promemoria in chat.</p>
@@ -502,15 +529,11 @@ function LoggedIn({ user, features, syncedAt }: { user: AccountUser; features: F
             <PushControl features={features} onChange={refreshAccount} />
             {user.pushDevices > 0 && <p className="text-xs text-muted mt-2">Dispositivi attivi: {user.pushDevices}</p>}
           </div>
-          <div className="pt-4 flex flex-wrap items-center gap-3">
-            <button type="button" className={btnGhost} onClick={sendTest} disabled={!hasChannel || test === "sending"}>
-              Invia una notifica di prova
-            </button>
-            {test === "done" && <span role="status" className="text-sm text-[#cfeedd]">Inviata! Controlla il telefono.</span>}
-            {test === "none" && <span role="status" className="text-sm text-muted">Nessun canale attivo: collega Telegram o attiva le notifiche.</span>}
-            {test === "error" && <span role="alert" className="text-sm text-[#ffb3cc]">Non riuscita, riprova tra poco.</span>}
-            {!hasChannel && <span className="text-sm text-muted">Attiva almeno un canale qui sopra.</span>}
-          </div>
+          {user.telegram && user.telegramNotify && user.pushDevices > 0 && (
+            <p className="pt-4 text-xs text-muted">
+              Hai attivi sia Telegram sia le notifiche: ogni promemoria arriva su entrambi. Se ne basta uno, spegni l&apos;altro.
+            </p>
+          )}
         </div>
       </Section>
 

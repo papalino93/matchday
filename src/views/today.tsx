@@ -14,6 +14,7 @@ import { DayStrip } from "@/components/day-strip";
 import { CompetitionGroup, EventCard, FeatureCard, groupByCompetition } from "@/components/event-views";
 import { EmptyState, SectionTitle } from "@/components/ui";
 import { DataNotice, WelcomeCard } from "@/components/notices";
+import { FollowingBar } from "@/components/following";
 
 type RestFilter = "all" | "free" | "it";
 
@@ -48,10 +49,12 @@ export function TodayView() {
       <DayStrip today={today} selected={day} hrefFor={(k) => (k === today ? "/" : `/?d=${k}`)} counts={counts} />
       <DataNotice day={day} />
 
-      {!prefs.onboarded && (
+      {!prefs.onboarded ? (
         <div className="mt-6">
           <WelcomeCard />
         </div>
+      ) : (
+        <FollowingBar prefs={prefs} className="mt-4" />
       )}
 
       <section className={`grid gap-5 mt-6 ${highlight ? "lg:grid-cols-[1.35fr_1fr]" : ""}`}>

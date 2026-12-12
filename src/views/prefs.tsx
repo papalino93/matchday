@@ -112,6 +112,21 @@ export function PrefsView() {
         ricevere i promemoria.
       </p>
 
+      <ol className="mt-5 grid sm:grid-cols-3 gap-2 text-[13px] leading-snug">
+        <li className="rounded-2xl border border-line bg-white/[0.03] p-3.5">
+          <b className="block font-display text-white mb-0.5">♥ Segui chi ti piace</b>
+          <span className="text-muted">Squadre, atleti e competizioni preferiti: i loro eventi li vedi sempre.</span>
+        </li>
+        <li className="rounded-2xl border border-line bg-white/[0.03] p-3.5">
+          <b className="block font-display text-white mb-0.5">🎚️ Quanto di ogni sport</b>
+          <span className="text-muted"><b className="text-white">Sempre</b> tutto, solo i <b className="text-white">Grandi eventi</b>, oppure <b className="text-white">Mai</b> per non vederlo.</span>
+        </li>
+        <li className="rounded-2xl border border-line bg-white/[0.03] p-3.5">
+          <b className="block font-display text-white mb-0.5">🙈 Togli quello che non vuoi</b>
+          <span className="text-muted">Nascondi una competizione da qui (apri lo sport) o direttamente dalla pagina di un evento.</span>
+        </li>
+      </ol>
+
       <nav aria-label="Sezioni" className="sticky top-[calc(4rem+env(safe-area-inset-top))] z-20 -mx-4 px-4 sm:mx-0 sm:px-0 py-3 mt-4 bg-navy-950/85 backdrop-blur flex gap-2 overflow-x-auto scrollbar-none">
         {SECTIONS.map(([id, l]) => (
           <a key={id} href={`#${id}`} className="shrink-0 rounded-full border border-line px-3.5 py-1.5 text-[13px] font-semibold text-muted hover:text-white">{l}</a>

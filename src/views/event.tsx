@@ -1,5 +1,6 @@
 "use client";
 
+import { showToast } from "@/components/toast";
 import Link from "next/link";
 import { use, useState } from "react";
 import { browser } from "react-dom";
@@ -7,7 +8,7 @@ import { useParams, useRouter } from "next/navigation";
 import { toggleIn, usePrefs } from "@/lib/store";
 import { useNow } from "@/lib/clock";
 import { dayKey, longDate } from "@/lib/time";
-import { eventTier, isItalyNational, matchReason } from "@/lib/prefs";
+import { eventTier, isItalyNational, matchReason, sportPref } from "@/lib/prefs";
 import { athletesOf, dateNote, googleCalendarUrl, statusOf, timeLabel } from "@/lib/events";
 import { buildIcs } from "@/lib/ics";
 import { eventById } from "@/data/events";
@@ -186,11 +187,42 @@ export function EventView() {
       )}
 
       <section className="mt-6 flex flex-wrap gap-2 items-center">
-        <FollowButton label={comp.short ?? comp.name} on={prefs.favCompetitions.includes(comp.id)}
+        <FollowButton label={comp.name} on={prefs.favCompetitions.includes(comp.id)}
           onClick={() => update((p) => ({ ...p, favCompetitions: toggleIn(p.favCompetitions, comp.id) }))} />
         <Link href={`/preferenze#sport-${e.sportId}`} className="text-xs text-muted hover:text-white underline">
           Preferenze per {sport.name.toLowerCase()}
         </Link>
+      </section>
+
+      <section className="mt-6 rounded-2xl border border-line bg-white/[0.03] p-4" aria-labelledby="hide-h">
+        <h2 id="hide-h" className="tag text-muted mb-2">Non ti interessa?</h2>
+        {prefs.competitions[comp.id] === "exclude" || sportPref(prefs, e.sportId).level === "never" ? (
+          <p className="text-sm text-[#dfe5ef] flex flex-wrap items-center gap-x-3 gap-y-2">
+            {sportPref(prefs, e.sportId).level === "never" ? `Hai nascosto tutto lo sport: ${sport.name.toLowerCase()}.` : `Hai nascosto «${comp.name}».`}
+            <button type="button" className="underline text-gold-hi"
+              onClick={() => update((p) => {
+                const competitions = { ...p.competitions };
+                delete competitions[comp.id];
+                const sports = { ...p.sports };
+                if (sportPref(p, e.sportId).level === "never") delete sports[e.sportId];
+                return { ...p, competitions, sports };
+              })}>
+              Annulla
+            </button>
+          </p>
+        ) : (
+          <div className="flex flex-wrap gap-2">
+            <button type="button" className="rounded-full border border-line px-3.5 py-2 text-[13px] font-semibold text-[#dfe5ef] hover:bg-white/5"
+              onClick={() => { update((p) => ({ ...p, competitions: { ...p.competitions, [comp.id]: "exclude" }, favCompetitions: p.favCompetitions.filter((x) => x !== comp.id) })); showToast(`Non vedrai più «${comp.name}» tra i tuoi eventi.`); }}>
+              🙈 Nascondi {comp.name}
+            </button>
+            <button type="button" className="rounded-full border border-line px-3.5 py-2 text-[13px] font-semibold text-[#dfe5ef] hover:bg-white/5"
+              onClick={() => { update((p) => ({ ...p, sports: { ...p.sports, [e.sportId]: { ...sportPref(p, e.sportId), level: "never" } } })); showToast(`Non vedrai più eventi di ${sport.name.toLowerCase()} (lo riattivi in Preferenze).`); }}>
+              Nascondi tutto {sport.name.toLowerCase()}
+            </button>
+          </div>
+        )}
+        <p className="text-xs text-muted mt-2">Le squadre, gli atleti e le nazionali che segui restano sempre visibili.</p>
       </section>
 
       {e.sources?.length ? (
