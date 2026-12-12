@@ -90,7 +90,13 @@ export function TodayView() {
       {others.length > 0 && (
         <>
           <SectionTitle count={others.length}>{highlight ? "Gli altri tuoi eventi" : "I tuoi eventi"}</SectionTitle>
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {/* telefono: righe compatte per competizione, si legge tutto a colpo d'occhio */}
+          <div className="space-y-3 sm:hidden">
+            {groupByCompetition(others).map((g) => (
+              <CompetitionGroup key={g[0].id} events={g} prefs={prefs} now={now} />
+            ))}
+          </div>
+          <div className="hidden sm:grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {others.map((e) => (
               <EventCard key={e.id} e={e} prefs={prefs} now={now} />
             ))}

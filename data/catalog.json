@@ -193,6 +193,18 @@
    "tier": 1
   },
   {
+   "id": "cdm-sci-alpinismo",
+   "name": "Coppa del Mondo di sci alpinismo",
+   "sportId": "sci-alpinismo",
+   "tier": 1
+  },
+  {
+   "id": "classiche-sci-alpinismo",
+   "name": "Grandi classiche di sci alpinismo",
+   "sportId": "sci-alpinismo",
+   "tier": 1
+  },
+  {
    "id": "giochi-europei-2027",
    "name": "Giochi Europei Istanbul 2027",
    "sportId": null,
@@ -2588,6 +2600,50 @@
    "italyNational": false,
    "short": "SVI",
    "color": "#2B3E5E"
+  },
+  {
+   "id": "italia-baseball",
+   "kind": "team",
+   "name": "Italia",
+   "sportId": "baseball",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": true,
+   "short": "ITA",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "bulgaria-baseball",
+   "kind": "team",
+   "name": "Bulgaria",
+   "sportId": "baseball",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "BUL",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "austria-baseball",
+   "kind": "team",
+   "name": "Austria",
+   "sportId": "baseball",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "AUS",
+   "color": "#3A3A3A"
+  },
+  {
+   "id": "croazia-baseball",
+   "kind": "team",
+   "name": "Croazia",
+   "sportId": "baseball",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "CRO",
+   "color": "#472624"
   },
   {
    "id": "pro-victoria-monza-volley",

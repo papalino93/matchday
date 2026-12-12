@@ -1,0 +1,803 @@
+{
+  "generatedAt": "2026-12-12T21:00:00+01:00",
+  "notes": "Integrazione lacune 13/12/2026-12/12/2027 per skateboard, baseball/softball, flag football, lacrosse, squash, sci alpinismo, nuoto, padel. Orari mai noti salvo le partite degli Europei di baseball (calendario ufficiale WBSC Europe, ora tedesca = ora italiana). TV non indicate. Sci alpinismo dal calendario ufficiale ISMF v1.5 del 07/12/2026: Mondiali di Shahdag 11-18 marzo 2027 (le date 28 feb-7 mar annunciate nel 2025 sono superate). Squash: date del torneo 27 marzo-4 aprile, il programma giorno per giorno delle finali non è pubblicato (4 aprile = ultima giornata). Padel: Major di Roma 1-6 giugno secondo Turismo Roma (TicketOne indica 30 maggio-6 giugno; il 1° giugno è la data condivisa). LACUNE: skateboard (nessun evento WST/Mondiali 2027 pubblicato da World Skate; le Q-Series LA28 sono nel 2028); flag football (Europei IFAF 2027 senza sede/date); nuoto (nessuna aggiunta: Mondiali Budapest e Settecolli già presenti in y-ciclismo-atletica-acqua.json; Europei in vasca corta 2027 a Basilea 7-12 dicembre non confermati per problemi di finanziamento; date Assoluti primaverili 2027 non pubblicate); Premier Padel Finals e calendario 2027 non ancora annunciati; Europei a squadre di squash 2027 senza date; squash ai Giochi Europei di Istanbul senza date specifiche; partecipazione azzurra a Mondiali sixes di lacrosse, Europei di softball e Mondiali di sci alpinismo non verificata (italians=false).",
+  "newCompetitions": [
+    {
+      "id": "cdm-sci-alpinismo",
+      "name": "Coppa del Mondo di sci alpinismo",
+      "sportId": "sci-alpinismo",
+      "tier": 1
+    },
+    {
+      "id": "classiche-sci-alpinismo",
+      "name": "Grandi classiche di sci alpinismo",
+      "sportId": "sci-alpinismo",
+      "tier": 1
+    }
+  ],
+  "events": [
+    {
+      "sportId": "sci-alpinismo",
+      "competitionId": "cdm-sci-alpinismo",
+      "date": "2027-01-09",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di sci alpinismo: sprint",
+      "home": null,
+      "away": null,
+      "phase": "Bormio",
+      "venue": "Bormio (Sondrio)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "La Coppa del Mondo ISMF 2026/27 si apre in Italia con la sprint maschile e femminile di Bormio.",
+      "sources": [
+        {
+          "label": "ISMF – calendario ufficiale 2026/27 (v1.5)",
+          "url": "https://ismf-ski.com/wp-content/uploads/2026/12/ISMF-season-Calendar-2026-27_v1.5.pdf"
+        },
+        {
+          "label": "ISMF – calendario",
+          "url": "https://ismf-ski.com/events-results/calendar/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpinismo",
+      "competitionId": "cdm-sci-alpinismo",
+      "date": "2027-01-10",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di sci alpinismo: staffetta mista",
+      "home": null,
+      "away": null,
+      "phase": "Bormio",
+      "venue": "Bormio (Sondrio)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Seconda giornata della tappa inaugurale di Bormio con la staffetta mista, format olimpico dopo Milano Cortina 2026.",
+      "sources": [
+        {
+          "label": "ISMF – calendario ufficiale 2026/27 (v1.5)",
+          "url": "https://ismf-ski.com/wp-content/uploads/2026/12/ISMF-season-Calendar-2026-27_v1.5.pdf"
+        },
+        {
+          "label": "ISMF – calendario",
+          "url": "https://ismf-ski.com/events-results/calendar/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpinismo",
+      "competitionId": "cdm-sci-alpinismo",
+      "date": "2027-02-20",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di sci alpinismo: sprint",
+      "home": null,
+      "away": null,
+      "phase": "Val Martello",
+      "venue": "Val Martello (Bolzano)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Seconda tappa italiana della stagione: la Coppa del Mondo fa tappa in Val Martello con la sprint.",
+      "sources": [
+        {
+          "label": "ISMF – calendario ufficiale 2026/27 (v1.5)",
+          "url": "https://ismf-ski.com/wp-content/uploads/2026/12/ISMF-season-Calendar-2026-27_v1.5.pdf"
+        },
+        {
+          "label": "ISMF – calendario",
+          "url": "https://ismf-ski.com/events-results/calendar/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpinismo",
+      "competitionId": "cdm-sci-alpinismo",
+      "date": "2027-02-21",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di sci alpinismo: individuale",
+      "home": null,
+      "away": null,
+      "phase": "Val Martello",
+      "venue": "Val Martello (Bolzano)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Gara individuale in Val Martello, seconda giornata della tappa altoatesina di Coppa del Mondo.",
+      "sources": [
+        {
+          "label": "ISMF – calendario ufficiale 2026/27 (v1.5)",
+          "url": "https://ismf-ski.com/wp-content/uploads/2026/12/ISMF-season-Calendar-2026-27_v1.5.pdf"
+        },
+        {
+          "label": "ISMF – calendario",
+          "url": "https://ismf-ski.com/events-results/calendar/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpinismo",
+      "competitionId": "mondiali-sci-alpinismo",
+      "date": "2027-03-12",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di sci alpinismo: sprint",
+      "home": null,
+      "away": null,
+      "phase": "Shahdag",
+      "venue": "Shahdag (Azerbaigian)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Prima gara dei Mondiali 2027 a Shahdag, in Azerbaigian, prima volta della rassegna iridata nel Paese.",
+      "sources": [
+        {
+          "label": "ISMF – calendario ufficiale 2026/27 (v1.5)",
+          "url": "https://ismf-ski.com/wp-content/uploads/2026/12/ISMF-season-Calendar-2026-27_v1.5.pdf"
+        },
+        {
+          "label": "ISMF – calendario",
+          "url": "https://ismf-ski.com/events-results/calendar/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpinismo",
+      "competitionId": "mondiali-sci-alpinismo",
+      "date": "2027-03-13",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di sci alpinismo: staffetta mista",
+      "home": null,
+      "away": null,
+      "phase": "Shahdag",
+      "venue": "Shahdag (Azerbaigian)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ai Mondiali di Shahdag si assegna il titolo della staffetta mista, specialità olimpica.",
+      "sources": [
+        {
+          "label": "ISMF – calendario ufficiale 2026/27 (v1.5)",
+          "url": "https://ismf-ski.com/wp-content/uploads/2026/12/ISMF-season-Calendar-2026-27_v1.5.pdf"
+        },
+        {
+          "label": "ISMF – calendario",
+          "url": "https://ismf-ski.com/events-results/calendar/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpinismo",
+      "competitionId": "mondiali-sci-alpinismo",
+      "date": "2027-03-15",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di sci alpinismo: gara a squadre",
+      "home": null,
+      "away": null,
+      "phase": "Shahdag",
+      "venue": "Shahdag (Azerbaigian)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Giornata della gara a squadre ai Mondiali di Shahdag.",
+      "sources": [
+        {
+          "label": "ISMF – calendario ufficiale 2026/27 (v1.5)",
+          "url": "https://ismf-ski.com/wp-content/uploads/2026/12/ISMF-season-Calendar-2026-27_v1.5.pdf"
+        },
+        {
+          "label": "ISMF – calendario",
+          "url": "https://ismf-ski.com/events-results/calendar/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpinismo",
+      "competitionId": "mondiali-sci-alpinismo",
+      "date": "2027-03-17",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di sci alpinismo: individuale",
+      "home": null,
+      "away": null,
+      "phase": "Shahdag",
+      "venue": "Shahdag (Azerbaigian)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "La gara individuale, prova classica della disciplina, ai Mondiali di Shahdag.",
+      "sources": [
+        {
+          "label": "ISMF – calendario ufficiale 2026/27 (v1.5)",
+          "url": "https://ismf-ski.com/wp-content/uploads/2026/12/ISMF-season-Calendar-2026-27_v1.5.pdf"
+        },
+        {
+          "label": "ISMF – calendario",
+          "url": "https://ismf-ski.com/events-results/calendar/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpinismo",
+      "competitionId": "mondiali-sci-alpinismo",
+      "date": "2027-03-18",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di sci alpinismo: vertical",
+      "home": null,
+      "away": null,
+      "phase": "Shahdag",
+      "venue": "Shahdag (Azerbaigian)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "La vertical chiude i Mondiali 2027 di Shahdag.",
+      "sources": [
+        {
+          "label": "ISMF – calendario ufficiale 2026/27 (v1.5)",
+          "url": "https://ismf-ski.com/wp-content/uploads/2026/12/ISMF-season-Calendar-2026-27_v1.5.pdf"
+        },
+        {
+          "label": "ISMF – calendario",
+          "url": "https://ismf-ski.com/events-results/calendar/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpinismo",
+      "competitionId": "classiche-sci-alpinismo",
+      "date": "2027-04-03",
+      "time": null,
+      "timeTbd": true,
+      "title": "Adamello Ski Raid",
+      "home": null,
+      "away": null,
+      "phase": "Adamello",
+      "venue": "Adamello (Brescia/Trento)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Classica a squadre di lunga distanza sui ghiacciai dell'Adamello, inserita nel circuito ISMF Series 2027.",
+      "sources": [
+        {
+          "label": "ISMF – calendario ufficiale 2026/27 (v1.5)",
+          "url": "https://ismf-ski.com/wp-content/uploads/2026/12/ISMF-season-Calendar-2026-27_v1.5.pdf"
+        },
+        {
+          "label": "ISMF – calendario",
+          "url": "https://ismf-ski.com/events-results/calendar/"
+        },
+        {
+          "label": "Adamello Ski Raid",
+          "url": "https://adamelloskiraid.com"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-alpinismo",
+      "competitionId": "cdm-sci-alpinismo",
+      "date": "2027-04-04",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di sci alpinismo: finali, staffetta mista",
+      "home": null,
+      "away": null,
+      "phase": "Villars-sur-Ollon",
+      "venue": "Villars-sur-Ollon (Svizzera)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Ultima gara delle finali di Villars-sur-Ollon (31 marzo-4 aprile) che chiudono la Coppa del Mondo 2026/27.",
+      "sources": [
+        {
+          "label": "ISMF – calendario ufficiale 2026/27 (v1.5)",
+          "url": "https://ismf-ski.com/wp-content/uploads/2026/12/ISMF-season-Calendar-2026-27_v1.5.pdf"
+        },
+        {
+          "label": "ISMF – calendario",
+          "url": "https://ismf-ski.com/events-results/calendar/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "baseball",
+      "competitionId": "europei-baseball",
+      "date": "2027-09-04",
+      "time": "19:00",
+      "title": "Italia – Bulgaria",
+      "home": "Italia",
+      "away": "Bulgaria",
+      "phase": "Fase a gironi (girone D)",
+      "venue": "Regensburg Legionäre – Field 1, Ratisbona (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Esordio dell'Italia, vicecampione d'Europa in carica, agli Europei di baseball in Germania: girone D con Bulgaria, Austria e Croazia. Il torneo vale anche come tappa verso Los Angeles 2028.",
+      "sources": [
+        {
+          "label": "WBSC Europe – biglietti e programma Europei 2027",
+          "url": "https://www.wbsceurope.org/en/news/ticket-sales-open-for-the-2027-baseball-european-championship-in-regensburg-and-munich"
+        },
+        {
+          "label": "WBSC Europe – calendario e risultati",
+          "url": "https://www.wbsceurope.org/en/events/2027-baseball-european-championship/schedule-and-results"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "baseball",
+      "competitionId": "europei-baseball",
+      "date": "2027-09-05",
+      "time": "15:00",
+      "title": "Austria – Italia",
+      "home": "Austria",
+      "away": "Italia",
+      "phase": "Fase a gironi (girone D)",
+      "venue": "Armin-Wolf-Baseball-Arena, Ratisbona (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Seconda partita del girone D per gli azzurri agli Europei di Ratisbona e Monaco.",
+      "sources": [
+        {
+          "label": "WBSC Europe – biglietti e programma Europei 2027",
+          "url": "https://www.wbsceurope.org/en/news/ticket-sales-open-for-the-2027-baseball-european-championship-in-regensburg-and-munich"
+        },
+        {
+          "label": "WBSC Europe – calendario e risultati",
+          "url": "https://www.wbsceurope.org/en/events/2027-baseball-european-championship/schedule-and-results"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "baseball",
+      "competitionId": "europei-baseball",
+      "date": "2027-09-06",
+      "time": "10:30",
+      "title": "Italia – Croazia",
+      "home": "Italia",
+      "away": "Croazia",
+      "phase": "Fase a gironi (girone D)",
+      "venue": "Armin-Wolf-Baseball-Arena, Ratisbona (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima gara del girone D per l'Italia prima della fase a eliminazione diretta.",
+      "sources": [
+        {
+          "label": "WBSC Europe – biglietti e programma Europei 2027",
+          "url": "https://www.wbsceurope.org/en/news/ticket-sales-open-for-the-2027-baseball-european-championship-in-regensburg-and-munich"
+        },
+        {
+          "label": "WBSC Europe – calendario e risultati",
+          "url": "https://www.wbsceurope.org/en/events/2027-baseball-european-championship/schedule-and-results"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "baseball",
+      "competitionId": "europei-baseball",
+      "date": "2027-09-11",
+      "time": "17:00",
+      "title": "Europei di baseball: finale",
+      "home": null,
+      "away": null,
+      "phase": "Finale",
+      "venue": "Armin-Wolf-Baseball-Arena, Ratisbona (Germania)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 3,
+      "tv": [],
+      "description": "Finale per il titolo europeo a Ratisbona; in mattinata (ore 12) la finale per il bronzo. L'Italia è vicecampione in carica, l'Olanda campione.",
+      "sources": [
+        {
+          "label": "WBSC Europe – biglietti e programma Europei 2027",
+          "url": "https://www.wbsceurope.org/en/news/ticket-sales-open-for-the-2027-baseball-european-championship-in-regensburg-and-munich"
+        },
+        {
+          "label": "WBSC Europe – calendario e risultati",
+          "url": "https://www.wbsceurope.org/en/events/2027-baseball-european-championship/schedule-and-results"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "baseball",
+      "competitionId": "mondiali-baseball",
+      "date": "2027-04-05",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di softball femminile: al via le finali",
+      "home": null,
+      "away": null,
+      "phase": "Fase finale",
+      "venue": "Talobilla Park, Redcliffe (Australia)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "A Redcliffe, in Australia, le otto migliori nazionali si giocano il titolo mondiale e il primo pass olimpico per Los Angeles 2028.",
+      "sources": [
+        {
+          "label": "Softball Australia – World Cup Finals Redcliffe 2027",
+          "url": "https://www.softball.org.au/events-/wbsc-womens-softball-world-cup-finals-redcliffe-2027"
+        },
+        {
+          "label": "Softball Australia – squadre qualificate",
+          "url": "https://www.softball.org.au/news/teams-to-wbsc-womens-softball-world-cup-finals-in-redcliffe-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "baseball",
+      "competitionId": "mondiali-baseball",
+      "date": "2027-04-11",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di softball femminile: finale",
+      "home": null,
+      "away": null,
+      "phase": "Finale",
+      "venue": "Talobilla Park, Redcliffe (Australia)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata delle finali di Redcliffe: la vincitrice si qualifica direttamente per Los Angeles 2028.",
+      "sources": [
+        {
+          "label": "Softball Australia – World Cup Finals Redcliffe 2027",
+          "url": "https://www.softball.org.au/events-/wbsc-womens-softball-world-cup-finals-redcliffe-2027"
+        },
+        {
+          "label": "Softball Australia – squadre qualificate",
+          "url": "https://www.softball.org.au/news/teams-to-wbsc-womens-softball-world-cup-finals-in-redcliffe-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "baseball",
+      "competitionId": "europei-baseball",
+      "date": "2027-07-25",
+      "time": null,
+      "timeTbd": true,
+      "title": "Europei di softball femminile: al via",
+      "home": null,
+      "away": null,
+      "phase": "Prima giornata",
+      "venue": "Stoccarda (Germania)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "A Stoccarda (25-31 luglio) la 26ª edizione del campionato europeo femminile di softball.",
+      "sources": [
+        {
+          "label": "WBSC Europe – Europei softball femminile 2027",
+          "url": "https://www.wbsceurope.org/en/events/2027-womens-softball-european-championship/home"
+        },
+        {
+          "label": "Stuttgart Tourist – Women's Softball European Championship 2027",
+          "url": "https://www.stuttgart-tourist.de/en/e-womens-softball-european-championship-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "baseball",
+      "competitionId": "europei-baseball",
+      "date": "2027-07-31",
+      "time": null,
+      "timeTbd": true,
+      "title": "Europei di softball femminile: finale",
+      "home": null,
+      "away": null,
+      "phase": "Finale",
+      "venue": "Stoccarda (Germania)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata degli Europei di softball femminile di Stoccarda con l'assegnazione del titolo.",
+      "sources": [
+        {
+          "label": "WBSC Europe – Europei softball femminile 2027",
+          "url": "https://www.wbsceurope.org/en/events/2027-womens-softball-european-championship/home"
+        },
+        {
+          "label": "Stuttgart Tourist – Women's Softball European Championship 2027",
+          "url": "https://www.stuttgart-tourist.de/en/e-womens-softball-european-championship-2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "lacrosse",
+      "competitionId": "mondiali-lacrosse",
+      "date": "2027-06-18",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di lacrosse maschili: al via",
+      "home": null,
+      "away": null,
+      "phase": "Prima giornata",
+      "venue": "Tokyo (Giappone)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "A Tokyo i primi Mondiali maschili ospitati in Asia, con 16 nazionali: c'è anche l'Italia, qualificata tramite il torneo europeo.",
+      "sources": [
+        {
+          "label": "World Lacrosse – il tabellone dei 16 team per Tokyo 2027",
+          "url": "https://worldlacrosse.sport/?p=32755"
+        },
+        {
+          "label": "Tokyo Metropolitan Government",
+          "url": "https://www.english.metro.tokyo.lg.jp/w/118-101-010528"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "lacrosse",
+      "competitionId": "mondiali-lacrosse",
+      "date": "2027-06-27",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di lacrosse maschili: finale",
+      "home": null,
+      "away": null,
+      "phase": "Finale",
+      "venue": "Tokyo (Giappone)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata dei Mondiali di Tokyo con la finale per il titolo.",
+      "sources": [
+        {
+          "label": "World Lacrosse – il tabellone dei 16 team per Tokyo 2027",
+          "url": "https://worldlacrosse.sport/?p=32755"
+        },
+        {
+          "label": "Tokyo Metropolitan Government",
+          "url": "https://www.english.metro.tokyo.lg.jp/w/118-101-010528"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "lacrosse",
+      "competitionId": "mondiali-lacrosse",
+      "date": "2027-10-04",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di lacrosse sixes: al via",
+      "home": null,
+      "away": null,
+      "phase": "Prima giornata",
+      "venue": "Weidner Field, Colorado Springs (Stati Uniti)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "A Colorado Springs 16 squadre maschili e 16 femminili si giocano cinque dei sei posti olimpici per Los Angeles 2028, dove il lacrosse torna nel formato sixes.",
+      "sources": [
+        {
+          "label": "World Lacrosse – Sixes Championships 2027 a Colorado Springs",
+          "url": "https://worldlacrosse.sport/?p=32768"
+        },
+        {
+          "label": "Denver Gazette",
+          "url": "https://denvergazette.com/2026/08/27/weidner-field-to-host-2027-world-lacrosse-sixes-olympic-qualifier/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "lacrosse",
+      "competitionId": "mondiali-lacrosse",
+      "date": "2027-10-10",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di lacrosse sixes: finali",
+      "home": null,
+      "away": null,
+      "phase": "Finali",
+      "venue": "Weidner Field, Colorado Springs (Stati Uniti)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata dei Mondiali sixes di Colorado Springs, principale torneo di qualificazione olimpica.",
+      "sources": [
+        {
+          "label": "World Lacrosse – Sixes Championships 2027 a Colorado Springs",
+          "url": "https://worldlacrosse.sport/?p=32768"
+        },
+        {
+          "label": "Denver Gazette",
+          "url": "https://denvergazette.com/2026/08/27/weidner-field-to-host-2027-world-lacrosse-sixes-olympic-qualifier/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "squash",
+      "competitionId": "mondiali-squash",
+      "date": "2027-03-27",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di squash: al via",
+      "home": null,
+      "away": null,
+      "phase": "Primo turno",
+      "venue": "Londra (Inghilterra)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "I Campionati del mondo PSA tornano a Londra per la prima volta dal 1976: 128 giocatori e giocatrici e un montepremi record.",
+      "sources": [
+        {
+          "label": "PSA World Championships – London 2026-27",
+          "url": "https://worldsquashchamps.com/london-to-host-2026-27-psa-world-championships/"
+        },
+        {
+          "label": "England Squash",
+          "url": "https://www.englandsquash.com/news/london-to-host-2026-27-psa-world-championships"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "squash",
+      "competitionId": "mondiali-squash",
+      "date": "2027-04-04",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di squash: ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Finali",
+      "venue": "British Airways ARC, Londra (Inghilterra)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata dei Mondiali PSA di Londra, con fase finale alla British Airways ARC; campioni uscenti gli egiziani Mostafa Asal e Amina Orfi.",
+      "sources": [
+        {
+          "label": "PSA World Championships – London 2026-27",
+          "url": "https://worldsquashchamps.com/london-to-host-2026-27-psa-world-championships/"
+        },
+        {
+          "label": "England Squash",
+          "url": "https://www.englandsquash.com/news/london-to-host-2026-27-psa-world-championships"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-06-01",
+      "time": null,
+      "timeTbd": true,
+      "title": "BNL Italy Major Premier Padel: al via",
+      "home": null,
+      "away": null,
+      "phase": "Roma",
+      "venue": "Foro Italico, Roma",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Al Foro Italico il Major italiano del circuito Premier Padel, uno dei quattro tornei più importanti della stagione.",
+      "sources": [
+        {
+          "label": "Turismo Roma – BNL Italy Major Premier Padel 2027",
+          "url": "https://www.turismoroma.it/it/eventi/bnl-italy-major-premier-padel-2027"
+        },
+        {
+          "label": "TicketOne – BNL Italy Major Premier Padel 2027",
+          "url": "https://www.ticketone.it/artist/bnl-italy-major-premier-padel/bnl-italy-major-premier-padel-2027-ground-4173502/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-06-06",
+      "time": null,
+      "timeTbd": true,
+      "title": "BNL Italy Major Premier Padel: finali",
+      "home": null,
+      "away": null,
+      "phase": "Roma",
+      "venue": "Foro Italico, Roma",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Giornata delle finali maschile e femminile del Major di Roma al Foro Italico.",
+      "sources": [
+        {
+          "label": "Turismo Roma – BNL Italy Major Premier Padel 2027",
+          "url": "https://www.turismoroma.it/it/eventi/bnl-italy-major-premier-padel-2027"
+        },
+        {
+          "label": "TicketOne – BNL Italy Major Premier Padel 2027",
+          "url": "https://www.ticketone.it/artist/bnl-italy-major-premier-padel/bnl-italy-major-premier-padel-2027-ground-4173502/"
+        }
+      ],
+      "result": null
+    }
+  ]
+}

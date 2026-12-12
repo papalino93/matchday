@@ -154,7 +154,7 @@ export function EventCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; now:
 }
 
 /** Riga compatta stile tabellone. */
-export function EventRow({ e, prefs, now, showSport = false }: { e: SportEvent; prefs: Prefs; now: number; showSport?: boolean }) {
+export function EventRow({ e, prefs, now, showSport = false, inGroup = false, groupTier = 0 }: { e: SportEvent; prefs: Prefs; now: number; showSport?: boolean; inGroup?: boolean; groupTier?: number }) {
   const st = statusOf(e, now);
   const mine = matchReason(prefs, e);
   const fav = mine === "team" || mine === "athlete" || mine === "competition";
@@ -169,13 +169,13 @@ export function EventRow({ e, prefs, now, showSport = false }: { e: SportEvent; 
         <Link href={href(e)} className={`font-semibold text-[14px] leading-snug after:absolute after:inset-0 ${fav ? "text-rose-soft" : ""}`}>
           {fav && "♥ "}
           {showSport && <span aria-hidden>{sportOf(e.sportId).emoji} </span>}
-          {e.title}
+          {inGroup ? rowTitle(e.title, competitionOf(e.competitionId).name) : e.title}
         </Link>
         <small className="block text-xs text-muted mt-0.5 truncate">
           {[
             e.phase,
             e.italians && (italiansCount ? `🇮🇹 ${italiansCount === 1 ? athletesOf(e).find((a) => a.italian)!.name : `${italiansCount} italiani`}` : "🇮🇹"),
-            eventTier(e) >= 2 && "★".repeat(eventTier(e)),
+            eventTier(e) !== groupTier && eventTier(e) >= 2 && "★".repeat(eventTier(e)),
           ]
             .filter(Boolean)
             .join(" · ")}
@@ -193,7 +193,13 @@ export function EventRow({ e, prefs, now, showSport = false }: { e: SportEvent; 
   );
 }
 
-/** Gruppo di righe per competizione. */
+/** Dentro un gruppo "Europei di cross", "Europei di cross – U20 donne" diventa "U20 donne". */
+export function rowTitle(title: string, comp: string): string {
+  const m = title.match(/^(.+?)\s[–-]\s(.+)$/);
+  if (!m || m[1].toLowerCase() !== comp.toLowerCase()) return title;
+  return m[2].charAt(0).toUpperCase() + m[2].slice(1);
+}
+
 /** "Sci alpino · Coppa del Mondo di sci alpino" → "Coppa del Mondo di sci alpino". */
 export function groupTitle(sport: string, comp: string): string {
   return comp.toLowerCase().includes(sport.toLowerCase()) ? comp : `${sport} · ${comp}`;
@@ -211,7 +217,7 @@ export function CompetitionGroup({ events, prefs, now }: { events: SportEvent[];
         {tier >= 2 && <span className="ml-auto tag text-gold-hi whitespace-nowrap">{"★".repeat(tier)}<span className="hidden sm:inline"> Grande evento</span></span>}
       </header>
       {events.map((e) => (
-        <EventRow key={e.id} e={e} prefs={prefs} now={now} />
+        <EventRow key={e.id} e={e} prefs={prefs} now={now} inGroup groupTier={tier} />
       ))}
     </section>
   );
