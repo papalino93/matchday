@@ -75,7 +75,7 @@ function TelegramButton({ bot }: { bot: string }) {
         Apri matchday sul sito ufficiale per usare Telegram
       </a>
     );
-  return <div ref={ref} className="min-h-[46px]" aria-label="Accedi con Telegram" />;
+  return <div ref={ref} className="tg-login min-h-[46px]" aria-label="Accedi con Telegram" />;
 }
 
 /* ---------- Email ---------- */
