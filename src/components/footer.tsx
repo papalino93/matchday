@@ -7,13 +7,13 @@ export function SiteFooter() {
         <p>
           matchday · orari in ora italiana. Dati raccolti da fonti pubbliche, citate in ogni evento: verifica sempre
           sui canali ufficiali.
-          <span className="block mt-1.5 tabular-nums text-white/60">
+          <span className="block mt-1.5 tabular-nums text-fg/60">
             Build {process.env.NEXT_PUBLIC_BUILD_SHA}
           </span>
         </p>
         <nav className="flex gap-4">
-          <Link href="/info" className="hover:text-white">Come funziona</Link>
-          <Link href="/privacy" className="hover:text-white">Privacy</Link>
+          <Link href="/info" className="hover:text-fg">Come funziona</Link>
+          <Link href="/privacy" className="hover:text-fg">Privacy</Link>
         </nav>
       </div>
     </footer>

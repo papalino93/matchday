@@ -33,7 +33,7 @@ function FollowButton({ on, onClick, label }: { on: boolean; onClick: () => void
   return (
     <button type="button" onClick={onClick} aria-pressed={on}
       className={`text-xs font-display font-bold rounded-full px-3 py-1.5 border transition-colors ${
-        on ? "bg-claret-hi/20 text-rose-soft border-claret-hi/40" : "border-line-strong hover:bg-white/5"
+        on ? "bg-claret-hi/20 text-rose-soft border-claret-hi/40" : "border-line-strong hover:bg-fg/5"
       }`}>
       {on ? `♥ Segui già ${label}` : `+ Segui ${label}`}
     </button>
@@ -96,11 +96,11 @@ export function EventView() {
 
   return (
     <article className="pt-6 max-w-3xl mx-auto">
-      <button type="button" onClick={() => (history.length > 1 ? router.back() : router.push("/"))} className="text-sm text-muted hover:text-white mb-4">
+      <button type="button" onClick={() => (history.length > 1 ? router.back() : router.push("/"))} className="text-sm text-muted hover:text-fg mb-4">
         ← Indietro
       </button>
 
-      <header className={`rounded-[28px] p-6 sm:p-8 border ${tier >= 2 ? "border-gold/40" : "border-line"} bg-[linear-gradient(135deg,#1e2d45_0%,#16223a_100%)]`}>
+      <header className={`rounded-[28px] p-6 sm:p-8 border ${tier >= 2 ? "border-gold/40" : "border-line"} hero-plain`}>
         <div className="flex items-center gap-3 flex-wrap">
           <SportIcon sportId={e.sportId} size="lg" />
           <div className="min-w-0 flex-1">
@@ -111,12 +111,12 @@ export function EventView() {
         <h1 className="text-3xl sm:text-[40px] font-black leading-tight mt-6 text-balance">{e.title}</h1>
         <div className="flex flex-wrap items-center gap-x-5 gap-y-2 mt-4">
           <span className="font-display font-extrabold text-2xl tabular-nums">{timeLabel(e)}</span>
-          <span className="text-[#c5cddc]">{longDate(k)}</span>
+          <span className="text-ink-soft">{longDate(k)}</span>
           {st === "live" && <LiveBadge />}
           {st === "finished" && <span className="tag text-muted">Concluso</span>}
           <Result e={e} now={now} className="text-lg" />
         </div>
-        {dateNote(e) && <p className="text-sm text-gold-hi mt-2">ⓘ {dateNote(e)}</p>}
+        {dateNote(e) && <p className="text-sm text-gold-tx mt-2">ⓘ {dateNote(e)}</p>}
         <div className="flex flex-wrap gap-1.5 mt-5">
           {reason && <Chip tone="fav">✓ {REASON_TEXT[reason]}</Chip>}
           {isItalyNational(e) && <Chip tone="it">🇮🇹 Nazionale italiana</Chip>}
@@ -126,9 +126,9 @@ export function EventView() {
           <Link href="/olimpiadi#qualifiche" className="mt-4 flex items-start gap-3 rounded-2xl border border-gold/40 bg-gold/10 px-4 py-3 hover:bg-gold/15">
             <span aria-hidden className="text-xl leading-none mt-0.5">🎟️</span>
             <span className="min-w-0 text-sm">
-              <b className="block font-display text-gold-hi">Vale per Los Angeles 2028</b>
-              <span className="text-[#dfe5ef]">{e.laQual}</span>
-              <span className="block text-xs text-gold-hi mt-1">Tutte le gare di qualificazione →</span>
+              <b className="block font-display text-gold-tx">Vale per Los Angeles 2028</b>
+              <span className="text-ink-soft">{e.laQual}</span>
+              <span className="block text-xs text-gold-tx mt-1">Tutte le gare di qualificazione →</span>
             </span>
           </Link>
         )}
@@ -141,20 +141,20 @@ export function EventView() {
             <BellButton e={e} now={now} compact />
           </div>
         )}
-        <a href={googleCalendarUrl(e, origin)} target="_blank" rel="noopener noreferrer" className="rounded-full border border-line px-4 py-2 text-sm font-semibold hover:bg-white/5">
+        <a href={googleCalendarUrl(e, origin)} target="_blank" rel="noopener noreferrer" className="rounded-full border border-line px-4 py-2 text-sm font-semibold hover:bg-fg/5">
           📅 Google Calendar
         </a>
-        <button type="button" onClick={downloadIcs} className="rounded-full border border-line px-4 py-2 text-sm font-semibold hover:bg-white/5">
+        <button type="button" onClick={downloadIcs} className="rounded-full border border-line px-4 py-2 text-sm font-semibold hover:bg-fg/5">
           ⬇️ File .ics (Apple, Outlook)
         </button>
-        <button type="button" onClick={share} className="rounded-full border border-line px-4 py-2 text-sm font-semibold hover:bg-white/5">
+        <button type="button" onClick={share} className="rounded-full border border-line px-4 py-2 text-sm font-semibold hover:bg-fg/5">
           {copied ? "✓ Link copiato" : "↗ Condividi"}
         </button>
       </div>
 
       <div className="grid sm:grid-cols-2 gap-4 mt-6">
         <section className="rounded-2xl border border-line bg-navy-900 p-5">
-          <h2 className="tag text-gold-hi mb-3">Dove vederlo</h2>
+          <h2 className="tag text-gold-tx mb-3">Dove vederlo</h2>
           {e.tv.length ? (
             <ul className="space-y-2">
               {e.tv.map((t) => (
@@ -169,7 +169,7 @@ export function EventView() {
           )}
         </section>
         <section className="rounded-2xl border border-line bg-navy-900 p-5">
-          <h2 className="tag text-gold-hi mb-3">{e.homeId && e.awayId ? "Dove si gioca" : "Dove"}</h2>
+          <h2 className="tag text-gold-tx mb-3">{e.homeId && e.awayId ? "Dove si gioca" : "Dove"}</h2>
           <p className="font-semibold">{e.venue ?? e.phase ?? "Sede non indicata"}</p>
           <p className="text-sm text-muted mt-1">Orario in ora italiana.</p>
         </section>
@@ -177,14 +177,14 @@ export function EventView() {
 
       {e.description && (
         <section className="mt-6">
-          <h2 className="tag text-gold-hi mb-2">Il contesto</h2>
-          <p className="text-[17px] leading-relaxed text-[#d5dbe6]">{e.description}</p>
+          <h2 className="tag text-gold-tx mb-2">Il contesto</h2>
+          <p className="text-[17px] leading-relaxed text-ink-soft">{e.description}</p>
         </section>
       )}
 
       {(teams.length > 0 || athletes.length > 0) && (
         <section className="mt-6">
-          <h2 className="tag text-gold-hi mb-3">In gara</h2>
+          <h2 className="tag text-gold-tx mb-3">In gara</h2>
           <div className="flex flex-wrap gap-2">
             {teams.map((t) => (
               <FollowButton key={t} label={TEAM_BY_ID[t].name} on={prefs.teams.includes(t)}
@@ -201,17 +201,17 @@ export function EventView() {
       <section className="mt-6 flex flex-wrap gap-2 items-center">
         <FollowButton label={comp.name} on={prefs.favCompetitions.includes(comp.id)}
           onClick={() => update((p) => ({ ...p, favCompetitions: toggleIn(p.favCompetitions, comp.id) }))} />
-        <Link href={`/preferenze#sport-${e.sportId}`} className="text-xs text-muted hover:text-white underline">
+        <Link href={`/preferenze#sport-${e.sportId}`} className="text-xs text-muted hover:text-fg underline">
           Preferenze: {sport.name}
         </Link>
       </section>
 
-      <section className="mt-6 rounded-2xl border border-line bg-white/[0.03] p-4" aria-labelledby="hide-h">
+      <section className="mt-6 rounded-2xl border border-line bg-fg/[0.03] p-4" aria-labelledby="hide-h">
         <h2 id="hide-h" className="tag text-muted mb-2">Non ti interessa?</h2>
         {prefs.competitions[comp.id] === "exclude" || sportPref(prefs, e.sportId).level === "never" ? (
-          <p className="text-sm text-[#dfe5ef] flex flex-wrap items-center gap-x-3 gap-y-2">
+          <p className="text-sm text-ink-soft flex flex-wrap items-center gap-x-3 gap-y-2">
             {sportPref(prefs, e.sportId).level === "never" ? `Hai nascosto tutto lo sport: ${sport.name}.` : `Hai nascosto «${comp.name}».`}
-            <button type="button" className="underline text-gold-hi"
+            <button type="button" className="underline text-gold-tx"
               onClick={() => update((p) => {
                 const competitions = { ...p.competitions };
                 delete competitions[comp.id];
@@ -227,11 +227,11 @@ export function EventView() {
           </p>
         ) : (
           <div className="flex flex-wrap gap-2">
-            <button type="button" className="rounded-full border border-line px-3.5 py-2 text-[13px] font-semibold text-[#dfe5ef] hover:bg-white/5"
+            <button type="button" className="rounded-full border border-line px-3.5 py-2 text-[13px] font-semibold text-ink-soft hover:bg-fg/5"
               onClick={() => { update((p) => ({ ...p, competitions: { ...p.competitions, [comp.id]: "exclude" }, favCompetitions: p.favCompetitions.filter((x) => x !== comp.id) })); showToast(`Non vedrai più «${comp.name}» tra i tuoi eventi.`); }}>
               🙈 Nascondi {comp.name}
             </button>
-            <button type="button" className="rounded-full border border-line px-3.5 py-2 text-[13px] font-semibold text-[#dfe5ef] hover:bg-white/5"
+            <button type="button" className="rounded-full border border-line px-3.5 py-2 text-[13px] font-semibold text-ink-soft hover:bg-fg/5"
               onClick={() => { setPrevSport(prefs.sports[e.sportId] ?? null); update((p) => ({ ...p, sports: { ...p.sports, [e.sportId]: { ...sportPref(p, e.sportId), level: "never" } } })); showToast(`Non vedrai più eventi di ${sport.name.toLowerCase()} (lo riattivi in Preferenze).`); }}>
               Nascondi tutto lo sport: {sport.name}
             </button>
@@ -246,7 +246,7 @@ export function EventView() {
           {e.sources.map((s, i) => (
             <span key={s.url}>
               {i > 0 && " · "}
-              <a href={s.url} target="_blank" rel="noopener noreferrer" className="underline hover:text-white">{s.label}</a>
+              <a href={s.url} target="_blank" rel="noopener noreferrer" className="underline hover:text-fg">{s.label}</a>
             </span>
           ))}
         </p>

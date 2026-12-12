@@ -52,13 +52,13 @@ export function CalendarView() {
     <div className="pt-6">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <p className="tag text-gold-hi">Calendario · i tuoi eventi</p>
+          <p className="tag text-gold-tx">Calendario · i tuoi eventi</p>
           <h1 className="text-3xl sm:text-4xl font-black mt-1 capitalize">{monthName(m)} {y}</h1>
         </div>
         <div className="flex items-center gap-2">
-          <Link href={link(`${shiftMonth(month, -1)}-01`, shiftMonth(month, -1))} scroll={false} aria-label="Mese precedente" className="size-10 rounded-full border border-line grid place-items-center hover:bg-white/5">←</Link>
-          <Link href={link(today, monthKey(today))} scroll={false} className="h-10 px-4 rounded-full border border-line grid place-items-center text-[13px] font-display font-semibold hover:bg-white/5">Oggi</Link>
-          <Link href={link(`${shiftMonth(month, 1)}-01`, shiftMonth(month, 1))} scroll={false} aria-label="Mese successivo" className="size-10 rounded-full border border-line grid place-items-center hover:bg-white/5">→</Link>
+          <Link href={link(`${shiftMonth(month, -1)}-01`, shiftMonth(month, -1))} scroll={false} aria-label="Mese precedente" className="size-10 rounded-full border border-line grid place-items-center hover:bg-fg/5">←</Link>
+          <Link href={link(today, monthKey(today))} scroll={false} className="h-10 px-4 rounded-full border border-line grid place-items-center text-[13px] font-display font-semibold hover:bg-fg/5">Oggi</Link>
+          <Link href={link(`${shiftMonth(month, 1)}-01`, shiftMonth(month, 1))} scroll={false} aria-label="Mese successivo" className="size-10 rounded-full border border-line grid place-items-center hover:bg-fg/5">→</Link>
         </div>
       </div>
       <DataNotice day={`${month}-28`} />
@@ -66,7 +66,7 @@ export function CalendarView() {
       <div className="grid lg:grid-cols-[1.25fr_1fr] gap-6 mt-6 items-start">
         <div className="rounded-3xl border border-line bg-navy-900 p-2 sm:p-4">
           <div className="grid grid-cols-7 text-center tag text-muted py-2">
-            {WD.map((d, i) => <span key={d} className={i >= 5 ? "text-gold-hi/80" : ""}>{d}</span>)}
+            {WD.map((d, i) => <span key={d} className={i >= 5 ? "text-gold-tx/80" : ""}>{d}</span>)}
           </div>
           <div className="grid grid-cols-7 gap-1 sm:gap-1.5">
             {shown.map((k) => {
@@ -83,9 +83,9 @@ export function CalendarView() {
                   aria-current={on ? "date" : undefined}
                   className={`relative min-h-[64px] sm:min-h-[92px] rounded-xl sm:rounded-2xl p-1.5 sm:p-2 flex flex-col border transition-colors ${
                     on
-                      ? "bg-gradient-to-br from-claret-hi to-claret border-transparent"
+                      ? "bg-gradient-to-br from-claret-hi to-claret border-transparent text-white on-color"
                       : inMonth
-                        ? "border-line hover:border-line-strong bg-white/[0.02]"
+                        ? "border-line hover:border-line-strong bg-fg/[0.02]"
                         : "border-transparent opacity-55"
                   }`}
                 >
@@ -93,11 +93,11 @@ export function CalendarView() {
                     {longDate(k)}{isToday ? " (oggi)" : ""}: {ev.length ? `${ev.length} ${ev.length === 1 ? "evento" : "eventi"}` : "nessun evento"}
                   </span>
                   <span className="flex items-start justify-between gap-0.5" aria-hidden>
-                    <span className={`font-display font-extrabold text-sm sm:text-base leading-none pt-0.5 ${isToday && !on ? "text-gold-hi" : ""}`}>
+                    <span className={`font-display font-extrabold text-sm sm:text-base leading-none pt-0.5 ${isToday && !on ? "text-gold-tx" : ""}`}>
                       {Number(k.slice(8))}
                     </span>
                     {ev.length > 0 && (
-                      <span aria-hidden className={`text-[9px] sm:text-[10px] font-bold rounded-full min-w-3.5 sm:min-w-4 h-3.5 sm:h-4 px-1 grid place-items-center leading-none ${on ? "bg-white text-claret" : "bg-gold text-navy-950"}`}>
+                      <span aria-hidden className={`text-[9px] sm:text-[10px] font-bold rounded-full min-w-3.5 sm:min-w-4 h-3.5 sm:h-4 px-1 grid place-items-center leading-none ${on ? "bg-white text-claret" : "bg-gold text-deep"}`}>
                         {ev.length}
                       </span>
                     )}
@@ -120,7 +120,7 @@ export function CalendarView() {
         <section aria-labelledby="sel-day" className="lg:sticky lg:top-24">
           <div className="flex items-baseline justify-between gap-3 mb-3">
             <h2 id="sel-day" className="font-display font-extrabold text-xl">{longDate(selected)}</h2>
-            <Link href={selected === today ? "/" : `/?d=${selected}`} className="text-sm text-gold-hi hover:underline shrink-0">Apri la giornata →</Link>
+            <Link href={selected === today ? "/" : `/?d=${selected}`} className="text-sm text-gold-tx hover:underline shrink-0">Apri la giornata →</Link>
           </div>
           {selEvents.length ? (
             <div className="space-y-3">

@@ -30,19 +30,19 @@ export default function Page() {
   return (
     <div className="pt-6 max-w-3xl mx-auto">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD).replace(/</g, "\\u003c") }} />
-      <p className="tag text-gold-hi">Come funziona</p>
+      <p className="tag text-gold-tx">Come funziona</p>
       <h1 className="text-3xl sm:text-4xl font-black mt-1">Tutto quello che ti interessa, niente di più.</h1>
       <div className="mt-8 space-y-3">
         {FAQ.map(([q, a]) => (
           <details key={q} className="group rounded-2xl border border-line bg-navy-900 p-5 open:border-line-strong">
             <summary className="cursor-pointer font-display font-bold text-lg list-none flex justify-between gap-4">
-              {q}<span className="text-gold-hi group-open:rotate-45 transition-transform" aria-hidden>+</span>
+              {q}<span className="text-gold-tx group-open:rotate-45 transition-transform" aria-hidden>+</span>
             </summary>
-            <p className="text-[#c5cddc] mt-3 leading-relaxed">{a}</p>
+            <p className="text-ink-soft mt-3 leading-relaxed">{a}</p>
           </details>
         ))}
       </div>
-      <p className="mt-8"><Link href="/preferenze" className="text-gold-hi underline">Vai alle preferenze →</Link></p>
+      <p className="mt-8"><Link href="/preferenze" className="text-gold-tx underline">Vai alle preferenze →</Link></p>
     </div>
   );
 }

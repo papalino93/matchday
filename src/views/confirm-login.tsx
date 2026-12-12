@@ -8,10 +8,10 @@ export function ConfirmLogin() {
       <div className="w-fit mx-auto"><LogoMark size={64} /></div>
       <h1 className="text-3xl font-black mt-5">Entra in matchday</h1>
       <p className="text-muted mt-3">
-        Ora l&apos;accesso via email funziona con un <b className="text-white">codice di 6 cifre</b>: lo scrivi direttamente
+        Ora l&apos;accesso via email funziona con un <b className="text-fg">codice di 6 cifre</b>: lo scrivi direttamente
         nell&apos;app o nella pagina dove l&apos;hai chiesto, anche sull&apos;app installata su iPhone.
       </p>
-      <Link href="/account" className="inline-block mt-7 rounded-full bg-gold text-navy-950 font-display font-bold px-6 py-3.5 hover:bg-gold-hi">
+      <Link href="/account" className="inline-block mt-7 rounded-full bg-gold text-deep font-display font-bold px-6 py-3.5 hover:bg-gold-hi">
         Chiedi il codice
       </Link>
     </div>

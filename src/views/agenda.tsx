@@ -67,14 +67,14 @@ export function AgendaView() {
     <div className="pt-6">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <p className="tag text-gold-hi">Agenda</p>
+          <p className="tag text-gold-tx">Agenda</p>
           <h1 className="text-3xl sm:text-4xl font-black mt-1">Prossimi {range} giorni</h1>
         </div>
         <div className="flex gap-2">
-          <div className="flex rounded-full border border-line bg-white/[0.04] p-1" role="group" aria-label="Quali eventi">
+          <div className="flex rounded-full border border-line bg-fg/[0.04] p-1" role="group" aria-label="Quali eventi">
             {([["mine", "Per te"], ["all", "Tutti"]] as [Scope, string][]).map(([k, l]) => (
               <button key={k} type="button" aria-pressed={scope === k} onClick={() => setScope(k)}
-                className={`px-4 py-1.5 rounded-full text-[13px] font-display font-semibold ${scope === k ? "bg-white text-navy-900" : "text-muted hover:text-white"}`}>
+                className={`px-4 py-1.5 rounded-full text-[13px] font-display font-semibold ${scope === k ? "bg-fg text-bg" : "text-muted hover:text-fg"}`}>
                 {l}
               </button>
             ))}
@@ -95,10 +95,10 @@ export function AgendaView() {
             {QUICK.map(([k, l]) => (
               <button key={k} type="button" aria-pressed={quick === k} onClick={() => setQuick(k)}
                 className={`shrink-0 flex justify-between gap-3 items-center rounded-xl px-3 py-2 text-[13px] font-semibold border lg:border-transparent transition-colors ${
-                  quick === k ? "bg-indigo-600 text-white border-transparent" : "text-[#c5cddc] border-line hover:bg-white/5"
+                  quick === k ? "bg-indigo-600 text-fg border-transparent" : "text-ink-soft border-line hover:bg-fg/5"
                 }`}>
                 <span>{l}</span>
-                <span className={`font-display text-[11px] ${quick === k ? "text-white/85" : "text-muted"}`}>{quickCount(k)}</span>
+                <span className={`font-display text-[11px] ${quick === k ? "text-fg/85" : "text-muted"}`}>{quickCount(k)}</span>
               </button>
             ))}
           </div>
@@ -115,8 +115,8 @@ export function AgendaView() {
               {scope === "mine" && (
                 <p className="text-xs text-muted mt-2 leading-snug">
                   Qui ci sono solo gli sport dei tuoi eventi. Per gli altri tocca{" "}
-                  <button type="button" className="underline hover:text-white" onClick={() => setScope("all")}>Tutti</button>{" "}
-                  o <Link href="/preferenze#sport" className="underline hover:text-white">scegli cosa seguire</Link>.
+                  <button type="button" className="underline hover:text-fg" onClick={() => setScope("all")}>Tutti</button>{" "}
+                  o <Link href="/preferenze#sport" className="underline hover:text-fg">scegli cosa seguire</Link>.
                 </p>
               )}
             </div>

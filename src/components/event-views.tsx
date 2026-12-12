@@ -34,7 +34,7 @@ function Crest({ id }: { id?: string }) {
   const light = t ? isLight(t.color) : false;
   return (
     <span
-      className="size-14 sm:size-16 rounded-full grid place-items-center font-display font-black text-sm sm:text-base ring-2 ring-white/15"
+      className="size-14 sm:size-16 rounded-full grid place-items-center font-display font-black text-sm sm:text-base ring-2 ring-fg/15"
       style={{ background: t?.color ?? "#2B3E5E", color: light ? "#0D1628" : "#fff" }}
       aria-hidden
     >
@@ -57,14 +57,14 @@ export function FeatureCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; no
   return (
     <Link
       href={href(e)}
-      className="group relative flex flex-col justify-between gap-5 rounded-[28px] p-6 sm:p-7 min-h-[260px] overflow-hidden bg-claret text-white transition-transform hover:-translate-y-0.5"
+      className="group relative flex flex-col justify-between gap-5 rounded-[28px] p-6 sm:p-7 min-h-[260px] overflow-hidden bg-claret text-white on-color transition-transform hover:-translate-y-0.5"
       style={{ backgroundImage: "radial-gradient(500px 300px at 110% -20%, rgba(194,24,91,.55), transparent 60%), linear-gradient(160deg, rgba(255,255,255,.06), transparent)" }}
     >
       <div className="flex items-center justify-between gap-3">
         <span className="tag flex flex-wrap items-center gap-x-2 gap-y-1 min-w-0">
           {st === "live" ? <LiveBadge /> : st === "finished" ? "Concluso" : "In evidenza"} · {comp.short ?? comp.name}{e.phase && e.phase.length <= 24 ? ` · ${e.phase}` : ""}
         </span>
-        {matchReason(prefs, e) === "team" || matchReason(prefs, e) === "athlete" ? <span className="tag text-gold-hi shrink-0">♥ Preferito</span> : <TierBadge tier={eventTier(e)} name={comp.name} className="text-xs shrink-0" />}
+        {matchReason(prefs, e) === "team" || matchReason(prefs, e) === "athlete" ? <span className="tag text-gold-tx shrink-0">♥ Preferito</span> : <TierBadge tier={eventTier(e)} name={comp.name} className="text-xs shrink-0" />}
       </div>
 
       {isMatch ? (
@@ -133,7 +133,7 @@ export function EventCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; now:
           {e.title}
         </Link>
       </h3>
-      {e.description && <p className="text-sm text-[#b4bdcd] leading-relaxed line-clamp-3">{e.description}</p>}
+      {e.description && <p className="text-sm text-ink-soft leading-relaxed line-clamp-3">{e.description}</p>}
       <div className="flex flex-wrap gap-1.5">
         <Reasons e={e} prefs={prefs} />
         <TvChips e={e} />

@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { ThemeSwitch } from "./theme-switch";
 import { usePathname } from "next/navigation";
 import { Logo } from "./logo";
 
@@ -34,30 +35,32 @@ export function SiteHeader() {
 
 export function HeaderInner({ path }: { path: string }) {
   return (
-    <header className="sticky top-0 z-40 backdrop-blur-xl bg-navy-950/80 border-b border-line pt-[env(safe-area-inset-top)]">
+    <header className="sticky top-0 z-40 backdrop-blur-xl bg-navy-950/80 border-b border-line pt-[env(safe-area-inset-top)] safe-top-band">
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
         <Link href="/" aria-label="matchday, vai a Oggi">
           <Logo />
         </Link>
-        <nav aria-label="Principale" className="hidden lg:flex gap-1 rounded-full border border-line bg-white/[0.04] p-1">
+        <nav aria-label="Principale" className="hidden lg:flex gap-1 rounded-full border border-line bg-fg/[0.04] p-1">
           {NAV.map((n) => (
             <Link
               key={n.href}
               href={n.href}
               aria-current={isActive(path, n.href) ? "page" : undefined}
               className={`px-4 py-2 rounded-full font-display font-semibold text-[13px] transition-colors ${
-                isActive(path, n.href) ? "bg-white text-navy-900" : "text-muted hover:text-white"
+                isActive(path, n.href) ? "bg-fg text-bg" : "text-muted hover:text-fg"
               }`}
             >
               {n.label}
             </Link>
           ))}
         </nav>
+        <div className="flex items-center gap-2 sm:gap-3">
+        <ThemeSwitch />
         <Link
           href="/account"
           aria-label="Account"
           className={`size-10 rounded-full border grid place-items-center transition-colors ${
-            path.startsWith("/account") ? "bg-gold text-navy-950 border-transparent" : "border-line hover:border-line-strong"
+            path.startsWith("/account") ? "bg-gold text-deep border-transparent" : "border-line hover:border-line-strong"
           }`}
         >
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden>
@@ -65,6 +68,7 @@ export function HeaderInner({ path }: { path: string }) {
             <path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" strokeLinecap="round" />
           </svg>
         </Link>
+        </div>
       </div>
     </header>
   );
@@ -88,7 +92,7 @@ export function TabBarInner({ path }: { path: string }) {
               <Link
                 href={n.href}
                 aria-current={on ? "page" : undefined}
-                className={`flex flex-col items-center gap-0.5 px-2 text-[11px] font-semibold ${on ? "text-white" : "text-muted"}`}
+                className={`flex flex-col items-center gap-0.5 px-2 text-[11px] font-semibold ${on ? "text-fg" : "text-muted"}`}
               >
                 <span className={`text-xl leading-6 ${on ? "" : "grayscale opacity-70"}`} aria-hidden>
                   {n.icon}

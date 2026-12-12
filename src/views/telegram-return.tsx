@@ -41,7 +41,7 @@ export function TelegramReturn() {
         <>
           <h1 className="text-2xl font-black mt-5">Accesso non completato</h1>
           <p className="text-muted mt-2">Telegram non ha confermato l&apos;accesso. Riprova: ci vuole un attimo.</p>
-          <Link href="/account" className="inline-block mt-6 rounded-full bg-gold text-navy-950 font-display font-bold px-6 py-3">Torna all&apos;account</Link>
+          <Link href="/account" className="inline-block mt-6 rounded-full bg-gold text-deep font-display font-bold px-6 py-3">Torna all&apos;account</Link>
         </>
       )}
     </div>

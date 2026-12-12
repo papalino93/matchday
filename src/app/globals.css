@@ -19,11 +19,56 @@
   --color-ink: #e8ecf4;
   --color-line: rgb(255 255 255 / 0.08);
   --color-line-strong: rgb(255 255 255 / 0.16);
+  /* colori "semantici": cambiano col tema */
+  --color-fg: #ffffff;
+  --color-bg: #0d1628;
+  --color-ink-soft: #c9d1df;
+  --color-gold-tx: #d4bc86;
+  --color-danger: #ffb3cc;
+  /* fisso: testo scuro sui pulsanti oro */
+  --color-deep: #070d18;
 
   --font-display: var(--font-montserrat), system-ui, sans-serif;
   --font-sans: var(--font-open-sans), system-ui, sans-serif;
 
   --radius-card: 22px;
+}
+
+/* Tema chiaro «bianco e blu notte». Si attiva con data-theme="light" su <html>. */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --color-navy-950: #ffffff;
+  --color-navy-900: #f5f7fb;
+  --color-navy-850: #f0f3f8;
+  --color-navy-800: #e9eef6;
+  --color-indigo: #e6ebf4;
+  --color-indigo-600: #d9e1ee;
+  --color-muted: #545f77;
+  --color-ink: #0f1f44;
+  --color-ink-soft: #2c3956;
+  --color-fg: #0f1f44;
+  --color-bg: #ffffff;
+  --color-gold-tx: #7a5a1e;
+  --color-rose-soft: #a3123f;
+  --color-mint: #1b6435;
+  --color-brunswick: #dff0e5;
+  --color-caput: #f6e3e0;
+  --color-danger: #a3123f;
+  --color-line: rgb(15 31 68 / 0.11);
+  --color-line-strong: rgb(15 31 68 / 0.22);
+}
+/* Superfici colorate (card bordeaux, giorno scelto): dentro restano i colori del tema scuro. */
+:root[data-theme="light"] .on-color {
+  --color-muted: #e3c9d4;
+  --color-ink: #ffffff;
+  --color-ink-soft: #f3dbe5;
+  --color-fg: #ffffff;
+  --color-bg: #0d1628;
+  --color-gold-tx: #f1d9a4;
+  --color-rose-soft: #ffd0e0;
+  --color-mint: #b9f0d2;
+  --color-line: rgb(255 255 255 / 0.16);
+  --color-line-strong: rgb(255 255 255 / 0.3);
 }
 
 @layer base {
@@ -40,6 +85,13 @@
     color: var(--color-ink);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
+  }
+  :root[data-theme="light"] body {
+    background:
+      radial-gradient(1100px 560px at 85% -10%, rgb(28 63 148 / 0.07) 0%, transparent 60%),
+      radial-gradient(800px 400px at -10% 110%, rgb(163 18 63 / 0.05) 0%, transparent 60%),
+      #ffffff;
+    background-attachment: fixed;
   }
   h1, h2, h3, h4 {
     font-family: var(--font-display);
@@ -87,14 +139,14 @@
 .skeleton {
   position: relative;
   overflow: hidden;
-  background: rgb(255 255 255 / 0.05);
+  background: color-mix(in srgb, var(--color-fg) 5%, transparent);
 }
 .skeleton::after {
   content: "";
   position: absolute;
   inset: 0;
   transform: translateX(-100%);
-  background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.06), transparent);
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--color-fg) 6%, transparent), transparent);
   animation: shimmer 1.6s infinite;
 }
 
@@ -120,4 +172,25 @@ body {
   input, select, textarea {
     font-size: 16px !important;
   }
+}
+
+/* Sfondi delle testate (in evidenza, eventi, grandi eventi): una versione per tema. */
+.hero-plain { background: linear-gradient(135deg, #1e2d45 0%, #16223a 100%); }
+.hero-gold { background: radial-gradient(800px 380px at 100% 0%, rgb(173 150 101 / 0.3), transparent 60%), linear-gradient(135deg, #1e2d45, #0d1628); }
+.hero-winter { background: radial-gradient(700px 300px at 100% 0%, rgb(150 200 255 / 0.22), transparent 60%), linear-gradient(135deg, #1e2d45, #0d1628); }
+.hero-water { background: radial-gradient(700px 300px at 100% 0%, rgb(60 170 220 / 0.25), transparent 60%), linear-gradient(135deg, #123048, #0b1626); }
+.hero-field { background: radial-gradient(700px 300px at 100% 0%, rgb(26 66 51 / 0.7), transparent 60%), linear-gradient(135deg, #16302a, #0b1626); }
+.hero-claret { background: radial-gradient(700px 300px at 100% 0%, rgb(121 19 60 / 0.45), transparent 60%), linear-gradient(135deg, #2a1830, #0d1628); }
+:root[data-theme="light"] .hero-plain { background: linear-gradient(135deg, #f3f6fc 0%, #e9eef7 100%); }
+:root[data-theme="light"] .hero-gold { background: radial-gradient(800px 380px at 100% 0%, rgb(173 150 101 / 0.28), transparent 60%), linear-gradient(135deg, #fbf8f1, #f1ece1); }
+:root[data-theme="light"] .hero-winter { background: radial-gradient(700px 300px at 100% 0%, rgb(120 170 235 / 0.28), transparent 60%), linear-gradient(135deg, #f4f8fe, #e8eff9); }
+:root[data-theme="light"] .hero-water { background: radial-gradient(700px 300px at 100% 0%, rgb(60 170 220 / 0.25), transparent 60%), linear-gradient(135deg, #f1f8fc, #e3f0f7); }
+:root[data-theme="light"] .hero-field { background: radial-gradient(700px 300px at 100% 0%, rgb(46 125 80 / 0.2), transparent 60%), linear-gradient(135deg, #f3f8f4, #e6f0e9); }
+:root[data-theme="light"] .hero-claret { background: radial-gradient(700px 300px at 100% 0%, rgb(163 18 63 / 0.14), transparent 60%), linear-gradient(135deg, #fcf5f7, #f3e8ec); }
+
+/* App installata su iPhone in tema chiaro: la barra di stato (testo bianco) resta su una fascia blu notte. */
+:root[data-theme="light"] .safe-top-band {
+  background-image: linear-gradient(#0f1f44, #0f1f44);
+  background-size: 100% env(safe-area-inset-top);
+  background-repeat: no-repeat;
 }

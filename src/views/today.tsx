@@ -61,29 +61,29 @@ export function TodayView() {
       )}
 
       <section className={`grid gap-5 mt-6 ${highlight ? "lg:grid-cols-[1.35fr_1fr]" : ""}`}>
-        <div className="relative overflow-hidden rounded-[28px] border border-line p-6 sm:p-8 bg-[linear-gradient(135deg,#1e2d45_0%,#16223a_100%)]">
+        <div className="relative overflow-hidden rounded-[28px] border border-line p-6 sm:p-8 hero-plain">
           <span aria-hidden className="absolute -right-16 -top-16 size-64 rounded-full border-[40px] border-gold/[0.07]" />
-          <p className="tag text-gold-hi relative">
+          <p className="tag text-gold-tx relative">
             {relativeLabel(day, today) === longDate(day) ? longDate(day) : `${relativeLabel(day, today)} · ${longDate(day)}`}
           </p>
           <h1 className="relative text-[28px] sm:text-4xl lg:text-[42px] font-black leading-[1.07] tracking-tight mt-3 mb-4 text-balance">
             {story.headline}
           </h1>
-          <p className="relative text-[#c5cddc] leading-relaxed max-w-[60ch]">{story.text}</p>
+          <p className="relative text-ink-soft leading-relaxed max-w-[60ch]">{story.text}</p>
           {story.sources?.length ? (
             <p className="relative text-xs text-muted mt-4">
               Fonti:{" "}
               {story.sources.map((s, i) => (
                 <span key={s.url}>
                   {i > 0 && " · "}
-                  <a href={s.url} target="_blank" rel="noopener noreferrer" className="underline hover:text-white">{s.label}</a>
+                  <a href={s.url} target="_blank" rel="noopener noreferrer" className="underline hover:text-fg">{s.label}</a>
                 </span>
               ))}
             </p>
           ) : null}
           {all.length > 0 && <div className="relative flex flex-wrap gap-2 mt-5 text-xs">
-            <span className="rounded-full bg-white/[0.07] px-3 py-1.5"><b>{mine.length}</b> per te</span>
-            <span className="rounded-full bg-white/[0.07] px-3 py-1.5"><b>{all.length}</b> in totale</span>
+            <span className="rounded-full bg-fg/[0.07] px-3 py-1.5"><b>{mine.length}</b> per te</span>
+            <span className="rounded-full bg-fg/[0.07] px-3 py-1.5"><b>{all.length}</b> in totale</span>
             {mine.some((e) => e.italians) && <span className="rounded-full bg-brunswick/70 text-mint px-3 py-1.5">🇮🇹 {mine.filter((e) => e.italians).length} con italiani</span>}
           </div>}
         </div>
@@ -127,7 +127,7 @@ export function TodayView() {
                 <button
                   type="button"
                   onClick={() => setShowRest(restOpen ? null : day)}
-                  className="font-display font-bold text-xs rounded-full border border-line-strong px-3.5 py-1.5 hover:bg-white/5"
+                  className="font-display font-bold text-xs rounded-full border border-line-strong px-3.5 py-1.5 hover:bg-fg/5"
                   aria-expanded={restOpen}
                 >
                   {restOpen ? "Nascondi" : "Mostra tutto"}
@@ -151,7 +151,7 @@ export function TodayView() {
                     aria-pressed={restFilter === k}
                     onClick={() => setRestFilter(k)}
                     className={`shrink-0 text-xs font-semibold rounded-full px-3.5 py-1.5 border transition-colors ${
-                      restFilter === k ? "bg-white text-navy-900 border-transparent" : "border-line text-muted hover:text-white"
+                      restFilter === k ? "bg-fg text-bg border-transparent" : "border-line text-muted hover:text-fg"
                     }`}
                   >
                     {label}

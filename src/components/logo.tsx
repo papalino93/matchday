@@ -24,7 +24,7 @@ export function Logo({ className = "" }: { className?: string }) {
     <span className={`inline-flex items-center gap-2 ${className}`}>
       <LogoMark />
       <span className="font-display font-black text-[21px] tracking-tight">
-        match<span className="text-gold-hi">day</span>
+        match<span className="text-gold-tx">day</span>
       </span>
     </span>
   );

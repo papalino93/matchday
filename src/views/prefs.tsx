@@ -6,6 +6,7 @@ import { browser } from "react-dom";
 import { usePrefs, setPrefs } from "@/lib/store";
 import { defaultPrefs, encodePrefs, type Prefs } from "@/lib/prefs";
 import { FavoritesPicker, SportList, Toggle } from "@/components/pref-controls";
+import { ThemeSwitch } from "@/components/theme-switch";
 
 function Card({ id, title, intro, children }: { id: string; title: string; intro?: ReactNode; children: ReactNode }) {
   return (
@@ -25,14 +26,14 @@ export function CalendarFeed({ prefs }: { prefs: Prefs }) {
   return (
     <div className="space-y-3">
       <div className="flex flex-wrap gap-2">
-        <a href={webcal} className="rounded-full bg-gold text-navy-950 font-display font-bold px-4 py-2.5 text-sm hover:bg-gold-hi">
+        <a href={webcal} className="rounded-full bg-gold text-deep font-display font-bold px-4 py-2.5 text-sm hover:bg-gold-hi">
            Apple / iPhone / Outlook
         </a>
-        <a href={google} target="_blank" rel="noopener noreferrer" className="rounded-full border border-line-strong font-display font-bold px-4 py-2.5 text-sm hover:bg-white/5">
+        <a href={google} target="_blank" rel="noopener noreferrer" className="rounded-full border border-line-strong font-display font-bold px-4 py-2.5 text-sm hover:bg-fg/5">
           📅 Google Calendar
         </a>
         <button type="button" onClick={async () => { await navigator.clipboard.writeText(https); setCopied(true); setTimeout(() => setCopied(false), 2000); }}
-          className="rounded-full border border-line-strong font-display font-bold px-4 py-2.5 text-sm hover:bg-white/5">
+          className="rounded-full border border-line-strong font-display font-bold px-4 py-2.5 text-sm hover:bg-fg/5">
           {copied ? "✓ Copiato" : "🔗 Copia link"}
         </button>
       </div>
@@ -69,8 +70,8 @@ function DataTools() {
   };
   return (
     <div className="flex flex-wrap gap-2 items-center">
-      <button type="button" onClick={exportPrefs} className="rounded-full border border-line-strong px-4 py-2 text-sm font-semibold hover:bg-white/5">⬇️ Esporta</button>
-      <button type="button" onClick={() => fileRef.current?.click()} className="rounded-full border border-line-strong px-4 py-2 text-sm font-semibold hover:bg-white/5">⬆️ Importa</button>
+      <button type="button" onClick={exportPrefs} className="rounded-full border border-line-strong px-4 py-2 text-sm font-semibold hover:bg-fg/5">⬇️ Esporta</button>
+      <button type="button" onClick={() => fileRef.current?.click()} className="rounded-full border border-line-strong px-4 py-2 text-sm font-semibold hover:bg-fg/5">⬆️ Importa</button>
       <input ref={fileRef} type="file" accept="application/json,.json" className="hidden" onChange={(e) => e.target.files?.[0] && importPrefs(e.target.files[0])} />
       <button type="button" onClick={() => { if (confirm("Ripristinare tutte le preferenze? Perderai preferiti e promemoria salvati su questo dispositivo.")) { setPrefs(defaultPrefs()); setMsg("Preferenze ripristinate."); } }}
         className="rounded-full border border-claret-hi/50 text-rose-soft px-4 py-2 text-sm font-semibold hover:bg-claret-hi/10">
@@ -104,32 +105,32 @@ export function PrefsView() {
 
   return (
     <div className="pt-6">
-      <p className="tag text-gold-hi">Preferenze</p>
+      <p className="tag text-gold-tx">Preferenze</p>
       <h1 className="text-3xl sm:text-4xl font-black mt-1">La tua matchday</h1>
       <p className="text-muted mt-2 max-w-2xl">
         Tutto si salva da solo su questo dispositivo.{" "}
-        <Link href="/account" className="underline hover:text-white">Accedi</Link> per ritrovarle su telefono, tablet e PC e
+        <Link href="/account" className="underline hover:text-fg">Accedi</Link> per ritrovarle su telefono, tablet e PC e
         ricevere i promemoria.
       </p>
 
       <ol className="mt-5 grid sm:grid-cols-3 gap-2 text-[13px] leading-snug">
-        <li className="rounded-2xl border border-line bg-white/[0.03] p-3.5">
-          <b className="block font-display text-white mb-0.5">♥ Segui chi ti piace</b>
+        <li className="rounded-2xl border border-line bg-fg/[0.03] p-3.5">
+          <b className="block font-display text-fg mb-0.5">♥ Segui chi ti piace</b>
           <span className="text-muted">Squadre, atleti e competizioni preferiti: i loro eventi li vedi sempre.</span>
         </li>
-        <li className="rounded-2xl border border-line bg-white/[0.03] p-3.5">
-          <b className="block font-display text-white mb-0.5">🎚️ Quanto di ogni sport</b>
-          <span className="text-muted"><b className="text-white">Sempre</b> tutto, solo i <b className="text-white">Grandi eventi</b>, oppure <b className="text-white">Mai</b> per non vederlo.</span>
+        <li className="rounded-2xl border border-line bg-fg/[0.03] p-3.5">
+          <b className="block font-display text-fg mb-0.5">🎚️ Quanto di ogni sport</b>
+          <span className="text-muted"><b className="text-fg">Sempre</b> tutto, solo i <b className="text-fg">Grandi eventi</b>, oppure <b className="text-fg">Mai</b> per non vederlo.</span>
         </li>
-        <li className="rounded-2xl border border-line bg-white/[0.03] p-3.5">
-          <b className="block font-display text-white mb-0.5">🙈 Togli quello che non vuoi</b>
+        <li className="rounded-2xl border border-line bg-fg/[0.03] p-3.5">
+          <b className="block font-display text-fg mb-0.5">🙈 Togli quello che non vuoi</b>
           <span className="text-muted">Nascondi una competizione da qui (apri lo sport) o direttamente dalla pagina di un evento.</span>
         </li>
       </ol>
 
       <nav aria-label="Sezioni" className="sticky top-[calc(4rem+env(safe-area-inset-top))] z-20 -mx-4 px-4 sm:mx-0 sm:px-0 py-3 mt-4 bg-navy-950/85 backdrop-blur flex gap-2 overflow-x-auto scrollbar-none">
         {SECTIONS.map(([id, l]) => (
-          <a key={id} href={`#${id}`} className="shrink-0 rounded-full border border-line px-3.5 py-1.5 text-[13px] font-semibold text-muted hover:text-white">{l}</a>
+          <a key={id} href={`#${id}`} className="shrink-0 rounded-full border border-line px-3.5 py-1.5 text-[13px] font-semibold text-muted hover:text-fg">{l}</a>
         ))}
       </nav>
 
@@ -148,7 +149,7 @@ export function PrefsView() {
           </div>
         </Card>
 
-        <Card id="sport" title="Sport" intro={<>Per ogni sport scegli <b className="text-white">Sempre</b>, <b className="text-white">Grandi eventi</b> o <b className="text-white">Mai</b>. Gli eventi hanno tre livelli: <b className="text-white">🏆 Mondiali, Europei, Olimpiadi</b> · <b className="text-white">⭐ Grandi eventi</b> dello sport (Slam, grandi giri, Champions, Gran Premi, Sei Nazioni) · la <b className="text-white">stagione regolare</b> (campionati e coppe). «Grandi eventi» mostra i primi due. Apri uno sport per decidere competizione per competizione.</>}>
+        <Card id="sport" title="Sport" intro={<>Per ogni sport scegli <b className="text-fg">Sempre</b>, <b className="text-fg">Grandi eventi</b> o <b className="text-fg">Mai</b>. Gli eventi hanno tre livelli: <b className="text-fg">🏆 Mondiali, Europei, Olimpiadi</b> · <b className="text-fg">⭐ Grandi eventi</b> dello sport (Slam, grandi giri, Champions, Gran Premi, Sei Nazioni) · la <b className="text-fg">stagione regolare</b> (campionati e coppe). «Grandi eventi» mostra i primi due. Apri uno sport per decidere competizione per competizione.</>}>
           <label htmlFor="sport-q" className="sr-only">Cerca uno sport</label>
           <input id="sport-q" type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Cerca uno sport…"
             className="w-full sm:max-w-xs rounded-xl border border-line bg-navy-900 px-4 py-2.5 mb-5 placeholder:text-muted focus:border-gold outline-none" />
@@ -157,6 +158,13 @@ export function PrefsView() {
 
         <Card id="opzioni" title="Opzioni">
           <div className="divide-y divide-line">
+            <div className="flex flex-wrap items-center justify-between gap-3 py-3">
+              <span>
+                <span className="font-semibold block">Tema</span>
+                <span className="text-sm text-muted">Automatico: scuro se il telefono è in modalità scura e di sera, chiaro di giorno.</span>
+              </span>
+              <ThemeSwitch withLabels />
+            </div>
             <Toggle id="weekend" checked={prefs.weekendAll} onChange={(v) => update((p) => ({ ...p, weekendAll: v }))}
               label="Nel weekend mostra tutti gli sport" hint="Sabato e domenica la sezione «tutto il resto» è già aperta; i tuoi eventi restano in evidenza." />
             <Toggle id="spoiler" checked={prefs.noSpoiler} onChange={(v) => update((p) => ({ ...p, noSpoiler: v }))}

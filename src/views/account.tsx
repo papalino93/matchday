@@ -33,10 +33,10 @@ function Section({ title, intro, children, id }: { title: string; intro?: ReactN
 function Banner({ tone, children }: { tone: "ok" | "err" | "info"; children: ReactNode }) {
   const cls =
     tone === "ok"
-      ? "border-brunswick bg-brunswick/40 text-[#cfeedd]"
+      ? "border-brunswick bg-brunswick/40 text-mint"
       : tone === "err"
-        ? "border-claret bg-claret/30 text-[#ffd9e6]"
-        : "border-line bg-white/[0.04] text-[#c5cddc]";
+        ? "border-claret bg-claret/30 text-danger"
+        : "border-line bg-fg/[0.04] text-ink-soft";
   return (
     <p role={tone === "err" ? "alert" : "status"} className={`rounded-2xl border px-4 py-3 text-sm leading-relaxed ${cls}`}>
       {children}
@@ -45,8 +45,8 @@ function Banner({ tone, children }: { tone: "ok" | "err" | "info"; children: Rea
 }
 
 const btn = "inline-flex items-center justify-center gap-2 rounded-full font-display font-bold text-sm px-5 py-3 transition-colors disabled:opacity-50 disabled:cursor-not-allowed";
-const btnPrimary = `${btn} bg-gold text-navy-950 hover:bg-gold-hi`;
-const btnGhost = `${btn} border border-line hover:border-line-strong text-white`;
+const btnPrimary = `${btn} bg-gold text-deep hover:bg-gold-hi`;
+const btnGhost = `${btn} border border-line hover:border-line-strong text-fg`;
 
 /* ---------- Telegram ---------- */
 function TelegramIcon() {
@@ -147,8 +147,8 @@ function TelegramButton({ label = "Accedi con Telegram" }: { botId?: string | nu
         <TelegramIcon />
         {label}
       </a>
-      {state === "error" && <p role="alert" className="text-sm text-[#ffb3cc]">Il collegamento è scaduto: tocca di nuovo il pulsante.</p>}
-      {state === "elsewhere" && <p role="alert" className="text-sm text-[#ffb3cc]">Questo Telegram è già collegato a un altro account matchday.</p>}
+      {state === "error" && <p role="alert" className="text-sm text-danger">Il collegamento è scaduto: tocca di nuovo il pulsante.</p>}
+      {state === "elsewhere" && <p role="alert" className="text-sm text-danger">Questo Telegram è già collegato a un altro account matchday.</p>}
     </div>
   );
 }
@@ -254,18 +254,18 @@ function EmailForm({ cta = "Inviami il codice", onDone }: { cta?: string; onDone
             }}
             placeholder="123456"
             aria-describedby={msg ? "login-code-err" : undefined}
-            className="w-full sm:w-48 rounded-full border border-line bg-navy-950 px-5 py-3 text-center text-2xl tracking-[0.35em] font-display font-bold tabular-nums placeholder:text-white/20 placeholder:tracking-[0.35em] focus:border-gold outline-none"
+            className="w-full sm:w-48 rounded-full border border-line bg-navy-950 px-5 py-3 text-center text-2xl tracking-[0.35em] font-display font-bold tabular-nums placeholder:text-fg/20 placeholder:tracking-[0.35em] focus:border-gold outline-none"
           />
           <button type="submit" className={btnPrimary} disabled={code.length !== 6 || state === "checking"}>
             {state === "checking" ? "Verifica…" : "Entra"}
           </button>
         </form>
-        {msg && <p id="login-code-err" role="alert" className="text-sm text-[#ffb3cc]">{msg}</p>}
+        {msg && <p id="login-code-err" role="alert" className="text-sm text-danger">{msg}</p>}
         <p className="text-xs text-muted flex flex-wrap gap-x-4 gap-y-1">
-          <button type="button" className="underline hover:text-white" disabled={state === "sending"} onClick={() => send(undefined, pending.email)}>
+          <button type="button" className="underline hover:text-fg" disabled={state === "sending"} onClick={() => send(undefined, pending.email)}>
             {state === "sending" ? "Invio…" : "Rimanda il codice"}
           </button>
-          <button type="button" className="underline hover:text-white" onClick={() => { localStorage.removeItem(EMAIL_KEY); setPending(null); setMsg(""); setState("idle"); }}>
+          <button type="button" className="underline hover:text-fg" onClick={() => { localStorage.removeItem(EMAIL_KEY); setPending(null); setMsg(""); setState("idle"); }}>
             Cambia indirizzo
           </button>
         </p>
@@ -288,7 +288,7 @@ function EmailForm({ cta = "Inviami il codice", onDone }: { cta?: string; onDone
       <button type="submit" className={btnPrimary} disabled={state === "sending"}>
         {state === "sending" ? "Invio…" : cta}
       </button>
-      {state === "error" && msg && <p role="alert" className="text-sm text-[#ffb3cc] sm:basis-full">{msg}</p>}
+      {state === "error" && msg && <p role="alert" className="text-sm text-danger sm:basis-full">{msg}</p>}
     </form>
   );
 }
@@ -401,16 +401,16 @@ function PushControl({ features, onChange }: { features: Features; onChange: () 
     <div className="flex flex-wrap items-center gap-3">
       {on ? (
         <>
-          <span className="text-sm font-semibold text-[#cfeedd]">✓ Attive su questo dispositivo</span>
+          <span className="text-sm font-semibold text-mint">✓ Attive su questo dispositivo</span>
           <TestButton channel="push" />
-          <button type="button" className="text-sm text-muted underline hover:text-white" onClick={disable} disabled={busy}>Disattiva qui</button>
+          <button type="button" className="text-sm text-muted underline hover:text-fg" onClick={disable} disabled={busy}>Disattiva qui</button>
         </>
       ) : (
         <button type="button" className={btnPrimary} onClick={enable} disabled={busy || on === null}>
           🔔 Attiva le notifiche su questo dispositivo
         </button>
       )}
-      {err && <p role="alert" className="text-sm text-[#ffb3cc] basis-full">{err}</p>}
+      {err && <p role="alert" className="text-sm text-danger basis-full">{err}</p>}
     </div>
   );
 }
@@ -433,7 +433,7 @@ function LoggedOut({ features }: { features: Features }) {
           ["⏰", "Promemoria", "Un avviso su Telegram o sul telefono prima che inizi."],
           ["🔒", "Senza password", "Entri con Telegram o con un codice via email."],
         ].map(([i, t, d]) => (
-          <li key={t} className="flex sm:block items-center gap-3 rounded-2xl border border-line bg-white/[0.03] px-4 py-3 sm:p-4">
+          <li key={t} className="flex sm:block items-center gap-3 rounded-2xl border border-line bg-fg/[0.03] px-4 py-3 sm:p-4">
             <span className="text-xl sm:text-2xl" aria-hidden>{i}</span>
             <span className="block min-w-0">
               <span className="block font-display font-bold sm:mt-2">{t}</span>
@@ -489,7 +489,7 @@ function LoggedIn({ user, features, syncedAt }: { user: AccountUser; features: F
           <p className="text-sm text-muted truncate">
             {[user.telegram && `Telegram${user.telegram.username ? ` @${user.telegram.username}` : ""}`, user.email].filter(Boolean).join(" · ")}
           </p>
-          <p className="text-xs text-[#9fd9bb] mt-1">
+          <p className="text-xs text-mint mt-1">
             ● Preferenze sincronizzate{syncedAt ? ` alle ${new Date(syncedAt).toLocaleTimeString("it-IT", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Rome" })}` : ""}
           </p>
         </div>
@@ -557,7 +557,7 @@ function LoggedIn({ user, features, syncedAt }: { user: AccountUser; features: F
         <div className="flex flex-wrap gap-3">
           <button type="button" className={btnGhost} onClick={logout}>Esci da questo dispositivo</button>
           <Link href="/preferenze#dati" className={btnGhost}>Esporta le preferenze</Link>
-          {!confirmDelete && <button type="button" className={`${btnGhost} text-[#ffb3cc]`} onClick={() => setConfirmDelete(true)}>Elimina account</button>}
+          {!confirmDelete && <button type="button" className={`${btnGhost} text-danger`} onClick={() => setConfirmDelete(true)}>Elimina account</button>}
         </div>
         {confirmDelete && (
           <div className="mt-4 rounded-2xl border border-claret bg-claret/15 p-4 space-y-3">
@@ -586,7 +586,7 @@ export function AccountView() {
   return (
     <div className="pt-6 sm:pt-10 max-w-3xl mx-auto space-y-5">
       <header>
-        <p className="tag text-gold-hi">Account</p>
+        <p className="tag text-gold-tx">Account</p>
         <h1 className="text-3xl sm:text-4xl font-black mt-1">{user ? "Il tuo matchday" : "Porta matchday ovunque"}</h1>
         {!user && status !== "loading" && <p className="text-muted mt-2 max-w-xl">Crea un account gratuito in pochi secondi: preferenze sincronizzate e promemoria prima di ogni evento che ti interessa.</p>}
       </header>

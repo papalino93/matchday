@@ -12,7 +12,7 @@ export function SportIcon({ sportId, size = "md" }: { sportId: string; size?: "s
   const s = sportOf(sportId);
   const cls = size === "lg" ? "size-12 text-2xl rounded-2xl" : size === "sm" ? "size-6 text-[13px] rounded-lg" : "size-8 text-base rounded-[10px]";
   return (
-    <span className={`${cls} grid place-items-center bg-white/[0.06] shrink-0`} aria-hidden title={s.name}>
+    <span className={`${cls} grid place-items-center bg-fg/[0.06] shrink-0`} aria-hidden title={s.name}>
       {s.emoji}
     </span>
   );
@@ -41,7 +41,7 @@ export function TierBadge({ tier, name = "", className = "" }: { tier: Tier | nu
   const label = tierLabel(tier, name);
   if (!label) return null;
   return (
-    <span className={`inline-flex items-center gap-1 text-gold-hi font-semibold whitespace-nowrap ${className}`}>
+    <span className={`inline-flex items-center gap-1 text-gold-tx font-semibold whitespace-nowrap ${className}`}>
       <span aria-hidden>{tierIcon(tier)}</span>
       {label}
     </span>
@@ -50,11 +50,11 @@ export function TierBadge({ tier, name = "", className = "" }: { tier: Tier | nu
 
 type ChipTone = "default" | "gold" | "it" | "fav" | "free" | "live";
 const TONES: Record<ChipTone, string> = {
-  default: "bg-white/[0.06] text-[#d5dbe6]",
-  gold: "bg-gold/20 text-gold-hi",
+  default: "bg-fg/[0.06] text-ink-soft",
+  gold: "bg-gold/20 text-gold-tx",
   it: "bg-brunswick/70 text-mint",
   fav: "bg-claret-hi/20 text-rose-soft",
-  free: "bg-white/[0.06] text-mint",
+  free: "bg-fg/[0.06] text-mint",
   live: "bg-claret-hi text-white",
 };
 export function Chip({ children, tone = "default", className = "" }: { children: ReactNode; tone?: ChipTone; className?: string }) {
@@ -99,7 +99,7 @@ export function BellButton({ e, now, compact = false }: { e: SportEvent; now: nu
       aria-label={on ? "Rimuovi promemoria" : "Aggiungi promemoria"}
       title={on ? "Promemoria attivo" : "Aggiungi promemoria"}
       className={`${compact ? "size-8" : "size-9"} shrink-0 rounded-full grid place-items-center border transition-all active:scale-90 ${
-        on ? "bg-gold text-navy-950 border-transparent" : "border-line text-muted hover:text-white hover:border-line-strong"
+        on ? "bg-gold text-deep border-transparent" : "border-line text-muted hover:text-fg hover:border-line-strong"
       }`}
     >
       <svg width="16" height="16" viewBox="0 0 24 24" fill={on ? "currentColor" : "none"} stroke="currentColor" strokeWidth="2" aria-hidden>
@@ -126,15 +126,15 @@ export function Result({ e, now, className = "" }: { e: SportEvent; now: number;
           update((p) => ({ ...p, revealed: [...p.revealed.slice(-200), e.id] }));
         }}
         aria-label={`Mostra il risultato di ${e.title}`}
-        className={`font-display font-bold text-[11px] text-muted bg-white/[0.06] hover:bg-white/10 px-2.5 py-1.5 rounded-lg whitespace-nowrap ${className}`}
+        className={`font-display font-bold text-[11px] text-muted bg-fg/[0.06] hover:bg-fg/10 px-2.5 py-1.5 rounded-lg whitespace-nowrap ${className}`}
       >
         👁 Risultato
       </button>
     );
   if (isLongResult(e))
-    return <span className={`block text-[13px] leading-snug text-[#dfe5ef] ${className}`}>🏁 {e.result}</span>;
+    return <span className={`block text-[13px] leading-snug text-ink-soft ${className}`}>🏁 {e.result}</span>;
   return (
-    <span className={`font-display font-extrabold bg-white/[0.08] px-2.5 py-1 rounded-lg tabular-nums ${className}`}>{e.result}</span>
+    <span className={`font-display font-extrabold bg-fg/[0.08] px-2.5 py-1 rounded-lg tabular-nums ${className}`}>{e.result}</span>
   );
 }
 
@@ -156,7 +156,7 @@ export function SectionTitle({ children, count, action }: { children: ReactNode;
     <div className="flex items-center gap-3 mt-10 mb-4">
       <h2 className="tag !text-[12px] text-muted whitespace-nowrap">
         {children}
-        {count !== undefined && <span className="text-white/40"> · {count}</span>}
+        {count !== undefined && <span className="font-normal"> · {count}</span>}
       </h2>
       <span className="h-px flex-1 bg-line" />
       {action}

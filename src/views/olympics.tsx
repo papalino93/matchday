@@ -60,17 +60,17 @@ export function OlympicsView() {
 
   return (
     <div className="pt-6">
-      <section className="relative overflow-hidden rounded-[32px] border border-gold/40 p-6 sm:p-10 bg-[radial-gradient(900px_420px_at_100%_0%,rgba(173,150,101,.28),transparent_60%),linear-gradient(135deg,#1e2d45,#0d1628)]">
+      <section className="relative overflow-hidden rounded-[32px] border border-gold/40 p-6 sm:p-10 hero-gold">
         <div aria-hidden className="absolute right-[-40px] bottom-[-60px] flex gap-[-20px] opacity-[0.13]">
           {["#0081C8", "#FCB131", "#000", "#00A651", "#EE334E"].map((c, i) => (
             <span key={c} className="size-40 rounded-full border-[14px] -ml-10" style={{ borderColor: c, marginTop: i % 2 ? 60 : 0 }} />
           ))}
         </div>
-        <p className="tag text-gold-hi relative">Giochi della XXXIV Olimpiade</p>
+        <p className="tag text-gold-tx relative">Giochi della XXXIV Olimpiade</p>
         <h1 className="relative text-4xl sm:text-6xl font-black leading-[0.95] tracking-tight mt-3">
           Los Angeles<br />2028
         </h1>
-        <p className="relative text-[#c5cddc] mt-4 max-w-xl leading-relaxed">
+        <p className="relative text-ink-soft mt-4 max-w-xl leading-relaxed">
           Dal 14 al 30 luglio 2028; Paralimpiadi dal 15 al 27 agosto. matchday nasce per arrivarci pronti: ogni gara
           che ti interessa, convertita in ora italiana, con promemoria.
         </p>
@@ -102,7 +102,7 @@ export function OlympicsView() {
               {TIMES.map(([a, b]) => (
                 <tr key={a} className="border-t border-line">
                   <td className="py-2 font-display font-bold tabular-nums">{a}</td>
-                  <td className="py-2 font-display font-bold tabular-nums text-gold-hi">{b}</td>
+                  <td className="py-2 font-display font-bold tabular-nums text-gold-tx">{b}</td>
                 </tr>
               ))}
             </tbody>
@@ -110,7 +110,7 @@ export function OlympicsView() {
         </section>
         <section className="rounded-[var(--radius-card)] border border-line bg-navy-900 p-6">
           <h2 className="text-xl font-black">Cosa troverai qui</h2>
-          <ul className="mt-3 space-y-2.5 text-sm text-[#c5cddc]">
+          <ul className="mt-3 space-y-2.5 text-sm text-ink-soft">
             <li>🗓️ Il programma completo gara per gara, appena sarà pubblicato.</li>
             <li>🇮🇹 Filtro «solo con italiani» per ogni sport, e le gare dei tuoi atleti sempre in evidenza.</li>
             <li>⏰ Promemoria su calendario, Telegram e notifiche, anche alle 4 di notte.</li>
@@ -127,16 +127,16 @@ export function OlympicsView() {
           return (
             <Link key={s.id} href={`/preferenze#sport-${s.id}`}
               className={`inline-flex items-center gap-2 rounded-full border px-3 py-1.5 text-sm transition-colors ${
-                lvl === "never" ? "border-line text-muted opacity-60" : lvl === "always" ? "border-claret-hi/50 bg-claret-hi/15" : "border-line-strong bg-white/[0.03]"
+                lvl === "never" ? "border-line text-muted opacity-60" : lvl === "always" ? "border-claret-hi/50 bg-claret-hi/15" : "border-line-strong bg-fg/[0.03]"
               } hover:border-gold`}>
               <span aria-hidden>{s.emoji}</span> {s.name}
-              {NEW_SPORTS.has(s.id) && <span className="tag !text-[9px] text-gold-hi">Nuovo</span>}
+              {NEW_SPORTS.has(s.id) && <span className="tag !text-[9px] text-gold-tx">Nuovo</span>}
             </Link>
           );
         })}
       </div>
       {hidden > 0 && (
-        <button type="button" onClick={followAll} className="mt-4 text-sm font-semibold text-gold-hi hover:underline">
+        <button type="button" onClick={followAll} className="mt-4 text-sm font-semibold text-gold-tx hover:underline">
           Riattiva i {hidden} sport nascosti almeno per le Olimpiadi →
         </button>
       )}
@@ -146,7 +146,7 @@ export function OlympicsView() {
         <p className="text-sm text-muted -mt-2 mb-3">
           Mondiali, tornei e prove che assegnano i posti per Los Angeles: qui si decide chi ci sarà.
         </p>
-        <div className="rounded-2xl border border-line bg-white/[0.03] px-4 mb-4">
+        <div className="rounded-2xl border border-line bg-fg/[0.03] px-4 mb-4">
           <Toggle id="laqual-oly" checked={prefs.laQualifiers} onChange={(v) => update((p) => ({ ...p, laQualifiers: v }))}
             label="Mettile tra i miei eventi" hint="Le vedi in Oggi, Agenda e Calendario, anche negli sport che di solito non segui." />
         </div>
@@ -157,14 +157,14 @@ export function OlympicsView() {
                 <div key={e.id}>
                   <p className="px-4 pt-3 text-xs bg-navy-900">
                     <span className="text-muted">{longDate(dayKey(new Date(e.start)))} · {daysBetween(today, dayKey(new Date(e.start))) === 0 ? "oggi" : `tra ${daysBetween(today, dayKey(new Date(e.start)))} giorni`}</span>
-                    <span className="block text-gold-hi mt-0.5">🎟️ {e.laQual}</span>
+                    <span className="block text-gold-tx mt-0.5">🎟️ {e.laQual}</span>
                   </p>
                   <EventRow e={e} prefs={prefs} now={now} showSport />
                 </div>
               ))}
             </div>
             {quals.length > qualsShown.length && (
-              <button type="button" onClick={() => setAllQuals(true)} className="mt-3 text-sm font-semibold text-gold-hi hover:underline">
+              <button type="button" onClick={() => setAllQuals(true)} className="mt-3 text-sm font-semibold text-gold-tx hover:underline">
                 Mostra tutte le {quals.length} gare →
               </button>
             )}
@@ -175,7 +175,7 @@ export function OlympicsView() {
       </section>
 
       <SectionTitle count={road.length}>Sulla strada per Los Angeles</SectionTitle>
-      <p className="text-sm text-muted -mt-2 mb-4">I prossimi Mondiali ed Europei degli sport olimpici estivi. <Link href="/grandi-eventi" className="text-gold-hi hover:underline">Tutti i grandi eventi →</Link></p>
+      <p className="text-sm text-muted -mt-2 mb-4">I prossimi Mondiali ed Europei degli sport olimpici estivi. <Link href="/grandi-eventi" className="text-gold-tx hover:underline">Tutti i grandi eventi →</Link></p>
       {road.length ? (
         <div className="rounded-2xl border border-line overflow-hidden">
           {road.map((e) => (

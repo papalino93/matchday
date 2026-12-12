@@ -35,12 +35,12 @@ function statusLabel(b: BigEvent, today: string): { text: string; live: boolean 
 function heroBg(sportId: string) {
   const s = sportOf(sportId);
   if (s.olympic === "winter" || /sci|biathlon|slittino|bob|skeleton|pattinaggio|curling|hockey/.test(sportId))
-    return "bg-[radial-gradient(700px_300px_at_100%_0%,rgba(150,200,255,.22),transparent_60%),linear-gradient(135deg,#1e2d45,#0d1628)]";
+    return "hero-winter";
   if (/nuoto|tuffi|pallanuoto|vela|canottaggio|canoa|surf|nuoto-artistico/.test(sportId))
-    return "bg-[radial-gradient(700px_300px_at_100%_0%,rgba(60,170,220,.25),transparent_60%),linear-gradient(135deg,#123048,#0b1626)]";
+    return "hero-water";
   if (/calcio|rugby|hockey-prato|football/.test(sportId))
-    return "bg-[radial-gradient(700px_300px_at_100%_0%,rgba(26,66,51,.7),transparent_60%),linear-gradient(135deg,#16302a,#0b1626)]";
-  return "bg-[radial-gradient(700px_300px_at_100%_0%,rgba(121,19,60,.45),transparent_60%),linear-gradient(135deg,#2a1830,#0d1628)]";
+    return "hero-field";
+  return "hero-claret";
 }
 
 function BigCard({ b, today, followed }: { b: BigEvent; today: string; followed: boolean }) {
@@ -59,10 +59,10 @@ function BigCard({ b, today, followed }: { b: BigEvent; today: string; followed:
         <TierBadge tier={maxTier(b) as Tier} name={b.name} className="ml-auto text-xs" />
       </div>
       <div>
-        <h3 className="text-xl font-black leading-tight text-balance group-hover:text-gold-hi transition-colors">{b.name}</h3>
+        <h3 className="text-xl font-black leading-tight text-balance group-hover:text-gold-tx transition-colors">{b.name}</h3>
         {!comp.name.startsWith(b.name) && <p className="text-sm text-muted mt-0.5">{comp.name}</p>}
       </div>
-      <p className="text-sm text-[#c5cddc]">
+      <p className="text-sm text-ink-soft">
         {range(b)}
         {b.venue && <> · {b.venue}</>}
       </p>
@@ -98,24 +98,24 @@ export function BigEventsView() {
   return (
     <div className="pt-6 space-y-8">
       <header>
-        <p className="tag text-gold-hi">Grandi eventi</p>
+        <p className="tag text-gold-tx">Grandi eventi</p>
         <h1 className="text-3xl sm:text-5xl font-black mt-1 tracking-tight">I grandi appuntamenti dello sport</h1>
         <p className="text-muted mt-2 max-w-2xl">Mondiali, Europei, grandi giri, finali: ogni evento ha la sua pagina con programma, italiani in gara e canali TV.</p>
       </header>
 
       <Link
         href="/olimpiadi"
-        className="group relative block overflow-hidden rounded-[28px] border border-gold/40 p-6 sm:p-8 bg-[radial-gradient(800px_380px_at_100%_0%,rgba(173,150,101,.3),transparent_60%),linear-gradient(135deg,#1e2d45,#0d1628)]"
+        className="group relative block overflow-hidden rounded-[28px] border border-gold/40 p-6 sm:p-8 hero-gold"
       >
         <div aria-hidden className="absolute -right-6 -bottom-10 flex opacity-[0.14]">
           {["#0081C8", "#FCB131", "#fff", "#00A651", "#EE334E"].map((c, i) => (
             <span key={c} className="size-24 sm:size-32 rounded-full border-[10px] -ml-6" style={{ borderColor: c, marginTop: i % 2 ? 40 : 0 }} />
           ))}
         </div>
-        <p className="tag text-gold-hi relative">Il grande obiettivo</p>
+        <p className="tag text-gold-tx relative">Il grande obiettivo</p>
         <p className="relative font-display text-3xl sm:text-4xl font-black mt-2 leading-tight">Olimpiadi Los Angeles 2028</p>
-        <p className="relative text-[#c5cddc] mt-1">14–30 luglio 2028 · mancano <b className="text-white tabular-nums">{laDays.toLocaleString("it-IT")}</b> giorni</p>
-        <span className="relative inline-flex mt-4 rounded-full bg-gold text-navy-950 font-display font-bold text-sm px-5 py-2.5 group-hover:bg-gold-hi">Vai alla pagina olimpica →</span>
+        <p className="relative text-ink-soft mt-1">14–30 luglio 2028 · mancano <b className="text-fg tabular-nums">{laDays.toLocaleString("it-IT")}</b> giorni</p>
+        <span className="relative inline-flex mt-4 rounded-full bg-gold text-deep font-display font-bold text-sm px-5 py-2.5 group-hover:bg-gold-hi">Vai alla pagina olimpica →</span>
       </Link>
 
       <div className="flex flex-wrap items-center gap-2">
@@ -123,7 +123,7 @@ export function BigEventsView() {
           type="button"
           aria-pressed={onlyIt}
           onClick={() => setOnlyIt((v) => !v)}
-          className={`rounded-full border px-4 py-2 text-sm font-semibold transition-colors ${onlyIt ? "bg-white text-navy-900 border-transparent" : "border-line hover:border-line-strong"}`}
+          className={`rounded-full border px-4 py-2 text-sm font-semibold transition-colors ${onlyIt ? "bg-fg text-bg border-transparent" : "border-line hover:border-line-strong"}`}
         >
           🇮🇹 Con italiani
         </button>
@@ -206,7 +206,7 @@ export function BigEventView() {
   return (
     <div className="pt-6 space-y-8">
       <nav aria-label="Percorso" className="text-sm text-muted">
-        <Link href="/grandi-eventi" className="hover:text-white">Grandi eventi</Link> <span aria-hidden>›</span> <span className="text-white/80">{b.name}</span>
+        <Link href="/grandi-eventi" className="hover:text-fg">Grandi eventi</Link> <span aria-hidden>›</span> <span className="text-fg/80">{b.name}</span>
       </nav>
 
       <header className={`relative overflow-hidden rounded-[28px] border border-line p-6 sm:p-10 ${heroBg(b.sportId)}`}>
@@ -220,7 +220,7 @@ export function BigEventView() {
         </div>
         <h1 className="relative text-4xl sm:text-6xl font-black leading-[0.95] tracking-tight mt-5 text-balance max-w-3xl">{b.name}</h1>
         
-        <p className="relative text-lg text-[#e3e8f1] mt-3">
+        <p className="relative text-lg text-ink-soft mt-3">
           {range(b)}{b.venue && <> · {b.venue}</>}
         </p>
         <div className="relative flex flex-wrap items-center gap-2 mt-5">
@@ -231,7 +231,7 @@ export function BigEventView() {
         {today < b.from && (
           <div className="relative mt-6 flex gap-3" aria-label={`Mancano ${cd[0]} giorni, ${cd[1]} ore e ${cd[2]} minuti`}>
             {[["giorni", cd[0]], ["ore", cd[1]], ["min", cd[2]]].map(([l, v]) => (
-              <div key={l} className="rounded-2xl bg-black/25 border border-white/10 px-4 py-3 min-w-[78px] text-center">
+              <div key={l} className="rounded-2xl bg-black/25 border border-fg/10 px-4 py-3 min-w-[78px] text-center">
                 <p className="font-display font-black text-3xl tabular-nums">{v}</p>
                 <p className="text-xs text-muted uppercase tracking-wider">{l}</p>
               </div>
@@ -243,12 +243,12 @@ export function BigEventView() {
             type="button"
             aria-pressed={followed}
             onClick={() => update((p) => ({ ...p, favCompetitions: toggleIn(p.favCompetitions, b.competitionId) }))}
-            className={`rounded-full font-display font-bold text-sm px-5 py-3 transition-colors ${followed ? "bg-white text-navy-900" : "bg-gold text-navy-950 hover:bg-gold-hi"}`}
+            className={`rounded-full font-display font-bold text-sm px-5 py-3 transition-colors ${followed ? "bg-fg text-bg" : "bg-gold text-deep hover:bg-gold-hi"}`}
           >
             {followed ? "♥ Lo segui: è nella tua agenda" : "♡ Segui tutto l'evento"}
           </button>
           {firstUpcoming && (
-            <a href={`#giorno-${firstUpcoming}`} className="rounded-full border border-white/20 hover:border-white/40 font-display font-bold text-sm px-5 py-3">
+            <a href={`#giorno-${firstUpcoming}`} className="rounded-full border border-fg/20 hover:border-fg/40 font-display font-bold text-sm px-5 py-3">
               Vai al programma
             </a>
           )}
@@ -259,18 +259,18 @@ export function BigEventView() {
         <section className="grid md:grid-cols-[1.4fr_1fr] gap-4">
           {intro && (
             <div className="rounded-[var(--radius-card)] border border-line bg-navy-900/60 p-5 sm:p-6">
-              <p className="tag text-gold-hi">{nextWithText.length ? "Il prossimo appuntamento" : "Com'è andata"}</p>
+              <p className="tag text-gold-tx">{nextWithText.length ? "Il prossimo appuntamento" : "Com'è andata"}</p>
               {introEvent && (
-                <Link href={`/evento/${introEvent.id}`} className="block font-display font-bold mt-1 hover:text-gold-hi">
+                <Link href={`/evento/${introEvent.id}`} className="block font-display font-bold mt-1 hover:text-gold-tx">
                   {introEvent.title} · {longDate(dayKey(new Date(introEvent.start)))}
                 </Link>
               )}
-              <p className="mt-2 leading-relaxed text-[#dfe5ef]">{intro}</p>
+              <p className="mt-2 leading-relaxed text-ink-soft">{intro}</p>
             </div>
           )}
           {b.tv.length > 0 && (
             <div className="rounded-[var(--radius-card)] border border-line bg-navy-900/60 p-5 sm:p-6">
-              <p className="tag text-gold-hi">Dove vederlo</p>
+              <p className="tag text-gold-tx">Dove vederlo</p>
               <ul className="mt-3 flex flex-wrap gap-2">
                 {b.tv.map((t) => (
                   <li key={t.name}><Chip tone={t.free ? "gold" : "default"}>📺 {t.name}{t.free ? " · in chiaro" : ""}</Chip></li>
@@ -300,7 +300,7 @@ export function BigEventView() {
           <SectionTitle count={events.length}>Programma</SectionTitle>
           {b.italians && (
             <button type="button" aria-pressed={onlyIt} onClick={() => setOnlyIt((v) => !v)}
-              className={`rounded-full border px-4 py-2 text-sm font-semibold transition-colors ${onlyIt ? "bg-white text-navy-900 border-transparent" : "border-line hover:border-line-strong"}`}>
+              className={`rounded-full border px-4 py-2 text-sm font-semibold transition-colors ${onlyIt ? "bg-fg text-bg border-transparent" : "border-line hover:border-line-strong"}`}>
               🇮🇹 Solo con italiani
             </button>
           )}
@@ -323,10 +323,10 @@ export function BigEventView() {
 
       {sources.size > 0 && (
         <section className="text-sm text-muted">
-          <p className="font-semibold text-white/80">Fonti</p>
+          <p className="font-semibold text-fg/80">Fonti</p>
           <ul className="mt-1 flex flex-wrap gap-x-4 gap-y-1">
             {[...sources.entries()].map(([url, label]) => (
-              <li key={url}><a href={url} target="_blank" rel="noopener noreferrer" className="underline hover:text-white">{label}</a></li>
+              <li key={url}><a href={url} target="_blank" rel="noopener noreferrer" className="underline hover:text-fg">{label}</a></li>
             ))}
           </ul>
         </section>

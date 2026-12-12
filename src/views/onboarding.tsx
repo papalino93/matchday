@@ -47,8 +47,8 @@ export function OnboardingView() {
             <button type="button" onClick={() => i <= step && setStep(i)} disabled={i > step}
               aria-current={i === step ? "step" : undefined}
               className="w-full text-left disabled:cursor-default">
-              <span className={`block h-1.5 rounded-full ${i <= step ? "bg-gold" : "bg-white/10"}`} />
-              <span className={`block text-xs font-semibold mt-2 ${i === step ? "text-white" : "text-muted"}`}>{i + 1}. {s}</span>
+              <span className={`block h-1.5 rounded-full ${i <= step ? "bg-gold" : "bg-fg/10"}`} />
+              <span className={`block text-xs font-semibold mt-2 ${i === step ? "text-fg" : "text-muted"}`}>{i + 1}. {s}</span>
             </button>
           </li>
         ))}
@@ -58,13 +58,13 @@ export function OnboardingView() {
         <section>
           <h1 className="text-3xl sm:text-4xl font-black leading-tight">Quali sport segui?</h1>
           <p className="text-muted mt-2 leading-relaxed">
-            <b className="text-white">Sempre</b>: tutti gli eventi. <b className="text-white">Grandi eventi</b>: solo i
-            momenti che contano (Slam, grandi giri, Olimpiadi, Mondiali…). <b className="text-white">Mai</b>: non lo
+            <b className="text-fg">Sempre</b>: tutti gli eventi. <b className="text-fg">Grandi eventi</b>: solo i
+            momenti che contano (Slam, grandi giri, Olimpiadi, Mondiali…). <b className="text-fg">Mai</b>: non lo
             vedi. Potrai affinare tutto dopo.
           </p>
           <ul className="mt-5 rounded-2xl border border-line bg-navy-900 px-4">{popular.map(row)}</ul>
           <button type="button" onClick={() => setShowAll(!showAll)} aria-expanded={showAll}
-            className="mt-4 text-sm font-semibold text-gold-hi hover:underline">
+            className="mt-4 text-sm font-semibold text-gold-tx hover:underline">
             {showAll ? "Nascondi gli altri sport" : `Mostra altri ${others.length} sport (olimpici e non) →`}
           </button>
           {showAll && (
@@ -104,14 +104,14 @@ export function OnboardingView() {
       )}
 
       <div className="sticky bottom-[calc(4.75rem+env(safe-area-inset-bottom))] lg:bottom-6 z-30 mt-8 flex items-center justify-between gap-3 rounded-full bg-navy-900/90 backdrop-blur border border-line p-2 pl-5">
-        <button type="button" onClick={finish} className="text-sm text-muted hover:text-white">Salta</button>
+        <button type="button" onClick={finish} className="text-sm text-muted hover:text-fg">Salta</button>
         <div className="flex gap-2">
           {step > 0 && (
-            <button type="button" onClick={() => setStep(step - 1)} className="rounded-full border border-line-strong px-5 py-2.5 font-display font-semibold text-sm hover:bg-white/5">
+            <button type="button" onClick={() => setStep(step - 1)} className="rounded-full border border-line-strong px-5 py-2.5 font-display font-semibold text-sm hover:bg-fg/5">
               Indietro
             </button>
           )}
-          <button type="button" onClick={next} className="rounded-full bg-gold text-navy-950 px-6 py-2.5 font-display font-bold text-sm hover:bg-gold-hi">
+          <button type="button" onClick={next} className="rounded-full bg-gold text-deep px-6 py-2.5 font-display font-bold text-sm hover:bg-gold-hi">
             {step < STEPS.length - 1 ? "Avanti →" : "Fatto, vai a Oggi"}
           </button>
         </div>

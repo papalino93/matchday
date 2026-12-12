@@ -7,6 +7,7 @@ import { HeaderInner, SiteHeader, TabBar, TabBarInner } from "@/components/nav";
 import { AccountSync } from "@/components/account-sync";
 import { Toaster } from "@/components/toast";
 import { SiteFooter } from "@/components/footer";
+import { THEME_SCRIPT } from "@/lib/theme";
 
 const montserrat = Montserrat({
   variable: "--font-montserrat",
@@ -51,7 +52,11 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="it" className={`${montserrat.variable} ${openSans.variable} h-full`}>
+    <html lang="it" className={`${montserrat.variable} ${openSans.variable} h-full`} suppressHydrationWarning>
+      <head>
+        {/* tema chiaro/scuro deciso prima del primo disegno */}
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+      </head>
       <body className="min-h-full flex flex-col">
         <Suspense fallback={<HeaderInner path="" />}>
           <SiteHeader />

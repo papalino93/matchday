@@ -39,7 +39,7 @@ export function Toaster() {
         <div key={t.id} className="toast-in pointer-events-auto max-w-md w-full sm:w-auto rounded-2xl border border-line-strong bg-navy-900/95 backdrop-blur-xl px-4 py-3 shadow-[0_12px_40px_-12px_rgba(0,0,0,.8)] flex items-center gap-3 text-sm">
           <span className="flex-1">{t.text}</span>
           {t.href && (
-            <Link href={t.href} onClick={() => { current = null; emit(); }} className="shrink-0 font-display font-bold text-gold-hi hover:underline">
+            <Link href={t.href} onClick={() => { current = null; emit(); }} className="shrink-0 font-display font-bold text-gold-tx hover:underline">
               {t.cta}
             </Link>
           )}

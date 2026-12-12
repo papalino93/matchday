@@ -18,7 +18,7 @@ export function OlympicCountdown({ now, compact = false }: { now: number; compac
       href="/olimpiadi"
       className="block rounded-2xl border border-gold/35 p-4 bg-[radial-gradient(400px_200px_at_100%_0%,rgba(173,150,101,.18),transparent_60%)] bg-navy-900 hover:border-gold/60 transition-colors"
     >
-      <p className="tag text-gold-hi">🏅 Los Angeles 2028 · mancano</p>
+      <p className="tag text-gold-tx">🏅 Los Angeles 2028 · mancano</p>
       <div className={`flex gap-2 mt-3 ${compact ? "" : ""}`}>
         <div className="flex-1 rounded-xl bg-indigo text-center py-2">
           <b className="block font-display text-2xl font-black tabular-nums">{Math.max(days, 0)}</b>
@@ -42,13 +42,13 @@ export function UpcomingReminders({ prefs, now }: { prefs: Prefs; now: number })
   const today = dayKey(new Date(now));
   return (
     <div className="rounded-2xl border border-line bg-navy-900 p-4">
-      <p className="tag text-gold-hi mb-2">🔔 Prossimi promemoria</p>
+      <p className="tag text-gold-tx mb-2">🔔 Prossimi promemoria</p>
       {list.length ? (
         <ul className="space-y-2 text-sm">
           {list.map((e) => (
             <li key={e.id}>
-              <Link href={`/evento/${encodeURIComponent(e.id)}`} className="flex gap-2 hover:text-white text-[#c5cddc]">
-                <span className="tabular-nums font-semibold text-white shrink-0">
+              <Link href={`/evento/${encodeURIComponent(e.id)}`} className="flex gap-2 hover:text-fg text-ink-soft">
+                <span className="tabular-nums font-semibold text-fg shrink-0">
                   {relativeLabel(dayKey(new Date(e.start)), today).replace(/^(\w+) .*/, "$1")} {timeLabel(e, true)}
                 </span>
                 <span className="truncate">{sportOf(e.sportId).emoji} {e.title}</span>

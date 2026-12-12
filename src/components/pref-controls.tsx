@@ -23,7 +23,7 @@ export function Toggle({ checked, onChange, label, hint, id }: { checked: boolea
         role="switch"
         aria-checked={checked}
         onClick={() => onChange(!checked)}
-        className={`relative shrink-0 w-12 h-7 rounded-full transition-colors ${checked ? "bg-gold" : "bg-white/15"}`}
+        className={`relative shrink-0 w-12 h-7 rounded-full transition-colors ${checked ? "bg-gold" : "bg-fg/15"}`}
       >
         <span className={`absolute top-1 size-5 rounded-full bg-white shadow transition-all ${checked ? "left-6" : "left-1"}`} />
       </button>
@@ -40,7 +40,7 @@ const LEVELS: [Level, string][] = [
 
 export function LevelPicker({ value, onChange, name }: { value: Level; onChange: (l: Level) => void; name: string }) {
   return (
-    <div role="radiogroup" aria-label={`Quanto seguire ${name}`} className="inline-flex rounded-full border border-line bg-white/[0.04] p-0.5 shrink-0">
+    <div role="radiogroup" aria-label={`Quanto seguire ${name}`} className="inline-flex rounded-full border border-line bg-fg/[0.04] p-0.5 shrink-0">
       {LEVELS.map(([k, l]) => (
         <button
           key={k}
@@ -53,9 +53,9 @@ export function LevelPicker({ value, onChange, name }: { value: Level; onChange:
               ? k === "always"
                 ? "bg-claret-hi text-white"
                 : k === "big"
-                  ? "bg-gold text-navy-950"
-                  : "bg-white/20 text-white"
-              : "text-muted hover:text-white"
+                  ? "bg-gold text-deep"
+                  : "bg-fg/20 text-fg"
+              : "text-muted hover:text-fg"
           }`}
         >
           {l}
@@ -97,7 +97,7 @@ export function SportRow({ sport, defaultOpen = false }: { sport: Sport; default
                   : "Grandi eventi, Mondiali, Europei, Olimpiadi"}
             {sp.italiansOnly && sp.level !== "never" ? " · solo con italiani" : ""}
             {overrides ? ` · ${overrides} eccezioni` : ""}
-            <span className="text-white/60"> · {open ? "chiudi" : "dettagli"}</span>
+            <span> · {open ? "chiudi" : "dettagli"}</span>
           </span>
         </button>
         <LevelPicker value={sp.level} name={sport.name} onChange={(level) => update((p) => setSport(p, sport.id, { level }))} />
@@ -109,7 +109,7 @@ export function SportRow({ sport, defaultOpen = false }: { sport: Sport; default
               {([[2, "⭐ Grandi eventi dello sport + 🏆 Mondiali, Europei, Olimpiadi"], [3, "Solo 🏆 Mondiali, Europei, Olimpiadi"]] as [2 | 3, string][]).map(([t, l]) => (
                 <button key={t} type="button" role="radio" aria-checked={sp.minTier === t}
                   onClick={() => update((p) => setSport(p, sport.id, { minTier: t }))}
-                  className={`text-xs rounded-xl px-3 py-2 border text-left ${sp.minTier === t ? "border-gold bg-gold/15 text-gold-hi" : "border-line text-muted hover:text-white"}`}>
+                  className={`text-xs rounded-xl px-3 py-2 border text-left ${sp.minTier === t ? "border-gold bg-gold/15 text-gold-tx" : "border-line text-muted hover:text-fg"}`}>
                   {l}
                 </button>
               ))}
@@ -128,7 +128,7 @@ export function SportRow({ sport, defaultOpen = false }: { sport: Sport; default
                   const o = prefs.competitions[c.id];
                   const fav = prefs.favCompetitions.includes(c.id);
                   return (
-                    <li key={c.id} className="relative flex items-center gap-2 px-3 py-2.5 focus-within:bg-white/[0.05] hover:bg-white/[0.03]">
+                    <li key={c.id} className="relative flex items-center gap-2 px-3 py-2.5 focus-within:bg-fg/[0.05] hover:bg-fg/[0.03]">
                       <span className="flex-1 min-w-0 text-sm">
                         {c.name}
                         <span className="block text-[11px] text-muted">
@@ -137,8 +137,8 @@ export function SportRow({ sport, defaultOpen = false }: { sport: Sport; default
                       </span>
                       <span aria-hidden className={`shrink-0 inline-flex items-center gap-1 rounded-full text-xs font-semibold whitespace-nowrap ${
                         fav ? "bg-claret-hi/20 text-rose-soft px-2.5 py-1"
-                          : o === "include" ? "bg-gold/15 text-gold-hi px-2.5 py-1"
-                            : o === "exclude" ? "bg-white/10 text-white px-2.5 py-1"
+                          : o === "include" ? "bg-gold/15 text-gold-tx px-2.5 py-1"
+                            : o === "exclude" ? "bg-fg/10 text-fg px-2.5 py-1"
                               : "text-muted"
                       }`}>
                         {fav ? "♥ Preferita" : o === "include" ? "Sempre" : o === "exclude" ? "🙈 Nascosta" : autoVisible(sp, c.tier) ? "Si vede" : "Non si vede"}
@@ -177,7 +177,7 @@ export function SportRow({ sport, defaultOpen = false }: { sport: Sport; default
             </div>
           )}
           {(prefs.sports[sport.id] || overrides > 0) && (
-            <button type="button" className="text-xs text-muted underline hover:text-white"
+            <button type="button" className="text-xs text-muted underline hover:text-fg"
               onClick={() => update((p) => {
                 const sports = { ...p.sports };
                 delete sports[sport.id];
@@ -223,17 +223,17 @@ export function SportList({ query = "", openId }: { query?: string; openId?: str
                 onClick={() => setOpenGroups((o) => (o.includes(g.id) ? o.filter((x) => x !== g.id) : [...o, g.id]))}
                 className="group flex items-center gap-2 text-left min-h-9"
               >
-                <span className="tag text-gold-hi">{g.label}</span>
+                <span className="tag text-gold-tx">{g.label}</span>
                 <span className="text-[11px] text-muted">{list.length} sport</span>
                 {!q && (
-                  <span aria-hidden className={`text-gold-hi text-xs transition-transform ${open ? "rotate-180" : ""}`}>▾</span>
+                  <span aria-hidden className={`text-gold-tx text-xs transition-transform ${open ? "rotate-180" : ""}`}>▾</span>
                 )}
               </button>
               {open && (
                 <div className="flex items-center gap-1 text-[11px]">
                   <span className="text-muted mr-1">Tutti:</span>
                   {LEVELS.map(([k, l]) => (
-                    <button key={k} type="button" className="rounded-full border border-line px-2 py-1 text-muted hover:text-white"
+                    <button key={k} type="button" className="rounded-full border border-line px-2 py-1 text-muted hover:text-fg"
                       aria-label={`${l}: tutti gli sport di ${g.label}`}
                       onClick={() => update((p) => {
                         const sports = { ...p.sports };
@@ -264,7 +264,7 @@ export function SportList({ query = "", openId }: { query?: string; openId?: str
                 </span>
                 <span className="mt-2 flex flex-wrap items-baseline justify-between gap-x-3 text-xs">
                   <span className="text-muted">{summary}</span>
-                  <span className="font-display font-semibold text-gold-hi">Mostra e modifica →</span>
+                  <span className="font-display font-semibold text-gold-tx">Mostra e modifica →</span>
                 </span>
               </button>
             )}
@@ -325,7 +325,7 @@ export function FavoritesPicker() {
             <button key={`${it.kind}-${it.id}`} type="button" onClick={() => update((p) => toggleFav(p, it))}
               className="inline-flex items-center gap-1.5 rounded-full bg-claret-hi/20 text-rose-soft border border-claret-hi/40 pl-3 pr-2 py-1.5 text-sm font-semibold hover:bg-claret-hi/30"
               aria-label={`Rimuovi ${it.name} dai preferiti`}>
-              <span aria-hidden>{it.emoji}</span> {it.name} <span aria-hidden className="text-white/60 ml-0.5">✕</span>
+              <span aria-hidden>{it.emoji}</span> {it.name} <span aria-hidden className="text-fg/60 ml-0.5">✕</span>
             </button>
           ))}
         </div>
@@ -334,10 +334,10 @@ export function FavoritesPicker() {
         <label htmlFor="fav-search" className="sr-only">Cerca squadre, atleti, competizioni</label>
         <input id="fav-search" type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Cerca: Fiorentina, Sinner, Champions…" autoComplete="off"
           className="flex-1 rounded-xl border border-line bg-navy-900 px-4 py-3 text-[15px] placeholder:text-muted focus:border-gold outline-none" />
-        <div className="flex rounded-xl border border-line bg-white/[0.04] p-1 overflow-x-auto scrollbar-none" role="group" aria-label="Tipo">
+        <div className="flex rounded-xl border border-line bg-fg/[0.04] p-1 overflow-x-auto scrollbar-none" role="group" aria-label="Tipo">
           {([["all", "Tutto"], ["team", "Squadre"], ["athlete", "Atleti"], ["competition", "Competizioni"]] as [FavKind | "all", string][]).map(([k, l]) => (
             <button key={k} type="button" aria-pressed={kind === k} onClick={() => setKind(k)}
-              className={`shrink-0 px-3 py-1.5 rounded-lg text-[13px] font-semibold ${kind === k ? "bg-white text-navy-900" : "text-muted hover:text-white"}`}>
+              className={`shrink-0 px-3 py-1.5 rounded-lg text-[13px] font-semibold ${kind === k ? "bg-fg text-bg" : "text-muted hover:text-fg"}`}>
               {l}
             </button>
           ))}
