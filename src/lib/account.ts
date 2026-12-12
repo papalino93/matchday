@@ -25,6 +25,11 @@ const emit = (s: Partial<AccountState>) => {
   listeners.forEach((l) => l());
 };
 
+/** Stato attuale dell'account, fuori da React (es. nei gestori di click). */
+export function getAccount(): AccountState {
+  return state;
+}
+
 export function useAccount(): AccountState {
   return useSyncExternalStore(
     (l) => {

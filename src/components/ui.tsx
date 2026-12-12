@@ -5,6 +5,8 @@ import type { SportEvent, Tier } from "@/lib/types";
 import { sportOf } from "@/data/sports";
 import { toggleIn, usePrefs } from "@/lib/store";
 import { statusOf } from "@/lib/events";
+import { getAccount } from "@/lib/account";
+import { showToast } from "./toast";
 
 export function SportIcon({ sportId, size = "md" }: { sportId: string; size?: "sm" | "md" | "lg" }) {
   const s = sportOf(sportId);
@@ -65,6 +67,12 @@ export function BellButton({ e, now, compact = false }: { e: SportEvent; now: nu
         ev.preventDefault();
         ev.stopPropagation();
         update((p) => ({ ...p, reminders: toggleIn(p.reminders, e.id) }));
+        if (on) return showToast("Promemoria rimosso.");
+        const u = getAccount().user;
+        const ways = u ? [u.telegramNotify && u.telegram ? "Telegram" : "", u.pushDevices ? "notifiche" : ""].filter(Boolean) : [];
+        if (ways.length) showToast(`🔔 Ti avvisiamo ${prefs.reminderMinutes} minuti prima su ${ways.join(" e ")}.`);
+        else if (u) showToast("🔔 Promemoria salvato. Attiva Telegram o le notifiche per riceverlo.", { href: "/account", cta: "Attiva" });
+        else showToast("🔔 Promemoria salvato. Per riceverlo accedi oppure abbonati al calendario.", { href: "/account", cta: "Attiva gli avvisi" });
       }}
       aria-pressed={on}
       aria-label={on ? "Rimuovi promemoria" : "Aggiungi promemoria"}
