@@ -983,6 +983,34 @@
       "result": null
     },
     {
+      "sportId": "rally-raid",
+      "competitionId": "dakar",
+      "date": "2027-01-23",
+      "time": null,
+      "title": "Dakar 2027 – arrivo",
+      "home": null,
+      "away": null,
+      "phase": "Marrakech (Marocco)",
+      "venue": "Marrakech (Marocco)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Ultima tappa e arrivo a Marrakech della 49ª Dakar, la prima su un percorso Portogallo-Marocco dopo gli anni in Arabia Saudita.",
+      "sources": [
+        {
+          "label": "Cycle News – percorso Dakar 2027",
+          "url": "https://www.cyclenews.com/2026/10/article/dakar-rally-confirms-2027-route/"
+        },
+        {
+          "label": "Al Jazeera – Dakar 2027 in Portogallo e Marocco",
+          "url": "https://aljazeera.com/sports/2026/10/30/dakar-rally-2027-to-be-held-in-portugal-morocco-as-saudi-hosting-revoked"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "tennis",
       "competitionId": "united-cup",
       "date": "2027-01-10",

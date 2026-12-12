@@ -114,3 +114,10 @@ body {
 @keyframes toast-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
 .toast-in { animation: toast-in .22s ease-out; }
 @media (prefers-reduced-motion: reduce) { .toast-in { animation: none; } }
+
+/* iPhone: Safari ingrandisce la pagina quando si tocca un campo con testo sotto i 16px. */
+@media (pointer: coarse) {
+  input, select, textarea {
+    font-size: 16px !important;
+  }
+}

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T21:30:13.455Z",
+ "generatedAt": "2026-12-12T21:34:09.775Z",
  "from": "2026-12-12",
  "to": "2027-12-12",
  "days": {},
@@ -15025,6 +15025,24 @@
    "description": "Discesa libera maschile a Kitzbühel, la classica più celebre del circuito (sulla Streif). Partenza alle 11:30 (ora italiana).",
    "src": [
     278
+   ]
+  },
+  {
+   "id": "2027-01-23--dakar-dakar-2027-arrivo",
+   "sportId": "rally-raid",
+   "competitionId": "dakar",
+   "start": "2027-01-23T11:00:00.000Z",
+   "title": "Dakar 2027 – arrivo",
+   "phase": "Marrakech (Marocco)",
+   "italians": false,
+   "tier": 2,
+   "timeTbd": true,
+   "venue": "Marrakech (Marocco)",
+   "tv": [],
+   "description": "Ultima tappa e arrivo a Marrakech della 49ª Dakar, la prima su un percorso Portogallo-Marocco dopo gli anni in Arabia Saudita.",
+   "src": [
+    202,
+    203
    ]
   },
   {

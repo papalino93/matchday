@@ -65,6 +65,11 @@ export function LevelPicker({ value, onChange, name }: { value: Level; onChange:
   );
 }
 
+/** Senza eccezioni, la competizione si vede con il livello scelto per lo sport? */
+function autoVisible(sp: SportPref, tier: number): boolean {
+  return sp.level === "always" || (sp.level === "big" && tier >= sp.minTier);
+}
+
 function setSport(p: Prefs, id: string, patch: Partial<SportPref>): Prefs {
   return { ...p, sports: { ...p.sports, [id]: { ...sportPref(p, id), ...patch } } };
 }
@@ -98,7 +103,7 @@ export function SportRow({ sport, defaultOpen = false }: { sport: Sport; default
         <LevelPicker value={sp.level} name={sport.name} onChange={(level) => update((p) => setSport(p, sport.id, { level }))} />
       </div>
       {open && (
-        <div className="pb-4 pl-10 space-y-3">
+        <div className="pb-4 sm:pl-10 space-y-3">
           {sp.level === "big" && (
             <div className="flex flex-wrap gap-2" role="radiogroup" aria-label="Quali grandi eventi">
               {([[2, "★★ e ★★★: grandi eventi dello sport + Olimpiadi e Mondiali"], [3, "Solo ★★★: Olimpiadi, Mondiali, Europei"]] as [2 | 3, string][]).map(([t, l]) => (
@@ -117,17 +122,27 @@ export function SportRow({ sport, defaultOpen = false }: { sport: Sport; default
           )}
           {comps.length > 0 && (
             <div>
-              <p className="tag text-muted mb-2">Competizioni · eccezioni</p>
+              <p className="tag text-muted mb-2">Competizione per competizione · tocca per cambiare</p>
               <ul className="rounded-xl border border-line divide-y divide-line">
                 {comps.map((c) => {
                   const o = prefs.competitions[c.id];
                   const fav = prefs.favCompetitions.includes(c.id);
                   return (
-                    <li key={c.id} className="flex flex-wrap items-center gap-2 px-3 py-2">
-                      <Stars tier={c.tier} className="text-xs w-9" />
-                      <span className="flex-1 min-w-[140px] text-sm">{c.name}</span>
+                    <li key={c.id} className="relative flex items-center gap-2 px-3 py-2.5 focus-within:bg-white/[0.05] hover:bg-white/[0.03]">
+                      <Stars tier={c.tier} className="text-xs w-9 shrink-0" />
+                      <span className="flex-1 min-w-0 text-sm">{c.name}</span>
+                      <span aria-hidden className={`shrink-0 inline-flex items-center gap-1 rounded-full text-xs font-semibold whitespace-nowrap ${
+                        fav ? "bg-claret-hi/20 text-rose-soft px-2.5 py-1"
+                          : o === "include" ? "bg-gold/15 text-gold-hi px-2.5 py-1"
+                            : o === "exclude" ? "bg-white/10 text-white px-2.5 py-1"
+                              : "text-muted"
+                      }`}>
+                        {fav ? "♥ Preferita" : o === "include" ? "Sempre" : o === "exclude" ? "🙈 Nascosta" : autoVisible(sp, c.tier) ? "Si vede" : "Non si vede"}
+                        <span className="text-[10px] opacity-70">▾</span>
+                      </span>
+                      {/* menu nativo invisibile sopra tutta la riga: si tocca ovunque */}
                       <select
-                        aria-label={`Eccezione per ${c.name}`}
+                        aria-label={`${c.name}: cosa mostrare`}
                         value={fav ? "fav" : (o ?? "")}
                         onChange={(ev) => {
                           const v = ev.target.value;
@@ -140,20 +155,20 @@ export function SportRow({ sport, defaultOpen = false }: { sport: Sport; default
                             return { ...p, competitions, favCompetitions };
                           });
                         }}
-                        className="rounded-lg border border-line bg-navy-900 px-2 py-1 text-xs"
+                        className="absolute inset-0 w-full h-full opacity-0 cursor-pointer"
                       >
-                        <option value="">Automatico</option>
+                        <option value="">Come lo sport ({autoVisible(sp, c.tier) ? "ora si vede" : "ora non si vede"})</option>
                         <option value="include">Mostra sempre</option>
                         <option value="exclude">Nascondi</option>
-                        <option value="fav">♥ Preferita</option>
+                        <option value="fav">♥ Preferita (mostra sempre e metti in evidenza)</option>
                       </select>
                     </li>
                   );
                 })}
               </ul>
               <p className="text-xs text-muted mt-2">
-                «Automatico» segue il livello scelto per lo sport. «Mostra sempre» funziona anche se lo sport è su «Grandi
-                eventi» (es. il Giro di Lombardia).
+                Di base ogni competizione segue il livello dello sport. Con «Mostra sempre» la vedi anche se lo sport è su
+                «Grandi eventi» o «Mai»; con «Nascondi» sparisce anche se lo sport è su «Sempre».
               </p>
             </div>
           )}
@@ -324,7 +339,27 @@ export function FavoritesPicker() {
           ))}
         </div>
       </div>
-      {!nq && kind === "all" && <p className="tag text-muted mt-4 mb-2">Suggeriti</p>}
+      {!nq && kind === "all" && (
+        <>
+          <p className="tag text-muted mt-4 mb-2">Suggeriti · tocca per seguire</p>
+          <ul className="flex flex-wrap gap-2">
+            {results.map((it) => {
+              const on = isFav(prefs, it);
+              return (
+                <li key={`${it.kind}-${it.id}`}>
+                  <button type="button" aria-pressed={on} onClick={() => update((p) => toggleFav(p, it))}
+                    className={`inline-flex items-center gap-1.5 rounded-full border pl-2.5 pr-3 py-2 text-[13px] font-semibold transition-colors ${on ? "border-claret-hi/50 bg-claret-hi/15 text-rose-soft" : "border-line bg-navy-900 hover:border-line-strong"}`}>
+                    <span aria-hidden>{it.emoji}</span>
+                    {it.name}
+                    <span aria-hidden className={on ? "text-rose-soft" : "text-muted"}>{on ? "♥" : "+"}</span>
+                  </button>
+                </li>
+              );
+            })}
+          </ul>
+        </>
+      )}
+      {(nq || kind !== "all") && (
       <ul className="grid sm:grid-cols-2 gap-2 mt-3">
         {results.map((it) => {
           const on = isFav(prefs, it);
@@ -343,6 +378,7 @@ export function FavoritesPicker() {
           );
         })}
       </ul>
+      )}
       {nq && !results.length && <p className="text-sm text-muted mt-3">Nessun risultato per «{q}». Il catalogo cresce con i dati: riprova più avanti.</p>}
     </div>
   );

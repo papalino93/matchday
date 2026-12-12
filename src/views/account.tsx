@@ -356,7 +356,7 @@ function PushControl({ features, onChange }: { features: Features; onChange: () 
   if (ios && !standalone)
     return (
       <Banner tone="info">
-        📱 Su iPhone e iPad le notifiche funzionano dall&apos;app: in Safari tocca <b>Condividi</b> → <b>Aggiungi alla schermata Home</b>, poi apri matchday dall&apos;icona e torna qui.
+        📱 Su iPhone e iPad le notifiche funzionano solo dall&apos;app installata: in Safari o in Chrome tocca <b>Condividi</b> → <b>Aggiungi alla schermata Home</b>, poi apri matchday dall&apos;icona, accedi e torna qui. Intanto puoi usare Telegram, che funziona ovunque.
       </Banner>
     );
   if (!supported) return <p className="text-sm text-muted">Questo browser non supporta le notifiche push. Usa Telegram per ricevere i promemoria.</p>;

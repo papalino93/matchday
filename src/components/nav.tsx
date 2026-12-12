@@ -20,7 +20,7 @@ const TABS = [
   { href: "/agenda", label: "Agenda", icon: "🗒️", also: [] },
   { href: "/calendario", label: "Calendario", icon: "🗓️", also: [] },
   { href: "/grandi-eventi", label: "Eventi", icon: "🏆", also: ["/olimpiadi"] },
-  { href: "/preferenze", label: "Preferenze", icon: "⚙️", also: ["/account", "/benvenuto"] },
+  { href: "/preferenze", label: "Preferenze", icon: "⚙️", also: ["/benvenuto"] },
 ];
 
 function isActive(path: string, href: string, also: string[] = []) {
