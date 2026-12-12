@@ -6,6 +6,8 @@ import { Suspense } from "react";
 import { HeaderInner, SiteHeader, TabBar, TabBarInner } from "@/components/nav";
 import { AccountSync } from "@/components/account-sync";
 import { Toaster } from "@/components/toast";
+import { PeopleLoader } from "@/components/people-loader";
+import { UpdateChecker } from "@/components/update-checker";
 import { SiteFooter } from "@/components/footer";
 import { THEME_SCRIPT } from "@/lib/theme";
 
@@ -65,6 +67,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <SiteFooter />
         <AccountSync />
         <Toaster />
+        <PeopleLoader />
+        <UpdateChecker />
         <Suspense fallback={<TabBarInner path="" />}>
           <TabBar />
         </Suspense>

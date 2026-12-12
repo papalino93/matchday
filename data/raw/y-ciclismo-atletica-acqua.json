@@ -6,19 +6,19 @@
       "id": "grandi-giri-donne",
       "name": "Grandi giri femminili · Giro Women, Tour Femmes",
       "sportId": "ciclismo",
-      "tier": 1
+      "tier": 2
     },
     {
       "id": "mondiali-pista",
       "name": "Mondiali di ciclismo su pista",
       "sportId": "ciclismo",
-      "tier": 2
+      "tier": 3
     },
     {
       "id": "mondiali-ciclocross",
       "name": "Mondiali di ciclocross",
       "sportId": "ciclismo",
-      "tier": 2
+      "tier": 3
     },
     {
       "id": "europei-atletica-indoor",

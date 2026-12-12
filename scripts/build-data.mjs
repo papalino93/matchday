@@ -119,6 +119,7 @@ const fixComp = (c) => {
 };
 
 let total = 0;
+const peopleRaw = [];
 for (const f of files) {
   let data;
   try {
@@ -131,6 +132,7 @@ for (const f of files) {
     if (c.sportId) c.sportId = fixSport(c.sportId);
     if (!compIds.has(c.id) && c.id && c.name) newComps.set(c.id, { id: c.id, name: c.name, sportId: c.sportId ?? null, tier: [1, 2, 3].includes(c.tier) ? c.tier : 1, ...(c.short ? { short: c.short } : {}) });
   }
+  for (const r of data.people ?? []) peopleRaw.push({ ...r, _file: f });
   for (const r of data.events ?? []) {
     total++;
     if (r.sportId) r.sportId = fixSport(r.sportId);
@@ -178,6 +180,49 @@ for (const f of files) {
     if (!prev || JSON.stringify(ev).length > JSON.stringify(prev).length) events.set(id, ev);
   }
 }
+
+/* ---------- Persone (database atleti esteso, caricato solo quando serve) ---------- */
+const people = new Map();
+const catalogAthleteByName = new Map([...newAthletes.values()].map((a) => [norm(a.name), a.id]));
+for (const r of peopleRaw) {
+  const name = String(r.name ?? "").trim();
+  const sport = fixSport(r.sportId ?? "");
+  if (!name || !sportIds.has(sport)) {
+    warnings.push(`${r._file}: persona scartata (nome o sport non valido): ${name || "?"} / ${r.sportId}`);
+    continue;
+  }
+  const n = norm(name);
+  const id = athleteByName.get(n) ?? catalogAthleteByName.get(n) ?? (people.has(slug(name)) && people.get(slug(name)).sportId !== sport ? `${slug(name)}-${sport}` : slug(name));
+  const teamIdsOf = [];
+  const clubs = [];
+  for (const tn of r.teams ?? []) {
+    if (!tn) continue;
+    const tid = teamByKey.get(`${sport}|${teamKey(tn)}`);
+    if (tid) teamIdsOf.push(tid);
+    else clubs.push(String(tn).trim());
+  }
+  const comps = (r.competitions ?? []).map(fixComp).filter((c) => compIds.has(c) || newComps.has(c));
+  const prevP = people.get(id);
+  const merged = {
+    id,
+    name: prevP?.name ?? name,
+    sportId: sport,
+    italian: r.italian !== false,
+    ...(r.role || prevP?.role ? { role: String(prevP?.role ?? r.role).slice(0, 60) } : {}),
+    ...(r.born || prevP?.born ? { born: Number(prevP?.born ?? r.born) || undefined } : {}),
+  };
+  const allTeams = [...new Set([...(prevP?.teamIds ?? []), ...teamIdsOf])];
+  const allClubs = [...new Set([...(prevP?.clubs ?? []), ...clubs])].slice(0, 3);
+  const allComps = [...new Set([...(prevP?.compIds ?? []), ...comps])];
+  if (allTeams.length) merged.teamIds = allTeams;
+  if (allClubs.length) merged.clubs = allClubs;
+  if (allComps.length) merged.compIds = allComps;
+  if (!merged.born) delete merged.born;
+  people.set(id, merged);
+}
+const peopleList = [...people.values()].sort((a, b) => a.name.localeCompare(b.name, "it"));
+writeFileSync(join(ROOT, "data/people.json"), JSON.stringify(peopleList) + "\n");
+console.log(`Persone: ${peopleList.length} (con squadre: ${peopleList.filter((x) => x.teamIds).length}, con competizioni: ${peopleList.filter((x) => x.compIds).length})`);
 
 const list = [...events.values()].sort((a, b) => a.start.localeCompare(b.start));
 const dates = list.map((e) => e.start.slice(0, 10)).sort();

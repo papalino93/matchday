@@ -1,0 +1,489 @@
+{
+  "generatedAt": "2026-12-12T23:00:00+01:00",
+  "notes": "Grandi momenti per sport (13/12/2026-12/12/2027) che mancavano nel calendario. Orari NFL convertiti da ET (+6 ore): sono le fasce orarie ufficiali dei network USA, le partite saranno note solo a fine regular season. LACUNE (date non ancora ufficiali, nessun evento inserito): NBA Finals 2027 (solo 'giugno'), Stanley Cup Final 2027, World Series 2027 (contratto collettivo MLB scaduto il 1/12/2026, possibile serrata), Final Four della Champions League di volley maschile (sede non annunciata) e femminile (Istanbul, Ülker Arena, data non annunciata), finali scudetto SuperLega/A1/LBA, Final Four di Champions League di pallanuoto, Finals di Billie Jean King Cup 2027 (Shenzhen, date non annunciate), finale IPL 2027. Indy 500 e 24 Ore di Le Mans non inseriti: nel catalogo non esiste uno sport adatto (automobilismo/endurance).",
+  "newCompetitions": [
+    {
+      "id": "playoff-nfl",
+      "name": "NFL · Playoff",
+      "sportId": "football-americano",
+      "tier": 2,
+      "short": "Playoff NFL"
+    },
+    {
+      "id": "super-bowl",
+      "name": "Super Bowl",
+      "sportId": "football-americano",
+      "tier": 2
+    },
+    {
+      "id": "supercoppa-uefa",
+      "name": "Supercoppa UEFA",
+      "sportId": "calcio",
+      "tier": 2
+    },
+    {
+      "id": "laver-cup",
+      "name": "Laver Cup",
+      "sportId": "tennis",
+      "tier": 2
+    },
+    {
+      "id": "mlb-all-star-game",
+      "name": "MLB · All-Star Game",
+      "sportId": "baseball",
+      "tier": 2,
+      "short": "All-Star MLB"
+    }
+  ],
+  "events": [
+    {
+      "sportId": "football-americano",
+      "competitionId": "playoff-nfl",
+      "date": "2027-01-16",
+      "time": "22:30",
+      "title": "Playoff NFL: Wild Card Weekend, sabato",
+      "home": null,
+      "away": null,
+      "phase": "Wild Card · 1ª giornata",
+      "venue": "Stadi delle squadre meglio classificate (da definire)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Si aprono i playoff NFL: 12 squadre si giocano l'accesso al turno divisionale, mentre le due prime teste di serie riposano. Sabato due partite, la prima alle 16:30 di New York.",
+      "sources": [
+        {
+          "label": "Paramount+ – NFL playoff schedule 2026-27",
+          "url": "https://www.paramountplus.com/shows/nfl-on-cbs/news/1011004/nfl-playoff-schedule"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "football-americano",
+      "competitionId": "playoff-nfl",
+      "date": "2027-01-17",
+      "time": "19:00",
+      "title": "Playoff NFL: Wild Card Weekend, domenica",
+      "home": null,
+      "away": null,
+      "phase": "Wild Card · 2ª giornata",
+      "venue": "Stadi delle squadre meglio classificate (da definire)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Domenica di Wild Card con tre partite in serie, dalle 13 di New York fino al serale delle 20:15 (le 2:15 italiane).",
+      "sources": [
+        {
+          "label": "Paramount+ – NFL playoff schedule 2026-27",
+          "url": "https://www.paramountplus.com/shows/nfl-on-cbs/news/1011004/nfl-playoff-schedule"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "football-americano",
+      "competitionId": "playoff-nfl",
+      "date": "2027-01-19",
+      "time": "02:15",
+      "title": "Playoff NFL: Wild Card, il Monday Night",
+      "home": null,
+      "away": null,
+      "phase": "Wild Card · 3ª giornata",
+      "venue": "Stadi delle squadre meglio classificate (da definire)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "L'ultima partita del turno Wild Card si gioca lunedì 18 gennaio alle 20:15 di New York, nella notte italiana.",
+      "sources": [
+        {
+          "label": "Paramount+ – NFL playoff schedule 2026-27",
+          "url": "https://www.paramountplus.com/shows/nfl-on-cbs/news/1011004/nfl-playoff-schedule"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "football-americano",
+      "competitionId": "playoff-nfl",
+      "date": "2027-01-23",
+      "time": "22:30",
+      "title": "Playoff NFL: Divisional Round, sabato",
+      "home": null,
+      "away": null,
+      "phase": "Divisional · 1ª giornata",
+      "venue": "Stadi delle squadre meglio classificate (da definire)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Le otto squadre rimaste, con le teste di serie numero uno al debutto, si giocano l'accesso alle finali di conference. Sabato due partite, la seconda nella notte italiana.",
+      "sources": [
+        {
+          "label": "Paramount+ – NFL playoff schedule 2026-27",
+          "url": "https://www.paramountplus.com/shows/nfl-on-cbs/news/1011004/nfl-playoff-schedule"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "football-americano",
+      "competitionId": "playoff-nfl",
+      "date": "2027-01-24",
+      "time": "21:00",
+      "title": "Playoff NFL: Divisional Round, domenica",
+      "home": null,
+      "away": null,
+      "phase": "Divisional · 2ª giornata",
+      "venue": "Stadi delle squadre meglio classificate (da definire)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Seconda giornata del turno divisionale: due partite, alle 15 e alle 18:30 di New York.",
+      "sources": [
+        {
+          "label": "Paramount+ – NFL playoff schedule 2026-27",
+          "url": "https://www.paramountplus.com/shows/nfl-on-cbs/news/1011004/nfl-playoff-schedule"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "football-americano",
+      "competitionId": "playoff-nfl",
+      "date": "2027-01-31",
+      "time": "21:00",
+      "title": "NFC Championship Game",
+      "home": null,
+      "away": null,
+      "phase": "Finale di conference",
+      "venue": "Stadi delle squadre meglio classificate (da definire)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "La finale della NFC assegna il primo posto al Super Bowl LXI di Inglewood: si gioca in casa della squadra meglio classificata, in diretta Fox negli Stati Uniti.",
+      "sources": [
+        {
+          "label": "Paramount+ – NFL playoff schedule 2026-27",
+          "url": "https://www.paramountplus.com/shows/nfl-on-cbs/news/1011004/nfl-playoff-schedule"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "football-americano",
+      "competitionId": "playoff-nfl",
+      "date": "2027-02-01",
+      "time": "00:30",
+      "title": "AFC Championship Game",
+      "home": null,
+      "away": null,
+      "phase": "Finale di conference",
+      "venue": "Stadi delle squadre meglio classificate (da definire)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "La finale della AFC, domenica 31 gennaio alle 18:30 di New York, decide l'altra squadra del Super Bowl LXI.",
+      "sources": [
+        {
+          "label": "Paramount+ – NFL playoff schedule 2026-27",
+          "url": "https://www.paramountplus.com/shows/nfl-on-cbs/news/1011004/nfl-playoff-schedule"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "football-americano",
+      "competitionId": "super-bowl",
+      "date": "2027-02-15",
+      "time": "00:30",
+      "title": "Super Bowl LXI",
+      "home": null,
+      "away": null,
+      "phase": "Finale",
+      "venue": "SoFi Stadium, Inglewood (Los Angeles)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "La finale NFL torna al SoFi Stadium cinque anni dopo il Super Bowl LVI, per la prima volta in diretta su ESPN e ABC negli Stati Uniti. Calcio d'inizio alle 18:30 di New York, le 00:30 italiane di lunedì 15 febbraio.",
+      "sources": [
+        {
+          "label": "NFL.com – Super Bowl LXI, event info",
+          "url": "https://www.nfl.com/news/super-bowl-lxi-event-info-overview"
+        },
+        {
+          "label": "Paramount+ – NFL playoff schedule 2026-27",
+          "url": "https://www.paramountplus.com/shows/nfl-on-cbs/news/1011004/nfl-playoff-schedule"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "supercoppa-uefa",
+      "date": "2027-08-11",
+      "time": null,
+      "timeTbd": true,
+      "title": "Supercoppa UEFA 2027",
+      "home": null,
+      "away": null,
+      "phase": "Finale",
+      "venue": "Johan Cruyff ArenA, Amsterdam",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "La vincitrice della Champions League 2026-27 sfida quella dell'Europa League nella prima Supercoppa a gara secca mai giocata ad Amsterdam. Orario da ufficializzare.",
+      "sources": [
+        {
+          "label": "UEFA – sedi della Supercoppa 2027 e 2028",
+          "url": "https://www.uefa.com/uefasupercup/news/02a9-2198b459d375-97fdf1034979-1000--2027-and-2028-super-cup-venues-confirmed/"
+        },
+        {
+          "label": "Flashscore – Amsterdam ospita la Supercoppa 2027",
+          "url": "https://www.flashscore.com/news/ajax-s-johan-cruyff-arena-selected-to-host-2027-uefa-super-cup/IFuL0wjJ/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "laver-cup",
+      "date": "2027-09-24",
+      "time": null,
+      "timeTbd": true,
+      "title": "Laver Cup 2027: prima giornata",
+      "home": null,
+      "away": null,
+      "phase": "1ª giornata",
+      "venue": "Intuit Dome, Inglewood (Los Angeles)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Al via la decima edizione della Laver Cup, la sfida a squadre tra Team Europe e Team World ideata da Roger Federer: tre giorni all'Intuit Dome di Los Angeles.",
+      "sources": [
+        {
+          "label": "Laver Cup – Los Angeles ospita la 10ª edizione",
+          "url": "https://lavercup.com/news/2026/06/17/los-angeles-named-host-city-for-10th-edition-of-laver-cup-in-2027"
+        },
+        {
+          "label": "ATP Tour – Laver Cup 2027 a Los Angeles",
+          "url": "https://www.atptour.com/en/news/laver-cup-2027-los-angeles"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "laver-cup",
+      "date": "2027-09-26",
+      "time": null,
+      "timeTbd": true,
+      "title": "Laver Cup 2027: giornata finale",
+      "home": null,
+      "away": null,
+      "phase": "3ª giornata",
+      "venue": "Intuit Dome, Inglewood (Los Angeles)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata della Laver Cup di Los Angeles: i match della domenica valgono più punti e di solito decidono chi alza il trofeo.",
+      "sources": [
+        {
+          "label": "Laver Cup – Los Angeles ospita la 10ª edizione",
+          "url": "https://lavercup.com/news/2026/06/17/los-angeles-named-host-city-for-10th-edition-of-laver-cup-in-2027"
+        },
+        {
+          "label": "ATP Tour – Laver Cup 2027 a Los Angeles",
+          "url": "https://www.atptour.com/en/news/laver-cup-2027-los-angeles"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "baseball",
+      "competitionId": "mlb-all-star-game",
+      "date": "2027-07-13",
+      "time": null,
+      "timeTbd": true,
+      "title": "MLB All-Star Game 2027",
+      "home": null,
+      "away": null,
+      "phase": "All-Star Game · Chicago",
+      "venue": "Wrigley Field, Chicago",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Wrigley Field ospita la partita delle stelle per la quarta volta, record tra gli stadi in attività; il giorno prima c'è l'Home Run Derby. In Italia si gioca nella notte tra il 13 e il 14 luglio, ma la stagione 2027 è a rischio per lo scontro sul contratto collettivo.",
+      "sources": [
+        {
+          "label": "MLB.com – calendario 2027",
+          "url": "https://www.mlb.com/news/mlb-2027-schedule-released"
+        },
+        {
+          "label": "ESPN – stagione 2027 e incognita contrattuale",
+          "url": "https://www.espn.com/mlb/story/_/id/49378324/mlb-set-earliest-opening-day-2027-there-season"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "rugby",
+      "competitionId": "challenge-cup-rugby",
+      "date": "2027-05-21",
+      "time": null,
+      "timeTbd": true,
+      "title": "Finale di Challenge Cup",
+      "home": null,
+      "away": null,
+      "phase": "Finale",
+      "venue": "OL Stadium, Décines-Charpieu (Lione)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "La finale della seconda coppa europea, il torneo in cui giocano Benetton e Zebre, apre il weekend delle finali EPCR di Lione: il giorno dopo, nello stesso stadio, la finale di Champions Cup.",
+      "sources": [
+        {
+          "label": "Irish Rugby – Lione ospita le finali EPCR 2027",
+          "url": "https://www.irishrugby.ie/2026/02/27/lyon-to-host-2027-epcr-finals-with-pool-stages-starting-in-october/amp"
+        },
+        {
+          "label": "Planet Rugby – sede delle finali 2027",
+          "url": "https://www.planetrugby.com/news/epcr-confirms-host-city-for-2027-champions-cup-and-challenge-cup-finals"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "short-track",
+      "competitionId": "europei-short-track",
+      "date": "2027-01-15",
+      "time": null,
+      "timeTbd": true,
+      "title": "Europei di short track: prima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Dresda",
+      "venue": "Dresda (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Si aprono a Dresda gli Europei di short track, tre giorni di gare su 500, 1000 e 1500 metri e staffette, con la Nazionale italiana in gara.",
+      "sources": [
+        {
+          "label": "ISU – calendario short track 2026/27",
+          "url": "https://isu-skating.com/news/isu-short-track-event-calendar-202627/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "short-track",
+      "competitionId": "europei-short-track",
+      "date": "2027-01-17",
+      "time": null,
+      "timeTbd": true,
+      "title": "Europei di short track: finali",
+      "home": null,
+      "away": null,
+      "phase": "Dresda",
+      "venue": "Dresda (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata degli Europei di Dresda con le finali delle distanze conclusive e delle staffette.",
+      "sources": [
+        {
+          "label": "ISU – calendario short track 2026/27",
+          "url": "https://isu-skating.com/news/isu-short-track-event-calendar-202627/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "europei-ciclismo",
+      "date": "2027-09-28",
+      "time": null,
+      "timeTbd": true,
+      "title": "Europei di ciclismo su strada: al via",
+      "home": null,
+      "away": null,
+      "phase": "Silkeborg",
+      "venue": "Silkeborg (Danimarca)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "La Danimarca ritrova gli Europei su strada dieci anni dopo Herning 2017: si comincia con le cronometro a Silkeborg. Programma giorno per giorno non ancora pubblicato.",
+      "sources": [
+        {
+          "label": "Sky Sport – Europei 2027 in Danimarca",
+          "url": "https://sport.sky.it/ciclismo/2026/11/11/europei-ciclismo-2027-danimarca-news"
+        },
+        {
+          "label": "Cyclingnews – Denmark host of 2027 Euros",
+          "url": "https://www.cyclingnews.com/pro-cycling/racing/denmark-announced-as-host-of-2027-uec-road-european-championships/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "europei-ciclismo",
+      "date": "2027-10-03",
+      "time": null,
+      "timeTbd": true,
+      "title": "Europei di ciclismo su strada: ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Herning",
+      "venue": "Herning (Danimarca)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Si chiudono a Herning gli Europei su strada, che assegnano 14 titoli tra cronometro e prove in linea; il calendario delle singole gare non è ancora ufficiale.",
+      "sources": [
+        {
+          "label": "Sky Sport – Europei 2027 in Danimarca",
+          "url": "https://sport.sky.it/ciclismo/2026/11/11/europei-ciclismo-2027-danimarca-news"
+        },
+        {
+          "label": "Cyclingnews – Denmark host of 2027 Euros",
+          "url": "https://www.cyclingnews.com/pro-cycling/racing/denmark-announced-as-host-of-2027-uec-road-european-championships/"
+        }
+      ],
+      "result": null
+    }
+  ]
+}

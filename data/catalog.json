@@ -166,19 +166,19 @@
    "id": "grandi-giri-donne",
    "name": "Grandi giri femminili · Giro Women, Tour Femmes",
    "sportId": "ciclismo",
-   "tier": 1
+   "tier": 2
   },
   {
    "id": "mondiali-pista",
    "name": "Mondiali di ciclismo su pista",
    "sportId": "ciclismo",
-   "tier": 2
+   "tier": 3
   },
   {
    "id": "mondiali-ciclocross",
    "name": "Mondiali di ciclocross",
    "sportId": "ciclismo",
-   "tier": 2
+   "tier": 3
   },
   {
    "id": "europei-atletica-indoor",
@@ -191,6 +191,38 @@
    "name": "Maratone major",
    "sportId": "atletica",
    "tier": 1
+  },
+  {
+   "id": "playoff-nfl",
+   "name": "NFL · Playoff",
+   "sportId": "football-americano",
+   "tier": 2,
+   "short": "Playoff NFL"
+  },
+  {
+   "id": "super-bowl",
+   "name": "Super Bowl",
+   "sportId": "football-americano",
+   "tier": 2
+  },
+  {
+   "id": "supercoppa-uefa",
+   "name": "Supercoppa UEFA",
+   "sportId": "calcio",
+   "tier": 2
+  },
+  {
+   "id": "laver-cup",
+   "name": "Laver Cup",
+   "sportId": "tennis",
+   "tier": 2
+  },
+  {
+   "id": "mlb-all-star-game",
+   "name": "MLB · All-Star Game",
+   "sportId": "baseball",
+   "tier": 2,
+   "short": "All-Star MLB"
   },
   {
    "id": "cdm-sci-alpinismo",
@@ -238,7 +270,7 @@
    "id": "open-italia-golf",
    "name": "Open d'Italia di golf",
    "sportId": "golf",
-   "tier": 1
+   "tier": 2
   },
   {
    "id": "dp-world-tour",
@@ -328,7 +360,7 @@
    "id": "sei-nazioni-femminile",
    "name": "Sei Nazioni femminile",
    "sportId": "rugby",
-   "tier": 1
+   "tier": 2
   }
  ],
  "teams": [

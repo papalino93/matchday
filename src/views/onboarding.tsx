@@ -35,7 +35,7 @@ export function OnboardingView() {
       <span className="text-xl w-7 text-center" aria-hidden>{s.emoji}</span>
       <span className="flex-1 min-w-[110px] font-semibold">{s.name}</span>
       <LevelPicker name={s.name} value={sportPref(prefs, s.id).level}
-        onChange={(level) => update((p) => ({ ...p, sports: { ...p.sports, [s.id]: { ...sportPref(p, s.id), level } } }))} />
+        onChange={(level) => update((p) => ({ ...p, sports: { ...p.sports, [s.id]: { ...sportPref(p, s.id), level, ...(level === "big" ? { minTier: 2 as const } : {}) } } }))} />
     </li>
   );
 

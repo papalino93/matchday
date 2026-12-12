@@ -1,10 +1,11 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import type { Competition, Sport } from "@/lib/types";
 import { OTHER_SPORTS, SPORTS, TOP_SPORTS, sportOf } from "@/data/sports";
 import { competitionsOfSport, COMPETITIONS } from "@/data/competitions";
-import { ATHLETES, TEAMS } from "@/data/entities";
+import { ATHLETES, TEAM_BY_ID, TEAMS } from "@/data/entities";
+import { allPeople, loadPeople, peopleReady } from "@/lib/people";
 import { defaultSportPref, sportPref, type Level, type Prefs, type SportPref } from "@/lib/prefs";
 import { toggleIn, usePrefs } from "@/lib/store";
 import { tierIcon, tierLabel } from "./ui";
@@ -109,7 +110,7 @@ export function SportRow({ sport, defaultOpen = false }: { sport: Sport; default
             <span> · {open ? "chiudi" : "dettagli"}</span>
           </span>
         </button>
-        <LevelPicker value={sp.level} name={sport.name} onChange={(level) => update((p) => setSport(p, sport.id, { level }))} />
+        <LevelPicker value={sp.level} name={sport.name} onChange={(level) => update((p) => setSport(p, sport.id, level === "big" ? { level, minTier: 2 } : { level }))} />
       </div>
       {open && (
         <div className="pb-4 sm:pl-10 space-y-3">
@@ -294,6 +295,27 @@ interface FavItem { id: string; kind: FavKind; name: string; sub: string; emoji:
 
 const CAT_LABEL = { maschile: "", femminile: " · femminile", giovanile: " · giovanile" } as const;
 
+/** Le persone del database esteso, con ruolo e squadra per riconoscerle. */
+function personItems(): FavItem[] {
+  return allPeople().map((x) => {
+    const teams = (x.teamIds ?? []).map((id) => TEAM_BY_ID[id]?.name).filter(Boolean) as string[];
+    const where = [...teams, ...(x.clubs ?? [])].slice(0, 2).join(", ");
+    return {
+      id: x.id, kind: "athlete" as const, name: x.name, emoji: sportOf(x.sportId).emoji,
+      sub: [sportOf(x.sportId).name, x.role, where, x.italian ? "🇮🇹" : ""].filter(Boolean).join(" · "),
+    };
+  });
+}
+
+/** Prima chi inizia con quello che hai scritto, poi chi lo contiene. */
+function rank(it: FavItem, nq: string): number {
+  const n = norm(it.name);
+  if (n.startsWith(nq)) return 0;
+  if (n.split(/[\s-]+/).some((w) => w.startsWith(nq))) return 1;
+  if (n.includes(nq)) return 2;
+  return 3;
+}
+
 export function allFavItems(): FavItem[] {
   return [
     ...TEAMS.map((t) => ({ id: t.id, kind: "team" as const, name: t.name, sub: `${sportOf(t.sportId).name}${CAT_LABEL[t.category]}${t.italyNational ? " · Nazionale" : ""}`, emoji: sportOf(t.sportId).emoji })),
@@ -323,11 +345,30 @@ export function FavoritesPicker() {
   const [prefs, update] = usePrefs();
   const [q, setQ] = useState("");
   const [kind, setKind] = useState<FavKind | "all">("all");
-  const items = useMemo(() => allFavItems(), []);
+  const [peopleOn, setPeopleOn] = useState(peopleReady());
+  useEffect(() => {
+    if (!peopleReady()) loadPeople().then(() => setPeopleOn(true));
+  }, []);
+  const items = useMemo(() => {
+    const base = allFavItems();
+    if (!peopleOn) return base;
+    const people = personItems();
+    const known = new Set(people.map((x) => x.id));
+    // le schede del database esteso sostituiscono quelle brevi (hanno ruolo e squadra)
+    return [...base.filter((it) => !(it.kind === "athlete" && known.has(it.id))), ...people];
+  }, [peopleOn]);
+  const staticAthletes = useMemo(() => new Set(ATHLETES.map((a) => a.id)), []);
   const nq = norm(q.trim());
   const results = nq
-    ? items.filter((it) => (kind === "all" || it.kind === kind) && (norm(it.name).includes(nq) || norm(it.sub).includes(nq))).slice(0, 30)
-    : items.filter((it) => (kind === "all" ? SUGGESTED.includes(it.id) : it.kind === kind)).slice(0, kind === "all" ? 16 : 60);
+    ? items
+        .filter((it) => (kind === "all" || it.kind === kind) && (norm(it.name).includes(nq) || (nq.length >= 3 && norm(it.sub).includes(nq))))
+        .map((it) => [it, rank(it, nq) + (it.kind === "athlete" ? 0.5 : 0)] as const)
+        .sort((a, b) => a[1] - b[1])
+        .map(([it]) => it)
+        .slice(0, 40)
+    : kind === "athlete"
+      ? items.filter((it) => it.kind === "athlete" && staticAthletes.has(it.id)).slice(0, 60)
+      : items.filter((it) => (kind === "all" ? SUGGESTED.includes(it.id) : it.kind === kind)).slice(0, kind === "all" ? 16 : 60);
   const chosen = items.filter((it) => isFav(prefs, it));
 
   return (
@@ -396,7 +437,7 @@ export function FavoritesPicker() {
         })}
       </ul>
       )}
-      {nq && !results.length && <p className="text-sm text-muted mt-3">Nessun risultato per «{q}». Il catalogo cresce con i dati: riprova più avanti.</p>}
+      {nq && !results.length && <p className="text-sm text-muted mt-3">{peopleOn ? <>Nessun risultato per «{q}». Prova con il solo cognome o con il nome della squadra.</> : "Sto caricando l'elenco completo degli atleti…"}</p>}
     </div>
   );
 }

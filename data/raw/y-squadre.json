@@ -24,7 +24,7 @@
       "id": "sei-nazioni-femminile",
       "name": "Sei Nazioni femminile",
       "sportId": "rugby",
-      "tier": 1
+      "tier": 2
     }
   ],
   "events": [
@@ -4670,7 +4670,7 @@
       "athletes": [],
       "italians": false,
       "italyNational": false,
-      "tier": null,
+      "tier": 2,
       "tv": [],
       "description": "76ª edizione dell'All-Star Game, atto conclusivo del weekend delle stelle di Phoenix (19-21 febbraio). In Italia si giocherà nella notte tra il 21 e il 22 febbraio; orario da comunicare.",
       "sources": [

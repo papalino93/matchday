@@ -1,7 +1,7 @@
 import type { SportEvent } from "./types";
 import { sportOf } from "@/data/sports";
 import { competitionOf } from "@/data/competitions";
-import { eventTier, type Prefs, matchReason } from "./prefs";
+import { eventTier, isYouthEvent, type Prefs, matchReason } from "./prefs";
 import { longDate } from "./time";
 import { hotReason } from "./hot";
 import { statusOf, timeLabel } from "./events";
@@ -16,6 +16,8 @@ export function weight(p: Prefs, e: SportEvent): number {
   if (e.italians) w += 5;
   if (e.laQual) w += 8;
   if (hotReason(e)) w += 30;
+  // una partita di campionato giovanile non è mai il momento clou della giornata
+  if (isYouthEvent(e) && !hotReason(e)) w -= 40;
   if (isFinal(e)) w += e.italians || r === "italy" ? 40 : 15;
   return w;
 }

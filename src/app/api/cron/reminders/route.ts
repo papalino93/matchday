@@ -7,6 +7,7 @@ import { competitionOf } from "@/data/competitions";
 import { sportOf } from "@/data/sports";
 import { defaultPrefs, matchReason, type Prefs } from "@/lib/prefs";
 import { dayKey, hhmm } from "@/lib/time";
+import { loadPeople } from "@/lib/people";
 
 const romeHour = (t: number) =>
   Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Rome", hour: "2-digit", hourCycle: "h23" }).format(t));
@@ -44,6 +45,7 @@ export async function GET() {
     on conflict (key) do update set window_start = now(), count = rate_limits.count + 1
     where rate_limits.window_start < now() - interval '8 minutes' returning key`) as unknown[];
   if (!lock.length) return NextResponse.json({ ok: true, skipped: true });
+  await loadPeople(); // chi segue un giocatore riceve gli avvisi delle partite delle sue squadre
 
   const users = (await db`select u.id, u.telegram_id, u.telegram_notify, u.prefs,
       exists(select 1 from push_subscriptions p where p.user_id = u.id) as has_push

@@ -2,6 +2,7 @@ import type { SportEvent, Tier } from "./types";
 import { competitionOf } from "@/data/competitions";
 import { TEAM_BY_ID } from "@/data/entities";
 import { hotReason } from "./hot";
+import { followedPersonFor } from "./people";
 
 export type Level = "always" | "big" | "never";
 
@@ -48,7 +49,7 @@ const POPULAR = new Set([
   "atletica", "nuoto", "biathlon",
 ]);
 
-export const DEFAULT_SPORT_PREF: SportPref = { level: "big", minTier: 2, italiansOnly: false };
+export const DEFAULT_SPORT_PREF: SportPref = { level: "big", minTier: 3, italiansOnly: false };
 
 export function defaultSportPref(sportId: string): SportPref {
   return POPULAR.has(sportId)
@@ -103,6 +104,7 @@ export function matchReason(p: Prefs, e: SportEvent): MatchReason | null {
   if (e.awayId && p.teams.includes(e.awayId)) return "team";
   if (p.teams.some((id) => TEAM_BY_ID[id]?.allEvents && TEAM_BY_ID[id].sportId === e.sportId)) return "team";
   if (e.athleteIds?.some((a) => p.athletes.includes(a))) return "athlete";
+  if (followedPersonFor(p.athletes, e)) return "athlete";
   if (p.favCompetitions.includes(e.competitionId)) return "competition";
   if (p.reminders.includes(e.id)) return "reminder";
   if (p.italyNational && isItalyNational(e) && (p.italyYouth || !isYouthEvent(e))) return "italy";
@@ -119,6 +121,8 @@ export function matchReason(p: Prefs, e: SportEvent): MatchReason | null {
   }
   if (sp.level === "never") return null;
   if (sp.italiansOnly && !e.italians) return null;
+  // campionati giovanili (Primavera, Under…): solo se li scegli tu, non con «Sempre»
+  if (isYouthEvent(e) && eventTier(e) < 2) return null;
   if (sp.level === "always") return "always";
   return eventTier(e) >= sp.minTier ? "big" : null;
 }

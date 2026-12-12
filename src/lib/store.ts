@@ -53,6 +53,13 @@ export function setPrefs(next: Prefs, opts: { silent?: boolean; at?: number } = 
   if (!opts.silent) onChange?.(next);
 }
 
+/** Ridisegna chi usa le preferenze senza cambiarle (es. quando arriva il database degli atleti). */
+export function refreshPrefsView() {
+  if (!cache) return;
+  cache = { ...cache };
+  listeners.forEach((l) => l());
+}
+
 export function updatePrefs(fn: (p: Prefs) => Prefs) {
   setPrefs(fn(read()));
 }
