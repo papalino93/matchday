@@ -17,6 +17,7 @@ const FAQ: [string, string][] = [
   ["Cos'è la modalità no-spoiler?", "Se la attivi nelle preferenze, i risultati restano coperti finché non tocchi «Mostra risultato»: comodo se guardi le partite in differita."],
   ["Cosa trovo in «Grandi eventi»?", "Una pagina per ogni grande appuntamento dei prossimi mesi (Mondiali, Europei, Slam, grandi giri, Sei Nazioni…) con il programma giorno per giorno, gli italiani da seguire e dove vederlo. Per Los Angeles 2028 c'è una pagina dedicata."],
   ["Posso installarla come app?", "Sì. Su iPhone apri il sito in Safari o in Chrome, tocca Condividi e poi «Aggiungi alla schermata Home». Su Android, in Chrome, tocca il menu ⋮ e «Installa app». Così ricevi anche le notifiche dei promemoria."],
+  ["Posso usare il sito in chiaro?", "Sì. In alto a destra tocca il sole per il tema chiaro, la luna per quello scuro, il cerchio per Automatico: di giorno è chiaro, dal tramonto passa allo scuro (e resta scuro se il telefono è in modalità scura). Lo trovi anche in Preferenze, sotto Opzioni."],
   ["Devo registrarmi?", "No: le preferenze si salvano sul dispositivo. Con l'accesso (Telegram o codice via email, senza password) le ritrovi su telefono, PC e app installata, e attivi i promemoria. Su ogni dispositivo entri con la stessa email."],
 ];
 

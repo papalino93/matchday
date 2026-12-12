@@ -1,6 +1,7 @@
 "use client";
 
 import { useSyncExternalStore, type ReactNode } from "react";
+import { showToast } from "@/components/toast";
 import { readThemeChoice, setThemeChoice, subscribeTheme, type ThemeChoice } from "@/lib/theme";
 
 const OPTIONS: { v: ThemeChoice; label: string; icon: ReactNode }[] = [
@@ -35,6 +36,12 @@ const OPTIONS: { v: ThemeChoice; label: string; icon: ReactNode }[] = [
   },
 ];
 
+const TOAST: Record<ThemeChoice, string> = {
+  light: "Tema chiaro",
+  dark: "Tema scuro",
+  auto: "Tema automatico: chiaro di giorno, scuro dal tramonto",
+};
+
 /** Selettore Chiaro / Scuro / Automatico: un tocco e il sito cambia. */
 export function ThemeSwitch({ withLabels = false, className = "" }: { withLabels?: boolean; className?: string }) {
   const choice = useSyncExternalStore(subscribeTheme, readThemeChoice, () => "auto" as ThemeChoice);
@@ -50,9 +57,12 @@ export function ThemeSwitch({ withLabels = false, className = "" }: { withLabels
             aria-checked={on}
             aria-label={withLabels ? undefined : `Tema ${o.label.toLowerCase()}`}
             title={o.label}
-            onClick={() => setThemeChoice(o.v)}
+            onClick={() => {
+              setThemeChoice(o.v);
+              if (!withLabels) showToast(TOAST[o.v]);
+            }}
             className={`inline-flex items-center justify-center gap-1.5 rounded-full transition-colors ${
-              withLabels ? "px-3.5 py-2 text-[13px] font-display font-semibold" : "size-8"
+              withLabels ? "px-3.5 py-2 text-[13px] font-display font-semibold" : "size-9 sm:size-8"
             } ${on ? "bg-fg text-bg" : "text-muted hover:text-fg"}`}
           >
             {o.icon}
