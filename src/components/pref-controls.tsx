@@ -77,7 +77,7 @@ export function SportRow({ sport, defaultOpen = false }: { sport: Sport; default
   const overrides = comps.filter((c) => prefs.competitions[c.id]).length;
 
   return (
-    <div id={`sport-${sport.id}`} className="border-t border-line first:border-t-0 scroll-mt-24">
+    <div id={`sport-${sport.id}`} className="border-t border-line first:border-t-0 scroll-mt-[calc(6rem+env(safe-area-inset-top))]">
       <div className="flex flex-wrap items-center gap-x-3 gap-y-2 py-3">
         <span className="text-xl w-7 text-center" aria-hidden>{sport.emoji}</span>
         <button type="button" onClick={() => setOpen(!open)} aria-expanded={open} className="flex-1 min-w-[120px] text-left">

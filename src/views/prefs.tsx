@@ -9,7 +9,7 @@ import { FavoritesPicker, SportList, Toggle } from "@/components/pref-controls";
 
 function Card({ id, title, intro, children }: { id: string; title: string; intro?: ReactNode; children: ReactNode }) {
   return (
-    <section id={id} aria-labelledby={`${id}-t`} className="scroll-mt-24 rounded-[var(--radius-card)] border border-line bg-navy-900/60 p-5 sm:p-7">
+    <section id={id} aria-labelledby={`${id}-t`} className="scroll-mt-[calc(6rem+env(safe-area-inset-top))] rounded-[var(--radius-card)] border border-line bg-navy-900/60 p-5 sm:p-7">
       <h2 id={`${id}-t`} className="text-xl sm:text-2xl font-black">{title}</h2>
       {intro && <p className="text-sm text-muted mt-1.5 mb-4 max-w-2xl leading-relaxed">{intro}</p>}
       <div className={intro ? "" : "mt-4"}>{children}</div>
@@ -112,7 +112,7 @@ export function PrefsView() {
         ricevere i promemoria.
       </p>
 
-      <nav aria-label="Sezioni" className="sticky top-16 z-20 -mx-4 px-4 sm:mx-0 sm:px-0 py-3 mt-4 bg-navy-950/85 backdrop-blur flex gap-2 overflow-x-auto scrollbar-none">
+      <nav aria-label="Sezioni" className="sticky top-[calc(4rem+env(safe-area-inset-top))] z-20 -mx-4 px-4 sm:mx-0 sm:px-0 py-3 mt-4 bg-navy-950/85 backdrop-blur flex gap-2 overflow-x-auto scrollbar-none">
         {SECTIONS.map(([id, l]) => (
           <a key={id} href={`#${id}`} className="shrink-0 rounded-full border border-line px-3.5 py-1.5 text-[13px] font-semibold text-muted hover:text-white">{l}</a>
         ))}

@@ -103,3 +103,9 @@
   min-width: 0;
 }
 
+
+/* iPhone in orizzontale / app installata: niente contenuti sotto notch e angoli arrotondati. */
+body {
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}

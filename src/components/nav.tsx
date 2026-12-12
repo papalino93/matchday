@@ -34,7 +34,7 @@ export function SiteHeader() {
 
 export function HeaderInner({ path }: { path: string }) {
   return (
-    <header className="sticky top-0 z-40 backdrop-blur-xl bg-navy-950/70 border-b border-line">
+    <header className="sticky top-0 z-40 backdrop-blur-xl bg-navy-950/80 border-b border-line pt-[env(safe-area-inset-top)]">
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
         <Link href="/" aria-label="matchday, vai a Oggi">
           <Logo />
