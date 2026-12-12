@@ -1,14 +1,15 @@
 "use client";
 
 import Link from "next/link";
-import { USING_DEMO, COVERAGE } from "@/data/events";
+import { COVERAGE } from "@/data/events";
 import { longDate } from "@/lib/time";
 
 export function DataNotice({ day }: { day?: string }) {
-  if (USING_DEMO)
+  if (day && COVERAGE.from && day < COVERAGE.from)
     return (
-      <p role="note" className="text-xs text-gold-hi/90 bg-gold/10 border border-gold/25 rounded-xl px-3 py-2 mt-4">
-        ⚠️ Dati dimostrativi: orari e partite sono di esempio, non reali.
+      <p role="note" className="text-xs text-muted bg-white/[0.04] border border-line rounded-xl px-3 py-2 mt-4">
+        Il calendario di matchday parte da {longDate(COVERAGE.from).toLowerCase()}: per i giorni precedenti non abbiamo
+        eventi.
       </p>
     );
   if (day && COVERAGE.to && day > COVERAGE.to)

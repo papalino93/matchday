@@ -96,9 +96,10 @@ export function Result({ e, now, className = "" }: { e: SportEvent; now: number;
           ev.stopPropagation();
           update((p) => ({ ...p, revealed: [...p.revealed.slice(-200), e.id] }));
         }}
-        className={`font-display font-bold text-[11px] text-muted bg-white/[0.06] hover:bg-white/10 px-2.5 py-1.5 rounded-lg ${className}`}
+        aria-label={`Mostra il risultato di ${e.title}`}
+        className={`font-display font-bold text-[11px] text-muted bg-white/[0.06] hover:bg-white/10 px-2.5 py-1.5 rounded-lg whitespace-nowrap ${className}`}
       >
-        👁 Mostra risultato
+        👁 Risultato
       </button>
     );
   if (isLongResult(e))

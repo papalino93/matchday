@@ -8,7 +8,8 @@ import { useNow } from "@/lib/clock";
 import { dayKey, daysBetween, longDate } from "@/lib/time";
 import { SPORTS } from "@/data/sports";
 import { eventsInRange } from "@/data/events";
-import { eventTier, sportPref } from "@/lib/prefs";
+import { sportPref } from "@/lib/prefs";
+import { competitionOf } from "@/data/competitions";
 import { EventRow } from "@/components/event-views";
 import { SectionTitle } from "@/components/ui";
 
@@ -32,8 +33,15 @@ export function OlympicsView() {
   const h = Math.floor((ms % 86400000) / 3600000);
   const m = Math.floor((ms % 3600000) / 60000);
   const summer = SPORTS.filter((s) => s.olympic === "summer");
+  // solo Mondiali ed Europei (fascia della competizione, non della singola finale), al massimo 2 per competizione
+  const perComp = new Map<string, number>();
   const road = eventsInRange(today, 366)
-    .filter((e) => eventTier(e) === 3 && SPORTS.find((s) => s.id === e.sportId)?.olympic === "summer")
+    .filter((e) => competitionOf(e.competitionId).tier === 3 && SPORTS.find((s) => s.id === e.sportId)?.olympic === "summer")
+    .filter((e) => {
+      const n = perComp.get(e.competitionId) ?? 0;
+      perComp.set(e.competitionId, n + 1);
+      return n < 2;
+    })
     .slice(0, 15);
   const followAll = () =>
     update((p) => {

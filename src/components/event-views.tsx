@@ -60,10 +60,10 @@ export function FeatureCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; no
       style={{ backgroundImage: "radial-gradient(500px 300px at 110% -20%, rgba(194,24,91,.55), transparent 60%), linear-gradient(160deg, rgba(255,255,255,.06), transparent)" }}
     >
       <div className="flex items-center justify-between gap-3">
-        <span className="tag flex items-center gap-2 min-w-0 truncate">
+        <span className="tag flex flex-wrap items-center gap-x-2 gap-y-1 min-w-0">
           {st === "live" ? <LiveBadge /> : st === "finished" ? "Concluso" : "In evidenza"} · {comp.short ?? comp.name}{e.phase && e.phase.length <= 24 ? ` · ${e.phase}` : ""}
         </span>
-        {matchReason(prefs, e) === "team" || matchReason(prefs, e) === "athlete" ? <span className="tag text-gold-hi">★ Preferito</span> : <Stars tier={eventTier(e)} className="text-sm" />}
+        {matchReason(prefs, e) === "team" || matchReason(prefs, e) === "athlete" ? <span className="tag text-gold-hi shrink-0">★ Preferito</span> : <Stars tier={eventTier(e)} className="text-sm shrink-0" />}
       </div>
 
       {isMatch ? (

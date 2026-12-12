@@ -1,23 +1,20 @@
 /**
- * Sorgente unica degli eventi. Se data/events.json contiene eventi reali
- * (raccolti dalle fonti e aggiornati ogni giorno) usa quelli, altrimenti
- * ricade sul palinsesto dimostrativo.
+ * Sorgente unica degli eventi: data/events.json, generato da scripts/build-data.mjs
+ * a partire dalle ricerche in data/raw (aggiornate ogni giorno).
  */
 import type { SportEvent } from "@/lib/types";
 import { addDays, dayKey } from "@/lib/time";
 import real from "../../data/events.json";
-import * as demo from "./demo";
 
 type RawEvent = Omit<SportEvent, "sources"> & { src?: number[] };
 const SOURCES = (real as unknown as { sources?: SportEvent["sources"] }).sources ?? [];
 const REAL: SportEvent[] = (real.events as unknown as RawEvent[]).map(({ src, ...e }) =>
   src ? { ...e, sources: src.map((i) => SOURCES![i]).filter(Boolean) } : e,
 );
-export const USING_DEMO = REAL.length === 0;
 export const DATA_UPDATED_AT: string | null = real.generatedAt;
 
 const byDay = new Map<string, SportEvent[]>();
-if (!USING_DEMO) {
+{
   for (const e of [...REAL].sort((a, b) => a.start.localeCompare(b.start))) {
     const k = dayKey(new Date(e.start));
     const list = byDay.get(k) ?? [];
@@ -27,7 +24,7 @@ if (!USING_DEMO) {
 }
 
 export function eventsOfDay(key: string): SportEvent[] {
-  return USING_DEMO ? demo.eventsOfDay(key) : (byDay.get(key) ?? []);
+  return byDay.get(key) ?? [];
 }
 
 export function eventsInRange(from: string, days: number): SportEvent[] {
@@ -37,7 +34,6 @@ export function eventsInRange(from: string, days: number): SportEvent[] {
 }
 
 export function eventById(id: string): SportEvent | undefined {
-  if (USING_DEMO) return demo.eventById(id);
   return REAL.find((e) => e.id === id);
 }
 
