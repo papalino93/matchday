@@ -6,6 +6,8 @@ import { longDate } from "./time";
 import { hotReason } from "./hot";
 import { statusOf, timeLabel } from "./events";
 
+const PRIORITY_SPORTS = new Set(["calcio", "tennis", "f1", "motogp", "sci-alpino", "ciclismo"]);
+
 /** Peso per scegliere l'evento principale della giornata. */
 export function weight(p: Prefs, e: SportEvent): number {
   const r = matchReason(p, e);
@@ -14,6 +16,8 @@ export function weight(p: Prefs, e: SportEvent): number {
   else if (r === "competition" || r === "italy") w += 60;
   else if (r) w += 20;
   if (e.italians) w += 5;
+  // a parità di condizioni contano di più gli sport più seguiti in Italia
+  if (PRIORITY_SPORTS.has(e.sportId)) w += 12;
   if (e.laQual) w += 8;
   if (hotReason(e)) w += 30;
   // una partita di campionato giovanile non è mai il momento clou della giornata
