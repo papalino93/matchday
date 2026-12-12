@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { use } from "react";
+import { use, useState } from "react";
 import { browser } from "react-dom";
 import { usePrefs } from "@/lib/store";
 import { useNow } from "@/lib/clock";
@@ -12,6 +12,7 @@ import { sportPref } from "@/lib/prefs";
 import { competitionOf } from "@/data/competitions";
 import { EventRow } from "@/components/event-views";
 import { SectionTitle } from "@/components/ui";
+import { Toggle } from "@/components/pref-controls";
 
 const START = Date.UTC(2028, 6, 15, 2, 0); // cerimonia: 14 luglio 2028, sera a LA (≈ 04:00 italiane del 15)
 const NEW_SPORTS = new Set(["cricket", "flag-football", "lacrosse", "squash", "baseball"]);
@@ -53,6 +54,9 @@ export function OlympicsView() {
       return { ...p, sports };
     });
   const hidden = summer.filter((s) => sportPref(prefs, s.id).level === "never").length;
+  const [allQuals, setAllQuals] = useState(false);
+  const quals = eventsInRange(today, 366).filter((e) => e.laQual);
+  const qualsShown = allQuals ? quals : quals.slice(0, 8);
 
   return (
     <div className="pt-6">
@@ -136,6 +140,39 @@ export function OlympicsView() {
           Riattiva i {hidden} sport nascosti almeno per le Olimpiadi →
         </button>
       )}
+
+      <section id="qualifiche" className="scroll-mt-[calc(5rem+env(safe-area-inset-top))]">
+        <SectionTitle count={quals.length}>🎟️ Le gare che valgono LA 2028</SectionTitle>
+        <p className="text-sm text-muted -mt-2 mb-3">
+          Mondiali, tornei e prove che assegnano i posti per Los Angeles: qui si decide chi ci sarà.
+        </p>
+        <div className="rounded-2xl border border-line bg-white/[0.03] px-4 mb-4">
+          <Toggle id="laqual-oly" checked={prefs.laQualifiers} onChange={(v) => update((p) => ({ ...p, laQualifiers: v }))}
+            label="Mettile tra i miei eventi" hint="Le vedi in Oggi, Agenda e Calendario, anche negli sport che di solito non segui." />
+        </div>
+        {quals.length ? (
+          <>
+            <div className="rounded-2xl border border-line overflow-hidden">
+              {qualsShown.map((e) => (
+                <div key={e.id}>
+                  <p className="px-4 pt-3 text-xs bg-navy-900">
+                    <span className="text-muted">{longDate(dayKey(new Date(e.start)))} · {daysBetween(today, dayKey(new Date(e.start))) === 0 ? "oggi" : `tra ${daysBetween(today, dayKey(new Date(e.start)))} giorni`}</span>
+                    <span className="block text-gold-hi mt-0.5">🎟️ {e.laQual}</span>
+                  </p>
+                  <EventRow e={e} prefs={prefs} now={now} showSport />
+                </div>
+              ))}
+            </div>
+            {quals.length > qualsShown.length && (
+              <button type="button" onClick={() => setAllQuals(true)} className="mt-3 text-sm font-semibold text-gold-hi hover:underline">
+                Mostra tutte le {quals.length} gare →
+              </button>
+            )}
+          </>
+        ) : (
+          <p className="text-sm text-muted">Le gare di qualificazione compariranno qui man mano che le federazioni pubblicano i calendari.</p>
+        )}
+      </section>
 
       <SectionTitle count={road.length}>Sulla strada per Los Angeles</SectionTitle>
       <p className="text-sm text-muted -mt-2 mb-4">I prossimi Mondiali ed Europei degli sport olimpici estivi. <Link href="/grandi-eventi" className="text-gold-hi hover:underline">Tutti i grandi eventi →</Link></p>

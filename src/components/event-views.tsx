@@ -23,6 +23,7 @@ function Reasons({ e, prefs }: { e: SportEvent; prefs: Prefs }) {
       {isItalyNational(e) && <Chip tone="it">🇮🇹 Nazionale</Chip>}
       {eventTier(e) >= 2 && <Chip tone="gold"><Stars tier={eventTier(e)} /> Grande evento</Chip>}
       {e.italians && !isItalyNational(e) && e.athleteIds?.length ? <Chip tone="it">🇮🇹 Italiani in gara</Chip> : null}
+      {e.laQual && <Chip tone="gold">🎟️ Qualifica LA 2028</Chip>}
     </>
   );
 }
@@ -175,6 +176,7 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
           {[
             e.phase,
             e.italians && (italiansCount ? `🇮🇹 ${italiansCount === 1 ? athletesOf(e).find((a) => a.italian)!.name : `${italiansCount} italiani`}` : "🇮🇹"),
+            e.laQual && "🎟️ LA 2028",
             eventTier(e) !== groupTier && eventTier(e) >= 2 && "★".repeat(eventTier(e)),
           ]
             .filter(Boolean)

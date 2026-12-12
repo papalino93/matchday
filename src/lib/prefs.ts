@@ -24,6 +24,8 @@ export interface Prefs {
   italyNational: boolean;
   /** Includi le nazionali giovanili (Under 21, U19, U17…). */
   italyYouth: boolean;
+  /** Mostra tra i propri eventi le gare che assegnano posti per LA 2028. */
+  laQualifiers: boolean;
   /** Nel weekend mostra tutti gli sport. */
   weekendAll: boolean;
   /** Nascondi i risultati finché non li apri. */
@@ -61,6 +63,7 @@ export function defaultPrefs(): Prefs {
     favCompetitions: [],
     italyNational: true,
     italyYouth: true,
+    laQualifiers: false,
     weekendAll: true,
     noSpoiler: false,
     reminders: [],
@@ -83,6 +86,7 @@ export type MatchReason =
   | "athlete"
   | "competition"
   | "italy"
+  | "laqual"
   | "reminder"
   | "included"
   | "always"
@@ -100,6 +104,7 @@ export function matchReason(p: Prefs, e: SportEvent): MatchReason | null {
 
   const override = p.competitions[e.competitionId];
   if (override === "exclude") return null;
+  if (p.laQualifiers && e.laQual) return "laqual";
 
   const sp = sportPref(p, e.sportId);
   if (override === "include") {
@@ -138,6 +143,7 @@ interface CompactPrefs {
   fc?: string[];
   i?: 0 | 1;
   y?: 0 | 1;
+  q?: 1;
   r?: string[];
   m?: number;
 }
@@ -158,6 +164,7 @@ export function compactPrefs(p: Prefs): CompactPrefs {
   if (p.favCompetitions.length) out.fc = p.favCompetitions;
   if (!p.italyNational) out.i = 0;
   if (!p.italyYouth) out.y = 0;
+  if (p.laQualifiers) out.q = 1;
   if (p.reminders.length) out.r = p.reminders;
   if (p.reminderMinutes !== 15) out.m = p.reminderMinutes;
   return out;
@@ -174,6 +181,7 @@ export function expandPrefs(cp: CompactPrefs): Prefs {
   p.favCompetitions = cp.fc ?? [];
   p.italyNational = cp.i !== 0;
   p.italyYouth = cp.y !== 0;
+  p.laQualifiers = cp.q === 1;
   p.reminders = cp.r ?? [];
   p.reminderMinutes = typeof cp.m === "number" ? cp.m : 15;
   return p;

@@ -13,6 +13,7 @@ export function weight(p: Prefs, e: SportEvent): number {
   else if (r === "competition" || r === "italy") w += 60;
   else if (r) w += 20;
   if (e.italians) w += 5;
+  if (e.laQual) w += 8;
   if (isFinal(e)) w += e.italians || r === "italy" ? 40 : 15;
   return w;
 }

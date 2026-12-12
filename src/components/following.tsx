@@ -14,6 +14,7 @@ export function FollowingBar({ prefs, className = "" }: { prefs: Prefs; classNam
     ...prefs.favCompetitions.map((id) => competitionOf(id).short ?? competitionOf(id).name),
   ] as string[];
   if (prefs.italyNational) items.push("🇮🇹 Nazionali");
+  if (prefs.laQualifiers) items.push("🎟️ Qualifiche LA 2028");
   const always = Object.entries(prefs.sports).filter(([, s]) => s.level === "always").map(([id]) => sportOf(id).name);
   const never = Object.values(prefs.sports).filter((s) => s.level === "never").length;
   const shown = [...items, ...always.map((n) => `${n}: tutto`)];

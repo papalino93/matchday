@@ -26,6 +26,7 @@ const REASON_TEXT: Record<string, string> = {
   included: "Hai aggiunto questa competizione",
   always: "Segui sempre questo sport",
   big: "È un grande evento di uno sport che segui",
+  laqual: "Segui le qualificazioni per LA 2028",
 };
 
 function FollowButton({ on, onClick, label }: { on: boolean; onClick: () => void; label: string }) {
@@ -122,6 +123,16 @@ export function EventView() {
           {e.italians && !isItalyNational(e) && <Chip tone="it">🇮🇹 Italiani in gara</Chip>}
           {tier >= 2 && <Chip tone="gold">Grande evento</Chip>}
         </div>
+        {e.laQual && (
+          <Link href="/olimpiadi#qualifiche" className="mt-4 flex items-start gap-3 rounded-2xl border border-gold/40 bg-gold/10 px-4 py-3 hover:bg-gold/15">
+            <span aria-hidden className="text-xl leading-none mt-0.5">🎟️</span>
+            <span className="min-w-0 text-sm">
+              <b className="block font-display text-gold-hi">Vale per Los Angeles 2028</b>
+              <span className="text-[#dfe5ef]">{e.laQual}</span>
+              <span className="block text-xs text-gold-hi mt-1">Tutte le gare di qualificazione →</span>
+            </span>
+          </Link>
+        )}
       </header>
 
       <div className="flex flex-wrap gap-2 mt-5">

@@ -143,6 +143,8 @@ export function PrefsView() {
               <Toggle id="italy-youth" checked={prefs.italyYouth} onChange={(v) => update((p) => ({ ...p, italyYouth: v }))}
                 label="Anche le giovanili" hint="Under 21, Under 19, Under 17 e juniores: finali mondiali ed europee comprese." />
             )}
+            <Toggle id="laqual" checked={prefs.laQualifiers} onChange={(v) => update((p) => ({ ...p, laQualifiers: v }))}
+              label="🎟️ Qualificazioni per LA 2028" hint="Le gare che assegnano i posti per le Olimpiadi di Los Angeles, in tutti gli sport olimpici, anche quelli che di solito non segui." />
           </div>
         </Card>
 

@@ -83,4 +83,6 @@ export interface SportEvent {
   description?: string;
   sources?: { label: string; url: string }[];
   result?: string;
+  /** Gara che assegna posti per Los Angeles 2028: cosa c'è in palio. */
+  laQual?: string;
 }
