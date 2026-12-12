@@ -43,7 +43,11 @@ function italianSide(e: SportEvent): string | null {
   return null;
 }
 
+/** Competizioni italiane: lì un italiano in finale c'è per forza. */
+const DOMESTIC_COMP = /^(coppa-italia|supercoppa|serie-|lba|superlega|primavera|campionat[oi]-italian|a1-|a2-)/;
+
 function domestic(e: SportEvent): boolean {
+  if (DOMESTIC_COMP.test(e.competitionId)) return true;
   const ts = [e.homeId, e.awayId].map((id) => (id ? TEAM_BY_ID[id] : undefined));
   return ts.length === 2 && ts.every((t) => t && t.italian && !t.italyNational);
 }
@@ -56,6 +60,8 @@ export function hotReason(e: SportEvent): string | null {
   const kind = decisivePhase(e);
   if (!kind || domestic(e)) return null;
   const who = italianSide(e);
+  // finalisti non ancora noti (squadre da definire, nessun atleta indicato): non è ancora un momento caldo
+  if (!who && !e.homeId && !e.awayId && !e.athleteIds?.length) return null;
   const where = kind === "final" ? "in finale" : "in semifinale";
   if (who) return `${who} ${where}`;
   return kind === "final" ? "Italiani in finale" : "Italiani in semifinale";

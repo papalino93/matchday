@@ -7,7 +7,7 @@ import { useSearchParams } from "next/navigation";
 import { usePrefs } from "@/lib/store";
 import { useNow } from "@/lib/clock";
 import { dayKey, isValidDayKey, isWeekend, longDate, relativeLabel, addDays } from "@/lib/time";
-import { matchReason, type Prefs } from "@/lib/prefs";
+import { isWomenTeamEvent, isYouthEvent, matchReason, type Prefs } from "@/lib/prefs";
 import type { SportEvent } from "@/lib/types";
 import { describeDay, pickHighlight, weight } from "@/lib/describe";
 import { dayNote, eventsOfDay, type DayNote } from "@/data/events";
@@ -17,7 +17,7 @@ import { EmptyState, SectionTitle } from "@/components/ui";
 import { DataNotice, WelcomeCard } from "@/components/notices";
 import { FollowingBar } from "@/components/following";
 
-type RestFilter = "all" | "free" | "it";
+type RestFilter = "all" | "free" | "it" | "minor";
 
 export function TodayView() {
   use(browser("Le preferenze sono salvate nel browser."));
@@ -39,8 +39,11 @@ export function TodayView() {
   const story: DayNote = mine.length && note ? note : auto;
   const weekendOpen = prefs.weekendAll && isWeekend(day);
   const restOpen = weekendOpen || showRest === day;
+  // giovanili e squadre femminili (calcio, basket…) solo se le cerchi: hanno un filtro tutto loro
+  const minor = (e: SportEvent) => isYouthEvent(e) || isWomenTeamEvent(e);
+  const minorCount = rest.filter(minor).length;
   const restShown = rest.filter((e) =>
-    restFilter === "free" ? e.tv.some((t) => t.free) : restFilter === "it" ? e.italians : true,
+    restFilter === "minor" ? minor(e) : !minor(e) && (restFilter === "free" ? e.tv.some((t) => t.free) : restFilter === "it" ? e.italians : true),
   );
   const counts = (k: string) => eventsOfDay(k).filter((e) => matchReason(prefs, e)).length;
   const others = mine.filter((e) => e.id !== highlight?.id);
@@ -121,7 +124,7 @@ export function TodayView() {
       {rest.length > 0 && (
         <>
           <SectionTitle
-            count={rest.length}
+            count={rest.length - minorCount}
             action={
               !weekendOpen && (
                 <button
@@ -144,6 +147,7 @@ export function TodayView() {
                   ["all", "Tutti"],
                   ["free", "📺 In chiaro"],
                   ["it", "🇮🇹 Italiani in gara"],
+                  ...(minorCount ? [["minor", `Giovanili e femminile · ${minorCount}`]] : []),
                 ] as [RestFilter, string][]).map(([k, label]) => (
                   <button
                     key={k}
@@ -170,7 +174,7 @@ export function TodayView() {
             </>
           ) : (
             <p className="text-sm text-muted">
-              {rest.length === 1 ? "Un altro evento" : `Altri ${rest.length} eventi`} fuori dalle tue preferenze. Nel weekend li vedi già aperti
+              {rest.length - minorCount === 0 ? `${minorCount} tra giovanili e femminile` : rest.length - minorCount === 1 ? "Un altro evento" : `Altri ${rest.length - minorCount} eventi`} fuori dalle tue preferenze. Nel weekend li vedi già aperti
               {prefs.weekendAll ? "" : " se attivi l'opzione nelle Preferenze"}.
             </p>
           )}

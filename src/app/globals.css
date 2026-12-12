@@ -194,3 +194,8 @@ body {
   background-size: 100% env(safe-area-inset-top);
   background-repeat: no-repeat;
 }
+
+/* Finestre a comparsa (es. sport di LA 2028): la pagina sotto non scorre */
+html:has(dialog[open]) {
+  overflow: hidden;
+}

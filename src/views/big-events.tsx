@@ -11,7 +11,7 @@ import { dayKey, daysBetween, dayNum, longDate, monthName, weekdayShort } from "
 import { sportOf } from "@/data/sports";
 import { competitionOf } from "@/data/competitions";
 import { EventRow } from "@/components/event-views";
-import { Chip, EmptyState, SectionTitle, SportIcon, TierBadge } from "@/components/ui";
+import { Chip, EmptyState, SectionTitle, SportIcon, TierBadge, TvIcon, tvShort } from "@/components/ui";
 import type { Tier } from "@/lib/types";
 
 const LA28 = Date.UTC(2028, 6, 15, 2, 0);
@@ -273,7 +273,7 @@ export function BigEventView() {
               <p className="tag text-gold-tx">Dove vederlo</p>
               <ul className="mt-3 flex flex-wrap gap-2">
                 {b.tv.map((t) => (
-                  <li key={t.name}><Chip tone={t.free ? "gold" : "default"}>📺 {t.name}{t.free ? " · in chiaro" : ""}</Chip></li>
+                  <li key={t.name}><Chip tone={t.free ? "gold" : "default"}><TvIcon />{tvShort(t.name)}{t.free ? " · in chiaro" : ""}</Chip></li>
                 ))}
               </ul>
             </div>

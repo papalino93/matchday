@@ -16,7 +16,7 @@ import { eventById } from "@/data/events";
 import { sportOf } from "@/data/sports";
 import { competitionOf } from "@/data/competitions";
 import { TEAM_BY_ID } from "@/data/entities";
-import { BellButton, Chip, EmptyState, LiveBadge, Result, SportIcon, TierBadge } from "@/components/ui";
+import { BellButton, Chip, EmptyState, LiveBadge, Result, SportIcon, TierBadge, TvIcon } from "@/components/ui";
 
 const REASON_TEXT: Record<string, string> = {
   team: "Segui una delle squadre",
@@ -162,7 +162,7 @@ export function EventView() {
             <ul className="space-y-2">
               {e.tv.map((t) => (
                 <li key={t.name} className="flex items-center justify-between gap-2">
-                  <span className="font-semibold">📺 {t.name}</span>
+                  <span className="font-semibold inline-flex items-center gap-1.5"><TvIcon />{t.name}</span>
                   {t.free ? <Chip tone="free">In chiaro</Chip> : <Chip>Abbonamento</Chip>}
                 </li>
               ))}

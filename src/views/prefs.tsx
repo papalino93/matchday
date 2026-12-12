@@ -135,14 +135,14 @@ export function PrefsView() {
       </nav>
 
       <div className="space-y-6 mt-4">
-        <Card id="preferiti" title="Squadre, atleti e competizioni" intro="I loro eventi compaiono sempre, qualunque sia il livello scelto per lo sport. Ci sono anche squadre femminili e giovanili (es. Fiorentina Primavera).">
+        <Card id="preferiti" title="Squadre, atleti e competizioni" intro="I loro eventi compaiono sempre, qualunque sia il livello scelto per lo sport. Il calcio e il basket femminili e le giovanili non entrano mai da soli: aggiungi qui le loro squadre o competizioni (es. Fiorentina Primavera, Serie A Women).">
           <FavoritesPicker />
           <div className="mt-4 border-t border-line">
             <Toggle id="italy" checked={prefs.italyNational} onChange={(v) => update((p) => ({ ...p, italyNational: v }))}
               label="🇮🇹 Segui tutte le nazionali italiane" hint="Partite e gare delle nazionali in ogni sport, maschili e femminili." />
             {prefs.italyNational && (
               <Toggle id="italy-youth" checked={prefs.italyYouth} onChange={(v) => update((p) => ({ ...p, italyYouth: v }))}
-                label="Anche le giovanili" hint="Under 21, Under 19, Under 17 e juniores: finali mondiali ed europee comprese." />
+                label="Anche le giovanili" hint="Under 21, Under 19, Under 17 e juniores. Anche se è spento, una finale importante con l'Italia compare tra i momenti caldi." />
             )}
             <Toggle id="hot" checked={prefs.hotMoments !== false} onChange={(v) => update((p) => ({ ...p, hotMoments: v }))}
               label="🔥 Momenti caldi per l'Italia" hint="Quando un italiano si gioca qualcosa di grosso (una finale, la maglia di leader, un titolo) l'evento compare tra i tuoi, anche se quello sport lo segui solo per i grandi eventi. Gli sport su «Mai» restano nascosti." />

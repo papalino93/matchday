@@ -65,12 +65,44 @@ export function Chip({ children, tone = "default", className = "" }: { children:
   );
 }
 
+/** Icona TV allineata al testo (l'emoji 📺 sta più in alto della riga). */
+export function TvIcon({ className = "" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 16 16" aria-hidden className={`size-[1.05em] shrink-0 ${className}`} fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+      <rect x="1.5" y="4" width="13" height="9" rx="1.8" />
+      <path d="M5.5 1.5 8 4l2.5-2.5" />
+    </svg>
+  );
+}
+
+/** Nome breve del canale: «Sportitalia (canale 60)» → «Sportitalia». */
+export function tvShort(name: string): string {
+  return name.replace(/\s*\(.*?\)\s*/g, " ").trim();
+}
+
+/** Canali in forma breve, senza doppioni («Rai 2 / Rai Sport · DAZN»). */
+export function tvLine(e: SportEvent, max = 3): string {
+  return [...new Set(e.tv.map((t) => tvShort(t.name)))].slice(0, max).join(" · ");
+}
+
+/** Canali TV di un evento: icona + nomi, sempre allineati. */
+export function TvLabel({ e, max = 3, className = "" }: { e: SportEvent; max?: number; className?: string }) {
+  if (!e.tv.length) return null;
+  return (
+    <span className={`inline-flex items-center gap-1 min-w-0 ${className}`}>
+      <TvIcon />
+      <span className="truncate">{tvLine(e, max)}</span>
+      <span className="sr-only">{e.tv.some((t) => t.free) ? " (in chiaro)" : ""}</span>
+    </span>
+  );
+}
+
 export function TvChips({ e, max = 3 }: { e: SportEvent; max?: number }) {
   if (!e.tv.length) return null;
-  const shown = e.tv.slice(0, max);
   return (
     <Chip>
-      📺 {shown.map((t) => t.name).join(" · ")}
+      <TvIcon />
+      {tvLine(e, max)}
       {e.tv.some((t) => t.free) && <span className="text-mint ml-1">· in chiaro</span>}
     </Chip>
   );

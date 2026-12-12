@@ -92,6 +92,12 @@ export function dayNum(key: string) {
   return Number(key.slice(8, 10));
 }
 
+/** "21 feb" */
+export function shortDay(key: string): string {
+  const [, m, d] = key.split("-").map(Number);
+  return `${d} ${MONTHS[m - 1].slice(0, 3)}`;
+}
+
 /** "Sabato 12 dicembre" */
 export function longDate(key: string): string {
   const [, m, d] = key.split("-").map(Number);

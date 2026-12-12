@@ -8,7 +8,8 @@ import { sportOf } from "@/data/sports";
 import { TEAM_BY_ID } from "@/data/entities";
 import { eventTier, isItalyNational, matchReason, type Prefs } from "@/lib/prefs";
 import { athletesOf, statusOf, timeLabel } from "@/lib/events";
-import { BellButton, Chip, isLongResult, LiveBadge, Result, SportIcon, TierBadge, tierIcon, tierLabel, TvChips } from "./ui";
+import { dayKey, hhmm, shortDay } from "@/lib/time";
+import { BellButton, Chip, isLongResult, LiveBadge, Result, SportIcon, TierBadge, tierIcon, tierLabel, TvChips, TvLabel } from "./ui";
 
 const href = (e: SportEvent) => `/evento/${encodeURIComponent(e.id)}`;
 
@@ -105,7 +106,7 @@ export function FeatureCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; no
       )}
 
       <div className="flex items-center justify-between gap-3 text-[13px] text-white/90">
-        <span className="shrink-0 max-w-[70%] truncate">{e.tv.length ? `📺 ${e.tv.map((t) => t.name).join(" · ")}` : sportOf(e.sportId).name}</span>
+        {e.tv.length ? <TvLabel e={e} className="max-w-[70%]" /> : <span className="shrink-0 truncate">{sportOf(e.sportId).name}</span>}
         <span className="min-w-0 truncate text-right">{e.venue ?? e.phase ?? ""}</span>
       </div>
     </Link>
@@ -161,7 +162,7 @@ export function EventCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; now:
 }
 
 /** Riga compatta stile tabellone. */
-export function EventRow({ e, prefs, now, showSport = false, inGroup = false, groupTier = 0 }: { e: SportEvent; prefs: Prefs; now: number; showSport?: boolean; inGroup?: boolean; groupTier?: number }) {
+export function EventRow({ e, prefs, now, showSport = false, inGroup = false, groupTier = 0, withDate = false }: { e: SportEvent; prefs: Prefs; now: number; showSport?: boolean; inGroup?: boolean; groupTier?: number; withDate?: boolean }) {
   const st = statusOf(e, now);
   const mine = matchReason(prefs, e);
   const fav = mine === "team" || mine === "athlete" || mine === "competition";
@@ -171,7 +172,14 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
     <div className="relative grid grid-cols-[56px_1fr_auto] sm:grid-cols-[64px_1fr_auto_auto] items-center gap-3 sm:gap-4 px-3.5 sm:px-4 py-3 border-t border-line first:border-t-0 bg-navy-900 hover:bg-navy-800 transition-colors">
       <span className={`font-display font-extrabold text-sm tabular-nums flex items-center gap-1.5 ${st === "live" ? "text-rose-soft" : st === "finished" ? "text-muted" : ""}`}>
         {st === "live" && <span className="live-dot" />}
-        {timeLabel(e, true)}
+        {withDate ? (
+          <span className="leading-tight">
+            <span className="block whitespace-nowrap text-[11px] font-bold uppercase tracking-wide text-gold-tx">{shortDay(dayKey(new Date(e.start)))}</span>
+            {e.timeTbd ? <span className="text-muted">—</span> : hhmm(e.start)}
+          </span>
+        ) : (
+          timeLabel(e, true)
+        )}
       </span>
       <span className="min-w-0">
         <Link href={href(e)} className={`font-semibold text-[14px] leading-snug after:absolute after:inset-0 ${fav ? "text-rose-soft" : ""} ${st === "finished" ? "opacity-70" : ""}`}>
@@ -190,10 +198,11 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
             .filter(Boolean)
             .join(" · ")}
         </small>
+        {e.tv.length > 0 && st !== "finished" && <span className="sm:hidden block text-xs text-muted mt-0.5"><TvLabel e={e} className="max-w-full" /></span>}
         {isLongResult(e) && <Result e={e} now={now} className="relative z-10 mt-1.5 line-clamp-3" />}
       </span>
-      <span className="hidden sm:block text-[11px] text-muted text-right max-w-[160px] truncate">
-        {e.tv.map((t) => t.name).join(" · ")}
+      <span className="hidden sm:flex justify-end text-[11px] text-muted max-w-[170px]">
+        <TvLabel e={e} />
       </span>
       <span className="relative z-10 flex items-center gap-2 justify-end">
         {!isLongResult(e) && <Result e={e} now={now} className="text-sm" />}

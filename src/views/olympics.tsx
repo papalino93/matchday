@@ -1,18 +1,18 @@
 "use client";
 
 import Link from "next/link";
-import { use, useState } from "react";
+import { use, useEffect, useRef, useState } from "react";
 import { browser } from "react-dom";
 import { usePrefs } from "@/lib/store";
 import { useNow } from "@/lib/clock";
 import { dayKey, daysBetween, longDate } from "@/lib/time";
 import { SPORTS } from "@/data/sports";
 import { eventsInRange } from "@/data/events";
-import { sportPref } from "@/lib/prefs";
+import { eventTier, sportPref } from "@/lib/prefs";
 import { competitionOf } from "@/data/competitions";
 import { EventRow } from "@/components/event-views";
 import { SectionTitle } from "@/components/ui";
-import { Toggle } from "@/components/pref-controls";
+import { LevelPicker, Toggle } from "@/components/pref-controls";
 
 const START = Date.UTC(2028, 6, 15, 2, 0); // cerimonia: 14 luglio 2028, sera a LA (≈ 04:00 italiane del 15)
 const NEW_SPORTS = new Set(["cricket", "flag-football", "lacrosse", "squash", "baseball"]);
@@ -55,6 +55,7 @@ export function OlympicsView() {
     });
   const hidden = summer.filter((s) => sportPref(prefs, s.id).level === "never").length;
   const [allQuals, setAllQuals] = useState(false);
+  const [openSport, setOpenSport] = useState<string | null>(null);
   const quals = eventsInRange(today, 366).filter((e) => e.laQual);
   const qualsShown = allQuals ? quals : quals.slice(0, 8);
 
@@ -121,20 +122,24 @@ export function OlympicsView() {
       </div>
 
       <SectionTitle count={summer.length}>Gli sport di LA 2028</SectionTitle>
+      <p className="text-sm text-muted -mt-2 mb-3">Tocca uno sport per vedere i suoi prossimi appuntamenti importanti e scegliere come seguirlo.</p>
       <div className="flex flex-wrap gap-2">
         {summer.map((s) => {
           const lvl = sportPref(prefs, s.id).level;
           return (
-            <Link key={s.id} href={`/preferenze#sport-${s.id}`}
+            <button key={s.id} type="button" aria-haspopup="dialog"
+              onClick={() => setOpenSport(s.id)}
               className={`inline-flex items-center gap-2 rounded-full border px-3 py-1.5 text-sm transition-colors ${
-                lvl === "never" ? "border-line text-muted opacity-60" : lvl === "always" ? "border-claret-hi/50 bg-claret-hi/15" : "border-line-strong bg-fg/[0.03]"
+                openSport === s.id ? "border-gold bg-gold/15 text-fg" : lvl === "never" ? "border-line text-muted" : lvl === "always" ? "border-claret-hi/50 bg-claret-hi/15" : "border-line-strong bg-fg/[0.03]"
               } hover:border-gold`}>
               <span aria-hidden>{s.emoji}</span> {s.name}
               {NEW_SPORTS.has(s.id) && <span className="tag !text-[9px] text-gold-tx">Nuovo</span>}
-            </Link>
+              {lvl === "never" && <span className="sr-only">(nascosto)</span>}
+            </button>
           );
         })}
       </div>
+      {openSport && <SportPanel id={openSport} today={today} now={now} onClose={() => setOpenSport(null)} />}
       {hidden > 0 && (
         <button type="button" onClick={followAll} className="mt-4 text-sm font-semibold text-gold-tx hover:underline">
           Riattiva i {hidden} sport nascosti almeno per le Olimpiadi →
@@ -189,5 +194,44 @@ export function OlympicsView() {
         <p className="text-sm text-muted">I grandi eventi compariranno qui man mano che il calendario si aggiorna.</p>
       )}
     </div>
+  );
+}
+
+/** Pannello di uno sport olimpico: cosa c'è di importante in arrivo e come seguirlo. */
+function SportPanel({ id, today, now, onClose }: { id: string; today: string; now: number; onClose: () => void }) {
+  const [prefs, update] = usePrefs();
+  const s = SPORTS.find((x) => x.id === id)!;
+  const sp = sportPref(prefs, id);
+  const next = eventsInRange(today, 366).filter((e) => e.sportId === id && (eventTier(e) >= 2 || e.laQual)).slice(0, 5);
+  const ref = useRef<HTMLDialogElement>(null);
+  useEffect(() => {
+    const d = ref.current;
+    if (d && !d.open) d.showModal();
+  }, []);
+  return (
+    <dialog ref={ref} id="sport-panel" aria-labelledby="sport-panel-title" onClose={onClose}
+      onClick={(ev) => { if (ev.target === ev.currentTarget) ref.current?.close(); }}
+      className="sheet fixed inset-x-0 bottom-0 top-auto m-0 mt-auto w-full max-w-none max-h-[85dvh] overflow-y-auto overscroll-contain rounded-t-3xl border border-gold/40 bg-navy-900 text-fg p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] sm:inset-0 sm:m-auto sm:max-w-xl sm:rounded-3xl sm:h-fit backdrop:bg-black/60">
+      <div className="flex items-start justify-between gap-3">
+        <h3 id="sport-panel-title" className="font-display font-black text-xl">
+          <span aria-hidden>{s.emoji}</span> {s.name}
+        </h3>
+        <button type="button" autoFocus onClick={() => ref.current?.close()} className="text-sm text-muted hover:text-fg rounded-full border border-line px-3.5 py-1.5">Chiudi</button>
+      </div>
+      <p className="tag text-muted mt-4 mb-2">Prossimi appuntamenti importanti</p>
+      {next.length ? (
+        <div className="rounded-xl border border-line overflow-hidden">
+          {next.map((e) => <EventRow key={e.id} e={e} prefs={prefs} now={now} withDate />)}
+        </div>
+      ) : (
+        <p className="text-sm text-muted">Nei prossimi 12 mesi non ci sono ancora Mondiali, Europei o gare di qualificazione in calendario. Li aggiungiamo appena escono le date.</p>
+      )}
+      <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-2">
+        <span className="text-sm font-semibold">Come lo segui</span>
+        <LevelPicker name={s.name} value={sp.level}
+          onChange={(level) => update((p) => ({ ...p, sports: { ...p.sports, [id]: { ...sportPref(p, id), level, ...(level === "big" ? { minTier: 2 as const } : {}) } } }))} />
+      </div>
+      <Link href={`/preferenze#sport-${id}`} className="inline-block mt-3 text-sm text-gold-tx hover:underline">Competizioni e altre opzioni in Preferenze →</Link>
+    </dialog>
   );
 }

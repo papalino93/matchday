@@ -15,7 +15,7 @@ export interface SportPref {
 }
 
 export interface Prefs {
-  version: 1;
+  version: number;
   sports: Record<string, SportPref>;
   /** Competizioni aggiunte o tolte a mano. */
   competitions: Record<string, "include" | "exclude">;
@@ -59,14 +59,14 @@ export function defaultSportPref(sportId: string): SportPref {
 
 export function defaultPrefs(): Prefs {
   return {
-    version: 1,
+    version: 2,
     sports: {},
     competitions: {},
     teams: [],
     athletes: [],
     favCompetitions: [],
     italyNational: true,
-    italyYouth: true,
+    italyYouth: false,
     laQualifiers: false,
     hotMoments: true,
     weekendAll: true,
@@ -121,8 +121,10 @@ export function matchReason(p: Prefs, e: SportEvent): MatchReason | null {
   }
   if (sp.level === "never") return null;
   if (sp.italiansOnly && !e.italians) return null;
-  // campionati giovanili (Primavera, Under…): solo se li scegli tu, non con «Sempre»
-  if (isYouthEvent(e) && eventTier(e) < 2) return null;
+  // giovanili (Primavera, Under, juniores…) e squadre di club femminili negli sport di squadra:
+  // solo se li scegli tu (squadra, competizione) o se diventano un momento caldo
+  if (isYouthEvent(e)) return null;
+  if (isWomenTeamEvent(e)) return null;
   if (sp.level === "always") return "always";
   return eventTier(e) >= sp.minTier ? "big" : null;
 }
@@ -133,9 +135,19 @@ export function isItalyNational(e: SportEvent): boolean {
 }
 
 const YOUTH_RE = /(^|-)(u1\d|u2\d|under|junior|juniores|giovanil|primavera)/;
+const YOUTH_TITLE_RE = /\b(u ?1\d|u ?2[0-3]|under[ -]?\d\d|junior|juniores|juniors|allievi|giovanil\w*|primavera)\b/i;
 export function isYouthEvent(e: SportEvent): boolean {
   if ([e.homeId, e.awayId].some((id) => id && TEAM_BY_ID[id]?.category === "giovanile")) return true;
-  return YOUTH_RE.test(e.competitionId);
+  return YOUTH_RE.test(e.competitionId) || YOUTH_TITLE_RE.test(e.title) || (!!e.phase && YOUTH_TITLE_RE.test(e.phase));
+}
+
+/** Sport di squadra in cui il femminile si vede solo se lo scegli (squadra o competizione). */
+const WOMEN_OPT_IN = new Set(["calcio", "basket", "calcio-a5", "pallanuoto", "hockey-ghiaccio", "football-americano"]);
+const WOMEN_RE = /(^|-)(femminile|women|donne|wsl|nwsl|liga-f)(-|$)/;
+export function isWomenTeamEvent(e: SportEvent): boolean {
+  if (!WOMEN_OPT_IN.has(e.sportId)) return false;
+  if ([e.homeId, e.awayId].some((id) => id && TEAM_BY_ID[id]?.category === "femminile")) return true;
+  return WOMEN_RE.test(e.competitionId) || /\b(femminile|women)\b/i.test(e.title);
 }
 
 export function isFavorite(p: Prefs, e: SportEvent): boolean {
@@ -174,7 +186,7 @@ export function compactPrefs(p: Prefs): CompactPrefs {
   if (p.athletes.length) out.a = p.athletes;
   if (p.favCompetitions.length) out.fc = p.favCompetitions;
   if (!p.italyNational) out.i = 0;
-  if (!p.italyYouth) out.y = 0;
+  if (p.italyYouth) out.y = 1;
   if (p.laQualifiers) out.q = 1;
   if (p.hotMoments === false) out.h = 0;
   if (p.reminders.length) out.r = p.reminders;
@@ -192,7 +204,7 @@ export function expandPrefs(cp: CompactPrefs): Prefs {
   p.athletes = cp.a ?? [];
   p.favCompetitions = cp.fc ?? [];
   p.italyNational = cp.i !== 0;
-  p.italyYouth = cp.y !== 0;
+  p.italyYouth = cp.y === 1;
   p.laQualifiers = cp.q === 1;
   p.hotMoments = cp.h !== 0;
   p.reminders = cp.r ?? [];
@@ -221,6 +233,8 @@ const RENAMED_TEAMS: Record<string, string> = {
 };
 
 export function fixRenamedIds(p: Prefs): Prefs {
+  // v2: le nazionali giovanili non sono più incluse di default (solo se le attivi tu)
+  if ((p.version ?? 1) < 2) p = { ...p, version: 2, italyYouth: false };
   if (!Array.isArray(p.teams) || !p.teams.some((id) => id in RENAMED_TEAMS)) return p;
   return { ...p, teams: [...new Set(p.teams.map((id) => RENAMED_TEAMS[id] ?? id))] };
 }
