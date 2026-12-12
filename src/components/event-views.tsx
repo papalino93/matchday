@@ -60,8 +60,8 @@ export function FeatureCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; no
       style={{ backgroundImage: "radial-gradient(500px 300px at 110% -20%, rgba(194,24,91,.55), transparent 60%), linear-gradient(160deg, rgba(255,255,255,.06), transparent)" }}
     >
       <div className="flex items-center justify-between gap-3">
-        <span className="tag flex items-center gap-2">
-          {st === "live" ? <LiveBadge /> : st === "finished" ? "Concluso" : "In evidenza"} · {comp.short ?? comp.name}
+        <span className="tag flex items-center gap-2 min-w-0 truncate">
+          {st === "live" ? <LiveBadge /> : st === "finished" ? "Concluso" : "In evidenza"} · {comp.short ?? comp.name}{e.phase && e.phase.length <= 24 ? ` · ${e.phase}` : ""}
         </span>
         {matchReason(prefs, e) === "team" || matchReason(prefs, e) === "athlete" ? <span className="tag text-gold-hi">★ Preferito</span> : <Stars tier={eventTier(e)} className="text-sm" />}
       </div>
@@ -121,7 +121,7 @@ export function EventCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; now:
       <div className="flex items-center justify-between gap-2">
         <div className="flex items-center gap-2 min-w-0 text-xs font-semibold text-muted">
           <SportIcon sportId={e.sportId} />
-          <span className="truncate">{sportOf(e.sportId).name} · {comp.short ?? comp.name}</span>
+          <span className="truncate">{groupTitle(sportOf(e.sportId).name, comp.short ?? comp.name)}</span>
         </div>
         <span className={`font-display font-extrabold text-xl tabular-nums ${st === "live" ? "text-rose-soft" : ""}`}>
           {timeLabel(e, true)}
@@ -194,6 +194,11 @@ export function EventRow({ e, prefs, now, showSport = false }: { e: SportEvent; 
 }
 
 /** Gruppo di righe per competizione. */
+/** "Sci alpino · Coppa del Mondo di sci alpino" → "Coppa del Mondo di sci alpino". */
+export function groupTitle(sport: string, comp: string): string {
+  return comp.toLowerCase().includes(sport.toLowerCase()) ? comp : `${sport} · ${comp}`;
+}
+
 export function CompetitionGroup({ events, prefs, now }: { events: SportEvent[]; prefs: Prefs; now: number }) {
   const e0 = events[0];
   const comp = competitionOf(e0.competitionId);
@@ -202,7 +207,7 @@ export function CompetitionGroup({ events, prefs, now }: { events: SportEvent[];
     <section className="rounded-2xl border border-line overflow-hidden">
       <header className="flex items-center gap-2.5 px-4 py-2.5 bg-navy-800 font-display font-bold text-[13px]">
         <span aria-hidden>{sportOf(e0.sportId).emoji}</span>
-        <span className="truncate">{sportOf(e0.sportId).name} · {comp.name}</span>
+        <span className="truncate">{groupTitle(sportOf(e0.sportId).name, comp.name)}</span>
         {tier >= 2 && <span className="ml-auto tag text-gold-hi whitespace-nowrap">{"★".repeat(tier)}<span className="hidden sm:inline"> Grande evento</span></span>}
       </header>
       {events.map((e) => (

@@ -375,7 +375,7 @@ function LoggedIn({ user, features, syncedAt }: { user: AccountUser; features: F
             {[user.telegram && `Telegram${user.telegram.username ? ` @${user.telegram.username}` : ""}`, user.email].filter(Boolean).join(" · ")}
           </p>
           <p className="text-xs text-[#9fd9bb] mt-1">
-            ● Preferenze sincronizzate{syncedAt ? ` alle ${new Date(syncedAt).toLocaleTimeString("it-IT", { hour: "2-digit", minute: "2-digit" })}` : ""}
+            ● Preferenze sincronizzate{syncedAt ? ` alle ${new Date(syncedAt).toLocaleTimeString("it-IT", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Rome" })}` : ""}
           </p>
         </div>
       </div>

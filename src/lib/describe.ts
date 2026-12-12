@@ -13,7 +13,14 @@ export function weight(p: Prefs, e: SportEvent): number {
   else if (r === "competition" || r === "italy") w += 60;
   else if (r) w += 20;
   if (e.italians) w += 5;
+  if (isFinal(e)) w += e.italians || r === "italy" ? 40 : 15;
   return w;
+}
+
+/** Finale vera (non semifinale, quarti, ottavi o finale per il 3° posto). */
+export function isFinal(e: SportEvent): boolean {
+  const ph = (e.phase ?? "").toLowerCase();
+  return /(^|[\s·–-])finale?\b/.test(ph) && !/semifinal|quarti|ottavi|3°|terzo|grand prix/.test(ph);
 }
 
 export function pickHighlight(p: Prefs, events: SportEvent[]): SportEvent | undefined {
