@@ -196,9 +196,11 @@ export function BigEventView() {
   const italianEvents = b.events.filter((e) => e.italians && dayKey(new Date(e.start)) >= today).slice(0, 4);
   const sources = new Map<string, string>();
   for (const e of b.events) for (const s of e.sources ?? []) if (sources.size < 6) sources.set(s.url, s.label);
-  // il testo di presentazione: preferisci l'appuntamento più importante (con italiani, il più avanti nel programma)
+  // il testo di presentazione: il prossimo appuntamento (meglio se con italiani); a evento finito, l'ultimo
   const withText = b.events.filter((e) => e.description);
-  const intro = ([...withText].reverse().find((e) => e.italians) ?? withText[withText.length - 1])?.description;
+  const nextWithText = withText.filter((e) => dayKey(new Date(e.start)) >= today);
+  const introEvent = nextWithText.find((e) => e.italians) ?? nextWithText[0] ?? withText[withText.length - 1];
+  const intro = introEvent?.description;
   const firstUpcoming = [...days.keys()].find((k) => k >= today);
 
   return (
@@ -257,7 +259,12 @@ export function BigEventView() {
         <section className="grid md:grid-cols-[1.4fr_1fr] gap-4">
           {intro && (
             <div className="rounded-[var(--radius-card)] border border-line bg-navy-900/60 p-5 sm:p-6">
-              <p className="tag text-gold-hi">Il punto</p>
+              <p className="tag text-gold-hi">{nextWithText.length ? "Il prossimo appuntamento" : "Com'è andata"}</p>
+              {introEvent && (
+                <Link href={`/evento/${introEvent.id}`} className="block font-display font-bold mt-1 hover:text-gold-hi">
+                  {introEvent.title} · {longDate(dayKey(new Date(introEvent.start)))}
+                </Link>
+              )}
               <p className="mt-2 leading-relaxed text-[#dfe5ef]">{intro}</p>
             </div>
           )}
