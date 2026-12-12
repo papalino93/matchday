@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { use, useEffect, useState, type ReactNode } from "react";
 import { browser } from "react-dom";
-import { api, refreshAccount, resetAccount, useAccount, type AccountUser, type Features } from "@/lib/account";
+import { api, checkTelegram, pendingTelegram, refreshAccount, resetAccount, savePendingTelegram, useAccount, type AccountUser, type Features } from "@/lib/account";
 import { usePrefs } from "@/lib/store";
 import { Toggle } from "@/components/pref-controls";
 import { Skeleton } from "@/components/ui";
@@ -14,6 +14,7 @@ const MESSAGES: Record<string, { tone: "ok" | "err"; text: string }> = {
   "ok=welcome": { tone: "ok", text: "Benvenuto! Il tuo account è pronto e le preferenze di questo dispositivo sono già salvate." },
   "ok=login": { tone: "ok", text: "Bentornato! Preferenze sincronizzate." },
   "ok=email": { tone: "ok", text: "Accesso effettuato. Preferenze sincronizzate." },
+  "ok=email-linked": { tone: "ok", text: "Email collegata: ora puoi entrare anche con il codice via email." },
   "ok=telegram-linked": { tone: "ok", text: "Telegram collegato: ora puoi ricevere i promemoria nella chat del bot." },
   "err=telegram": { tone: "err", text: "Accesso con Telegram non riuscito o scaduto. Riprova." },
   "err=telegram-linked": { tone: "err", text: "Questo Telegram è già collegato a un altro account matchday. Esci e accedi con Telegram per usare quell'account." },
@@ -62,11 +63,15 @@ function TelegramIcon() {
  */
 function TelegramButton({ label = "Accedi con Telegram" }: { botId?: string | null; label?: string }) {
   const router = useRouter();
-  const [link, setLink] = useState<{ token: string; url: string } | null>(null);
-  const [state, setState] = useState<"idle" | "waiting" | "error" | "elsewhere">("idle");
+  // se un accesso era già partito (e iOS ha chiuso l'app nel frattempo) riparte da lì
+  const [resumed] = useState(() => pendingTelegram());
+  const [link, setLink] = useState<{ token: string; url: string } | null>(resumed);
+  const [state, setState] = useState<"idle" | "waiting" | "error" | "elsewhere">(resumed ? "waiting" : "idle");
+  const [reload, setReload] = useState(0);
 
   // prepara il link appena il pulsante è visibile (così il tocco apre Telegram subito)
   useEffect(() => {
+    if (resumed && reload === 0) return;
     let alive = true;
     const load = () =>
       api<{ token?: string; url?: string }>("/api/auth/telegram-bot", "POST", {}).then((r) => {
@@ -78,27 +83,29 @@ function TelegramButton({ label = "Accedi con Telegram" }: { botId?: string | nu
       alive = false;
       clearInterval(t);
     };
-  }, []);
+  }, [resumed, reload]);
 
   useEffect(() => {
     if (state !== "waiting" || !link) return;
     let stop = false;
     const check = async () => {
       if (stop) return;
-      const r = await api<{ status?: string; result?: string }>("/api/auth/telegram-bot", "POST", { token: link.token });
+      const r = await checkTelegram(link.token);
       if (stop) return;
-      if (r.data.status === "ok") {
+      if (r.status === "ok") {
         stop = true;
-        await refreshAccount();
-        router.replace(`/account?ok=${r.data.result ?? "login"}`);
-      } else if (r.data.status === "expired") {
+        router.replace(`/account?ok=${r.result ?? "login"}`);
+      } else if (r.status === "expired") {
         stop = true;
         setState("error");
-      } else if (r.data.status === "linked_elsewhere") {
+        setReload((n) => n + 1);
+      } else if (r.status === "linked_elsewhere") {
         stop = true;
         setState("elsewhere");
+        setReload((n) => n + 1);
       }
     };
+    check();
     const t = setInterval(check, 2000);
     const onVis = () => document.visibilityState === "visible" && check();
     document.addEventListener("visibilitychange", onVis);
@@ -116,7 +123,7 @@ function TelegramButton({ label = "Accedi con Telegram" }: { botId?: string | nu
         <p className="text-sm text-muted">Poi torna qui: la pagina si aggiorna da sola. <span className="inline-block size-2 rounded-full bg-[#2AABEE] animate-pulse align-middle" /></p>
         <div className="flex flex-wrap gap-2">
           {link && <a href={link.url} target="_blank" rel="noopener noreferrer" className={btnGhost}>Apri di nuovo Telegram</a>}
-          <button type="button" className={btnGhost} onClick={() => setState("idle")}>Annulla</button>
+          <button type="button" className={btnGhost} onClick={() => { savePendingTelegram(null); setState("idle"); setReload((n) => n + 1); }}>Annulla</button>
         </div>
       </div>
     );
@@ -132,6 +139,7 @@ function TelegramButton({ label = "Accedi con Telegram" }: { botId?: string | nu
             e.preventDefault();
             return;
           }
+          savePendingTelegram({ ...link, exp: Date.now() + 9 * 60000 });
           setState("waiting");
         }}
         className={`inline-flex w-full sm:w-auto items-center justify-center gap-2.5 rounded-full bg-[#2AABEE] hover:bg-[#229ED9] text-white font-display font-bold text-[15px] px-6 py-3.5 shadow-[0_8px_24px_-10px_rgba(42,171,238,.8)] transition-colors ${link ? "" : "opacity-60"}`}
@@ -146,17 +154,41 @@ function TelegramButton({ label = "Accedi con Telegram" }: { botId?: string | nu
 }
 
 /* ---------- Email ---------- */
-function EmailForm({ cta = "Inviami il link", onSent }: { cta?: string; onSent?: () => void }) {
+const EMAIL_KEY = "matchday:email-login";
+type PendingEmail = { email: string; poll: string; exp: number };
+function loadPending(): PendingEmail | null {
+  try {
+    const p = JSON.parse(localStorage.getItem(EMAIL_KEY) ?? "null") as PendingEmail | null;
+    return p && p.exp > Date.now() ? p : null;
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Accesso con codice di 6 cifre via email. Niente link: su iPhone le email si aprono in Safari,
+ * non nell'app installata. La richiesta resta salvata, così se iOS chiude l'app mentre leggi
+ * l'email, al ritorno trovi ancora la casella del codice.
+ */
+function EmailForm({ cta = "Inviami il codice", onDone }: { cta?: string; onDone?: () => void }) {
+  const router = useRouter();
   const [email, setEmail] = useState("");
-  const [state, setState] = useState<"idle" | "sending" | "sent" | "error">("idle");
+  const [pending, setPending] = useState<PendingEmail | null>(() => loadPending());
+  const [code, setCode] = useState("");
+  const [state, setState] = useState<"idle" | "sending" | "checking" | "error">("idle");
   const [msg, setMsg] = useState("");
-  async function submit(e: React.FormEvent) {
-    e.preventDefault();
+
+  async function send(e?: React.FormEvent, to = email) {
+    e?.preventDefault();
     setState("sending");
-    const r = await api<{ error?: string }>("/api/auth/email", "POST", { email });
-    if (r.ok) {
-      setState("sent");
-      onSent?.();
+    setMsg("");
+    const r = await api<{ error?: string; poll?: string }>("/api/auth/email", "POST", { email: to });
+    if (r.ok && r.data.poll) {
+      const p = { email: to, poll: r.data.poll, exp: Date.now() + 15 * 60000 };
+      localStorage.setItem(EMAIL_KEY, JSON.stringify(p));
+      setPending(p);
+      setCode("");
+      setState("idle");
       return;
     }
     setState("error");
@@ -173,15 +205,74 @@ function EmailForm({ cta = "Inviami il link", onSent }: { cta?: string; onSent?:
               : "Invio non riuscito. Riprova tra qualche minuto.",
     );
   }
-  if (state === "sent")
+
+  async function check(value: string) {
+    if (!pending || value.length !== 6 || state === "checking") return;
+    setState("checking");
+    setMsg("");
+    const r = await api<{ error?: string; left?: number; created?: boolean; linked?: boolean }>("/api/auth/verify", "POST", { poll: pending.poll, code: value });
+    if (r.ok) {
+      localStorage.removeItem(EMAIL_KEY);
+      await refreshAccount();
+      onDone?.();
+      router.replace(`/account?ok=${r.data.linked ? "email-linked" : r.data.created ? "welcome" : "email"}`);
+      return;
+    }
+    setState("error");
+    setCode("");
+    const err = r.data.error;
+    if (err === "expired") {
+      localStorage.removeItem(EMAIL_KEY);
+      setPending(null);
+      setMsg("Il codice è scaduto o hai fatto troppi tentativi: chiedine uno nuovo.");
+    } else if (err === "email_linked") setMsg("Questa email è già collegata a un altro account matchday.");
+    else if (err === "too_many") setMsg("Troppi tentativi: riprova tra un po'.");
+    else setMsg(r.data.left ? `Codice non corretto: ${r.data.left === 1 ? "ti resta 1 tentativo" : `ti restano ${r.data.left} tentativi`}.` : "Codice non corretto.");
+  }
+
+  if (pending)
     return (
-      <Banner tone="ok">
-        📬 Fatto! Ti abbiamo scritto a <b>{email}</b>. Apri l&apos;email e tocca &laquo;Accedi a matchday&raquo; entro 15 minuti. Non la trovi? Guarda nello spam o nella cartella Promozioni.{" "}
-        <button type="button" className="underline font-semibold" onClick={() => setState("idle")}>Cambia indirizzo</button>
-      </Banner>
+      <div className="space-y-3">
+        <p className="text-sm">
+          📬 Ti abbiamo scritto a <b>{pending.email}</b>. Scrivi qui il <b>codice di 6 cifre</b> che trovi nell&apos;email (vale 15 minuti). Non la trovi? Guarda nello spam o in Promozioni.
+        </p>
+        <form onSubmit={(e) => { e.preventDefault(); check(code); }} className="flex flex-col sm:flex-row gap-2.5">
+          <label htmlFor="login-code" className="sr-only">Codice di 6 cifre</label>
+          <input
+            id="login-code"
+            type="text"
+            inputMode="numeric"
+            autoComplete="one-time-code"
+            pattern="[0-9]*"
+            maxLength={7}
+            autoFocus
+            value={code}
+            onChange={(e) => {
+              const v = e.target.value.replace(/\D/g, "").slice(0, 6);
+              setCode(v);
+              if (v.length === 6) check(v);
+            }}
+            placeholder="123456"
+            aria-describedby={msg ? "login-code-err" : undefined}
+            className="w-full sm:w-48 rounded-full border border-line bg-navy-950 px-5 py-3 text-center text-2xl tracking-[0.35em] font-display font-bold tabular-nums placeholder:text-white/20 placeholder:tracking-[0.35em] focus:border-gold outline-none"
+          />
+          <button type="submit" className={btnPrimary} disabled={code.length !== 6 || state === "checking"}>
+            {state === "checking" ? "Verifica…" : "Entra"}
+          </button>
+        </form>
+        {msg && <p id="login-code-err" role="alert" className="text-sm text-[#ffb3cc]">{msg}</p>}
+        <p className="text-xs text-muted flex flex-wrap gap-x-4 gap-y-1">
+          <button type="button" className="underline hover:text-white" disabled={state === "sending"} onClick={() => send(undefined, pending.email)}>
+            {state === "sending" ? "Invio…" : "Rimanda il codice"}
+          </button>
+          <button type="button" className="underline hover:text-white" onClick={() => { localStorage.removeItem(EMAIL_KEY); setPending(null); setMsg(""); setState("idle"); }}>
+            Cambia indirizzo
+          </button>
+        </p>
+      </div>
     );
   return (
-    <form onSubmit={submit} className="flex flex-col sm:flex-row gap-2.5">
+    <form onSubmit={send} className="flex flex-col sm:flex-row gap-2.5">
       <label htmlFor="login-email" className="sr-only">Indirizzo email</label>
       <input
         id="login-email"
@@ -197,7 +288,7 @@ function EmailForm({ cta = "Inviami il link", onSent }: { cta?: string; onSent?:
       <button type="submit" className={btnPrimary} disabled={state === "sending"}>
         {state === "sending" ? "Invio…" : cta}
       </button>
-      {state === "error" && <p role="alert" className="text-sm text-[#ffb3cc] sm:basis-full">{msg}</p>}
+      {state === "error" && msg && <p role="alert" className="text-sm text-[#ffb3cc] sm:basis-full">{msg}</p>}
     </form>
   );
 }
@@ -309,7 +400,7 @@ function LoggedOut({ features }: { features: Features }) {
         {[
           ["🔄", "Ovunque", "Le tue preferenze su telefono, tablet e PC."],
           ["⏰", "Promemoria", "Un avviso su Telegram o sul telefono prima che inizi."],
-          ["🔒", "Senza password", "Entri con Telegram o con un link via email."],
+          ["🔒", "Senza password", "Entri con Telegram o con un codice via email."],
         ].map(([i, t, d]) => (
           <li key={t} className="flex sm:block items-center gap-3 rounded-2xl border border-line bg-white/[0.03] px-4 py-3 sm:p-4">
             <span className="text-xl sm:text-2xl" aria-hidden>{i}</span>
@@ -323,7 +414,7 @@ function LoggedOut({ features }: { features: Features }) {
       <Section id="tg" title="Accedi con Telegram" intro="Si apre Telegram, tocchi «Avvia» e sei dentro: niente password né codici. I promemoria arriveranno nella chat con @matchday_it_bot.">
         <TelegramButton botId={features.telegramBotId} />
       </Section>
-      <Section id="mail" title="Oppure con la tua email" intro="Ti mandiamo un link: lo apri e sei dentro. Nessuna password da ricordare, e puoi rientrare quando vuoi chiedendo un nuovo link.">
+      <Section id="mail" title="Oppure con la tua email" intro="Ti mandiamo un codice di 6 cifre: lo scrivi qui e sei dentro. Funziona anche nell'app installata sulla schermata Home. Nessuna password da ricordare.">
         <EmailForm />
       </Section>
       <p className="text-sm text-muted">
@@ -434,7 +525,7 @@ function LoggedIn({ user, features, syncedAt }: { user: AccountUser; features: F
               <span><b>Email</b> <span className="text-muted text-sm">{user.email ?? "non collegata"}</span></span>
               {!user.email && !linkingEmail && <button type="button" className={btnGhost} onClick={() => setLinkingEmail(true)}>Collega email</button>}
             </div>
-            {!user.email && linkingEmail && <div className="mt-3"><EmailForm cta="Invia link di conferma" /></div>}
+            {!user.email && linkingEmail && <div className="mt-3"><EmailForm cta="Inviami il codice" /></div>}
           </li>
         </ul>
       </Section>

@@ -8,7 +8,11 @@ import { addDays, dayKey } from "@/lib/time";
 import real from "../../data/events.json";
 import * as demo from "./demo";
 
-const REAL = real.events as SportEvent[];
+type RawEvent = Omit<SportEvent, "sources"> & { src?: number[] };
+const SOURCES = (real as unknown as { sources?: SportEvent["sources"] }).sources ?? [];
+const REAL: SportEvent[] = (real.events as unknown as RawEvent[]).map(({ src, ...e }) =>
+  src ? { ...e, sources: src.map((i) => SOURCES![i]).filter(Boolean) } : e,
+);
 export const USING_DEMO = REAL.length === 0;
 export const DATA_UPDATED_AT: string | null = real.generatedAt;
 

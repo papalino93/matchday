@@ -1,5 +1,5 @@
 import type { Athlete, Team, TeamCategory } from "@/lib/types";
-import real from "../../data/events.json";
+import real from "../../data/catalog.json";
 
 const t = (
   id: string,

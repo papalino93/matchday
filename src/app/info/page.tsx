@@ -17,7 +17,7 @@ const FAQ: [string, string][] = [
   ["Cos'è la modalità no-spoiler?", "Se la attivi nelle preferenze, i risultati restano coperti finché non tocchi «Mostra risultato»: comodo se guardi le partite in differita."],
   ["Cosa trovo in «Grandi eventi»?", "Una pagina per ogni grande appuntamento dei prossimi mesi (Mondiali, Europei, Slam, grandi giri, Sei Nazioni…) con il programma giorno per giorno, gli italiani da seguire e dove vederlo. Per Los Angeles 2028 c'è una pagina dedicata."],
   ["Posso installarla come app?", "Sì. Su iPhone apri il sito in Safari, tocca Condividi e poi «Aggiungi alla schermata Home». Su Android, in Chrome, tocca il menu ⋮ e «Installa app». Così ricevi anche le notifiche dei promemoria."],
-  ["Devo registrarmi?", "No: le preferenze si salvano sul dispositivo. Con l'accesso (Telegram o link via email, senza password) le ritrovi ovunque e attivi i promemoria."],
+  ["Devo registrarmi?", "No: le preferenze si salvano sul dispositivo. Con l'accesso (Telegram o codice via email, senza password) le ritrovi su telefono, PC e app installata, e attivi i promemoria. Su ogni dispositivo entri con la stessa email."],
 ];
 
 const JSON_LD = {

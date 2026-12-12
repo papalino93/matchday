@@ -1,0 +1,3845 @@
+{
+ "competitions": [
+  {
+   "id": "challenge-cup-rugby",
+   "name": "EPCR Challenge Cup",
+   "sportId": "rugby",
+   "tier": 1
+  },
+  {
+   "id": "six-kings-slam",
+   "name": "Six Kings Slam (esibizione)",
+   "sportId": "tennis",
+   "tier": 1
+  },
+  {
+   "id": "boclassic",
+   "name": "BOclassic – San Silvestro di Bolzano",
+   "sportId": "atletica",
+   "tier": 1
+  },
+  {
+   "id": "campaccio",
+   "name": "Campaccio – cross internazionale",
+   "sportId": "atletica",
+   "tier": 1
+  },
+  {
+   "id": "dakar",
+   "name": "Rally Dakar",
+   "sportId": "rally-raid",
+   "tier": 2
+  },
+  {
+   "id": "eurocup",
+   "name": "EuroCup",
+   "sportId": "basket",
+   "tier": 1
+  },
+  {
+   "id": "coppa-italia-volley-femminile",
+   "name": "Coppa Italia A1 femminile volley",
+   "sportId": "volley",
+   "tier": 1
+  },
+  {
+   "id": "mondiale-club-volley",
+   "name": "Mondiale per club di volley",
+   "sportId": "volley",
+   "tier": 1
+  },
+  {
+   "id": "coppa-italia-femminile",
+   "name": "Coppa Italia Women",
+   "sportId": "calcio",
+   "tier": 1
+  },
+  {
+   "id": "supercoppa-femminile",
+   "name": "Supercoppa Women",
+   "sportId": "calcio",
+   "tier": 1
+  },
+  {
+   "id": "supercoppa-italiana",
+   "name": "Supercoppa italiana",
+   "sportId": "calcio",
+   "tier": 2
+  },
+  {
+   "id": "mondiale-u17-calcio",
+   "name": "Mondiale Under 17 (FIFA U-17 World Cup)",
+   "sportId": "calcio",
+   "tier": 2
+  },
+  {
+   "id": "europeo-u21-calcio",
+   "name": "Europeo Under 21 · fase finale",
+   "sportId": "calcio",
+   "tier": 2
+  },
+  {
+   "id": "qualificazioni-europeo-u19-calcio",
+   "name": "Europeo Under 19 · qualificazioni",
+   "sportId": "calcio",
+   "tier": 1
+  },
+  {
+   "id": "qualificazioni-europeo-u17-calcio",
+   "name": "Europeo Under 17 · qualificazioni",
+   "sportId": "calcio",
+   "tier": 1
+  },
+  {
+   "id": "amichevoli-giovanili-calcio",
+   "name": "Nazionali giovanili · amichevoli",
+   "sportId": "calcio",
+   "tier": 1
+  },
+  {
+   "id": "sei-nazioni-u20",
+   "name": "Sei Nazioni Under 20",
+   "sportId": "rugby",
+   "tier": 1
+  },
+  {
+   "id": "mondiale-u19-basket",
+   "name": "Mondiale Under 19 di basket",
+   "sportId": "basket",
+   "tier": 2
+  },
+  {
+   "id": "mondiali-juniores-sci",
+   "name": "Mondiali juniores di sci alpino",
+   "sportId": "sci-alpino",
+   "tier": 2
+  },
+  {
+   "id": "mondiali-juniores-fondo",
+   "name": "Mondiali juniores e U23 di sci di fondo",
+   "sportId": "sci-fondo",
+   "tier": 2
+  },
+  {
+   "id": "cdm-salto",
+   "name": "Coppa del Mondo di salto con gli sci",
+   "sportId": "salto",
+   "tier": 1
+  },
+  {
+   "id": "cdm-combinata-nordica",
+   "name": "Coppa del Mondo di combinata nordica",
+   "sportId": "combinata-nordica",
+   "tier": 1
+  },
+  {
+   "id": "cdm-bob",
+   "name": "Coppa del Mondo di bob",
+   "sportId": "bob",
+   "tier": 1
+  },
+  {
+   "id": "cdm-skeleton",
+   "name": "Coppa del Mondo di skeleton",
+   "sportId": "skeleton",
+   "tier": 1
+  },
+  {
+   "id": "cdm-pattinaggio-velocita",
+   "name": "Coppa del Mondo di pattinaggio di velocità",
+   "sportId": "pattinaggio-velocita",
+   "tier": 1
+  },
+  {
+   "id": "campionati-italiani-pattinaggio-figura",
+   "name": "Campionati italiani assoluti di pattinaggio di figura",
+   "sportId": "pattinaggio-figura",
+   "tier": 1
+  },
+  {
+   "id": "cdm-freestyle",
+   "name": "Coppa del Mondo di freestyle e ski cross",
+   "sportId": "freestyle",
+   "tier": 1
+  },
+  {
+   "id": "grandi-giri-donne",
+   "name": "Grandi giri femminili · Giro Women, Tour Femmes",
+   "sportId": "ciclismo",
+   "tier": 1
+  },
+  {
+   "id": "mondiali-pista",
+   "name": "Mondiali di ciclismo su pista",
+   "sportId": "ciclismo",
+   "tier": 2
+  },
+  {
+   "id": "mondiali-ciclocross",
+   "name": "Mondiali di ciclocross",
+   "sportId": "ciclismo",
+   "tier": 2
+  },
+  {
+   "id": "europei-atletica-indoor",
+   "name": "Europei di atletica indoor",
+   "sportId": "atletica",
+   "tier": 2
+  },
+  {
+   "id": "maratone-major",
+   "name": "Maratone major",
+   "sportId": "atletica",
+   "tier": 1
+  },
+  {
+   "id": "giochi-europei-2027",
+   "name": "Giochi Europei Istanbul 2027",
+   "sportId": null,
+   "tier": 2
+  },
+  {
+   "id": "universiadi-2027",
+   "name": "Universiadi estive Chungcheong 2027",
+   "sportId": null,
+   "tier": 1
+  },
+  {
+   "id": "americas-cup",
+   "name": "America's Cup e Louis Vuitton Cup",
+   "sportId": "vela",
+   "tier": 3
+  },
+  {
+   "id": "major-golf",
+   "name": "Major di golf",
+   "sportId": "golf",
+   "tier": 2
+  },
+  {
+   "id": "ryder-cup",
+   "name": "Ryder Cup",
+   "sportId": "golf",
+   "tier": 3
+  },
+  {
+   "id": "open-italia-golf",
+   "name": "Open d'Italia di golf",
+   "sportId": "golf",
+   "tier": 1
+  },
+  {
+   "id": "dp-world-tour",
+   "name": "DP World Tour",
+   "sportId": "golf",
+   "tier": 1
+  },
+  {
+   "id": "ijf-world-tour",
+   "name": "IJF World Tour · Grand Slam di judo",
+   "sportId": "judo",
+   "tier": 1
+  },
+  {
+   "id": "cdm-tiro-a-segno",
+   "name": "Coppa del Mondo ISSF carabina e pistola",
+   "sportId": "tiro",
+   "tier": 1
+  },
+  {
+   "id": "cdm-tiro-a-volo",
+   "name": "Coppa del Mondo ISSF di tiro a volo",
+   "sportId": "tiro",
+   "tier": 1
+  },
+  {
+   "id": "cdm-tiro-con-l-arco",
+   "name": "Coppa del Mondo di tiro con l'arco",
+   "sportId": "tiro-con-arco",
+   "tier": 1
+  },
+  {
+   "id": "cdm-arrampicata",
+   "name": "Coppa del Mondo di arrampicata",
+   "sportId": "arrampicata",
+   "tier": 1
+  },
+  {
+   "id": "coppa-italia-basket",
+   "name": "Coppa Italia basket · Final Eight",
+   "sportId": "basket",
+   "tier": 1
+  },
+  {
+   "id": "nazionale-basket",
+   "name": "Nazionale basket · qualificazioni",
+   "sportId": "basket",
+   "tier": 1
+  },
+  {
+   "id": "coppa-italia-volley",
+   "name": "Coppa Italia volley (maschile e femminile)",
+   "sportId": "volley",
+   "tier": 1
+  },
+  {
+   "id": "sei-nazioni-femminile",
+   "name": "Sei Nazioni femminile",
+   "sportId": "rugby",
+   "tier": 1
+  }
+ ],
+ "teams": [
+  {
+   "id": "benetton-rugby",
+   "kind": "team",
+   "name": "Benetton",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "BEN",
+   "color": "#1A4233"
+  },
+  {
+   "id": "lione-rugby",
+   "kind": "team",
+   "name": "Lione",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "LIO",
+   "color": "#5B2A86"
+  },
+  {
+   "id": "perpignan-rugby",
+   "kind": "team",
+   "name": "Perpignan",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "PER",
+   "color": "#472624"
+  },
+  {
+   "id": "zebre-rugby",
+   "kind": "team",
+   "name": "Zebre",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "ZEB",
+   "color": "#0B3D91"
+  },
+  {
+   "id": "chicago-bears-football-americano",
+   "kind": "team",
+   "name": "Chicago Bears",
+   "sportId": "football-americano",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "CHI",
+   "color": "#472624"
+  },
+  {
+   "id": "green-bay-packers-football-americano",
+   "kind": "team",
+   "name": "Green Bay Packers",
+   "sportId": "football-americano",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "GRE",
+   "color": "#0B3D91"
+  },
+  {
+   "id": "denver-broncos-football-americano",
+   "kind": "team",
+   "name": "Denver Broncos",
+   "sportId": "football-americano",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "DEN",
+   "color": "#1A4233"
+  },
+  {
+   "id": "buffalo-bills-football-americano",
+   "kind": "team",
+   "name": "Buffalo Bills",
+   "sportId": "football-americano",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "BUF",
+   "color": "#3A3A3A"
+  },
+  {
+   "id": "seattle-seahawks-football-americano",
+   "kind": "team",
+   "name": "Seattle Seahawks",
+   "sportId": "football-americano",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "SEA",
+   "color": "#3A3A3A"
+  },
+  {
+   "id": "los-angeles-rams-football-americano",
+   "kind": "team",
+   "name": "Los Angeles Rams",
+   "sportId": "football-americano",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "LOS",
+   "color": "#3A3A3A"
+  },
+  {
+   "id": "italia-tennis",
+   "kind": "team",
+   "name": "Italia",
+   "sportId": "tennis",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": true,
+   "short": "ITA",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "danimarca-tennis",
+   "kind": "team",
+   "name": "Danimarca",
+   "sportId": "tennis",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "DAN",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "glasgow-warriors-rugby",
+   "kind": "team",
+   "name": "Glasgow Warriors",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "GLA",
+   "color": "#3A3A3A"
+  },
+  {
+   "id": "edinburgh-rugby",
+   "kind": "team",
+   "name": "Edinburgh",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "EDI",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "canada-tennis",
+   "kind": "team",
+   "name": "Canada",
+   "sportId": "tennis",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "CAN",
+   "color": "#472624"
+  },
+  {
+   "id": "newcastle-red-bulls-rugby",
+   "kind": "team",
+   "name": "Newcastle Red Bulls",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "NEW",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "toyota-cheetahs-rugby",
+   "kind": "team",
+   "name": "Toyota Cheetahs",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "TOY",
+   "color": "#472624"
+  },
+  {
+   "id": "tortona-basket",
+   "kind": "team",
+   "name": "Tortona",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "TOR",
+   "color": "#0B3D91"
+  },
+  {
+   "id": "bc-roma-basket",
+   "kind": "team",
+   "name": "BC Roma",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "BCR",
+   "color": "#472624"
+  },
+  {
+   "id": "napoli-basket",
+   "kind": "team",
+   "name": "Napoli",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "NAP",
+   "color": "#472624"
+  },
+  {
+   "id": "verona-basket",
+   "kind": "team",
+   "name": "Verona",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "VER",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "cantu-basket",
+   "kind": "team",
+   "name": "Cantù",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "CAN",
+   "color": "#3A3A3A"
+  },
+  {
+   "id": "scafati-basket",
+   "kind": "team",
+   "name": "Scafati",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "SCA",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "chieri-volley",
+   "kind": "team",
+   "name": "Chieri",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "CHI",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "scandicci-volley",
+   "kind": "team",
+   "name": "Scandicci",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "SCA",
+   "color": "#1A4233"
+  },
+  {
+   "id": "reggio-emilia-basket",
+   "kind": "team",
+   "name": "Reggio Emilia",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "REG",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "varese-basket",
+   "kind": "team",
+   "name": "Varese",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "VAR",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "maxima-roma-basket",
+   "kind": "team",
+   "name": "Maxima Roma",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "MAX",
+   "color": "#472624"
+  },
+  {
+   "id": "macerata-volley",
+   "kind": "team",
+   "name": "Macerata",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "MAC",
+   "color": "#472624"
+  },
+  {
+   "id": "bergamo-volley",
+   "kind": "team",
+   "name": "Bergamo",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "BER",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "verona-volley",
+   "kind": "team",
+   "name": "Verona",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "VER",
+   "color": "#5B2A86"
+  },
+  {
+   "id": "padova-volley",
+   "kind": "team",
+   "name": "Padova",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "PAD",
+   "color": "#AD9665"
+  },
+  {
+   "id": "il-bisonte-firenze-volley",
+   "kind": "team",
+   "name": "Il Bisonte Firenze",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "ILB",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "vero-volley-milano-volley",
+   "kind": "team",
+   "name": "Vero Volley Milano",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "VER",
+   "color": "#5B2A86"
+  },
+  {
+   "id": "modena-volley",
+   "kind": "team",
+   "name": "Modena",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "MOD",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "prata-di-pordenone-volley",
+   "kind": "team",
+   "name": "Prata di Pordenone",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "PRA",
+   "color": "#5B2A86"
+  },
+  {
+   "id": "novara-volley",
+   "kind": "team",
+   "name": "Novara",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "NOV",
+   "color": "#007A3D"
+  },
+  {
+   "id": "uyba-busto-arsizio-volley",
+   "kind": "team",
+   "name": "Uyba Busto Arsizio",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "UYB",
+   "color": "#1A4233"
+  },
+  {
+   "id": "talmassons-volley",
+   "kind": "team",
+   "name": "Talmassons",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "TAL",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "brescia-volley",
+   "kind": "team",
+   "name": "Brescia",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "BRE",
+   "color": "#1A4233"
+  },
+  {
+   "id": "trieste-basket",
+   "kind": "team",
+   "name": "Trieste",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "TRI",
+   "color": "#AD9665"
+  },
+  {
+   "id": "treviso-basket",
+   "kind": "team",
+   "name": "Treviso",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "TRE",
+   "color": "#007A3D"
+  },
+  {
+   "id": "allianz-milano-volley",
+   "kind": "team",
+   "name": "Allianz Milano",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "ALL",
+   "color": "#0B3D91"
+  },
+  {
+   "id": "cisterna-volley",
+   "kind": "team",
+   "name": "Cisterna",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "CIS",
+   "color": "#007A3D"
+  },
+  {
+   "id": "cuneo-volley",
+   "kind": "team",
+   "name": "Cuneo",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "CUN",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "omag-consolini-volley",
+   "kind": "team",
+   "name": "Omag Consolini",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "OMA",
+   "color": "#1A4233"
+  },
+  {
+   "id": "vallefoglia-volley",
+   "kind": "team",
+   "name": "Vallefoglia",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "VAL",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "udine-basket",
+   "kind": "team",
+   "name": "Udine",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "UDI",
+   "color": "#472624"
+  },
+  {
+   "id": "monza-volley",
+   "kind": "team",
+   "name": "Monza",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "MON",
+   "color": "#1A4233"
+  },
+  {
+   "id": "balkan-botevgrad-basket",
+   "kind": "team",
+   "name": "Balkan Botevgrad",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "BAL",
+   "color": "#007A3D"
+  },
+  {
+   "id": "aris-salonicco-basket",
+   "kind": "team",
+   "name": "Aris Salonicco",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "ARI",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "slask-wroclaw-basket",
+   "kind": "team",
+   "name": "Slask Wroclaw",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "SLA",
+   "color": "#5B2A86"
+  },
+  {
+   "id": "asvel-villeurbanne-basket",
+   "kind": "team",
+   "name": "ASVEL Villeurbanne",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "ASV",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "sada-cruzeiro-volley",
+   "kind": "team",
+   "name": "Sada Cruzeiro",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "SAD",
+   "color": "#007A3D"
+  },
+  {
+   "id": "turk-telekom-basket",
+   "kind": "team",
+   "name": "Türk Telekom",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "TÜR",
+   "color": "#1A4233"
+  },
+  {
+   "id": "besiktas-basket",
+   "kind": "team",
+   "name": "Besiktas",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "BES",
+   "color": "#5B2A86"
+  },
+  {
+   "id": "developres-rzeszow-volley",
+   "kind": "team",
+   "name": "Developres Rzeszów",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "DEV",
+   "color": "#472624"
+  },
+  {
+   "id": "niners-chemnitz-basket",
+   "kind": "team",
+   "name": "Niners Chemnitz",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "NIN",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "tenerife-basket",
+   "kind": "team",
+   "name": "Tenerife",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "TEN",
+   "color": "#007A3D"
+  },
+  {
+   "id": "dresdner-sc-volley",
+   "kind": "team",
+   "name": "Dresdner SC",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "DRE",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "al-ahly-volley",
+   "kind": "team",
+   "name": "Al Ahly",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "ALA",
+   "color": "#472624"
+  },
+  {
+   "id": "eczac-bas-istanbul-volley",
+   "kind": "team",
+   "name": "Eczacıbaşı Istanbul",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "ECZ",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "jakarta-bhayangkara-presisi-volley",
+   "kind": "team",
+   "name": "Jakarta Bhayangkara Presisi",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "JAK",
+   "color": "#3A3A3A"
+  },
+  {
+   "id": "fenerbahce-istanbul-volley",
+   "kind": "team",
+   "name": "Fenerbahçe Istanbul",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "FEN",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "anadolu-efes-basket",
+   "kind": "team",
+   "name": "Anadolu Efes",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "ANA",
+   "color": "#5B2A86"
+  },
+  {
+   "id": "barcellona-basket",
+   "kind": "team",
+   "name": "Barcellona",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "BAR",
+   "color": "#472624"
+  },
+  {
+   "id": "cuneo-granda-volley",
+   "kind": "team",
+   "name": "Cuneo Granda",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "CUN",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "lube-civitanova-volley",
+   "kind": "team",
+   "name": "Lube Civitanova",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "LUB",
+   "color": "#AD9665"
+  },
+  {
+   "id": "bourg-en-bresse-basket",
+   "kind": "team",
+   "name": "Bourg-en-Bresse",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "BOU",
+   "color": "#AD9665"
+  },
+  {
+   "id": "san-pablo-burgos-basket",
+   "kind": "team",
+   "name": "San Pablo Burgos",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "SAN",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "manresa-basket",
+   "kind": "team",
+   "name": "Manresa",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "MAN",
+   "color": "#472624"
+  },
+  {
+   "id": "tofas-bursa-basket",
+   "kind": "team",
+   "name": "Tofas Bursa",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "TOF",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "paris-basketball-basket",
+   "kind": "team",
+   "name": "Paris Basketball",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "PAR",
+   "color": "#472624"
+  },
+  {
+   "id": "new-york-knicks-basket",
+   "kind": "team",
+   "name": "New York Knicks",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "NEW",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "san-antonio-spurs-basket",
+   "kind": "team",
+   "name": "San Antonio Spurs",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "SAN",
+   "color": "#0B3D91"
+  },
+  {
+   "id": "boston-celtics-basket",
+   "kind": "team",
+   "name": "Boston Celtics",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "BOS",
+   "color": "#3A3A3A"
+  },
+  {
+   "id": "miami-heat-basket",
+   "kind": "team",
+   "name": "Miami Heat",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "MIA",
+   "color": "#AD9665"
+  },
+  {
+   "id": "los-angeles-lakers-basket",
+   "kind": "team",
+   "name": "Los Angeles Lakers",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "LOS",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "philadelphia-76ers-basket",
+   "kind": "team",
+   "name": "Philadelphia 76ers",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "PHI",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "minnesota-timberwolves-basket",
+   "kind": "team",
+   "name": "Minnesota Timberwolves",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "MIN",
+   "color": "#5B2A86"
+  },
+  {
+   "id": "oklahoma-city-thunder-basket",
+   "kind": "team",
+   "name": "Oklahoma City Thunder",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "OKL",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "golden-state-warriors-basket",
+   "kind": "team",
+   "name": "Golden State Warriors",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "GOL",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "denver-nuggets-basket",
+   "kind": "team",
+   "name": "Denver Nuggets",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "DEN",
+   "color": "#5B2A86"
+  },
+  {
+   "id": "buducnost-basket",
+   "kind": "team",
+   "name": "Buducnost",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "BUD",
+   "color": "#472624"
+  },
+  {
+   "id": "rostock-seawolves-basket",
+   "kind": "team",
+   "name": "Rostock Seawolves",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "ROS",
+   "color": "#472624"
+  },
+  {
+   "id": "siauliai-basket",
+   "kind": "team",
+   "name": "Siauliai",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "SIA",
+   "color": "#3A3A3A"
+  },
+  {
+   "id": "bosna-sarajevo-basket",
+   "kind": "team",
+   "name": "Bosna Sarajevo",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "BOS",
+   "color": "#0B3D91"
+  },
+  {
+   "id": "neptunas-klaipeda-basket",
+   "kind": "team",
+   "name": "Neptunas Klaipeda",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "NEP",
+   "color": "#007A3D"
+  },
+  {
+   "id": "london-lions-basket",
+   "kind": "team",
+   "name": "London Lions",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "LON",
+   "color": "#5B2A86"
+  },
+  {
+   "id": "montpellier-volley",
+   "kind": "team",
+   "name": "Montpellier",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "MON",
+   "color": "#AD9665"
+  },
+  {
+   "id": "mladost-zagabria-volley",
+   "kind": "team",
+   "name": "Mladost Zagabria",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "MLA",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "cedevita-olimpija-basket",
+   "kind": "team",
+   "name": "Cedevita Olimpija",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "CED",
+   "color": "#0B3D91"
+  },
+  {
+   "id": "paok-salonicco-basket",
+   "kind": "team",
+   "name": "PAOK Salonicco",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "PAO",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "maaseik-volley",
+   "kind": "team",
+   "name": "Maaseik",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "MAA",
+   "color": "#5B2A86"
+  },
+  {
+   "id": "hapoel-tel-aviv-basket",
+   "kind": "team",
+   "name": "Hapoel Tel Aviv",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "HAP",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "projekt-varsavia-volley",
+   "kind": "team",
+   "name": "Projekt Varsavia",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "PRO",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "baskonia-basket",
+   "kind": "team",
+   "name": "Baskonia",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "BAS",
+   "color": "#007A3D"
+  },
+  {
+   "id": "parma-primavera",
+   "kind": "team",
+   "name": "Parma Primavera",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": true,
+   "italyNational": false,
+   "short": "PAR",
+   "color": "#1A4233"
+  },
+  {
+   "id": "lecce-primavera",
+   "kind": "team",
+   "name": "Lecce Primavera",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": true,
+   "italyNational": false,
+   "short": "LEC",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "sassuolo-primavera",
+   "kind": "team",
+   "name": "Sassuolo Primavera",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": true,
+   "italyNational": false,
+   "short": "SAS",
+   "color": "#1A4233"
+  },
+  {
+   "id": "milan-primavera",
+   "kind": "team",
+   "name": "Milan Primavera",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": true,
+   "italyNational": false,
+   "short": "MIL",
+   "color": "#1A4233"
+  },
+  {
+   "id": "milan-women",
+   "kind": "team",
+   "name": "Milan Women",
+   "sportId": "calcio",
+   "category": "femminile",
+   "italian": true,
+   "italyNational": false,
+   "short": "MIL",
+   "color": "#0B3D91"
+  },
+  {
+   "id": "fiorentina-women",
+   "kind": "team",
+   "name": "Fiorentina Women",
+   "sportId": "calcio",
+   "category": "femminile",
+   "italian": true,
+   "italyNational": false,
+   "short": "FIO",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "bologna-primavera",
+   "kind": "team",
+   "name": "Bologna Primavera",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": true,
+   "italyNational": false,
+   "short": "BOL",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "genoa-primavera",
+   "kind": "team",
+   "name": "Genoa Primavera",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": true,
+   "italyNational": false,
+   "short": "GEN",
+   "color": "#0B3D91"
+  },
+  {
+   "id": "roma-women",
+   "kind": "team",
+   "name": "Roma Women",
+   "sportId": "calcio",
+   "category": "femminile",
+   "italian": true,
+   "italyNational": false,
+   "short": "ROM",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "como-women",
+   "kind": "team",
+   "name": "Como Women",
+   "sportId": "calcio",
+   "category": "femminile",
+   "italian": true,
+   "italyNational": false,
+   "short": "COM",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "hellas-verona-primavera",
+   "kind": "team",
+   "name": "Hellas Verona Primavera",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": true,
+   "italyNational": false,
+   "short": "HEL",
+   "color": "#1A4233"
+  },
+  {
+   "id": "sassuolo-women",
+   "kind": "team",
+   "name": "Sassuolo Women",
+   "sportId": "calcio",
+   "category": "femminile",
+   "italian": true,
+   "italyNational": false,
+   "short": "SAS",
+   "color": "#0B3D91"
+  },
+  {
+   "id": "lazio-women",
+   "kind": "team",
+   "name": "Lazio Women",
+   "sportId": "calcio",
+   "category": "femminile",
+   "italian": true,
+   "italyNational": false,
+   "short": "LAZ",
+   "color": "#3A3A3A"
+  },
+  {
+   "id": "como-primavera",
+   "kind": "team",
+   "name": "Como Primavera",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": true,
+   "italyNational": false,
+   "short": "COM",
+   "color": "#472624"
+  },
+  {
+   "id": "cesena-primavera",
+   "kind": "team",
+   "name": "Cesena Primavera",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": true,
+   "italyNational": false,
+   "short": "CES",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "lazio-primavera",
+   "kind": "team",
+   "name": "Lazio Primavera",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": true,
+   "italyNational": false,
+   "short": "LAZ",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "como-1907-women",
+   "kind": "team",
+   "name": "Como 1907 Women",
+   "sportId": "calcio",
+   "category": "femminile",
+   "italian": true,
+   "italyNational": false,
+   "short": "COM",
+   "color": "#007A3D"
+  },
+  {
+   "id": "parma-women",
+   "kind": "team",
+   "name": "Parma Women",
+   "sportId": "calcio",
+   "category": "femminile",
+   "italian": true,
+   "italyNational": false,
+   "short": "PAR",
+   "color": "#0B3D91"
+  },
+  {
+   "id": "napoli-women",
+   "kind": "team",
+   "name": "Napoli Women",
+   "sportId": "calcio",
+   "category": "femminile",
+   "italian": true,
+   "italyNational": false,
+   "short": "NAP",
+   "color": "#3A3A3A"
+  },
+  {
+   "id": "ternana-women",
+   "kind": "team",
+   "name": "Ternana Women",
+   "sportId": "calcio",
+   "category": "femminile",
+   "italian": true,
+   "italyNational": false,
+   "short": "TER",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "cagliari-primavera",
+   "kind": "team",
+   "name": "Cagliari Primavera",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": true,
+   "italyNational": false,
+   "short": "CAG",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "monza-primavera",
+   "kind": "team",
+   "name": "Monza Primavera",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": true,
+   "italyNational": false,
+   "short": "MON",
+   "color": "#1A4233"
+  },
+  {
+   "id": "empoli-primavera",
+   "kind": "team",
+   "name": "Empoli Primavera",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": true,
+   "italyNational": false,
+   "short": "EMP",
+   "color": "#3A3A3A"
+  },
+  {
+   "id": "atalanta-primavera",
+   "kind": "team",
+   "name": "Atalanta Primavera",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": true,
+   "italyNational": false,
+   "short": "ATA",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "albinoleffe-primavera",
+   "kind": "team",
+   "name": "AlbinoLeffe Primavera",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": true,
+   "italyNational": false,
+   "short": "ALB",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "torino-primavera",
+   "kind": "team",
+   "name": "Torino Primavera",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": true,
+   "italyNational": false,
+   "short": "TOR",
+   "color": "#007A3D"
+  },
+  {
+   "id": "ajax",
+   "kind": "team",
+   "name": "Ajax",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "AJA",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "getafe",
+   "kind": "team",
+   "name": "Getafe",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "GET",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "mjallby",
+   "kind": "team",
+   "name": "Mjällby",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "MJÄ",
+   "color": "#AD9665"
+  },
+  {
+   "id": "panathinaikos",
+   "kind": "team",
+   "name": "Panathinaikos",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "PAN",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "brighton",
+   "kind": "team",
+   "name": "Brighton",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "BRI",
+   "color": "#1A4233"
+  },
+  {
+   "id": "stella-rossa",
+   "kind": "team",
+   "name": "Stella Rossa",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "STE",
+   "color": "#472624"
+  },
+  {
+   "id": "trabzonspor",
+   "kind": "team",
+   "name": "Trabzonspor",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "TRA",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "frosinone-women",
+   "kind": "team",
+   "name": "Frosinone Women",
+   "sportId": "calcio",
+   "category": "femminile",
+   "italian": true,
+   "italyNational": false,
+   "short": "FRO",
+   "color": "#0B3D91"
+  },
+  {
+   "id": "cesena-women",
+   "kind": "team",
+   "name": "Cesena Women",
+   "sportId": "calcio",
+   "category": "femminile",
+   "italian": true,
+   "italyNational": false,
+   "short": "CES",
+   "color": "#3A3A3A"
+  },
+  {
+   "id": "genoa-women",
+   "kind": "team",
+   "name": "Genoa Women",
+   "sportId": "calcio",
+   "category": "femminile",
+   "italian": true,
+   "italyNational": false,
+   "short": "GEN",
+   "color": "#AD9665"
+  },
+  {
+   "id": "bologna-women",
+   "kind": "team",
+   "name": "Bologna Women",
+   "sportId": "calcio",
+   "category": "femminile",
+   "italian": true,
+   "italyNational": false,
+   "short": "BOL",
+   "color": "#5B2A86"
+  },
+  {
+   "id": "cagliari",
+   "kind": "team",
+   "name": "Cagliari",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "CAG",
+   "color": "#3A3A3A"
+  },
+  {
+   "id": "venezia",
+   "kind": "team",
+   "name": "Venezia",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "VEN",
+   "color": "#0B3D91"
+  },
+  {
+   "id": "lecce",
+   "kind": "team",
+   "name": "Lecce",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "LEC",
+   "color": "#3A3A3A"
+  },
+  {
+   "id": "sassuolo",
+   "kind": "team",
+   "name": "Sassuolo",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "SAS",
+   "color": "#007A3D"
+  },
+  {
+   "id": "como",
+   "kind": "team",
+   "name": "Como",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "COM",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "parma",
+   "kind": "team",
+   "name": "Parma",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "PAR",
+   "color": "#007A3D"
+  },
+  {
+   "id": "monza",
+   "kind": "team",
+   "name": "Monza",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "MON",
+   "color": "#007A3D"
+  },
+  {
+   "id": "palermo",
+   "kind": "team",
+   "name": "Palermo",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "PAL",
+   "color": "#472624"
+  },
+  {
+   "id": "frosinone",
+   "kind": "team",
+   "name": "Frosinone",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "FRO",
+   "color": "#007A3D"
+  },
+  {
+   "id": "senegal-u17",
+   "kind": "team",
+   "name": "Senegal U17",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "SEN",
+   "color": "#1A4233"
+  },
+  {
+   "id": "francia-u17",
+   "kind": "team",
+   "name": "Francia U17",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "FRA",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "italia-u17",
+   "kind": "team",
+   "name": "Italia U17",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": true,
+   "italyNational": true,
+   "short": "ITA",
+   "color": "#0B3D91"
+  },
+  {
+   "id": "spagna-u17",
+   "kind": "team",
+   "name": "Spagna U17",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "SPA",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "portogallo-u16",
+   "kind": "team",
+   "name": "Portogallo U16",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "POR",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "italia-u16",
+   "kind": "team",
+   "name": "Italia U16",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": true,
+   "italyNational": true,
+   "short": "ITA",
+   "color": "#5B2A86"
+  },
+  {
+   "id": "scozia-u20-rugby",
+   "kind": "team",
+   "name": "Scozia U20",
+   "sportId": "rugby",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "SCO",
+   "color": "#AD9665"
+  },
+  {
+   "id": "italia-u20-rugby",
+   "kind": "team",
+   "name": "Italia U20",
+   "sportId": "rugby",
+   "category": "giovanile",
+   "italian": true,
+   "italyNational": true,
+   "short": "ITA",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "italia-u19",
+   "kind": "team",
+   "name": "Italia U19",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": true,
+   "italyNational": true,
+   "short": "ITA",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "paesi-bassi-u19",
+   "kind": "team",
+   "name": "Paesi Bassi U19",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "PAE",
+   "color": "#5B2A86"
+  },
+  {
+   "id": "polonia-u17",
+   "kind": "team",
+   "name": "Polonia U17",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "POL",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "danimarca-u19",
+   "kind": "team",
+   "name": "Danimarca U19",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "DAN",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "bosnia-ed-erzegovina-u17",
+   "kind": "team",
+   "name": "Bosnia ed Erzegovina U17",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "BOS",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "inghilterra-u19",
+   "kind": "team",
+   "name": "Inghilterra U19",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "ING",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "svizzera-u17",
+   "kind": "team",
+   "name": "Svizzera U17",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "SVI",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "georgia-u19",
+   "kind": "team",
+   "name": "Georgia U19",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "GEO",
+   "color": "#472624"
+  },
+  {
+   "id": "islanda-u19",
+   "kind": "team",
+   "name": "Islanda U19",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "ISL",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "scozia-u19",
+   "kind": "team",
+   "name": "Scozia U19",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "SCO",
+   "color": "#AD9665"
+  },
+  {
+   "id": "italia-u21",
+   "kind": "team",
+   "name": "Italia U21",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": true,
+   "italyNational": true,
+   "short": "ITA",
+   "color": "#007A3D"
+  },
+  {
+   "id": "finlandia-u21",
+   "kind": "team",
+   "name": "Finlandia U21",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "FIN",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "albania-u21",
+   "kind": "team",
+   "name": "Albania U21",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "ALB",
+   "color": "#5B2A86"
+  },
+  {
+   "id": "spagna-u21",
+   "kind": "team",
+   "name": "Spagna U21",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "SPA",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "malta-u17",
+   "kind": "team",
+   "name": "Malta U17",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "MAL",
+   "color": "#5B2A86"
+  },
+  {
+   "id": "kosovo-u17",
+   "kind": "team",
+   "name": "Kosovo U17",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "KOS",
+   "color": "#007A3D"
+  },
+  {
+   "id": "georgia-u17",
+   "kind": "team",
+   "name": "Georgia U17",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "GEO",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "verona",
+   "kind": "team",
+   "name": "Verona",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "VER",
+   "color": "#1A4233"
+  },
+  {
+   "id": "aek-atene",
+   "kind": "team",
+   "name": "AEK Atene",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "AEK",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "sabah",
+   "kind": "team",
+   "name": "Sabah",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "SAB",
+   "color": "#1A4233"
+  },
+  {
+   "id": "ferencvaros",
+   "kind": "team",
+   "name": "Ferencváros",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "FER",
+   "color": "#472624"
+  },
+  {
+   "id": "levski-sofia",
+   "kind": "team",
+   "name": "Levski Sofia",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "LEV",
+   "color": "#007A3D"
+  },
+  {
+   "id": "lilla",
+   "kind": "team",
+   "name": "Lilla",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "LIL",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "viking",
+   "kind": "team",
+   "name": "Viking",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "VIK",
+   "color": "#3A3A3A"
+  },
+  {
+   "id": "slovan-bratislava",
+   "kind": "team",
+   "name": "Slovan Bratislava",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "SLO",
+   "color": "#007A3D"
+  },
+  {
+   "id": "ararat-armenia",
+   "kind": "team",
+   "name": "Ararat-Armenia",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "ARA",
+   "color": "#5B2A86"
+  },
+  {
+   "id": "real-sociedad",
+   "kind": "team",
+   "name": "Real Sociedad",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "REA",
+   "color": "#5B2A86"
+  },
+  {
+   "id": "bologna-palermo",
+   "kind": "team",
+   "name": "Bologna/Palermo",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "BOL",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "milan-monza",
+   "kind": "team",
+   "name": "Milan/Monza",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "MIL",
+   "color": "#5B2A86"
+  },
+  {
+   "id": "cremonese",
+   "kind": "team",
+   "name": "Cremonese",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "CRE",
+   "color": "#1A4233"
+  },
+  {
+   "id": "roma-verona",
+   "kind": "team",
+   "name": "Roma/Verona",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "ROM",
+   "color": "#AD9665"
+  },
+  {
+   "id": "atalanta-udinese",
+   "kind": "team",
+   "name": "Atalanta/Udinese",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "ATA",
+   "color": "#472624"
+  },
+  {
+   "id": "napoli-fiorentina",
+   "kind": "team",
+   "name": "Napoli/Fiorentina",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "NAP",
+   "color": "#007A3D"
+  },
+  {
+   "id": "danimarca",
+   "kind": "team",
+   "name": "Danimarca",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "DAN",
+   "color": "#3A3A3A"
+  },
+  {
+   "id": "islanda",
+   "kind": "team",
+   "name": "Islanda",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "ISL",
+   "color": "#472624"
+  },
+  {
+   "id": "andorra",
+   "kind": "team",
+   "name": "Andorra",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "AND",
+   "color": "#5B2A86"
+  },
+  {
+   "id": "finlandia",
+   "kind": "team",
+   "name": "Finlandia",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "FIN",
+   "color": "#0B3D91"
+  },
+  {
+   "id": "como-1907",
+   "kind": "team",
+   "name": "Como 1907",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "COM",
+   "color": "#0B3D91"
+  },
+  {
+   "id": "galles",
+   "kind": "team",
+   "name": "Galles",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "GAL",
+   "color": "#472624"
+  },
+  {
+   "id": "verona-primavera",
+   "kind": "team",
+   "name": "Verona Primavera",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": true,
+   "italyNational": false,
+   "short": "VER",
+   "color": "#5B2A86"
+  },
+  {
+   "id": "bosnia-ed-erzegovina",
+   "kind": "team",
+   "name": "Bosnia ed Erzegovina",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "BOS",
+   "color": "#007A3D"
+  },
+  {
+   "id": "albania",
+   "kind": "team",
+   "name": "Albania",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "ALB",
+   "color": "#472624"
+  },
+  {
+   "id": "brasile",
+   "kind": "team",
+   "name": "Brasile",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "BRA",
+   "color": "#3A3A3A"
+  },
+  {
+   "id": "nuova-zelanda",
+   "kind": "team",
+   "name": "Nuova Zelanda",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "NUO",
+   "color": "#5B2A86"
+  },
+  {
+   "id": "venezuela-o-sudafrica",
+   "kind": "team",
+   "name": "Venezuela o Sudafrica",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "VEN",
+   "color": "#472624"
+  },
+  {
+   "id": "canada",
+   "kind": "team",
+   "name": "Canada",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "CAN",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "cina",
+   "kind": "team",
+   "name": "Cina",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "CIN",
+   "color": "#1A4233"
+  },
+  {
+   "id": "italia-curling",
+   "kind": "team",
+   "name": "Italia",
+   "sportId": "curling",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": true,
+   "short": "ITA",
+   "color": "#007A3D"
+  },
+  {
+   "id": "svezia-curling",
+   "kind": "team",
+   "name": "Svezia",
+   "sportId": "curling",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "SVE",
+   "color": "#007A3D"
+  },
+  {
+   "id": "austria-curling",
+   "kind": "team",
+   "name": "Austria",
+   "sportId": "curling",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "AUS",
+   "color": "#472624"
+  },
+  {
+   "id": "scozia-curling",
+   "kind": "team",
+   "name": "Scozia",
+   "sportId": "curling",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "SCO",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "filippine-curling",
+   "kind": "team",
+   "name": "Filippine",
+   "sportId": "curling",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "FIL",
+   "color": "#1A4233"
+  },
+  {
+   "id": "germania-curling",
+   "kind": "team",
+   "name": "Germania",
+   "sportId": "curling",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "GER",
+   "color": "#AD9665"
+  },
+  {
+   "id": "repubblica-ceca-curling",
+   "kind": "team",
+   "name": "Repubblica Ceca",
+   "sportId": "curling",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "REP",
+   "color": "#1A4233"
+  },
+  {
+   "id": "polonia-curling",
+   "kind": "team",
+   "name": "Polonia",
+   "sportId": "curling",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "POL",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "giappone-curling",
+   "kind": "team",
+   "name": "Giappone",
+   "sportId": "curling",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "GIA",
+   "color": "#472624"
+  },
+  {
+   "id": "germania-hockey-ghiaccio",
+   "kind": "team",
+   "name": "Germania",
+   "sportId": "hockey-ghiaccio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "GER",
+   "color": "#472624"
+  },
+  {
+   "id": "svizzera-hockey-ghiaccio",
+   "kind": "team",
+   "name": "Svizzera",
+   "sportId": "hockey-ghiaccio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "SVI",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "pro-victoria-monza-volley",
+   "kind": "team",
+   "name": "Pro Victoria Monza",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "PRO",
+   "color": "#5B2A86"
+  },
+  {
+   "id": "vasas-volley",
+   "kind": "team",
+   "name": "Vasas",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "VAS",
+   "color": "#0B3D91"
+  },
+  {
+   "id": "italia-pallamano",
+   "kind": "team",
+   "name": "Italia",
+   "sportId": "pallamano",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": true,
+   "short": "ITA",
+   "color": "#472624"
+  },
+  {
+   "id": "arabia-saudita-pallamano",
+   "kind": "team",
+   "name": "Arabia Saudita",
+   "sportId": "pallamano",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "ARA",
+   "color": "#0B3D91"
+  },
+  {
+   "id": "tent-volley",
+   "kind": "team",
+   "name": "TENT",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "TEN",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "asvel-basket",
+   "kind": "team",
+   "name": "ASVEL",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "ASV",
+   "color": "#3A3A3A"
+  },
+  {
+   "id": "capo-verde-pallamano",
+   "kind": "team",
+   "name": "Capo Verde",
+   "sportId": "pallamano",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "CAP",
+   "color": "#472624"
+  },
+  {
+   "id": "egitto-pallamano",
+   "kind": "team",
+   "name": "Egitto",
+   "sportId": "pallamano",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "EGI",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "busto-arsizio-volley",
+   "kind": "team",
+   "name": "Busto Arsizio",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "BUS",
+   "color": "#5B2A86"
+  },
+  {
+   "id": "san-giovanni-in-marignano-volley",
+   "kind": "team",
+   "name": "San Giovanni in Marignano",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "SAN",
+   "color": "#007A3D"
+  },
+  {
+   "id": "firenze-volley",
+   "kind": "team",
+   "name": "Firenze",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": false,
+   "short": "FIR",
+   "color": "#AD9665"
+  },
+  {
+   "id": "ziraat-bankas-volley",
+   "kind": "team",
+   "name": "Ziraat Bankası",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "ZIR",
+   "color": "#472624"
+  },
+  {
+   "id": "lublino-volley",
+   "kind": "team",
+   "name": "Lublino",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "LUB",
+   "color": "#007A3D"
+  },
+  {
+   "id": "bayern-monaco-basket",
+   "kind": "team",
+   "name": "Bayern Monaco",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "BAY",
+   "color": "#472624"
+  },
+  {
+   "id": "zalgiris-kaunas-basket",
+   "kind": "team",
+   "name": "Zalgiris Kaunas",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "ZAL",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "lions-rugby",
+   "kind": "team",
+   "name": "Lions",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "LIO",
+   "color": "#AD9665"
+  },
+  {
+   "id": "bulls-rugby",
+   "kind": "team",
+   "name": "Bulls",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "BUL",
+   "color": "#0B3D91"
+  },
+  {
+   "id": "levallois-paris-volley",
+   "kind": "team",
+   "name": "Levallois Paris",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "LEV",
+   "color": "#1A4233"
+  },
+  {
+   "id": "haok-mladost-volley",
+   "kind": "team",
+   "name": "HAOK Mladost",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "HAO",
+   "color": "#472624"
+  },
+  {
+   "id": "turan-volley",
+   "kind": "team",
+   "name": "Turan",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "TUR",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "partizan-belgrado-basket",
+   "kind": "team",
+   "name": "Partizan Belgrado",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "PAR",
+   "color": "#007A3D"
+  },
+  {
+   "id": "sharks-rugby",
+   "kind": "team",
+   "name": "Sharks",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "SHA",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "stormers-rugby",
+   "kind": "team",
+   "name": "Stormers",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "STO",
+   "color": "#5B2A86"
+  },
+  {
+   "id": "maccabi-tel-aviv-basket",
+   "kind": "team",
+   "name": "Maccabi Tel Aviv",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "MAC",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "valencia-basket",
+   "kind": "team",
+   "name": "Valencia",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "VAL",
+   "color": "#0B3D91"
+  },
+  {
+   "id": "fenerbahce-volley",
+   "kind": "team",
+   "name": "Fenerbahçe",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "FEN",
+   "color": "#007A3D"
+  },
+  {
+   "id": "eczac-bas-volley",
+   "kind": "team",
+   "name": "Eczacıbaşı",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "ECZ",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "dubai-basketball-basket",
+   "kind": "team",
+   "name": "Dubai Basketball",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "DUB",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "panathinaikos-basket",
+   "kind": "team",
+   "name": "Panathinaikos",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "PAN",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "irlanda-rugby",
+   "kind": "team",
+   "name": "Irlanda",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "IRL",
+   "color": "#007A3D"
+  },
+  {
+   "id": "inghilterra-rugby",
+   "kind": "team",
+   "name": "Inghilterra",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "ING",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "scozia-rugby",
+   "kind": "team",
+   "name": "Scozia",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "SCO",
+   "color": "#AD9665"
+  },
+  {
+   "id": "italia-rugby-rugby",
+   "kind": "team",
+   "name": "Italia",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": true,
+   "short": "ITA",
+   "color": "#0B3D91"
+  },
+  {
+   "id": "francia-rugby",
+   "kind": "team",
+   "name": "Francia",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "FRA",
+   "color": "#472624"
+  },
+  {
+   "id": "galles-rugby",
+   "kind": "team",
+   "name": "Galles",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "GAL",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "tours-volley",
+   "kind": "team",
+   "name": "Tours",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "TOU",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "dinamo-bucarest-volley",
+   "kind": "team",
+   "name": "Dinamo Bucarest",
+   "sportId": "volley",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "DIN",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "italia-basket-basket",
+   "kind": "team",
+   "name": "Italia",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": true,
+   "short": "ITA",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "bosnia-erzegovina-basket",
+   "kind": "team",
+   "name": "Bosnia Erzegovina",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "BOS",
+   "color": "#472624"
+  },
+  {
+   "id": "munster-rugby",
+   "kind": "team",
+   "name": "Munster",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "MUN",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "scarlets-rugby",
+   "kind": "team",
+   "name": "Scarlets",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "SCA",
+   "color": "#5B2A86"
+  },
+  {
+   "id": "turchia-basket",
+   "kind": "team",
+   "name": "Turchia",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "TUR",
+   "color": "#1A4233"
+  },
+  {
+   "id": "olympiacos-basket",
+   "kind": "team",
+   "name": "Olympiacos",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "OLY",
+   "color": "#AD9665"
+  },
+  {
+   "id": "ulster-rugby",
+   "kind": "team",
+   "name": "Ulster",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "ULS",
+   "color": "#007A3D"
+  },
+  {
+   "id": "stella-rossa-basket",
+   "kind": "team",
+   "name": "Stella Rossa",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "STE",
+   "color": "#1A4233"
+  },
+  {
+   "id": "ospreys-rugby",
+   "kind": "team",
+   "name": "Ospreys",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "OSP",
+   "color": "#AD9665"
+  },
+  {
+   "id": "edimburgo-rugby",
+   "kind": "team",
+   "name": "Edimburgo",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "EDI",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "cardiff-rugby",
+   "kind": "team",
+   "name": "Cardiff",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "CAR",
+   "color": "#AD9665"
+  },
+  {
+   "id": "scozia-hockey-prato",
+   "kind": "team",
+   "name": "Scozia",
+   "sportId": "hockey-prato",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "SCO",
+   "color": "#472624"
+  },
+  {
+   "id": "italia-hockey-prato",
+   "kind": "team",
+   "name": "Italia",
+   "sportId": "hockey-prato",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": true,
+   "short": "ITA",
+   "color": "#1A4233"
+  },
+  {
+   "id": "galles-hockey-prato",
+   "kind": "team",
+   "name": "Galles",
+   "sportId": "hockey-prato",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "GAL",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "australia-rugby",
+   "kind": "team",
+   "name": "Australia",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "AUS",
+   "color": "#0B3D91"
+  },
+  {
+   "id": "hong-kong-rugby",
+   "kind": "team",
+   "name": "Hong Kong",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "HON",
+   "color": "#472624"
+  },
+  {
+   "id": "sudafrica-rugby",
+   "kind": "team",
+   "name": "Sudafrica",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "SUD",
+   "color": "#0B3D91"
+  },
+  {
+   "id": "nuova-zelanda-rugby",
+   "kind": "team",
+   "name": "Nuova Zelanda",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "NUO",
+   "color": "#1A4233"
+  },
+  {
+   "id": "romania-rugby",
+   "kind": "team",
+   "name": "Romania",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "ROM",
+   "color": "#1A4233"
+  },
+  {
+   "id": "georgia-rugby",
+   "kind": "team",
+   "name": "Georgia",
+   "sportId": "rugby",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "GEO",
+   "color": "#472624"
+  }
+ ],
+ "athletes": [
+  {
+   "id": "matteo-bardea",
+   "kind": "athlete",
+   "name": "Matteo Bardea",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "pietro-pellegrini",
+   "kind": "athlete",
+   "name": "Pietro Pellegrini",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "lorenza-de-noni",
+   "kind": "athlete",
+   "name": "Lorenza De Noni",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "valeria-minati",
+   "kind": "athlete",
+   "name": "Valeria Minati",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "sara-gandolfi",
+   "kind": "athlete",
+   "name": "Sara Gandolfi",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "micol-majori",
+   "kind": "athlete",
+   "name": "Micol Majori",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "elvanie-nimbona",
+   "kind": "athlete",
+   "name": "Elvanie Nimbona",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "federica-zanne",
+   "kind": "athlete",
+   "name": "Federica Zanne",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "giulia-zanne",
+   "kind": "athlete",
+   "name": "Giulia Zanne",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "yohanes-chiappinelli",
+   "kind": "athlete",
+   "name": "Yohanes Chiappinelli",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "luca-alfieri",
+   "kind": "athlete",
+   "name": "Luca Alfieri",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "nicolo-bedini",
+   "kind": "athlete",
+   "name": "Nicolò Bedini",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "abderrazzak-gasmi",
+   "kind": "athlete",
+   "name": "Abderrazzak Gasmi",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "sebastiano-parolini",
+   "kind": "athlete",
+   "name": "Sebastiano Parolini",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "enrico-vecchi",
+   "kind": "athlete",
+   "name": "Enrico Vecchi",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "sara-casasola",
+   "kind": "athlete",
+   "name": "Sara Casasola",
+   "sportId": "ciclismo",
+   "italian": true
+  },
+  {
+   "id": "lucia-bramati",
+   "kind": "athlete",
+   "name": "Lucia Bramati",
+   "sportId": "ciclismo",
+   "italian": true
+  },
+  {
+   "id": "rebecca-gariboldi",
+   "kind": "athlete",
+   "name": "Rebecca Gariboldi",
+   "sportId": "ciclismo",
+   "italian": true
+  },
+  {
+   "id": "stefano-viezzi",
+   "kind": "athlete",
+   "name": "Stefano Viezzi",
+   "sportId": "ciclismo",
+   "italian": true
+  },
+  {
+   "id": "elisabetta-cocciaretto",
+   "kind": "athlete",
+   "name": "Elisabetta Cocciaretto",
+   "sportId": "tennis",
+   "italian": true
+  },
+  {
+   "id": "matteo-arnaldi",
+   "kind": "athlete",
+   "name": "Matteo Arnaldi",
+   "sportId": "tennis",
+   "italian": true
+  },
+  {
+   "id": "matteo-berrettini",
+   "kind": "athlete",
+   "name": "Matteo Berrettini",
+   "sportId": "tennis",
+   "italian": true
+  },
+  {
+   "id": "simone-fontecchio",
+   "kind": "athlete",
+   "name": "Simone Fontecchio",
+   "sportId": "basket",
+   "italian": true
+  },
+  {
+   "id": "sofia-ferrari",
+   "kind": "athlete",
+   "name": "Sofia Ferrari",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "martina-ghisalberti",
+   "kind": "athlete",
+   "name": "Martina Ghisalberti",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "sofia-isaurico",
+   "kind": "athlete",
+   "name": "Sofia Isaurico",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "yasmine-lazouzi",
+   "kind": "athlete",
+   "name": "Yasmine Lazouzi",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "mimosa-miari-fulcis",
+   "kind": "athlete",
+   "name": "Mimosa Miari Fulcis",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "isotta-paiotti",
+   "kind": "athlete",
+   "name": "Isotta Paiotti",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "vittore-simone-borromini",
+   "kind": "athlete",
+   "name": "Vittore Simone Borromini",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "thomas-colombo",
+   "kind": "athlete",
+   "name": "Thomas Colombo",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "omar-fiki",
+   "kind": "athlete",
+   "name": "Omar Fiki",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "federico-giardiello",
+   "kind": "athlete",
+   "name": "Federico Giardiello",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "luca-milanesi",
+   "kind": "athlete",
+   "name": "Luca Milanesi",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "nicholas-odorizzi",
+   "kind": "athlete",
+   "name": "Nicholas Odorizzi",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "lucia-arnoldo",
+   "kind": "athlete",
+   "name": "Lucia Arnoldo",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "carolina-fraquelli",
+   "kind": "athlete",
+   "name": "Carolina Fraquelli",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "chiara-munaretto",
+   "kind": "athlete",
+   "name": "Chiara Munaretto",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "elena-ribigini",
+   "kind": "athlete",
+   "name": "Elena Ribigini",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "laura-ribigini",
+   "kind": "athlete",
+   "name": "Laura Ribigini",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "adele-roatta",
+   "kind": "athlete",
+   "name": "Adele Roatta",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "abrham-angino-carson-gotti-asado",
+   "kind": "athlete",
+   "name": "Abrham Angino Carson Gotti Asado",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "mauro-dallapiccola",
+   "kind": "athlete",
+   "name": "Mauro Dallapiccola",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "amorin-gerbeti",
+   "kind": "athlete",
+   "name": "Amorin Gerbeti",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "francesco-mazza",
+   "kind": "athlete",
+   "name": "Francesco Mazza",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "francesco-ropelato",
+   "kind": "athlete",
+   "name": "Francesco Ropelato",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "luigi-alessio-turrin",
+   "kind": "athlete",
+   "name": "Luigi Alessio Turrin",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "patrick-baumgartner",
+   "kind": "athlete",
+   "name": "Patrick Baumgartner",
+   "sportId": "bob",
+   "italian": true
+  },
+  {
+   "id": "michela-moioli",
+   "kind": "athlete",
+   "name": "Michela Moioli",
+   "sportId": "snowboard",
+   "italian": true
+  },
+  {
+   "id": "sofia-groblechner",
+   "kind": "athlete",
+   "name": "Sofia Groblechner",
+   "sportId": "snowboard",
+   "italian": true
+  },
+  {
+   "id": "lisa-francesia-boirai",
+   "kind": "athlete",
+   "name": "Lisa Francesia Boirai",
+   "sportId": "snowboard",
+   "italian": true
+  },
+  {
+   "id": "omar-visintin",
+   "kind": "athlete",
+   "name": "Omar Visintin",
+   "sportId": "snowboard",
+   "italian": true
+  },
+  {
+   "id": "lorenzo-sommariva",
+   "kind": "athlete",
+   "name": "Lorenzo Sommariva",
+   "sportId": "snowboard",
+   "italian": true
+  },
+  {
+   "id": "filippo-ferrari",
+   "kind": "athlete",
+   "name": "Filippo Ferrari",
+   "sportId": "snowboard",
+   "italian": true
+  },
+  {
+   "id": "alex-vinatzer",
+   "kind": "athlete",
+   "name": "Alex Vinatzer",
+   "sportId": "sci-alpino",
+   "italian": true
+  },
+  {
+   "id": "simone-deromedis",
+   "kind": "athlete",
+   "name": "Simone Deromedis",
+   "sportId": "freestyle",
+   "italian": true
+  },
+  {
+   "id": "jole-galli",
+   "kind": "athlete",
+   "name": "Jole Galli",
+   "sportId": "freestyle",
+   "italian": true
+  },
+  {
+   "id": "aaron-march",
+   "kind": "athlete",
+   "name": "Aaron March",
+   "sportId": "snowboard",
+   "italian": true
+  },
+  {
+   "id": "mirko-felicetti",
+   "kind": "athlete",
+   "name": "Mirko Felicetti",
+   "sportId": "snowboard",
+   "italian": true
+  },
+  {
+   "id": "gabriel-messner",
+   "kind": "athlete",
+   "name": "Gabriel Messner",
+   "sportId": "snowboard",
+   "italian": true
+  },
+  {
+   "id": "daniele-bagozza",
+   "kind": "athlete",
+   "name": "Daniele Bagozza",
+   "sportId": "snowboard",
+   "italian": true
+  },
+  {
+   "id": "roland-fischnaller",
+   "kind": "athlete",
+   "name": "Roland Fischnaller",
+   "sportId": "snowboard",
+   "italian": true
+  },
+  {
+   "id": "elisa-caffont",
+   "kind": "athlete",
+   "name": "Elisa Caffont",
+   "sportId": "snowboard",
+   "italian": true
+  },
+  {
+   "id": "lucia-dalmasso",
+   "kind": "athlete",
+   "name": "Lucia Dalmasso",
+   "sportId": "snowboard",
+   "italian": true
+  },
+  {
+   "id": "elisa-fava",
+   "kind": "athlete",
+   "name": "Elisa Fava",
+   "sportId": "snowboard",
+   "italian": true
+  },
+  {
+   "id": "laura-pirovano",
+   "kind": "athlete",
+   "name": "Laura Pirovano",
+   "sportId": "sci-alpino",
+   "italian": true
+  },
+  {
+   "id": "marta-bassino",
+   "kind": "athlete",
+   "name": "Marta Bassino",
+   "sportId": "sci-alpino",
+   "italian": true
+  },
+  {
+   "id": "elena-curtoni",
+   "kind": "athlete",
+   "name": "Elena Curtoni",
+   "sportId": "sci-alpino",
+   "italian": true
+  },
+  {
+   "id": "miro-tabanelli",
+   "kind": "athlete",
+   "name": "Miro Tabanelli",
+   "sportId": "freestyle",
+   "italian": true
+  },
+  {
+   "id": "tobias-kastlunger",
+   "kind": "athlete",
+   "name": "Tobias Kastlunger",
+   "sportId": "sci-alpino",
+   "italian": true
+  },
+  {
+   "id": "marilu-poluzzi",
+   "kind": "athlete",
+   "name": "Marilù Poluzzi",
+   "sportId": "snowboard",
+   "italian": true
+  },
+  {
+   "id": "ian-matteoli",
+   "kind": "athlete",
+   "name": "Ian Matteoli",
+   "sportId": "snowboard",
+   "italian": true
+  },
+  {
+   "id": "giovanni-franzoni",
+   "kind": "athlete",
+   "name": "Giovanni Franzoni",
+   "sportId": "sci-alpino",
+   "italian": true
+  },
+  {
+   "id": "mattia-casse",
+   "kind": "athlete",
+   "name": "Mattia Casse",
+   "sportId": "sci-alpino",
+   "italian": true
+  },
+  {
+   "id": "florian-schieder",
+   "kind": "athlete",
+   "name": "Florian Schieder",
+   "sportId": "sci-alpino",
+   "italian": true
+  },
+  {
+   "id": "guglielmo-bosca",
+   "kind": "athlete",
+   "name": "Guglielmo Bosca",
+   "sportId": "sci-alpino",
+   "italian": true
+  },
+  {
+   "id": "dominik-zuech",
+   "kind": "athlete",
+   "name": "Dominik Zuech",
+   "sportId": "freestyle",
+   "italian": true
+  },
+  {
+   "id": "federico-tomasoni",
+   "kind": "athlete",
+   "name": "Federico Tomasoni",
+   "sportId": "freestyle",
+   "italian": true
+  },
+  {
+   "id": "sophie-mathiou",
+   "kind": "athlete",
+   "name": "Sophie Mathiou",
+   "sportId": "sci-alpino",
+   "italian": true
+  },
+  {
+   "id": "lara-della-mea",
+   "kind": "athlete",
+   "name": "Lara Della Mea",
+   "sportId": "sci-alpino",
+   "italian": true
+  },
+  {
+   "id": "asja-zenere",
+   "kind": "athlete",
+   "name": "Asja Zenere",
+   "sportId": "sci-alpino",
+   "italian": true
+  },
+  {
+   "id": "filippo-della-vite",
+   "kind": "athlete",
+   "name": "Filippo Della Vite",
+   "sportId": "sci-alpino",
+   "italian": true
+  },
+  {
+   "id": "beatrice-sola",
+   "kind": "athlete",
+   "name": "Beatrice Sola",
+   "sportId": "sci-alpino",
+   "italian": true
+  },
+  {
+   "id": "martina-peterlini",
+   "kind": "athlete",
+   "name": "Martina Peterlini",
+   "sportId": "sci-alpino",
+   "italian": true
+  },
+  {
+   "id": "marta-rossetti",
+   "kind": "athlete",
+   "name": "Marta Rossetti",
+   "sportId": "sci-alpino",
+   "italian": true
+  },
+  {
+   "id": "fabio-di-giannantonio",
+   "kind": "athlete",
+   "name": "Fabio Di Giannantonio",
+   "sportId": "motogp",
+   "italian": true
+  },
+  {
+   "id": "nicolo-bulega",
+   "kind": "athlete",
+   "name": "Nicolò Bulega",
+   "sportId": "motogp",
+   "italian": true
+  },
+  {
+   "id": "luca-marini",
+   "kind": "athlete",
+   "name": "Luca Marini",
+   "sportId": "motogp",
+   "italian": true
+  },
+  {
+   "id": "enea-bastianini",
+   "kind": "athlete",
+   "name": "Enea Bastianini",
+   "sportId": "motogp",
+   "italian": true
+  }
+ ]
+}

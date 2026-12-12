@@ -173,21 +173,39 @@ for (const f of files) {
 const list = [...events.values()].sort((a, b) => a.start.localeCompare(b.start));
 const dates = list.map((e) => e.start.slice(0, 10)).sort();
 const prev = JSON.parse(readFileSync(join(ROOT, "data/events.json"), "utf8"));
-const out = {
-  generatedAt: new Date().toISOString(),
-  from: dates[0] ?? null,
-  to: dates[dates.length - 1] ?? null,
+// fonti in tabella unica: molti eventi citano le stesse pagine (pesa meno sul telefono)
+const sources = [];
+const srcIndex = new Map();
+for (const e of list) {
+  if (!e.sources) continue;
+  e.src = e.sources.map((s) => {
+    const k = `${s.label}\u0000${s.url}`;
+    if (!srcIndex.has(k)) srcIndex.set(k, sources.push(s) - 1);
+    return srcIndex.get(k);
+  });
+  delete e.sources;
+}
+// catalogo piccolo (competizioni, squadre, atleti nuovi): lo usano tutte le pagine,
+// mentre gli eventi si caricano solo dove servono
+const catalog = {
   competitions: [...newComps.values()],
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
   teams: [...newTeams.values()].map(({ sport, ...t }) => t),
   athletes: [...newAthletes.values()],
+};
+writeFileSync(join(ROOT, "data/catalog.json"), JSON.stringify(catalog, null, 1) + "\n");
+const out = {
+  generatedAt: new Date().toISOString(),
+  from: dates[0] ?? null,
+  to: dates[dates.length - 1] ?? null,
   days: prev.days ?? {},
+  sources,
   events: list,
 };
 writeFileSync(join(ROOT, "data/events.json"), JSON.stringify(out, null, 1) + "\n");
 console.log(`File: ${files.length} · eventi letti: ${total} · eventi unici: ${list.length}`);
 console.log(`Periodo: ${out.from} → ${out.to}`);
-console.log(`Nuove: ${out.competitions.length} competizioni, ${out.teams.length} squadre, ${out.athletes.length} atleti`);
+console.log(`Nuove: ${catalog.competitions.length} competizioni, ${catalog.teams.length} squadre, ${catalog.athletes.length} atleti`);
 const unknownSports = [...new Set(list.map((e) => e.sportId).filter((s) => !sportIds.has(s)))];
 if (unknownSports.length) console.log(`Sport da aggiungere al catalogo: ${unknownSports.join(", ")}`);
 if (warnings.length) console.log(`Avvisi (${warnings.length}):\n- ` + warnings.slice(0, 40).join("\n- "));

@@ -1,6 +1,6 @@
 import type { Competition, Tier } from "@/lib/types";
 import { SPORTS } from "./sports";
-import real from "../../data/events.json";
+import real from "../../data/catalog.json";
 
 const c = (id: string, name: string, sportId: string | null, tier: Tier, short?: string): Competition => ({
   id,

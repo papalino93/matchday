@@ -92,3 +92,28 @@ export function resetAccount() {
   setPrefsSync(null);
   emit({ user: null, syncedAt: null });
 }
+
+/* ---------- Accesso Telegram in corso (sopravvive alla chiusura dell'app su iPhone) ---------- */
+const TG_KEY = "matchday:tg-login";
+export type PendingTelegram = { token: string; url: string; exp: number };
+export function pendingTelegram(): PendingTelegram | null {
+  try {
+    const p = JSON.parse(localStorage.getItem(TG_KEY) ?? "null") as PendingTelegram | null;
+    if (p && p.exp > Date.now()) return p;
+    localStorage.removeItem(TG_KEY);
+  } catch {}
+  return null;
+}
+export function savePendingTelegram(p: PendingTelegram | null) {
+  try {
+    if (p) localStorage.setItem(TG_KEY, JSON.stringify(p));
+    else localStorage.removeItem(TG_KEY);
+  } catch {}
+}
+/** Controlla una volta se l'accesso Telegram è stato confermato nel bot. */
+export async function checkTelegram(token: string): Promise<{ status?: string; result?: string }> {
+  const r = await api<{ status?: string; result?: string }>("/api/auth/telegram-bot", "POST", { token });
+  if (r.data.status === "ok" || r.data.status === "expired" || r.data.status === "linked_elsewhere") savePendingTelegram(null);
+  if (r.data.status === "ok") await refreshAccount();
+  return r.data;
+}
