@@ -22,7 +22,7 @@ const QUICK: [Quick, string][] = [
   ["none", "Tutto"],
   ["fav", "♥ Preferiti"],
   ["it", "🇮🇹 Italiani in gara"],
-  ["big", "★ Grandi eventi"],
+  ["big", "⭐ Grandi eventi"],
   ["free", "📺 In chiaro"],
 ];
 const RANGES = [7, 14, 30];

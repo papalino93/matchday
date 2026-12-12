@@ -11,7 +11,7 @@ import { dayKey, daysBetween, dayNum, longDate, monthName, weekdayShort } from "
 import { sportOf } from "@/data/sports";
 import { competitionOf } from "@/data/competitions";
 import { EventRow } from "@/components/event-views";
-import { Chip, EmptyState, SectionTitle, SportIcon, Stars } from "@/components/ui";
+import { Chip, EmptyState, SectionTitle, SportIcon, TierBadge } from "@/components/ui";
 import type { Tier } from "@/lib/types";
 
 const LA28 = Date.UTC(2028, 6, 15, 2, 0);
@@ -56,7 +56,7 @@ function BigCard({ b, today, followed }: { b: BigEvent; today: string; followed:
       <div className="flex items-center gap-3">
         <SportIcon sportId={b.sportId} />
         <span className="text-sm text-muted truncate">{sportOf(b.sportId).name}</span>
-        <Stars tier={maxTier(b) as Tier} className="ml-auto text-sm" />
+        <TierBadge tier={maxTier(b) as Tier} name={b.name} className="ml-auto text-xs" />
       </div>
       <div>
         <h3 className="text-xl font-black leading-tight text-balance group-hover:text-gold-hi transition-colors">{b.name}</h3>
@@ -215,7 +215,7 @@ export function BigEventView() {
           <SportIcon sportId={b.sportId} size="lg" />
           <div>
             <p className="text-sm text-muted">{sportOf(b.sportId).name}</p>
-            <Stars tier={maxTier(b) as Tier} />
+            <TierBadge tier={maxTier(b) as Tier} name={b.name} className="text-sm" />
           </div>
         </div>
         <h1 className="relative text-4xl sm:text-6xl font-black leading-[0.95] tracking-tight mt-5 text-balance max-w-3xl">{b.name}</h1>

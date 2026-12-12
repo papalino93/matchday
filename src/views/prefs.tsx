@@ -148,7 +148,7 @@ export function PrefsView() {
           </div>
         </Card>
 
-        <Card id="sport" title="Sport" intro={<>Per ogni sport scegli <b className="text-white">Sempre</b>, <b className="text-white">Grandi eventi</b> o <b className="text-white">Mai</b>. Le competizioni hanno tre fasce: ★★★ Olimpiadi, Mondiali, Europei · ★★ i grandi appuntamenti dello sport (Slam, grandi giri, Monumenti come il Lombardia, Gran Premi) · ★ stagione regolare. Apri uno sport per le eccezioni.</>}>
+        <Card id="sport" title="Sport" intro={<>Per ogni sport scegli <b className="text-white">Sempre</b>, <b className="text-white">Grandi eventi</b> o <b className="text-white">Mai</b>. Gli eventi hanno tre livelli: <b className="text-white">🏆 Mondiali, Europei, Olimpiadi</b> · <b className="text-white">⭐ Grandi eventi</b> dello sport (Slam, grandi giri, Champions, Gran Premi, Sei Nazioni) · la <b className="text-white">stagione regolare</b> (campionati e coppe). «Grandi eventi» mostra i primi due. Apri uno sport per decidere competizione per competizione.</>}>
           <label htmlFor="sport-q" className="sr-only">Cerca uno sport</label>
           <input id="sport-q" type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Cerca uno sport…"
             className="w-full sm:max-w-xs rounded-xl border border-line bg-navy-900 px-4 py-2.5 mb-5 placeholder:text-muted focus:border-gold outline-none" />

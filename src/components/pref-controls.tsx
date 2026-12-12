@@ -7,7 +7,7 @@ import { competitionsOfSport, COMPETITIONS } from "@/data/competitions";
 import { ATHLETES, TEAMS } from "@/data/entities";
 import { defaultSportPref, sportPref, type Level, type Prefs, type SportPref } from "@/lib/prefs";
 import { toggleIn, usePrefs } from "@/lib/store";
-import { Stars } from "./ui";
+import { tierIcon, tierLabel } from "./ui";
 
 /* ---------- Interruttore ---------- */
 export function Toggle({ checked, onChange, label, hint, id }: { checked: boolean; onChange: (v: boolean) => void; label: string; hint?: string; id: string }) {
@@ -93,8 +93,8 @@ export function SportRow({ sport, defaultOpen = false }: { sport: Sport; default
               : sp.level === "always"
                 ? "Tutti gli eventi"
                 : sp.minTier === 3
-                  ? "Solo Olimpiadi, Mondiali, Europei"
-                  : "Grandi eventi ★★ e ★★★"}
+                  ? "Solo Mondiali, Europei, Olimpiadi"
+                  : "Grandi eventi, Mondiali, Europei, Olimpiadi"}
             {sp.italiansOnly && sp.level !== "never" ? " · solo con italiani" : ""}
             {overrides ? ` · ${overrides} eccezioni` : ""}
             <span className="text-white/60"> · {open ? "chiudi" : "dettagli"}</span>
@@ -106,7 +106,7 @@ export function SportRow({ sport, defaultOpen = false }: { sport: Sport; default
         <div className="pb-4 sm:pl-10 space-y-3">
           {sp.level === "big" && (
             <div className="flex flex-wrap gap-2" role="radiogroup" aria-label="Quali grandi eventi">
-              {([[2, "★★ e ★★★: grandi eventi dello sport + Olimpiadi e Mondiali"], [3, "Solo ★★★: Olimpiadi, Mondiali, Europei"]] as [2 | 3, string][]).map(([t, l]) => (
+              {([[2, "⭐ Grandi eventi dello sport + 🏆 Mondiali, Europei, Olimpiadi"], [3, "Solo 🏆 Mondiali, Europei, Olimpiadi"]] as [2 | 3, string][]).map(([t, l]) => (
                 <button key={t} type="button" role="radio" aria-checked={sp.minTier === t}
                   onClick={() => update((p) => setSport(p, sport.id, { minTier: t }))}
                   className={`text-xs rounded-xl px-3 py-2 border text-left ${sp.minTier === t ? "border-gold bg-gold/15 text-gold-hi" : "border-line text-muted hover:text-white"}`}>
@@ -129,8 +129,12 @@ export function SportRow({ sport, defaultOpen = false }: { sport: Sport; default
                   const fav = prefs.favCompetitions.includes(c.id);
                   return (
                     <li key={c.id} className="relative flex items-center gap-2 px-3 py-2.5 focus-within:bg-white/[0.05] hover:bg-white/[0.03]">
-                      <Stars tier={c.tier} className="text-xs w-9 shrink-0" />
-                      <span className="flex-1 min-w-0 text-sm">{c.name}</span>
+                      <span className="flex-1 min-w-0 text-sm">
+                        {c.name}
+                        <span className="block text-[11px] text-muted">
+                          {tierLabel(c.tier, c.name) ? `${tierIcon(c.tier)} ${tierLabel(c.tier, c.name)}` : "Stagione regolare"}
+                        </span>
+                      </span>
                       <span aria-hidden className={`shrink-0 inline-flex items-center gap-1 rounded-full text-xs font-semibold whitespace-nowrap ${
                         fav ? "bg-claret-hi/20 text-rose-soft px-2.5 py-1"
                           : o === "include" ? "bg-gold/15 text-gold-hi px-2.5 py-1"
@@ -180,7 +184,7 @@ export function SportRow({ sport, defaultOpen = false }: { sport: Sport; default
                 const competitions = Object.fromEntries(Object.entries(p.competitions).filter(([k]) => !comps.some((c) => c.id === k)));
                 return { ...p, sports, competitions };
               })}>
-              Ripristina impostazioni predefinite ({defaultSportPref(sport.id).level === "big" && defaultSportPref(sport.id).minTier === 2 ? "grandi eventi ★★" : "solo ★★★"})
+              Ripristina impostazioni predefinite ({defaultSportPref(sport.id).level === "big" && defaultSportPref(sport.id).minTier === 2 ? "grandi eventi" : "solo Mondiali, Europei, Olimpiadi"})
             </button>
           )}
         </div>
@@ -282,7 +286,7 @@ export function allFavItems(): FavItem[] {
     ...TEAMS.map((t) => ({ id: t.id, kind: "team" as const, name: t.name, sub: `${sportOf(t.sportId).name}${CAT_LABEL[t.category]}${t.italyNational ? " · Nazionale" : ""}`, emoji: sportOf(t.sportId).emoji })),
     ...ATHLETES.map((a) => ({ id: a.id, kind: "athlete" as const, name: a.name, sub: `${sportOf(a.sportId).name}${a.italian ? " · 🇮🇹" : ""}`, emoji: sportOf(a.sportId).emoji })),
     ...COMPETITIONS.filter((c) => !c.id.startsWith("mondiali-") && !c.id.startsWith("europei-")).map((c) => ({
-      id: c.id, kind: "competition" as const, name: c.name, sub: `${c.sportId ? sportOf(c.sportId).name : "Multi-sport"} · ${"★".repeat(c.tier)}`, emoji: c.sportId ? sportOf(c.sportId).emoji : "🏅",
+      id: c.id, kind: "competition" as const, name: c.name, sub: `${c.sportId ? sportOf(c.sportId).name : "Multi-sport"}${tierLabel(c.tier, c.name) ? ` · ${tierIcon(c.tier)} ${tierLabel(c.tier, c.name)}` : ""}`, emoji: c.sportId ? sportOf(c.sportId).emoji : "🏅",
     })),
   ];
 }

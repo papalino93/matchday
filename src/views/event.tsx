@@ -15,7 +15,7 @@ import { eventById } from "@/data/events";
 import { sportOf } from "@/data/sports";
 import { competitionOf } from "@/data/competitions";
 import { TEAM_BY_ID } from "@/data/entities";
-import { BellButton, Chip, EmptyState, LiveBadge, Result, SportIcon, Stars } from "@/components/ui";
+import { BellButton, Chip, EmptyState, LiveBadge, Result, SportIcon, TierBadge } from "@/components/ui";
 
 const REASON_TEXT: Record<string, string> = {
   team: "Segui una delle squadre",
@@ -104,7 +104,7 @@ export function EventView() {
         <div className="flex items-center gap-3 flex-wrap">
           <SportIcon sportId={e.sportId} size="lg" />
           <div className="min-w-0 flex-1">
-            <p className="text-sm text-muted flex items-center gap-2">{sport.name} <Stars tier={tier} /></p>
+            <p className="text-sm text-muted flex flex-wrap items-center gap-x-2">{sport.name} <TierBadge tier={tier} name={comp.name} className="text-xs" /></p>
             <p className="font-display font-bold text-balance">{comp.name}{e.phase ? ` · ${e.phase}` : ""}</p>
           </div>
         </div>
@@ -121,7 +121,6 @@ export function EventView() {
           {reason && <Chip tone="fav">✓ {REASON_TEXT[reason]}</Chip>}
           {isItalyNational(e) && <Chip tone="it">🇮🇹 Nazionale italiana</Chip>}
           {e.italians && !isItalyNational(e) && <Chip tone="it">🇮🇹 Italiani in gara</Chip>}
-          {tier >= 2 && <Chip tone="gold">Grande evento</Chip>}
         </div>
         {e.laQual && (
           <Link href="/olimpiadi#qualifiche" className="mt-4 flex items-start gap-3 rounded-2xl border border-gold/40 bg-gold/10 px-4 py-3 hover:bg-gold/15">

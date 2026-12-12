@@ -18,11 +18,32 @@ export function SportIcon({ sportId, size = "md" }: { sportId: string; size?: "s
   );
 }
 
-export function Stars({ tier, className = "" }: { tier: Tier; className?: string }) {
+/**
+ * L'importanza di un evento detta a parole, non con le stelle:
+ * 3 = titolo internazionale (Mondiali, Europei, Olimpiadi), 2 = grande evento dello sport, 1 = stagione.
+ */
+export function tierLabel(tier: number, name = ""): string | null {
+  if (tier >= 3) {
+    if (/olimpi/i.test(name)) return "Olimpiadi";
+    if (/mondial/i.test(name)) return "Mondiali";
+    if (/europe/i.test(name)) return "Europei";
+    return "Titolo internazionale";
+  }
+  return tier === 2 ? "Grande evento" : null;
+}
+
+export function tierIcon(tier: number): string {
+  return tier >= 3 ? "🏆" : tier === 2 ? "⭐" : "";
+}
+
+/** Etichetta d'importanza: «🏆 Mondiali», «⭐ Grande evento»; niente per la stagione normale. */
+export function TierBadge({ tier, name = "", className = "" }: { tier: Tier | number; name?: string; className?: string }) {
+  const label = tierLabel(tier, name);
+  if (!label) return null;
   return (
-    <span className={`text-gold-hi tracking-tight ${className}`} aria-label={`Fascia ${tier} su 3`}>
-      {"★".repeat(tier)}
-      <span className="text-white/15">{"★".repeat(3 - tier)}</span>
+    <span className={`inline-flex items-center gap-1 text-gold-hi font-semibold whitespace-nowrap ${className}`}>
+      <span aria-hidden>{tierIcon(tier)}</span>
+      {label}
     </span>
   );
 }

@@ -7,7 +7,7 @@ import { sportOf } from "@/data/sports";
 import { TEAM_BY_ID } from "@/data/entities";
 import { eventTier, isItalyNational, matchReason, type Prefs } from "@/lib/prefs";
 import { athletesOf, statusOf, timeLabel } from "@/lib/events";
-import { BellButton, Chip, isLongResult, LiveBadge, Result, SportIcon, Stars, TvChips } from "./ui";
+import { BellButton, Chip, isLongResult, LiveBadge, Result, SportIcon, TierBadge, tierIcon, tierLabel, TvChips } from "./ui";
 
 const href = (e: SportEvent) => `/evento/${encodeURIComponent(e.id)}`;
 
@@ -21,7 +21,7 @@ function Reasons({ e, prefs }: { e: SportEvent; prefs: Prefs }) {
       {r === "athlete" && favAth && <Chip tone="fav">♥ {athletesOf(e).find((a) => a.id === favAth)?.name}</Chip>}
       {r === "competition" && <Chip tone="fav">♥ {competitionOf(e.competitionId).short ?? competitionOf(e.competitionId).name}</Chip>}
       {isItalyNational(e) && <Chip tone="it">🇮🇹 Nazionale</Chip>}
-      {eventTier(e) >= 2 && <Chip tone="gold"><Stars tier={eventTier(e)} /> Grande evento</Chip>}
+      {eventTier(e) >= 2 && <Chip tone="gold">{tierIcon(eventTier(e))} {tierLabel(eventTier(e), competitionOf(e.competitionId).name)}</Chip>}
       {e.italians && !isItalyNational(e) && e.athleteIds?.length ? <Chip tone="it">🇮🇹 Italiani in gara</Chip> : null}
       {e.laQual && <Chip tone="gold">🎟️ Qualifica LA 2028</Chip>}
     </>
@@ -64,7 +64,7 @@ export function FeatureCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; no
         <span className="tag flex flex-wrap items-center gap-x-2 gap-y-1 min-w-0">
           {st === "live" ? <LiveBadge /> : st === "finished" ? "Concluso" : "In evidenza"} · {comp.short ?? comp.name}{e.phase && e.phase.length <= 24 ? ` · ${e.phase}` : ""}
         </span>
-        {matchReason(prefs, e) === "team" || matchReason(prefs, e) === "athlete" ? <span className="tag text-gold-hi shrink-0">★ Preferito</span> : <Stars tier={eventTier(e)} className="text-sm shrink-0" />}
+        {matchReason(prefs, e) === "team" || matchReason(prefs, e) === "athlete" ? <span className="tag text-gold-hi shrink-0">♥ Preferito</span> : <TierBadge tier={eventTier(e)} name={comp.name} className="text-xs shrink-0" />}
       </div>
 
       {isMatch ? (
@@ -177,7 +177,7 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
             e.phase,
             e.italians && (italiansCount ? `🇮🇹 ${italiansCount === 1 ? athletesOf(e).find((a) => a.italian)!.name : `${italiansCount} italiani`}` : "🇮🇹"),
             e.laQual && "🎟️ LA 2028",
-            eventTier(e) !== groupTier && eventTier(e) >= 2 && "★".repeat(eventTier(e)),
+            eventTier(e) !== groupTier && eventTier(e) >= 2 && `${tierIcon(eventTier(e))} ${tierLabel(eventTier(e), competitionOf(e.competitionId).name)}`,
           ]
             .filter(Boolean)
             .join(" · ")}
@@ -216,7 +216,9 @@ export function CompetitionGroup({ events, prefs, now }: { events: SportEvent[];
       <header className="flex items-center gap-2.5 px-4 py-2.5 bg-navy-800 font-display font-bold text-[13px]">
         <span aria-hidden>{sportOf(e0.sportId).emoji}</span>
         <span className="truncate">{groupTitle(sportOf(e0.sportId).name, comp.name)}</span>
-        {tier >= 2 && <span className="ml-auto tag text-gold-hi whitespace-nowrap">{"★".repeat(tier)}<span className="hidden sm:inline"> Grande evento</span></span>}
+        {tier >= 2 && (
+          <TierBadge tier={tier} name={comp.name} className="ml-auto text-[11px] font-sans font-semibold" />
+        )}
       </header>
       {events.map((e) => (
         <EventRow key={e.id} e={e} prefs={prefs} now={now} inGroup groupTier={tier} />
