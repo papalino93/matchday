@@ -7,7 +7,7 @@ import { sportOf } from "@/data/sports";
 import { TEAM_BY_ID } from "@/data/entities";
 import { eventTier, isItalyNational, matchReason, type Prefs } from "@/lib/prefs";
 import { athletesOf, statusOf, timeLabel } from "@/lib/events";
-import { BellButton, Chip, LiveBadge, Result, SportIcon, Stars, TvChips } from "./ui";
+import { BellButton, Chip, isLongResult, LiveBadge, Result, SportIcon, Stars, TvChips } from "./ui";
 
 const href = (e: SportEvent) => `/evento/${encodeURIComponent(e.id)}`;
 
@@ -73,7 +73,7 @@ export function FeatureCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; no
             <b className="font-display text-sm sm:text-[15px] leading-tight">{TEAM_BY_ID[e.homeId!]?.name}</b>
           </div>
           <div className="text-center">
-            {st === "finished" && e.result ? (
+            {st === "finished" && e.result && !isLongResult(e) ? (
               <Result e={e} now={now} className="!text-2xl sm:!text-3xl !bg-black/20" />
             ) : (
               <span className="font-display font-black text-4xl sm:text-5xl tabular-nums">{timeLabel(e, true)}</span>
@@ -144,10 +144,11 @@ export function EventCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; now:
           {st !== "live" && (e.venue ?? e.phase ?? "")}
         </span>
         <span className="relative z-10 flex items-center gap-2">
-          <Result e={e} now={now} />
+          {!isLongResult(e) && <Result e={e} now={now} />}
           <BellButton e={e} now={now} />
         </span>
       </div>
+      {isLongResult(e) && <Result e={e} now={now} className="relative z-10 line-clamp-3 -mt-1" />}
     </article>
   );
 }
@@ -179,12 +180,13 @@ export function EventRow({ e, prefs, now, showSport = false }: { e: SportEvent; 
             .filter(Boolean)
             .join(" · ")}
         </small>
+        {isLongResult(e) && <Result e={e} now={now} className="relative z-10 mt-1.5 line-clamp-3" />}
       </span>
       <span className="hidden sm:block text-[11px] text-muted text-right max-w-[160px] truncate">
         {e.tv.map((t) => t.name).join(" · ")}
       </span>
       <span className="relative z-10 flex items-center gap-2 justify-end">
-        <Result e={e} now={now} className="text-sm" />
+        {!isLongResult(e) && <Result e={e} now={now} className="text-sm" />}
         <BellButton e={e} now={now} compact />
       </span>
     </div>
@@ -201,7 +203,7 @@ export function CompetitionGroup({ events, prefs, now }: { events: SportEvent[];
       <header className="flex items-center gap-2.5 px-4 py-2.5 bg-navy-800 font-display font-bold text-[13px]">
         <span aria-hidden>{sportOf(e0.sportId).emoji}</span>
         <span className="truncate">{sportOf(e0.sportId).name} · {comp.name}</span>
-        {tier >= 2 && <span className="ml-auto tag text-gold-hi whitespace-nowrap">{"★".repeat(tier)} Grande evento</span>}
+        {tier >= 2 && <span className="ml-auto tag text-gold-hi whitespace-nowrap">{"★".repeat(tier)}<span className="hidden sm:inline"> Grande evento</span></span>}
       </header>
       {events.map((e) => (
         <EventRow key={e.id} e={e} prefs={prefs} now={now} />

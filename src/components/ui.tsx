@@ -101,9 +101,16 @@ export function Result({ e, now, className = "" }: { e: SportEvent; now: number;
         👁 Mostra risultato
       </button>
     );
+  if (isLongResult(e))
+    return <span className={`block text-[13px] leading-snug text-[#dfe5ef] ${className}`}>🏁 {e.result}</span>;
   return (
     <span className={`font-display font-extrabold bg-white/[0.08] px-2.5 py-1 rounded-lg tabular-nums ${className}`}>{e.result}</span>
   );
+}
+
+/** Risultati lunghi (podi, classifiche) vanno su una riga a parte, non nel riquadro del punteggio. */
+export function isLongResult(e: SportEvent): boolean {
+  return (e.result?.length ?? 0) > 14;
 }
 
 export function LiveBadge() {

@@ -80,7 +80,7 @@ export function CalendarView() {
                   key={k}
                   href={link(k)}
                   scroll={false}
-                  aria-label={`${longDate(k)}: ${ev.length} eventi`}
+                  aria-label={`${longDate(k)}: ${ev.length} ${ev.length === 1 ? "evento" : "eventi"}`}
                   aria-current={on ? "date" : undefined}
                   className={`relative min-h-[64px] sm:min-h-[92px] rounded-xl sm:rounded-2xl p-1.5 sm:p-2 flex flex-col border transition-colors ${
                     on

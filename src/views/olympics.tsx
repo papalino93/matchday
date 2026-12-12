@@ -33,8 +33,8 @@ export function OlympicsView() {
   const m = Math.floor((ms % 3600000) / 60000);
   const summer = SPORTS.filter((s) => s.olympic === "summer");
   const road = eventsInRange(today, 366)
-    .filter((e) => eventTier(e) === 3 && SPORTS.find((s) => s.id === e.sportId)?.olympic)
-    .slice(0, 40);
+    .filter((e) => eventTier(e) === 3 && SPORTS.find((s) => s.id === e.sportId)?.olympic === "summer")
+    .slice(0, 15);
   const followAll = () =>
     update((p) => {
       const sports = { ...p.sports };
@@ -130,7 +130,7 @@ export function OlympicsView() {
       )}
 
       <SectionTitle count={road.length}>Sulla strada per Los Angeles</SectionTitle>
-      <p className="text-sm text-muted -mt-2 mb-4">Mondiali ed Europei degli sport olimpici nei prossimi 12 mesi.</p>
+      <p className="text-sm text-muted -mt-2 mb-4">I prossimi Mondiali ed Europei degli sport olimpici estivi. <Link href="/grandi-eventi" className="text-gold-hi hover:underline">Tutti i grandi eventi →</Link></p>
       {road.length ? (
         <div className="rounded-2xl border border-line overflow-hidden">
           {road.map((e) => (

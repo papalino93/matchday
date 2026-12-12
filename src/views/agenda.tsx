@@ -120,7 +120,7 @@ export function AgendaView() {
                 <h2 id={`d-${k}`} className="sticky top-16 z-10 -mx-4 px-4 sm:mx-0 sm:px-0 py-2 bg-navy-950/85 backdrop-blur font-display font-extrabold text-lg flex items-baseline gap-2">
                   {relativeLabel(k, today) === longDate(k) ? longDate(k) : relativeLabel(k, today)}
                   {relativeLabel(k, today) !== longDate(k) && <span className="text-sm font-semibold text-muted">{longDate(k)}</span>}
-                  <span className="ml-auto text-xs font-semibold text-muted">{list.length} eventi</span>
+                  <span className="ml-auto text-xs font-semibold text-muted">{list.length} {list.length === 1 ? "evento" : "eventi"}</span>
                 </h2>
                 <div className="space-y-3 mt-2">
                   {groupByCompetition(list).map((g) => (

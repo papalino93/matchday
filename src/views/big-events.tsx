@@ -135,7 +135,7 @@ export function BigEventsView() {
             <option key={s} value={s}>{sportOf(s).emoji} {sportOf(s).name}</option>
           ))}
         </select>
-        <span className="text-sm text-muted ml-auto">{list.length} eventi</span>
+        <span className="text-sm text-muted ml-auto">{list.length} {list.length === 1 ? "evento" : "eventi"}</span>
       </div>
 
       {live.length > 0 && (

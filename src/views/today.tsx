@@ -147,7 +147,7 @@ export function TodayView() {
             </>
           ) : (
             <p className="text-sm text-muted">
-              Altri {rest.length} eventi fuori dalle tue preferenze. Nel weekend li vedi già aperti
+              {rest.length === 1 ? "Un altro evento" : `Altri ${rest.length} eventi`} fuori dalle tue preferenze. Nel weekend li vedi già aperti
               {prefs.weekendAll ? "" : " se attivi l'opzione nelle Preferenze"}.
             </p>
           )}

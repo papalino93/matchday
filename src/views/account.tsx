@@ -9,7 +9,6 @@ import { usePrefs } from "@/lib/store";
 import { Toggle } from "@/components/pref-controls";
 import { Skeleton } from "@/components/ui";
 
-const PROD_HOST = "matchday-pi-three.vercel.app";
 
 const MESSAGES: Record<string, { tone: "ok" | "err"; text: string }> = {
   "ok=welcome": { tone: "ok", text: "Benvenuto! Il tuo account è pronto e le preferenze di questo dispositivo sono già salvate." },
@@ -57,26 +56,92 @@ function TelegramIcon() {
   );
 }
 
-/** Pulsante "Accedi con Telegram": accesso a pagina intera su oauth.telegram.org, poi ritorno su /accedi/telegram. */
-function TelegramButton({ botId, label = "Accedi con Telegram" }: { botId?: string | null; label?: string }) {
-  const [host] = useState(() => window.location.host);
-  if (!botId) return <p className="text-sm text-muted">Accesso con Telegram non disponibile al momento.</p>;
-  if (host !== PROD_HOST)
+/**
+ * "Accedi con Telegram" tramite il bot: apre t.me/matchday_it_bot?start=<codice>, l'utente preme Avvia
+ * e questa pagina se ne accorge da sola (controllo ogni 2 secondi). Nessun numero di telefono, nessun SMS.
+ */
+function TelegramButton({ label = "Accedi con Telegram" }: { botId?: string | null; label?: string }) {
+  const router = useRouter();
+  const [link, setLink] = useState<{ token: string; url: string } | null>(null);
+  const [state, setState] = useState<"idle" | "waiting" | "error" | "elsewhere">("idle");
+
+  // prepara il link appena il pulsante è visibile (così il tocco apre Telegram subito)
+  useEffect(() => {
+    let alive = true;
+    const load = () =>
+      api<{ token?: string; url?: string }>("/api/auth/telegram-bot", "POST", {}).then((r) => {
+        if (alive && r.ok && r.data.token && r.data.url) setLink({ token: r.data.token, url: r.data.url });
+      });
+    load();
+    const t = setInterval(load, 9 * 60000); // il codice dura 10 minuti
+    return () => {
+      alive = false;
+      clearInterval(t);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (state !== "waiting" || !link) return;
+    let stop = false;
+    const check = async () => {
+      if (stop) return;
+      const r = await api<{ status?: string; result?: string }>("/api/auth/telegram-bot", "POST", { token: link.token });
+      if (stop) return;
+      if (r.data.status === "ok") {
+        stop = true;
+        await refreshAccount();
+        router.replace(`/account?ok=${r.data.result ?? "login"}`);
+      } else if (r.data.status === "expired") {
+        stop = true;
+        setState("error");
+      } else if (r.data.status === "linked_elsewhere") {
+        stop = true;
+        setState("elsewhere");
+      }
+    };
+    const t = setInterval(check, 2000);
+    const onVis = () => document.visibilityState === "visible" && check();
+    document.addEventListener("visibilitychange", onVis);
+    return () => {
+      stop = true;
+      clearInterval(t);
+      document.removeEventListener("visibilitychange", onVis);
+    };
+  }, [state, link, router]);
+
+  if (state === "waiting")
     return (
-      <a href={`https://${PROD_HOST}/account`} className={btnGhost}>
-        Apri matchday sul sito ufficiale per usare Telegram
-      </a>
+      <div className="rounded-2xl border border-[#2AABEE]/40 bg-[#2AABEE]/10 p-4 space-y-3" role="status">
+        <p className="font-semibold">📲 Ora su Telegram tocca <b>Avvia</b> (o <b>Start</b>) nella chat con @matchday_it_bot.</p>
+        <p className="text-sm text-muted">Poi torna qui: la pagina si aggiorna da sola. <span className="inline-block size-2 rounded-full bg-[#2AABEE] animate-pulse align-middle" /></p>
+        <div className="flex flex-wrap gap-2">
+          {link && <a href={link.url} target="_blank" rel="noopener noreferrer" className={btnGhost}>Apri di nuovo Telegram</a>}
+          <button type="button" className={btnGhost} onClick={() => setState("idle")}>Annulla</button>
+        </div>
+      </div>
     );
-  const origin = window.location.origin;
-  const href = `https://oauth.telegram.org/auth?bot_id=${encodeURIComponent(botId)}&origin=${encodeURIComponent(origin)}&request_access=write&return_to=${encodeURIComponent(`${origin}/accedi/telegram`)}`;
   return (
-    <a
-      href={href}
-      className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 rounded-full bg-[#2AABEE] hover:bg-[#229ED9] text-white font-display font-bold text-[15px] px-6 py-3.5 shadow-[0_8px_24px_-10px_rgba(42,171,238,.8)] transition-colors"
-    >
-      <TelegramIcon />
-      {label}
-    </a>
+    <div className="space-y-2">
+      <a
+        href={link?.url ?? "#"}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-disabled={!link}
+        onClick={(e) => {
+          if (!link) {
+            e.preventDefault();
+            return;
+          }
+          setState("waiting");
+        }}
+        className={`inline-flex w-full sm:w-auto items-center justify-center gap-2.5 rounded-full bg-[#2AABEE] hover:bg-[#229ED9] text-white font-display font-bold text-[15px] px-6 py-3.5 shadow-[0_8px_24px_-10px_rgba(42,171,238,.8)] transition-colors ${link ? "" : "opacity-60"}`}
+      >
+        <TelegramIcon />
+        {label}
+      </a>
+      {state === "error" && <p role="alert" className="text-sm text-[#ffb3cc]">Il collegamento è scaduto: tocca di nuovo il pulsante.</p>}
+      {state === "elsewhere" && <p role="alert" className="text-sm text-[#ffb3cc]">Questo Telegram è già collegato a un altro account matchday.</p>}
+    </div>
   );
 }
 
@@ -255,7 +320,7 @@ function LoggedOut({ features }: { features: Features }) {
           </li>
         ))}
       </ul>
-      <Section id="tg" title="Accedi con Telegram" intro="Il modo più rapido: un tocco e sei dentro. Riceverai i promemoria nella chat con @matchday_it_bot.">
+      <Section id="tg" title="Accedi con Telegram" intro="Si apre Telegram, tocchi «Avvia» e sei dentro: niente password né codici. I promemoria arriveranno nella chat con @matchday_it_bot.">
         <TelegramButton botId={features.telegramBotId} />
       </Section>
       <Section id="mail" title="Oppure con la tua email" intro="Ti mandiamo un link: lo apri e sei dentro. Nessuna password da ricordare, e puoi rientrare quando vuoi chiedendo un nuovo link.">

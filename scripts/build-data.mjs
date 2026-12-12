@@ -53,6 +53,7 @@ const sportSrc = readFileSync(join(ROOT, "src/data/sports.ts"), "utf8");
 const sportIds = new Set([...sportSrc.matchAll(/\{ id: "([^"]+)"/g)].map((m) => m[1]));
 const NO_CHAMP = new Set(["f1", "motogp", "superbike", "football-americano", "multisport", "rally-raid"]);
 for (const id of sportIds) if (!NO_CHAMP.has(id)) { compIds.add(`mondiali-${id}`); compIds.add(`europei-${id}`); }
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
 const sportNames = Object.fromEntries([...sportSrc.matchAll(/\{ id: "([^"]+)", name: "([^"]+)"/g)].map((m) => [m[1], m[2]]));
 
 const DOMESTIC = /^(serie-a|primavera|serie-a-femminile|coppa-italia|supercoppa|lba|superlega|serie-a1|pallanuoto-serie-a|coppa-italia-femminile|supercoppa-femminile)/;
@@ -177,6 +178,7 @@ const out = {
   from: dates[0] ?? null,
   to: dates[dates.length - 1] ?? null,
   competitions: [...newComps.values()],
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
   teams: [...newTeams.values()].map(({ sport, ...t }) => t),
   athletes: [...newAthletes.values()],
   days: prev.days ?? {},
