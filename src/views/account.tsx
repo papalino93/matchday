@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
-import { use, useEffect, useRef, useState, type ReactNode } from "react";
+import { use, useEffect, useState, type ReactNode } from "react";
 import { browser } from "react-dom";
 import { api, refreshAccount, resetAccount, useAccount, type AccountUser, type Features } from "@/lib/account";
 import { usePrefs } from "@/lib/store";
@@ -49,33 +49,35 @@ const btnPrimary = `${btn} bg-gold text-navy-950 hover:bg-gold-hi`;
 const btnGhost = `${btn} border border-line hover:border-line-strong text-white`;
 
 /* ---------- Telegram ---------- */
-function TelegramButton({ bot }: { bot: string }) {
-  const ref = useRef<HTMLDivElement>(null);
+function TelegramIcon() {
+  return (
+    <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden fill="currentColor">
+      <path d="M21.94 4.66 18.9 19.01c-.23 1.01-.83 1.26-1.68.79l-4.63-3.41-2.23 2.15c-.25.25-.46.46-.94.46l.33-4.71 8.58-7.75c.37-.33-.08-.52-.58-.19L7.14 13.03 2.58 11.6c-.99-.31-1.01-.99.21-1.47L20.6 3.3c.83-.31 1.55.19 1.34 1.36Z" />
+    </svg>
+  );
+}
+
+/** Pulsante "Accedi con Telegram": accesso a pagina intera su oauth.telegram.org, poi ritorno su /accedi/telegram. */
+function TelegramButton({ botId, label = "Accedi con Telegram" }: { botId?: string | null; label?: string }) {
   const [host] = useState(() => window.location.host);
-  useEffect(() => {
-    const el = ref.current;
-    if (!el || host !== PROD_HOST) return;
-    const s = document.createElement("script");
-    s.src = "https://telegram.org/js/telegram-widget.js?22";
-    s.async = true;
-    s.setAttribute("data-telegram-login", bot);
-    s.setAttribute("data-size", "large");
-    s.setAttribute("data-radius", "999");
-    s.setAttribute("data-auth-url", `${window.location.origin}/api/auth/telegram`);
-    s.setAttribute("data-request-access", "write");
-    s.setAttribute("data-lang", "it");
-    el.appendChild(s);
-    return () => {
-      el.innerHTML = "";
-    };
-  }, [bot, host]);
+  if (!botId) return <p className="text-sm text-muted">Accesso con Telegram non disponibile al momento.</p>;
   if (host !== PROD_HOST)
     return (
       <a href={`https://${PROD_HOST}/account`} className={btnGhost}>
         Apri matchday sul sito ufficiale per usare Telegram
       </a>
     );
-  return <div ref={ref} className="tg-login min-h-[46px]" aria-label="Accedi con Telegram" />;
+  const origin = window.location.origin;
+  const href = `https://oauth.telegram.org/auth?bot_id=${encodeURIComponent(botId)}&origin=${encodeURIComponent(origin)}&request_access=write&return_to=${encodeURIComponent(`${origin}/accedi/telegram`)}`;
+  return (
+    <a
+      href={href}
+      className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 rounded-full bg-[#2AABEE] hover:bg-[#229ED9] text-white font-display font-bold text-[15px] px-6 py-3.5 shadow-[0_8px_24px_-10px_rgba(42,171,238,.8)] transition-colors"
+    >
+      <TelegramIcon />
+      {label}
+    </a>
+  );
 }
 
 /* ---------- Email ---------- */
@@ -254,7 +256,7 @@ function LoggedOut({ features }: { features: Features }) {
         ))}
       </ul>
       <Section id="tg" title="Accedi con Telegram" intro="Il modo più rapido: un tocco e sei dentro. Riceverai i promemoria nella chat con @matchday_it_bot.">
-        {features.telegramBot ? <TelegramButton bot={features.telegramBot} /> : <p className="text-sm text-muted">Accesso con Telegram non disponibile al momento.</p>}
+        <TelegramButton botId={features.telegramBotId} />
       </Section>
       <Section id="mail" title="Oppure con la tua email" intro="Ti mandiamo un link: lo apri e sei dentro. Nessuna password da ricordare, e puoi rientrare quando vuoi chiedendo un nuovo link.">
         <EmailForm />
@@ -335,7 +337,7 @@ function LoggedIn({ user, features, syncedAt }: { user: AccountUser; features: F
             ) : (
               <div className="space-y-2">
                 <p className="text-sm text-muted">Collega Telegram per ricevere i promemoria in chat.</p>
-                {features.telegramBot && <TelegramButton bot={features.telegramBot} />}
+                <TelegramButton botId={features.telegramBotId} label="Collega Telegram" />
               </div>
             )}
           </div>
@@ -360,7 +362,7 @@ function LoggedIn({ user, features, syncedAt }: { user: AccountUser; features: F
         <ul className="divide-y divide-line">
           <li className="py-3 flex flex-wrap items-center justify-between gap-3">
             <span><b>Telegram</b> <span className="text-muted text-sm">{user.telegram ? `collegato${user.telegram.username ? ` · @${user.telegram.username}` : ""}` : "non collegato"}</span></span>
-            {!user.telegram && features.telegramBot && <TelegramButton bot={features.telegramBot} />}
+            {!user.telegram && <div className="w-full sm:w-auto"><TelegramButton botId={features.telegramBotId} label="Collega Telegram" /></div>}
           </li>
           <li className="py-3">
             <div className="flex flex-wrap items-center justify-between gap-3">

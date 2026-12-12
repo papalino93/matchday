@@ -13,7 +13,7 @@ export type AccountUser = {
   pushDevices: number;
   createdAt: string;
 };
-export type Features = { telegramBot: string | null; email: boolean; pushKey: string | null };
+export type Features = { telegramBot: string | null; telegramBotId?: string | null; email: boolean; pushKey: string | null };
 export type AccountState = { status: "loading" | "ready" | "offline"; user: AccountUser | null; features: Features; syncedAt: number | null };
 
 const EMPTY_FEATURES: Features = { telegramBot: null, email: false, pushKey: null };

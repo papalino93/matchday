@@ -10,6 +10,8 @@ const noStore = { "cache-control": "private, no-store" };
 function features() {
   return {
     telegramBot: process.env.TELEGRAM_BOT_USERNAME || null,
+    // id numerico del bot (pubblico, è la parte prima dei ":" del token): serve al pulsante di accesso
+    telegramBotId: process.env.TELEGRAM_BOT_TOKEN?.split(":")[0] || null,
     email: emailConfigured(),
     pushKey: pushConfigured() ? process.env.VAPID_PUBLIC_KEY : null,
   };

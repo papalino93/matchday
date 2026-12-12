@@ -103,8 +103,3 @@
   min-width: 0;
 }
 
-/* Widget Telegram: senza questo, con il tema scuro l'iframe mostra angoli bianchi. */
-.tg-login iframe {
-  color-scheme: light;
-  background: transparent;
-}
