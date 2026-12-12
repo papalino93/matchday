@@ -1,7 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = { title: "Come funziona" };
+export const metadata: Metadata = {
+  title: "Come funziona",
+  description: "Come matchday sceglie gli eventi, da dove arrivano i dati, promemoria, no-spoiler, canali TV e installazione come app.",
+  alternates: { canonical: "/info" },
+};
 
 const FAQ: [string, string][] = [
   ["Da dove arrivano i dati?", "Da fonti pubbliche: siti ufficiali di leghe e federazioni, calendari FIS, IBU, UEFA, e testate sportive. Ogni evento cita le sue fonti. Il calendario dei prossimi 12 mesi viene ricontrollato ogni sabato mattina; gli orari dei giorni vicini più spesso."],
@@ -9,12 +13,23 @@ const FAQ: [string, string][] = [
   ["Perché un evento compare tra i miei?", "Perché coinvolge una squadra, un atleta o una competizione che segui, una nazionale italiana (se l'opzione è attiva), oppure rientra nel livello che hai scelto per quello sport. Nella pagina di ogni evento trovi il motivo."],
   ["Come funzionano i promemoria?", "Tocca la campanella su un evento. Puoi riceverli abbonandoti al calendario (Google, Apple, Outlook), con il bot Telegram o con le notifiche dell'app installata, dopo aver fatto l'accesso."],
   ["Gli orari sono affidabili?", "Sono in ora italiana e verificati sulle fonti, ma gli organizzatori possono cambiarli: per gli eventi lontani l'orario è spesso «da definire». Controlla sempre i canali ufficiali prima di un evento importante."],
+  ["Dove vedo l'evento in TV?", "Ogni evento indica i canali e le piattaforme che lo trasmettono in Italia, quando sono noti. Nell'Agenda puoi filtrare solo quelli in chiaro (Rai, TV8, Nove, Sportitalia…)."],
+  ["Cos'è la modalità no-spoiler?", "Se la attivi nelle preferenze, i risultati restano coperti finché non tocchi «Mostra risultato»: comodo se guardi le partite in differita."],
+  ["Cosa trovo in «Grandi eventi»?", "Una pagina per ogni grande appuntamento dei prossimi mesi (Mondiali, Europei, Slam, grandi giri, Sei Nazioni…) con il programma giorno per giorno, gli italiani da seguire e dove vederlo. Per Los Angeles 2028 c'è una pagina dedicata."],
+  ["Posso installarla come app?", "Sì. Su iPhone apri il sito in Safari, tocca Condividi e poi «Aggiungi alla schermata Home». Su Android, in Chrome, tocca il menu ⋮ e «Installa app». Così ricevi anche le notifiche dei promemoria."],
   ["Devo registrarmi?", "No: le preferenze si salvano sul dispositivo. Con l'accesso (Telegram o link via email, senza password) le ritrovi ovunque e attivi i promemoria."],
 ];
+
+const JSON_LD = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: FAQ.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })),
+};
 
 export default function Page() {
   return (
     <div className="pt-6 max-w-3xl mx-auto">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD).replace(/</g, "\\u003c") }} />
       <p className="tag text-gold-hi">Come funziona</p>
       <h1 className="text-3xl sm:text-4xl font-black mt-1">Tutto quello che ti interessa, niente di più.</h1>
       <div className="mt-8 space-y-3">

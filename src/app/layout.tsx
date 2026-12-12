@@ -1,3 +1,4 @@
+import { SITE_URL } from "@/lib/site";
 import type { Metadata, Viewport } from "next";
 import { Montserrat, Open_Sans } from "next/font/google";
 import "./globals.css";
@@ -18,7 +19,6 @@ const openSans = Open_Sans({
   weight: ["400", "600", "700"],
 });
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://matchday-pi-three.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

@@ -175,36 +175,80 @@ export function SportRow({ sport, defaultOpen = false }: { sport: Sport; default
 }
 
 export function SportList({ query = "", openId }: { query?: string; openId?: string }) {
-  const [, update] = usePrefs();
+  const [prefs, update] = usePrefs();
   const q = query.trim().toLowerCase();
+  const initial = SPORTS.find((s) => s.id === openId)?.group ?? "popolari";
+  const [openGroups, setOpenGroups] = useState<string[]>([initial]);
   return (
-    <div className="space-y-6">
+    <div className="space-y-4">
       {SPORT_GROUPS.map((g) => {
         const list = SPORTS.filter((s) => s.group === g.id && (!q || s.name.toLowerCase().includes(q)));
         if (!list.length) return null;
+        const open = !!q || openGroups.includes(g.id);
+        const counts = { always: 0, big: 0, never: 0 };
+        for (const s of list) counts[sportPref(prefs, s.id).level]++;
+        const summary = [
+          counts.always && `${counts.always} su «Sempre»`,
+          counts.big && `${counts.big} su «Grandi eventi»`,
+          counts.never && `${counts.never} su «Mai»`,
+        ].filter(Boolean).join(" · ");
         return (
           <section key={g.id} aria-labelledby={`g-${g.id}`}>
-            <div className="flex flex-wrap items-center justify-between gap-2 mb-1">
-              <h3 id={`g-${g.id}`} className="tag text-gold-hi">{g.label}</h3>
-              <div className="flex gap-1 text-[11px]">
-                <span className="text-muted mr-1">Tutti:</span>
-                {LEVELS.map(([k, l]) => (
-                  <button key={k} type="button" className="rounded-full border border-line px-2 py-0.5 text-muted hover:text-white"
-                    onClick={() => update((p) => {
-                      const sports = { ...p.sports };
-                      for (const s of list) sports[s.id] = { ...sportPref(p, s.id), level: k };
-                      return { ...p, sports };
-                    })}>
-                    {l}
-                  </button>
+            <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 mb-1.5">
+              <button
+                type="button"
+                id={`g-${g.id}`}
+                aria-expanded={open}
+                aria-controls={`gl-${g.id}`}
+                disabled={!!q}
+                onClick={() => setOpenGroups((o) => (o.includes(g.id) ? o.filter((x) => x !== g.id) : [...o, g.id]))}
+                className="group flex items-center gap-2 text-left min-h-9"
+              >
+                <span className="tag text-gold-hi">{g.label}</span>
+                <span className="text-[11px] text-muted">{list.length} sport</span>
+                {!q && (
+                  <span aria-hidden className={`text-gold-hi text-xs transition-transform ${open ? "rotate-180" : ""}`}>▾</span>
+                )}
+              </button>
+              {open && (
+                <div className="flex items-center gap-1 text-[11px]">
+                  <span className="text-muted mr-1">Tutti:</span>
+                  {LEVELS.map(([k, l]) => (
+                    <button key={k} type="button" className="rounded-full border border-line px-2 py-1 text-muted hover:text-white"
+                      aria-label={`${l}: tutti gli sport di ${g.label}`}
+                      onClick={() => update((p) => {
+                        const sports = { ...p.sports };
+                        for (const s of list) sports[s.id] = { ...sportPref(p, s.id), level: k };
+                        return { ...p, sports };
+                      })}>
+                      {l}
+                    </button>
+                  ))}
+                </div>
+              )}
+            </div>
+            {open ? (
+              <div id={`gl-${g.id}`} className="rounded-2xl border border-line bg-navy-900 px-3 sm:px-4">
+                {list.map((s) => (
+                  <SportRow key={s.id} sport={s} defaultOpen={openId === s.id} />
                 ))}
               </div>
-            </div>
-            <div className="rounded-2xl border border-line bg-navy-900 px-3 sm:px-4">
-              {list.map((s) => (
-                <SportRow key={s.id} sport={s} defaultOpen={openId === s.id} />
-              ))}
-            </div>
+            ) : (
+              <button
+                type="button"
+                onClick={() => setOpenGroups((o) => [...o, g.id])}
+                className="w-full rounded-2xl border border-line bg-navy-900 px-4 py-3 text-left hover:border-gold/50 transition-colors"
+              >
+                <span className="flex items-center gap-1 text-lg leading-none" aria-hidden>
+                  {list.slice(0, 9).map((s) => <span key={s.id}>{s.emoji}</span>)}
+                  {list.length > 9 && <span className="text-xs text-muted ml-1">+{list.length - 9}</span>}
+                </span>
+                <span className="mt-2 flex flex-wrap items-baseline justify-between gap-x-3 text-xs">
+                  <span className="text-muted">{summary}</span>
+                  <span className="font-display font-semibold text-gold-hi">Mostra e modifica →</span>
+                </span>
+              </button>
+            )}
           </section>
         );
       })}

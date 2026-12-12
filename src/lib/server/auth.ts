@@ -7,7 +7,7 @@ import type { Prefs } from "@/lib/prefs";
 export const SESSION_COOKIE = "md_sid";
 const SESSION_DAYS = 180;
 
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://matchday-pi-three.vercel.app").replace(/\/$/, "");
+export { SITE_URL } from "@/lib/site";
 
 export const sha256 = (s: string) => createHash("sha256").update(s).digest("hex");
 export const newToken = () => randomBytes(32).toString("base64url");
