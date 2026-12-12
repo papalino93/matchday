@@ -1670,7 +1670,8 @@
         }
       ],
       "result": null,
-      "timeTbd": true
+      "timeTbd": true,
+      "laQual": "I primi 8 di ogni gara individuale danno un posto a LA 2028 (max 2 per nazione)"
     },
     {
       "sportId": "pallanuoto",
@@ -1699,7 +1700,8 @@
         }
       ],
       "result": null,
-      "timeTbd": true
+      "timeTbd": true,
+      "laQual": "Le prime 2 non ancora qualificate vanno a LA 2028 (uomini e donne)"
     },
     {
       "sportId": "ciclismo",
@@ -1782,7 +1784,8 @@
         }
       ],
       "result": null,
-      "timeTbd": true
+      "timeTbd": true,
+      "laQual": "10 km: i primi 3 classificati conquistano il posto per LA 2028"
     },
     {
       "sportId": "tuffi",
@@ -1811,7 +1814,8 @@
         }
       ],
       "result": null,
-      "timeTbd": true
+      "timeTbd": true,
+      "laQual": "I primi 8 di ogni gara individuale danno un posto a LA 2028 (max 2 per nazione)"
     },
     {
       "sportId": "nuoto",
@@ -1840,7 +1844,8 @@
         }
       ],
       "result": null,
-      "timeTbd": true
+      "timeTbd": true,
+      "laQual": "10 km: i primi 3 classificati conquistano il posto per LA 2028"
     },
     {
       "sportId": "tuffi",
@@ -1952,7 +1957,8 @@
         }
       ],
       "result": null,
-      "timeTbd": true
+      "timeTbd": true,
+      "laQual": "Le prime 2 non ancora qualificate vanno a LA 2028 (uomini e donne)"
     },
     {
       "sportId": "nuoto-artistico",
@@ -1981,7 +1987,8 @@
         }
       ],
       "result": null,
-      "timeTbd": true
+      "timeTbd": true,
+      "laQual": "Le prime 3 squadre (tecnico + libero + acrobatico) vanno a LA 2028"
     },
     {
       "sportId": "nuoto",
@@ -2010,7 +2017,8 @@
         }
       ],
       "result": null,
-      "timeTbd": true
+      "timeTbd": true,
+      "laQual": "Staffette: le 12 più veloci in batteria qualificano la squadra per LA 2028"
     },
     {
       "sportId": "ciclismo",
@@ -2205,7 +2213,8 @@
         }
       ],
       "result": null,
-      "timeTbd": true
+      "timeTbd": true,
+      "laQual": "Le prime 3 squadre (tecnico + libero + acrobatico) vanno a LA 2028"
     },
     {
       "sportId": "nuoto",
@@ -2234,7 +2243,8 @@
         }
       ],
       "result": null,
-      "timeTbd": true
+      "timeTbd": true,
+      "laQual": "Staffette: le 12 più veloci in batteria qualificano la squadra per LA 2028"
     },
     {
       "sportId": "ciclismo",
@@ -2520,7 +2530,8 @@
         }
       ],
       "result": null,
-      "timeTbd": true
+      "timeTbd": true,
+      "laQual": "Punti per il ranking olimpico UCI su pista (ottobre 2026-aprile 2028)"
     },
     {
       "sportId": "ciclismo",
@@ -2549,7 +2560,8 @@
         }
       ],
       "result": null,
-      "timeTbd": true
+      "timeTbd": true,
+      "laQual": "Un posto alle 2 nazioni migliori ancora senza quota dal ranking UCI"
     },
     {
       "sportId": "ciclismo",
@@ -2578,7 +2590,8 @@
         }
       ],
       "result": null,
-      "timeTbd": true
+      "timeTbd": true,
+      "laQual": "Punti per il ranking olimpico UCI su pista (ottobre 2026-aprile 2028)"
     },
     {
       "sportId": "ciclismo",
@@ -2607,7 +2620,8 @@
         }
       ],
       "result": null,
-      "timeTbd": true
+      "timeTbd": true,
+      "laQual": "Le 10 nazioni meglio piazzate ottengono un posto nella crono di LA 2028"
     },
     {
       "sportId": "ciclismo",
@@ -2690,7 +2704,8 @@
         }
       ],
       "result": null,
-      "timeTbd": true
+      "timeTbd": true,
+      "laQual": "Un posto alle 2 nazioni migliori ancora senza quota dal ranking UCI"
     },
     {
       "sportId": "atletica",

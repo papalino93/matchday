@@ -1,0 +1,660 @@
+{
+  "generatedAt": "2026-12-12T23:30:00+01:00",
+  "notes": "Gare che assegnano posti, quote o punti decisivi per LA 2028, non presenti negli altri file (13 dicembre 2026 - 12 dicembre 2027). Fonti: sistemi di qualificazione ufficiali CIO/LA28 (consultati tramite i siti dei Comitati olimpici nazionali) e siti delle federazioni. Gli eventi già presenti negli altri file sono stati solo segnati con il campo laQual. Lacune (date non ufficiali): Coppa del Mondo di nuoto 2027, Europei 10 m di tiro, tornei preolimpici di basket maschile (14-22 agosto 2027, sedi da definire), Mondiali di beach volley 2027, campionati continentali di rugby a 7, qualificazioni di cricket, Europei di flag football, Finale di Coppa del Mondo di pentathlon, Grand Slam e GP Final di taekwondo, eventi a squadre miste di tennistavolo, Mondiali di staffetta mista di triathlon, qualificazioni continentali di arrampicata, tuffi e nuoto artistico, Europei di surf.",
+  "newCompetitions": [
+    {
+      "id": "coppa-mondo-pallanuoto",
+      "name": "Coppa del Mondo di pallanuoto",
+      "sportId": "pallanuoto",
+      "tier": 2
+    },
+    {
+      "id": "svns-world-championship",
+      "name": "SVNS World Championship di rugby a 7",
+      "sportId": "rugby",
+      "tier": 2
+    },
+    {
+      "id": "premier12",
+      "name": "WBSC Premier12 di baseball",
+      "sportId": "baseball",
+      "tier": 2
+    },
+    {
+      "id": "qualificazioni-la-2028",
+      "name": "Tornei di qualificazione olimpica LA 2028",
+      "sportId": null,
+      "tier": 2
+    },
+    {
+      "id": "giochi-panamericani-2027",
+      "name": "Giochi Panamericani Lima 2027",
+      "sportId": null,
+      "tier": 1
+    }
+  ],
+  "events": [
+    {
+      "sportId": "pallamano",
+      "competitionId": "europei-pallamano",
+      "date": "2026-12-18",
+      "time": "17:45",
+      "timeTbd": false,
+      "title": "Europei femminili di pallamano: semifinali",
+      "home": null,
+      "away": null,
+      "phase": "Semifinali",
+      "venue": "Spodek Arena, Katowice (Polonia)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "A Katowice le semifinali dell'Europeo femminile (alle 17:45 e alle 20:30): il torneo vale come qualificazione europea per Los Angeles 2028. Italia non presente.",
+      "sources": [
+        {
+          "label": "EHF – calendario Women's EHF EURO 2026 (PDF)",
+          "url": "https://tickets.eurohandball.com/fileadmin/fm_de/EHF2026W/Schedule/260422_EHF2026-W_Match_Schedule_horizontal.pdf"
+        },
+        {
+          "label": "IOC/IHF – Qualification System LA28 pallamano (copia NOC Namibia)",
+          "url": "https://olympic.org.na/uploads/documents/HBL-LA28-Qualification-System-170726-054447.pdf"
+        }
+      ],
+      "result": null,
+      "laQual": "Qualificazione europea: in palio il posto continentale per LA 2028"
+    },
+    {
+      "sportId": "pallamano",
+      "competitionId": "europei-pallamano",
+      "date": "2026-12-20",
+      "time": "18:00",
+      "timeTbd": false,
+      "title": "Europei femminili di pallamano: finale",
+      "home": null,
+      "away": null,
+      "phase": "Finale",
+      "venue": "Spodek Arena, Katowice (Polonia)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Finale dell'Europeo femminile: la squadra campione si prende il posto europeo per i Giochi di Los Angeles 2028.",
+      "sources": [
+        {
+          "label": "EHF – calendario Women's EHF EURO 2026 (PDF)",
+          "url": "https://tickets.eurohandball.com/fileadmin/fm_de/EHF2026W/Schedule/260422_EHF2026-W_Match_Schedule_horizontal.pdf"
+        },
+        {
+          "label": "IOC/IHF – Qualification System LA28 pallamano (copia NOC Namibia)",
+          "url": "https://olympic.org.na/uploads/documents/HBL-LA28-Qualification-System-170726-054447.pdf"
+        }
+      ],
+      "result": null,
+      "laQual": "La campionessa d'Europa si qualifica per LA 2028"
+    },
+    {
+      "sportId": "pallanuoto",
+      "competitionId": "coppa-mondo-pallanuoto",
+      "date": "2027-02-24",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di pallanuoto: al via la Final di Atene",
+      "home": null,
+      "away": null,
+      "phase": "Final",
+      "venue": "Centro acquatico olimpico (OAKA), Atene (Grecia)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Ad Atene (24-28 febbraio) la Final della World Cup maschile e femminile: è il primo torneo che assegna un pass olimpico per Los Angeles 2028.",
+      "sources": [
+        {
+          "label": "Swimming World – sedi e date della World Cup 2027",
+          "url": "https://www.swimmingworldmagazine.com/news/coimbra-istanbul-athens-named-2027-water-polo-world-cup-hosts/"
+        },
+        {
+          "label": "IOC/World Aquatics – Qualification System LA28 pallanuoto (copia NOC Namibia)",
+          "url": "https://olympic.org.na/uploads/documents/WPO-LA28-Qualification-System-170726-054021.pdf"
+        }
+      ],
+      "result": null,
+      "laQual": "La prima classificata (uomini e donne) si qualifica per LA 2028"
+    },
+    {
+      "sportId": "pallanuoto",
+      "competitionId": "coppa-mondo-pallanuoto",
+      "date": "2027-02-28",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di pallanuoto: ultima giornata della Final",
+      "home": null,
+      "away": null,
+      "phase": "Final",
+      "venue": "Centro acquatico olimpico (OAKA), Atene (Grecia)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Ultima giornata della Final di Atene: la nazionale meglio classificata, tra uomini e donne, stacca il primo biglietto per Los Angeles 2028.",
+      "sources": [
+        {
+          "label": "Swimming World – sedi e date della World Cup 2027",
+          "url": "https://www.swimmingworldmagazine.com/news/coimbra-istanbul-athens-named-2027-water-polo-world-cup-hosts/"
+        },
+        {
+          "label": "IOC/World Aquatics – Qualification System LA28 pallanuoto (copia NOC Namibia)",
+          "url": "https://olympic.org.na/uploads/documents/WPO-LA28-Qualification-System-170726-054021.pdf"
+        }
+      ],
+      "result": null,
+      "laQual": "La prima classificata (uomini e donne) si qualifica per LA 2028"
+    },
+    {
+      "sportId": "rugby",
+      "competitionId": "svns-world-championship",
+      "date": "2027-04-09",
+      "time": null,
+      "timeTbd": true,
+      "title": "SVNS World Championship di rugby a 7: tappa di Hong Kong",
+      "home": null,
+      "away": null,
+      "phase": "1ª tappa",
+      "venue": "Kai Tak Sports Park, Hong Kong",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Hong Kong (9-11 aprile) apre il World Championship 2027 del rugby a 7, che prosegue a Valladolid e si chiude a Bordeaux: vale la qualificazione olimpica.",
+      "sources": [
+        {
+          "label": "World Rugby – calendario SVNS e World Championship 2027",
+          "url": "https://www.world.rugby/news/1045878/hsbc-svns-series-and-world-championship-2027-schedule-confirmed-as-road-to-los-angeles-2028-gathers-pace?lang=en"
+        },
+        {
+          "label": "IOC/World Rugby – Qualification System LA28 rugby a 7 (copia NOC Namibia)",
+          "url": "https://olympic.org.na/uploads/documents/RU7-LA28-Qualification-System-170726-053944.pdf"
+        }
+      ],
+      "result": null,
+      "laQual": "Classifica finale: le prime 4 (esclusi gli USA) vanno a LA 2028"
+    },
+    {
+      "sportId": "rugby",
+      "competitionId": "svns-world-championship",
+      "date": "2027-05-30",
+      "time": null,
+      "timeTbd": true,
+      "title": "SVNS World Championship di rugby a 7: ultima giornata a Bordeaux",
+      "home": null,
+      "away": null,
+      "phase": "3ª tappa (finale)",
+      "venue": "Stade Atlantique, Bordeaux (Francia)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Ultima giornata a Bordeaux (28-30 maggio): la classifica finale del World Championship decide i primi pass olimpici maschili e femminili.",
+      "sources": [
+        {
+          "label": "World Rugby – calendario SVNS e World Championship 2027",
+          "url": "https://www.world.rugby/news/1045878/hsbc-svns-series-and-world-championship-2027-schedule-confirmed-as-road-to-los-angeles-2028-gathers-pace?lang=en"
+        },
+        {
+          "label": "IOC/World Rugby – Qualification System LA28 rugby a 7 (copia NOC Namibia)",
+          "url": "https://olympic.org.na/uploads/documents/RU7-LA28-Qualification-System-170726-053944.pdf"
+        }
+      ],
+      "result": null,
+      "laQual": "Classifica finale: le prime 4 (esclusi gli USA) vanno a LA 2028"
+    },
+    {
+      "sportId": "canoa",
+      "competitionId": "mondiali-canoa",
+      "date": "2027-08-11",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di canoa velocità – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Seghedino",
+      "venue": "Seghedino (Ungheria)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "A Seghedino (11-15 agosto) i Mondiali di canoa velocità, la tappa più pesante del ranking olimpico che a fine 2027 assegna la gran parte dei posti per Los Angeles 2028.",
+      "sources": [
+        {
+          "label": "IOC/Paddle Worldwide – Qualification System LA28 canoa velocità (copia NOC*NSF)",
+          "url": "https://cdn.nocnsf.nl/media/3xiedytj/psp-la28-qualification-system-11-september-2026.pdf"
+        }
+      ],
+      "result": null,
+      "laQual": "Punti x1,5 per il ranking olimpico che assegna 162 posti per LA 2028"
+    },
+    {
+      "sportId": "canoa",
+      "competitionId": "mondiali-canoa",
+      "date": "2027-08-15",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di canoa velocità – ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Seghedino",
+      "venue": "Seghedino (Ungheria)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Ultima giornata di finali a Seghedino: i risultati pesano una volta e mezza nel ranking olimpico, chiuso il 31 dicembre 2027.",
+      "sources": [
+        {
+          "label": "IOC/Paddle Worldwide – Qualification System LA28 canoa velocità (copia NOC*NSF)",
+          "url": "https://cdn.nocnsf.nl/media/3xiedytj/psp-la28-qualification-system-11-september-2026.pdf"
+        }
+      ],
+      "result": null,
+      "laQual": "Punti x1,5 per il ranking olimpico che assegna 162 posti per LA 2028"
+    },
+    {
+      "sportId": "tiro",
+      "competitionId": "europei-tiro",
+      "date": "2027-09-09",
+      "time": null,
+      "timeTbd": true,
+      "title": "Europei di tiro 25/50 m – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Baku",
+      "venue": "Baku (Azerbaigian)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "A Baku (9-25 settembre) gli Europei di pistola e carabina a 25 e 50 metri, che assegnano carte olimpiche per Los Angeles 2028.",
+      "sources": [
+        {
+          "label": "IOC/ISSF – Qualification System LA28 tiro (copia NOC*NSF)",
+          "url": "https://cdn.nocnsf.nl/media/lgqjtwne/sho-la28-qualification-system-19-6-26.pdf"
+        },
+        {
+          "label": "AllSportDB – Europei di tiro 25/50 m 2027",
+          "url": "https://allsportdb.com/Events/2027-European-Shooting-Championships-25m-50m-21381"
+        }
+      ],
+      "result": null,
+      "laQual": "Assegna 2 posti a LA 2028 per ognuna delle 4 gare olimpiche a 25/50 m"
+    },
+    {
+      "sportId": "tiro",
+      "competitionId": "europei-tiro",
+      "date": "2027-10-07",
+      "time": null,
+      "timeTbd": true,
+      "title": "Europei di tiro a volo – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Osijek",
+      "venue": "Osijek (Croazia)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "A Osijek (7-23 ottobre) gli Europei di fossa e skeet, con carte olimpiche in palio per Los Angeles 2028.",
+      "sources": [
+        {
+          "label": "IOC/ISSF – Qualification System LA28 tiro (copia NOC*NSF)",
+          "url": "https://cdn.nocnsf.nl/media/lgqjtwne/sho-la28-qualification-system-19-6-26.pdf"
+        },
+        {
+          "label": "AllSportDB – Europei di tiro a volo 2027",
+          "url": "https://allsportdb.com/Events/2027-European-Shooting-Championships-Shotgun-21380"
+        }
+      ],
+      "result": null,
+      "laQual": "Assegna 2 posti a LA 2028 per gara: fossa e skeet, maschile e femminile"
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "mondiali-ciclismo",
+      "date": "2027-08-27",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di BMX racing: finali",
+      "home": null,
+      "away": null,
+      "phase": "Alta Savoia",
+      "venue": "Alta Savoia (Francia), sede da confermare",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Le finali iridate di BMX racing dentro i Mondiali unificati dell'Alta Savoia: oltre al titolo c'è un pass olimpico per genere.",
+      "sources": [
+        {
+          "label": "UCI – calendario dei Mondiali 2027 Haute-Savoie Mont-Blanc",
+          "url": "https://www.uci.org/pressrelease/discover-the-calendar-for-the-2027-uci-cycling-world-championships-in-haute-savoie-mont-blanc/1tEIUtEoRq13aaef4p3bdx"
+        },
+        {
+          "label": "IOC/UCI – Qualification System LA28 BMX racing (copia NOC*NSF)",
+          "url": "https://cdn.nocnsf.nl/media/1qxfxghg/bmx-la28-qualification-system.pdf"
+        }
+      ],
+      "result": null,
+      "laQual": "Un posto per genere alla nazione del migliore non ancora qualificata"
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "mondiali-ciclismo",
+      "date": "2027-09-02",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di mountain bike: al via il cross-country olimpico",
+      "home": null,
+      "away": null,
+      "phase": "Les Gets",
+      "venue": "Les Gets (Francia)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "A Les Gets (2-4 settembre) le prove iridate di cross-country olimpico, élite e under 23, che assegnano posti per Los Angeles 2028.",
+      "sources": [
+        {
+          "label": "UCI – calendario dei Mondiali 2027 Haute-Savoie Mont-Blanc",
+          "url": "https://www.uci.org/pressrelease/discover-the-calendar-for-the-2027-uci-cycling-world-championships-in-haute-savoie-mont-blanc/1tEIUtEoRq13aaef4p3bdx"
+        },
+        {
+          "label": "IOC/UCI – Qualification System LA28 mountain bike (copia NOC Namibia)",
+          "url": "https://olympic.org.na/uploads/documents/MTB-LA28-Qualification-System-170726-054415.pdf"
+        }
+      ],
+      "result": null,
+      "laQual": "Primi 2 élite e primi 2 U23 senza quota danno un posto alla nazione"
+    },
+    {
+      "sportId": "ciclismo",
+      "competitionId": "mondiali-ciclismo",
+      "date": "2027-09-04",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di BMX freestyle park: finali",
+      "home": null,
+      "away": null,
+      "phase": "Cluses",
+      "venue": "Cluses (Francia)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "A Cluses le finali iridate del BMX freestyle park, una delle due tappe che assegnano posti olimpici per nazione.",
+      "sources": [
+        {
+          "label": "UCI – calendario dei Mondiali 2027 Haute-Savoie Mont-Blanc",
+          "url": "https://www.uci.org/pressrelease/discover-the-calendar-for-the-2027-uci-cycling-world-championships-in-haute-savoie-mont-blanc/1tEIUtEoRq13aaef4p3bdx"
+        },
+        {
+          "label": "IOC/UCI – Qualification System LA28 BMX freestyle (copia NOC*NSF)",
+          "url": "https://cdn.nocnsf.nl/media/v4zb4ujp/bmf-la28-qualification-system-22-juli-2026.pdf"
+        }
+      ],
+      "result": null,
+      "laQual": "Le 3 nazioni migliori per genere ottengono un posto per LA 2028"
+    },
+    {
+      "sportId": "ginnastica",
+      "competitionId": "mondiali-ginnastica",
+      "date": "2027-11-10",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di trampolino elastico – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Sofia",
+      "venue": "Sofia (Bulgaria)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "A Sofia (10-13 novembre) i Mondiali di trampolino elastico, primo evento di qualificazione per Los Angeles 2028.",
+      "sources": [
+        {
+          "label": "FIG – calendario eventi",
+          "url": "https://www.gymnastics.sport/site/"
+        },
+        {
+          "label": "IOC/FIG – Qualification System LA28 trampolino (copia NOC Namibia)",
+          "url": "https://olympic.org.na/uploads/documents/GTR-LA28-Qualification-System-170726-054058.pdf"
+        }
+      ],
+      "result": null,
+      "laQual": "I primi 8 per genere in finale danno un posto a LA 2028 (1 per nazione)"
+    },
+    {
+      "sportId": "ginnastica",
+      "competitionId": "mondiali-ginnastica",
+      "date": "2027-11-13",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali di trampolino elastico – ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Sofia",
+      "venue": "Sofia (Bulgaria)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Ultima giornata a Sofia: le classifiche delle finali individuali assegnano i primi posti olimpici del trampolino.",
+      "sources": [
+        {
+          "label": "FIG – calendario eventi",
+          "url": "https://www.gymnastics.sport/site/"
+        },
+        {
+          "label": "IOC/FIG – Qualification System LA28 trampolino (copia NOC Namibia)",
+          "url": "https://olympic.org.na/uploads/documents/GTR-LA28-Qualification-System-170726-054058.pdf"
+        }
+      ],
+      "result": null,
+      "laQual": "I primi 8 per genere in finale danno un posto a LA 2028 (1 per nazione)"
+    },
+    {
+      "sportId": "baseball",
+      "competitionId": "premier12",
+      "date": "2027-11-08",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier12 2027: al via",
+      "home": null,
+      "away": null,
+      "phase": "Primo turno",
+      "venue": "Taipei Dome, Taipei (Taiwan) e altre sedi",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Parte il Premier12 a 16 squadre, con l'Italia qualificata dal torneo di Barcellona: la migliore europea o oceaniana e la migliore asiatica vanno ai Giochi.",
+      "sources": [
+        {
+          "label": "World Baseball – formato e date del Premier12 2027",
+          "url": "https://www.worldbaseball.com/news/wbsc-announces-format-for-2027-premier-12-medal-games-returning-to-tokyo-dome-msxarh4i"
+        },
+        {
+          "label": "MLB.com – Spagna e Italia qualificate al Premier12",
+          "url": "https://www.mlb.com/mets/news/spain-and-italy-qualify-for-2027-premier12"
+        },
+        {
+          "label": "IOC/WBSC – Qualification System LA28 baseball/softball (copia NOC*NSF)",
+          "url": "https://cdn.nocnsf.nl/media/11dmpela/bsb-la28-qualification-system.pdf"
+        }
+      ],
+      "result": null,
+      "laQual": "Pass per LA 2028 alla migliore asiatica e alla migliore d'Europa/Oceania"
+    },
+    {
+      "sportId": "baseball",
+      "competitionId": "premier12",
+      "date": "2027-11-21",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier12 2027: finali per le medaglie",
+      "home": null,
+      "away": null,
+      "phase": "Finali",
+      "venue": "Tokyo Dome, Tokyo (Giappone)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Al Tokyo Dome le partite per le medaglie, dopo il Super Round del 18-20 novembre.",
+      "sources": [
+        {
+          "label": "World Baseball – formato e date del Premier12 2027",
+          "url": "https://www.worldbaseball.com/news/wbsc-announces-format-for-2027-premier-12-medal-games-returning-to-tokyo-dome-msxarh4i"
+        },
+        {
+          "label": "IOC/WBSC – Qualification System LA28 baseball/softball (copia NOC*NSF)",
+          "url": "https://cdn.nocnsf.nl/media/11dmpela/bsb-la28-qualification-system.pdf"
+        }
+      ],
+      "result": null,
+      "laQual": "Pass per LA 2028 alla migliore asiatica e alla migliore d'Europa/Oceania"
+    },
+    {
+      "sportId": "baseball",
+      "competitionId": "qualificazioni-la-2028",
+      "date": "2027-09-28",
+      "time": null,
+      "timeTbd": true,
+      "title": "Softball: torneo di qualificazione olimpica Europa/Africa – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Sant Boi de Llobregat",
+      "venue": "Estadio Antonio Hervás, Sant Boi de Llobregat (Spagna)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Vicino a Barcellona cinque nazionali europee e una africana si giocano un posto diretto per il torneo olimpico di softball di Los Angeles 2028.",
+      "sources": [
+        {
+          "label": "World Baseball – date dei tornei di qualificazione olimpica di softball",
+          "url": "https://worldbaseball.com/news/wbsc-announces-2027-women-s-softball-olympic-qualifier-dates-on-road-to-la28-mv7gsvwn"
+        },
+        {
+          "label": "IOC/WBSC – Qualification System LA28 baseball/softball (copia NOC*NSF)",
+          "url": "https://cdn.nocnsf.nl/media/11dmpela/bsb-la28-qualification-system.pdf"
+        }
+      ],
+      "result": null,
+      "laQual": "La vincitrice va a LA 2028; 2ª e 3ª al torneo di qualificazione finale"
+    },
+    {
+      "sportId": "baseball",
+      "competitionId": "qualificazioni-la-2028",
+      "date": "2027-10-03",
+      "time": null,
+      "timeTbd": true,
+      "title": "Softball: torneo di qualificazione olimpica Europa/Africa – ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Sant Boi de Llobregat",
+      "venue": "Estadio Antonio Hervás, Sant Boi de Llobregat (Spagna)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Ultima giornata del torneo di Sant Boi: chi vince stacca il pass olimpico, seconda e terza passano al torneo di qualificazione finale.",
+      "sources": [
+        {
+          "label": "World Baseball – date dei tornei di qualificazione olimpica di softball",
+          "url": "https://worldbaseball.com/news/wbsc-announces-2027-women-s-softball-olympic-qualifier-dates-on-road-to-la28-mv7gsvwn"
+        },
+        {
+          "label": "IOC/WBSC – Qualification System LA28 baseball/softball (copia NOC*NSF)",
+          "url": "https://cdn.nocnsf.nl/media/11dmpela/bsb-la28-qualification-system.pdf"
+        }
+      ],
+      "result": null,
+      "laQual": "La vincitrice va a LA 2028; 2ª e 3ª al torneo di qualificazione finale"
+    },
+    {
+      "sportId": "multisport",
+      "competitionId": "giochi-panamericani-2027",
+      "date": "2027-07-23",
+      "time": null,
+      "timeTbd": true,
+      "title": "Giochi Panamericani – cerimonia di apertura",
+      "home": null,
+      "away": null,
+      "phase": "Lima",
+      "venue": "Lima (Perù)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 1,
+      "tv": [],
+      "description": "Si aprono i Giochi Panamericani di Lima (23 luglio-8 agosto, date spostate di una settimana): in molti sport valgono come qualificazione continentale per Los Angeles 2028.",
+      "sources": [
+        {
+          "label": "NORCECA – nuove date di Lima 2027",
+          "url": "https://norceca.info/lima-2027-pan-american-games-have-a-new-date/"
+        },
+        {
+          "label": "Francsjeux – Lima 2027 posticipati di una settimana",
+          "url": "https://www.francsjeux.com/en/short/The-2027-Pan-American-Games-in-Lima-have-been-postponed-by-one-week-due-to-the-busy-schedule./"
+        }
+      ],
+      "result": null,
+      "laQual": "Posti per LA 2028 in molti sport: arco, tiro, hockey, pallamano, triathlon..."
+    },
+    {
+      "sportId": "multisport",
+      "competitionId": "giochi-panamericani-2027",
+      "date": "2027-08-08",
+      "time": null,
+      "timeTbd": true,
+      "title": "Giochi Panamericani – cerimonia di chiusura",
+      "home": null,
+      "away": null,
+      "phase": "Lima",
+      "venue": "Lima (Perù)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 1,
+      "tv": [],
+      "description": "Si chiudono i Giochi Panamericani di Lima, qualificazione continentale delle Americhe per numerosi sport olimpici.",
+      "sources": [
+        {
+          "label": "NORCECA – nuove date di Lima 2027",
+          "url": "https://norceca.info/lima-2027-pan-american-games-have-a-new-date/"
+        }
+      ],
+      "result": null,
+      "laQual": "Posti per LA 2028 in molti sport: arco, tiro, hockey, pallamano, triathlon..."
+    }
+  ]
+}

@@ -733,7 +733,8 @@
           "url": "https://www.figc.it/it/nazionali/news/italia-6-fantastica-azzurrini-irresistibili-a-pescara-sorpasso-sulla-polonia-e-qualificazione-diretta-alla-fase-finale-delleuropeo-ljl60pkc"
         }
       ],
-      "result": null
+      "result": null,
+      "laQual": "Europeo U21: in palio i 3 posti europei per il torneo olimpico di LA 2028"
     },
     {
       "sportId": "calcio",
@@ -757,7 +758,8 @@
           "url": "https://www.figc.it/it/nazionali/news/sorteggiati-i-gironi-della-fase-finale-italia-con-albania-spagna-e-finlandia-baldini-competitivi-per-arrivare-in-fondo-ihjofmyd"
         }
       ],
-      "result": null
+      "result": null,
+      "laQual": "Europeo U21: in palio i 3 posti europei per il torneo olimpico di LA 2028"
     },
     {
       "sportId": "calcio",
@@ -781,7 +783,8 @@
           "url": "https://www.figc.it/it/nazionali/news/sorteggiati-i-gironi-della-fase-finale-italia-con-albania-spagna-e-finlandia-baldini-competitivi-per-arrivare-in-fondo-ihjofmyd"
         }
       ],
-      "result": null
+      "result": null,
+      "laQual": "Europeo U21: in palio i 3 posti europei per il torneo olimpico di LA 2028"
     },
     {
       "sportId": "basket",
@@ -831,7 +834,8 @@
         }
       ],
       "result": null,
-      "timeTbd": true
+      "timeTbd": true,
+      "laQual": "Europeo U21: in palio i 3 posti europei per il torneo olimpico di LA 2028"
     },
     {
       "sportId": "basket",

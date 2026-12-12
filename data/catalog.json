@@ -277,6 +277,36 @@
    "tier": 1
   },
   {
+   "id": "coppa-mondo-pallanuoto",
+   "name": "Coppa del Mondo di pallanuoto",
+   "sportId": "pallanuoto",
+   "tier": 2
+  },
+  {
+   "id": "svns-world-championship",
+   "name": "SVNS World Championship di rugby a 7",
+   "sportId": "rugby",
+   "tier": 2
+  },
+  {
+   "id": "premier12",
+   "name": "WBSC Premier12 di baseball",
+   "sportId": "baseball",
+   "tier": 2
+  },
+  {
+   "id": "qualificazioni-la-2028",
+   "name": "Tornei di qualificazione olimpica LA 2028",
+   "sportId": null,
+   "tier": 2
+  },
+  {
+   "id": "giochi-panamericani-2027",
+   "name": "Giochi Panamericani Lima 2027",
+   "sportId": null,
+   "tier": 1
+  },
+  {
    "id": "coppa-italia-basket",
    "name": "Coppa Italia basket · Final Eight",
    "sportId": "basket",
