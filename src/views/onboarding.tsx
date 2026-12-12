@@ -101,7 +101,7 @@ export function OnboardingView() {
         </section>
       )}
 
-      <div className="sticky bottom-24 md:bottom-6 mt-8 flex items-center justify-between gap-3 rounded-full bg-navy-900/90 backdrop-blur border border-line p-2 pl-5">
+      <div className="sticky bottom-[calc(4.75rem+env(safe-area-inset-bottom))] lg:bottom-6 z-30 mt-8 flex items-center justify-between gap-3 rounded-full bg-navy-900/90 backdrop-blur border border-line p-2 pl-5">
         <button type="button" onClick={finish} className="text-sm text-muted hover:text-white">Salta</button>
         <div className="flex gap-2">
           {step > 0 && (
