@@ -8,7 +8,7 @@ export function SiteFooter() {
           matchday · orari in ora italiana. Dati raccolti da fonti pubbliche, citate in ogni evento: verifica sempre
           sui canali ufficiali.
           <span className="block mt-1.5 tabular-nums text-white/60">
-            Versione {process.env.NEXT_PUBLIC_APP_VERSION} · build {process.env.NEXT_PUBLIC_BUILD_SHA}
+            Build {process.env.NEXT_PUBLIC_BUILD_SHA}
           </span>
         </p>
         <nav className="flex gap-4">
