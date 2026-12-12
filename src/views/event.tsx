@@ -99,11 +99,10 @@ export function EventView() {
       <header className={`rounded-[28px] p-6 sm:p-8 border ${tier >= 2 ? "border-gold/40" : "border-line"} bg-[linear-gradient(135deg,#1e2d45_0%,#16223a_100%)]`}>
         <div className="flex items-center gap-3 flex-wrap">
           <SportIcon sportId={e.sportId} size="lg" />
-          <div className="min-w-0">
-            <p className="text-sm text-muted">{sport.name}</p>
-            <p className="font-display font-bold">{comp.name}{e.phase ? ` · ${e.phase}` : ""}</p>
+          <div className="min-w-0 flex-1">
+            <p className="text-sm text-muted flex items-center gap-2">{sport.name} <Stars tier={tier} /></p>
+            <p className="font-display font-bold text-balance">{comp.name}{e.phase ? ` · ${e.phase}` : ""}</p>
           </div>
-          <Stars tier={tier} className="ml-auto text-lg" />
         </div>
         <h1 className="text-3xl sm:text-[40px] font-black leading-tight mt-6 text-balance">{e.title}</h1>
         <div className="flex flex-wrap items-center gap-x-5 gap-y-2 mt-4">

@@ -90,18 +90,23 @@ export function CalendarView() {
                         : "border-transparent opacity-35"
                   }`}
                 >
-                  <span className={`font-display font-extrabold text-sm sm:text-base ${isToday && !on ? "text-gold-hi" : ""}`}>
-                    {Number(k.slice(8))}
-                    {isToday && <span className="sr-only"> (oggi)</span>}
+                  <span className="flex items-start justify-between gap-0.5">
+                    <span className={`font-display font-extrabold text-sm sm:text-base leading-none pt-0.5 ${isToday && !on ? "text-gold-hi" : ""}`}>
+                      {Number(k.slice(8))}
+                      {isToday && <span className="sr-only"> (oggi)</span>}
+                    </span>
+                    {ev.length > 0 && (
+                      <span aria-hidden className={`text-[9px] sm:text-[10px] font-bold rounded-full min-w-3.5 sm:min-w-4 h-3.5 sm:h-4 px-1 grid place-items-center leading-none ${on ? "bg-white text-claret" : "bg-gold text-navy-950"}`}>
+                        {ev.length}
+                      </span>
+                    )}
                   </span>
                   {ev.length > 0 && (
                     <>
                       <span className="mt-auto flex flex-wrap gap-0.5 text-[11px] sm:text-sm leading-none" aria-hidden>
-                        {sports.slice(0, 3).map((s) => <span key={s}>{sportOf(s).emoji}</span>)}
-                        {sports.length > 3 && <span className="text-[10px] text-muted">+{sports.length - 3}</span>}
-                      </span>
-                      <span className={`absolute top-1.5 right-1.5 sm:top-2 sm:right-2 text-[10px] font-bold rounded-full min-w-4 h-4 px-1 grid place-items-center ${on ? "bg-white text-claret" : "bg-gold text-navy-950"}`}>
-                        {ev.length}
+                        {sports.slice(0, 3).map((s, i) => <span key={s} className={i === 2 ? "hidden sm:inline" : ""}>{sportOf(s).emoji}</span>)}
+                        {sports.length > 2 && <span className="text-[10px] text-muted sm:hidden">+{sports.length - 2}</span>}
+                        {sports.length > 3 && <span className="text-[10px] text-muted hidden sm:inline">+{sports.length - 3}</span>}
                       </span>
                     </>
                   )}

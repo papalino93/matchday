@@ -97,3 +97,8 @@
   background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.06), transparent);
   animation: shimmer 1.6s infinite;
 }
+
+/* Le colonne di una griglia non devono mai allargarsi oltre lo schermo per colpa del contenuto (righe scorrevoli, testi lunghi). */
+.grid > * {
+  min-width: 0;
+}

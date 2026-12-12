@@ -97,7 +97,10 @@ const GENERATED: Competition[] = SPORTS.filter((s) => !NO_CHAMPIONSHIPS.has(s.id
 ]);
 
 const known = new Set([...CURATED, ...GENERATED].map((x) => x.id));
-const EXTRA = (real.competitions as Competition[]).filter((x) => !known.has(x.id));
+const EXTRA = (real.competitions as Competition[])
+  .filter((x) => !known.has(x.id))
+  // i nomi dalle ricerche a volte hanno il nome ufficiale tra parentesi: teniamo quello italiano
+  .map((x) => ({ ...x, name: x.name.replace(/\s*\([^)]*\)/g, "").trim() || x.name }));
 
 export const COMPETITIONS: Competition[] = [...CURATED, ...GENERATED, ...EXTRA];
 
