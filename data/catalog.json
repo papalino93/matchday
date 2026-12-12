@@ -2327,59 +2327,48 @@
    "color": "#472624"
   },
   {
-   "id": "brasile",
+   "id": "brasile-femminile",
    "kind": "team",
-   "name": "Brasile",
+   "name": "Brasile femminile",
    "sportId": "calcio",
-   "category": "maschile",
+   "category": "femminile",
    "italian": false,
    "italyNational": false,
    "short": "BRA",
-   "color": "#3A3A3A"
-  },
-  {
-   "id": "nuova-zelanda",
-   "kind": "team",
-   "name": "Nuova Zelanda",
-   "sportId": "calcio",
-   "category": "maschile",
-   "italian": false,
-   "italyNational": false,
-   "short": "NUO",
    "color": "#5B2A86"
   },
   {
-   "id": "venezuela-o-sudafrica",
+   "id": "nuova-zelanda-femminile",
    "kind": "team",
-   "name": "Venezuela o Sudafrica",
+   "name": "Nuova Zelanda femminile",
    "sportId": "calcio",
-   "category": "maschile",
+   "category": "femminile",
    "italian": false,
    "italyNational": false,
-   "short": "VEN",
-   "color": "#472624"
+   "short": "NUO",
+   "color": "#3A3A3A"
   },
   {
-   "id": "canada",
+   "id": "canada-femminile",
    "kind": "team",
-   "name": "Canada",
+   "name": "Canada femminile",
    "sportId": "calcio",
-   "category": "maschile",
+   "category": "femminile",
    "italian": false,
    "italyNational": false,
    "short": "CAN",
-   "color": "#2B3E5E"
+   "color": "#8E1F2F"
   },
   {
-   "id": "cina",
+   "id": "cina-femminile",
    "kind": "team",
-   "name": "Cina",
+   "name": "Cina femminile",
    "sportId": "calcio",
-   "category": "maschile",
+   "category": "femminile",
    "italian": false,
    "italyNational": false,
    "short": "CIN",
-   "color": "#1A4233"
+   "color": "#1C3F94"
   },
   {
    "id": "italia-curling",

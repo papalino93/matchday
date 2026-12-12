@@ -72,7 +72,7 @@ const warnings = [];
 function teamId(name, sport, comp) {
   if (!name) return undefined;
   // "Napoli/Fiorentina", "Vincente quarto 1": non sono squadre vere, l'evento resta col solo titolo
-  if (/\/|^(vincente|perdente|tbd|da definire)\b/i.test(name.trim())) return undefined;
+  if (/\/|\s+o\s+|^(vincente|perdente|tbd|da definire)\b/i.test(name.trim())) return undefined;
   const key = `${sport}|${teamKey(name)}`;
   if (teamByKey.has(key)) return teamByKey.get(key);
   let id = sport === "calcio" ? slug(name) : `${slug(name)}-${sport}`;
