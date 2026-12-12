@@ -142,7 +142,7 @@ function TelegramButton({ label = "Accedi con Telegram" }: { botId?: string | nu
           savePendingTelegram({ ...link, exp: Date.now() + 9 * 60000 });
           setState("waiting");
         }}
-        className={`inline-flex w-full sm:w-auto items-center justify-center gap-2.5 rounded-full bg-[#2AABEE] hover:bg-[#229ED9] text-white font-display font-bold text-[15px] px-6 py-3.5 shadow-[0_8px_24px_-10px_rgba(42,171,238,.8)] transition-colors ${link ? "" : "opacity-60"}`}
+        className={`inline-flex w-full sm:w-auto items-center justify-center gap-2.5 rounded-full bg-[#1679B8] hover:bg-[#1a6ea6] text-white font-display font-bold text-[15px] px-6 py-3.5 shadow-[0_8px_24px_-10px_rgba(42,171,238,.8)] transition-colors ${link ? "" : "opacity-60"}`}
       >
         <TelegramIcon />
         {label}

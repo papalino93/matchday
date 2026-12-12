@@ -92,7 +92,7 @@ export function SportRow({ sport, defaultOpen = false }: { sport: Sport; default
                   : "Grandi eventi ★★ e ★★★"}
             {sp.italiansOnly && sp.level !== "never" ? " · solo con italiani" : ""}
             {overrides ? ` · ${overrides} eccezioni` : ""}
-            <span className="text-white/40"> · {open ? "chiudi" : "dettagli"}</span>
+            <span className="text-white/60"> · {open ? "chiudi" : "dettagli"}</span>
           </span>
         </button>
         <LevelPicker value={sp.level} name={sport.name} onChange={(level) => update((p) => setSport(p, sport.id, { level }))} />

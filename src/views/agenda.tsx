@@ -87,7 +87,7 @@ export function AgendaView() {
       <DataNotice day={addDays(today, range - 1)} />
 
       <div className="grid lg:grid-cols-[220px_1fr] xl:grid-cols-[220px_1fr_280px] gap-6 mt-6">
-        <aside className="lg:sticky lg:top-24 self-start">
+        <aside aria-label="Filtri" className="lg:sticky lg:top-24 self-start">
           <div className="flex lg:flex-col gap-2 overflow-x-auto scrollbar-none -mx-4 px-4 lg:mx-0 lg:px-0" role="group" aria-label="Filtri rapidi">
             {QUICK.map(([k, l]) => (
               <button key={k} type="button" aria-pressed={quick === k} onClick={() => setQuick(k)}
@@ -95,7 +95,7 @@ export function AgendaView() {
                   quick === k ? "bg-indigo-600 text-white border-transparent" : "text-[#c5cddc] border-line hover:bg-white/5"
                 }`}>
                 <span>{l}</span>
-                <span className="font-display text-[11px] text-muted">{quickCount(k)}</span>
+                <span className={`font-display text-[11px] ${quick === k ? "text-white/85" : "text-muted"}`}>{quickCount(k)}</span>
               </button>
             ))}
           </div>
@@ -136,7 +136,7 @@ export function AgendaView() {
           )}
         </div>
 
-        <aside className="hidden xl:block space-y-4 sticky top-24 self-start">
+        <aside aria-label="Riepilogo" className="hidden xl:block space-y-4 sticky top-24 self-start">
           <OlympicCountdown now={now} />
           <UpcomingReminders prefs={prefs} now={now} />
         </aside>

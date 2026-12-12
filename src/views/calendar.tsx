@@ -80,20 +80,21 @@ export function CalendarView() {
                   key={k}
                   href={link(k)}
                   scroll={false}
-                  aria-label={`${longDate(k)}: ${ev.length} ${ev.length === 1 ? "evento" : "eventi"}`}
                   aria-current={on ? "date" : undefined}
                   className={`relative min-h-[64px] sm:min-h-[92px] rounded-xl sm:rounded-2xl p-1.5 sm:p-2 flex flex-col border transition-colors ${
                     on
                       ? "bg-gradient-to-br from-claret-hi to-claret border-transparent"
                       : inMonth
                         ? "border-line hover:border-line-strong bg-white/[0.02]"
-                        : "border-transparent opacity-35"
+                        : "border-transparent opacity-55"
                   }`}
                 >
-                  <span className="flex items-start justify-between gap-0.5">
+                  <span className="sr-only">
+                    {longDate(k)}{isToday ? " (oggi)" : ""}: {ev.length ? `${ev.length} ${ev.length === 1 ? "evento" : "eventi"}` : "nessun evento"}
+                  </span>
+                  <span className="flex items-start justify-between gap-0.5" aria-hidden>
                     <span className={`font-display font-extrabold text-sm sm:text-base leading-none pt-0.5 ${isToday && !on ? "text-gold-hi" : ""}`}>
                       {Number(k.slice(8))}
-                      {isToday && <span className="sr-only"> (oggi)</span>}
                     </span>
                     {ev.length > 0 && (
                       <span aria-hidden className={`text-[9px] sm:text-[10px] font-bold rounded-full min-w-3.5 sm:min-w-4 h-3.5 sm:h-4 px-1 grid place-items-center leading-none ${on ? "bg-white text-claret" : "bg-gold text-navy-950"}`}>
