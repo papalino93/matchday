@@ -3,7 +3,7 @@ import * as webpush from "web-push";
 import { sql } from "./db";
 import { SITE_URL } from "./auth";
 
-export type Note = { title: string; body: string; url: string };
+export type Note = { title: string; body: string; url: string; /** Secondo bottone su Telegram, es. tempi ufficiali. */ link?: { text: string; url: string } };
 
 export const telegramConfigured = () => Boolean(process.env.TELEGRAM_BOT_TOKEN);
 export const pushConfigured = () => Boolean(process.env.VAPID_PUBLIC_KEY && process.env.VAPID_PRIVATE_KEY);
@@ -22,7 +22,7 @@ export async function sendTelegram(chatId: string, n: Note): Promise<boolean> {
       text: `<b>${esc(n.title)}</b>\n${esc(n.body)}`,
       parse_mode: "HTML",
       disable_web_page_preview: true,
-      reply_markup: { inline_keyboard: [[{ text: "Apri in matchday", url: `${SITE_URL}${n.url}` }]] },
+      reply_markup: { inline_keyboard: [[{ text: "Apri in matchday", url: `${SITE_URL}${n.url}` }], ...(n.link ? [[{ text: n.link.text, url: n.link.url }]] : [])] },
     }),
   });
   if (res.status === 403) return false;
@@ -52,7 +52,7 @@ export async function sendPush(userId: string, n: Note, tag?: string, onlyEndpoi
       try {
         await webpush.sendNotification(
           { endpoint: s.endpoint, keys: { p256dh: s.p256dh, auth: s.auth } },
-          JSON.stringify({ ...n, tag }),
+          JSON.stringify({ title: n.title, body: n.body, url: n.url, tag }),
           { TTL: 1800, urgency: "high" },
         );
         sent++;

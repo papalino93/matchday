@@ -40,6 +40,8 @@ export interface Prefs {
   revealed: string[];
   /** Minuti di anticipo per i promemoria del calendario. */
   reminderMinutes: number;
+  /** Aggiornamenti in diretta (sci, scherma) per gli eventi di cui ricevi il promemoria. */
+  liveAlerts: boolean;
   onboarded: boolean;
 }
 
@@ -74,6 +76,7 @@ export function defaultPrefs(): Prefs {
     reminders: [],
     revealed: [],
     reminderMinutes: 15,
+    liveAlerts: true,
     onboarded: false,
   };
 }

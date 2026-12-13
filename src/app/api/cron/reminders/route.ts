@@ -1,4 +1,4 @@
-import { NextResponse } from "next/server";
+import { NextResponse, connection } from "next/server";
 import { sql, dbConfigured } from "@/lib/server/db";
 import { keepBrevoAlive } from "@/lib/server/email";
 import { sendPush, sendTelegram } from "@/lib/server/notify";
@@ -8,6 +8,7 @@ import { defaultPrefs, matchReason, type Prefs } from "@/lib/prefs";
 import { dayKey, hhmm } from "@/lib/time";
 import { eventSummary } from "@/lib/events";
 import { loadPeople } from "@/lib/people";
+import { runLive } from "@/lib/server/live/run";
 
 const romeHour = (t: number) =>
   Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Rome", hour: "2-digit", hourCycle: "h23" }).format(t));
@@ -24,11 +25,19 @@ const MAX_LEAD = 120 * 60000;
  * È idempotente: ogni avviso parte una sola volta per utente ed evento (tabella sent_reminders).
  */
 export async function GET() {
+  await connection(); // sempre a richiesta, mai pre-generata in fase di build
   if (!dbConfigured()) return NextResponse.json({ ok: false, reason: "no_db" });
   const now = Date.now();
+  // avvisi in diretta (sci, scherma): a ogni chiamata, ma solo se c'è una gara in corso
+  let live: Awaited<ReturnType<typeof runLive>> | null = null;
+  try {
+    live = await runLive(now);
+  } catch (e) {
+    console.error("live:", (e as Error).message);
+  }
   // cron-job.org chiama ogni 5 minuti: lavoriamo solo nel primo slot di ogni quarto d'ora,
   // così il database (piano gratuito) resta spento il più possibile. Nessuna query negli altri giri.
-  if (new Date(now).getUTCMinutes() % 15 >= 5) return NextResponse.json({ ok: true, idle: "slot" });
+  if (new Date(now).getUTCMinutes() % 15 >= 5) return NextResponse.json({ ok: true, idle: "slot", live });
   // una volta al giorno (verso le 4 italiane) usa la chiave Brevo in sola lettura,
   // così non scade per inattività (Brevo la disattiva dopo 90 giorni senza utilizzo)
   if (romeHour(now) === 4 && new Date(now).getUTCMinutes() < 5) await keepBrevoAlive();
@@ -38,13 +47,13 @@ export async function GET() {
     const start = new Date(e.start).getTime();
     return start > now - 10 * 60000 && start < now + MAX_LEAD + CADENCE;
   });
-  if (!events.length) return NextResponse.json({ ok: true, idle: true });
+  if (!events.length) return NextResponse.json({ ok: true, idle: true, live });
   const db = sql();
   // al massimo un giro ogni 5 minuti, anche se l'indirizzo viene chiamato più spesso
   const lock = (await db`insert into rate_limits (key, window_start, count) values ('cron:reminders', now(), 1)
     on conflict (key) do update set window_start = now(), count = rate_limits.count + 1
     where rate_limits.window_start < now() - interval '8 minutes' returning key`) as unknown[];
-  if (!lock.length) return NextResponse.json({ ok: true, skipped: true });
+  if (!lock.length) return NextResponse.json({ ok: true, skipped: true, live });
   await loadPeople(); // chi segue un giocatore riceve gli avvisi delle partite delle sue squadre
 
   const users = (await db`select u.id, u.telegram_id, u.telegram_notify, u.prefs,
@@ -92,5 +101,5 @@ export async function GET() {
   await db`delete from sent_reminders where sent_at < now() - interval '7 days'`;
   await db`delete from login_tokens where expires_at < now() - interval '1 day'`;
   await db`delete from sessions where expires_at < now()`;
-  return NextResponse.json({ ok: true, users: users.length, sent });
+  return NextResponse.json({ ok: true, users: users.length, sent, live });
 }

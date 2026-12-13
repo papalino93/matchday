@@ -525,6 +525,10 @@ function LoggedIn({ user, features, syncedAt }: { user: AccountUser; features: F
             </select>
           </div>
           <div className="py-4">
+            <Toggle id="live-alerts" checked={prefs.liveAlerts !== false} onChange={(v) => update((p) => ({ ...p, liveAlerts: v }))}
+              label="⚡ Aggiornamenti in diretta" hint="Sci alpino e scherma, per le gare di cui ricevi il promemoria: fine della 1ª manche, «tra poco tocca a…» per gli italiani in lotta e per i tuoi atleti, risultato finale, turni del tabellone. Con il link ai tempi ufficiali." />
+          </div>
+          <div className="py-4">
             <p className="font-semibold mb-1">Telegram</p>
             {user.telegram ? (
               <>
