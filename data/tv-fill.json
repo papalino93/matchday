@@ -1,0 +1,230 @@
+{
+ "note": "Canali TV per eventi che nei dati grezzi non li hanno. Ogni voce ha la sua fonte e una finestra di date.",
+ "byCompetition": {
+  "champions-volley": {
+   "tv": [
+    {
+     "name": "DAZN",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Sportcal (24/02/2026) – DAZN e Sky Italia rinnovano la CEV Champions League 2026/27-2028/29",
+    "url": "https://www.sportcal.com/newsletters/dazn-keeps-cev-champions-league-rights-in-italy-adds-european-champs"
+   },
+   "from": "2026-12-13",
+   "to": "2027-01-10"
+  },
+  "nba": {
+   "tv": [
+    {
+     "name": "Sky Sport",
+     "free": false
+    },
+    {
+     "name": "NOW",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Sky Sport (11/08/2026) – NBA 2026/27, partite di Natale su Sky Sport Basket e NOW",
+    "url": "https://sport.sky.it/nba/2026/08/11/nba-nuova-stagione-prima-giornata-natale"
+   },
+   "from": "2026-12-13",
+   "to": "2027-01-10"
+  },
+  "nfl": {
+   "tv": [
+    {
+     "name": "DAZN",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Calcio e Finanza (18/08/2026) – NFL 2026 su DAZN con il Game Pass, tutte le partite in diretta",
+    "url": "https://calcioefinanza.it/2026/08/18/nfl-game-pass-dazn-super-bowl/"
+   },
+   "from": "2026-12-13",
+   "to": "2027-01-10"
+  },
+  "atp-500": {
+   "tv": [
+    {
+     "name": "Sky Sport",
+     "free": false
+    },
+    {
+     "name": "NOW",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Calcio e Finanza – Sky, diritti tv ATP e WTA fino al 2028",
+    "url": "https://www.calcioefinanza.it/2023/11/24/sky-diritti-tv-tennis-2028-atp-wta/"
+   },
+   "from": "2026-12-13",
+   "to": "2027-01-10"
+  },
+  "premier-padel": {
+   "tv": [
+    {
+     "name": "Sky Sport",
+     "free": false
+    },
+    {
+     "name": "NOW",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Sky Sport – Il Premier Padel Tour su Sky Sport fino al 2026",
+    "url": "https://sport.sky.it/tennis/2024/02/25/premier-padel-sky-sport-calendario-2024"
+   },
+   "from": "2026-12-13",
+   "to": "2027-01-10"
+  },
+  "cdm-salto": {
+   "tv": [
+    {
+     "name": "discovery+",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "OA Sport – calendario sport invernali 7-13 dicembre 2026 (CdM salto con gli sci, Titisee-Neustadt in diretta streaming su discovery+)",
+    "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+   },
+   "from": "2026-12-13",
+   "to": "2027-01-10"
+  },
+  "cdm-combinata-nordica": {
+   "tv": [
+    {
+     "name": "discovery+",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "OA Sport – calendario sport invernali 7-13 dicembre 2026 (CdM combinata nordica, Val di Fiemme (anche Rai Sport per le gare in Italia) in diretta streaming su discovery+)",
+    "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+   },
+   "from": "2026-12-13",
+   "to": "2027-01-10"
+  },
+  "cdm-slittino": {
+   "tv": [
+    {
+     "name": "discovery+",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "OA Sport – calendario sport invernali 7-13 dicembre 2026 (CdM slittino, PyeongChang in diretta streaming su discovery+)",
+    "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+   },
+   "from": "2026-12-13",
+   "to": "2027-01-10"
+  },
+  "cdm-bob": {
+   "tv": [
+    {
+     "name": "discovery+",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "OA Sport – calendario sport invernali 7-13 dicembre 2026 (CdM bob, Igls in diretta streaming su discovery+)",
+    "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+   },
+   "from": "2026-12-13",
+   "to": "2027-01-10"
+  },
+  "cdm-skeleton": {
+   "tv": [
+    {
+     "name": "discovery+",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "OA Sport – calendario sport invernali 7-13 dicembre 2026 (CdM skeleton, Igls in diretta streaming su discovery+)",
+    "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+   },
+   "from": "2026-12-13",
+   "to": "2027-01-10"
+  },
+  "cdm-freestyle": {
+   "tv": [
+    {
+     "name": "discovery+",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "OA Sport – calendario sport invernali 7-13 dicembre 2026 (CdM freestyle, Val Thorens/Breckenridge/Secret Garden in diretta streaming su discovery+)",
+    "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+   },
+   "from": "2026-12-13",
+   "to": "2027-01-10"
+  },
+  "cdm-snowboard": {
+   "tv": [
+    {
+     "name": "discovery+",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "OA Sport – calendario sport invernali 7-13 dicembre 2026 (CdM snowboard; Rai Sport solo per le tappe italiane Cortina/Cervinia in diretta streaming su discovery+)",
+    "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+   },
+   "from": "2026-12-13",
+   "to": "2027-01-10"
+  },
+  "cdm-pattinaggio-velocita": {
+   "tv": [
+    {
+     "name": "discovery+",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "OA Sport – calendario sport invernali 7-13 dicembre 2026 (CdM Stavanger: diretta streaming su Discovery Plus e YouTube ISU)",
+    "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+   },
+   "from": "2026-12-13",
+   "to": "2027-01-10"
+  },
+  "tour-de-ski": {
+   "tv": [
+    {
+     "name": "Rai Sport",
+     "free": true
+    },
+    {
+     "name": "RaiPlay",
+     "free": true
+    },
+    {
+     "name": "Eurosport",
+     "free": false
+    },
+    {
+     "name": "discovery+",
+     "free": false
+    },
+    {
+     "name": "DAZN",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "OA Sport – CdM sci di fondo Davos 2026 (dicembre 2026): Rai Sport, Eurosport, discovery+, DAZN, RaiPlay",
+    "url": "https://www.oasport.it/2026/12/coppa-del-mondo-sci-di-fondo-davos-2026-programma-orari-tv-streaming/"
+   },
+   "from": "2026-12-13",
+   "to": "2027-01-10"
+  }
+ },
+ "byEvent": {}
+}
