@@ -18,7 +18,12 @@ const nextConfig: NextConfig = {
   env: {
     NEXT_PUBLIC_BUILD_SHA: buildSha(),
   },
-  /* config options here */
+  // Bandiere: file statici che non cambiano mai di contenuto, li teniamo in cache una settimana.
+  async headers() {
+    return [
+      { source: "/flags/:file*", headers: [{ key: "Cache-Control", value: "public, max-age=604800, stale-while-revalidate=86400" }] },
+    ];
+  },
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
