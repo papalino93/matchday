@@ -1,5 +1,1671 @@
 {
  "_note": "Video di ripiego: per competizione (tutte le sue gare senza un video proprio) e per sport («per capire cos'è»). Controllo: node scripts/check-videos.mjs --general --write",
- "competitions": {},
- "sports": {}
+ "competitions": {
+  "serie-a": [
+   {
+    "id": "E5qO9BfV3a8",
+    "label": "I gol più belli di ottobre · Serie A 2026/27",
+    "title": "Noslin, Castro, McTominay & MORE! | The Best Goals of October | Serie A 2026/27",
+    "channel": "Serie A"
+   }
+  ],
+  "lba": [
+   {
+    "id": "7eM3g9gPwS0",
+    "label": "La top 10 dell'8ª giornata · LBA 2026/27",
+    "title": "CHE STOPPATA DI LORO ⛔ La Top 10 della ottava giornata",
+    "channel": "LBA"
+   }
+  ],
+  "serie-a1-femminile-volley": [
+   {
+    "id": "wTYim6JeVIQ",
+    "label": "Chieri – Scandicci · A1 femminile 2026/27, 14ª giornata",
+    "title": "Chieri - Scandicci I Highlights I 14^ giornata LVF A1 Fineco I LVF 2026/2027",
+    "channel": "Lega Volley Femminile"
+   }
+  ],
+  "superlega": [
+   {
+    "id": "Db0K4wLi_18",
+    "label": "Civitanova – Trento · SuperLega 2026/27",
+    "title": "Cucine Lube Civitanova vs. Itas Trentino - Superlega Credem Banca VBTV Match Highlights",
+    "channel": "Lega Pallavolo Serie A"
+   }
+  ],
+  "primavera-1": [
+   {
+    "id": "aJMehxrGoYk",
+    "label": "Tutti gli highlights della 13ª giornata · Primavera 1 2026/27",
+    "title": "ALL ROUND 13 HIGHLIGHTS ⚽ | PRIMAVERA 1 2026/27",
+    "channel": "Serie A"
+   }
+  ],
+  "f1-gp": [
+   {
+    "id": "gYVEQWkpIMA",
+    "label": "Gran Premio di Abu Dhabi 2026 · highlights della gara",
+    "title": "Race Highlights | 2026 Abu Dhabi Grand Prix",
+    "channel": "FORMULA 1"
+   }
+  ],
+  "cdm-freestyle": [
+   {
+    "id": "yIwkCv_BooA",
+    "label": "Coppa del Mondo di freestyle 2026/27 · gobbe a Ruka",
+    "title": "Women's & Men's Moguls, Ruka (FIN) | Highlights | FIS Freestyle",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "eurolega": [
+   {
+    "id": "GOEkkYwzOu0",
+    "label": "Le 10 migliori giocate di ottobre · Eurolega 2026/27",
+    "title": "Top 10 PLAYS | OCTOBER | EuroLeague 2026-27",
+    "channel": "EUROLEAGUE BASKETBALL"
+   }
+  ],
+  "motogp-gp": [
+   {
+    "id": "tLCgg0a-lkE",
+    "label": "I momenti migliori del GP di Valencia 2026",
+    "title": "Best MotoGP Moments 🥹 | 2026 Valencia GP",
+    "channel": "MotoGP"
+   }
+  ],
+  "cdm-salto": [
+   {
+    "id": "dauUtu6s85k",
+    "label": "Coppa del Mondo di salto 2026/27 · femminile a Titisee-Neustadt",
+    "title": "Dynamic performances from women in Titisee-Neustadt! | Highlights | FIS Ski Jumping",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "cdm-combinata-nordica": [
+   {
+    "id": "cIWOEgYvfkI",
+    "label": "Coppa del Mondo di combinata nordica 2026/27 · highlights",
+    "title": "First ever podium after not giving up | FIS Nordic Combined",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "cdm-biathlon": [
+   {
+    "id": "4sd784udk9k",
+    "label": "Coppa del Mondo di biathlon 2026/27 · inseguimento femminile",
+    "title": "The last lap changed everything! 😳 | Women's Pursuit Highlights",
+    "channel": "Biathlonworld"
+   }
+  ],
+  "cdm-snowboard": [
+   {
+    "id": "w2-KbHzAegw",
+    "label": "Coppa del Mondo di snowboard cross 2026/27 · Cervinia",
+    "title": "French brothers share the podium with a legend | Highlights | FIS Snowboard Cross",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "champions-volley": [
+   {
+    "id": "WsjKjfFmoUw",
+    "label": "Conegliano – Novara · Champions League femminile 2027",
+    "title": "Highlights | A. Carraro Prosecco DOC CONEGLIANO vs. Igor Gorgonzola NOVARA | CEV CL Volley 2027",
+    "channel": "European Volleyball"
+   }
+  ],
+  "mondiali-atletica": [
+   {
+    "id": "vSk97E2nvrc",
+    "label": "Mondiali di Tokyo 2025 · le 10 migliori prestazioni maschili",
+    "title": "Men's Top 10 Tokyo Performances  | World Athletics Championships Tokyo 25",
+    "channel": "World Athletics"
+   }
+  ],
+  "grandi-giri": [
+   {
+    "id": "3ZwEJCqgVNU",
+    "label": "Giro d'Italia 2026 · 20ª tappa, l'arrivo a Piancavallo",
+    "title": "EVERYTHING IS DECIDED ON THE MIGHTY PIANCAVALLO!! 🥵😱 | Giro d'Italia 2026 - Stage 20 | Highlights",
+    "channel": "Giro d'Italia"
+   }
+  ],
+  "cdm-sci": [
+   {
+    "id": "dgScIuP2DHg",
+    "label": "Coppa del Mondo 2026/27 · gigante maschile di Val d'Isère",
+    "title": "Men's Giant Slalom, Val d'Isère (FRA)| Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "cdm-fondo": [
+   {
+    "id": "zs1Rpvt0NOg",
+    "label": "Coppa del Mondo di fondo 2026/27 · sprint a Davos",
+    "title": "Men's & Women's Sprint Freestyle, Davos (SUI) | Highlights | FIS Cross-Country",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "urc": [
+   {
+    "id": "aZ9EXynOjKc",
+    "label": "Zebre – Benetton · URC 2025/26",
+    "title": "Zebre Parma v Benetton | Highlights | Round 8 | URC 2025/26",
+    "channel": "United Rugby Championship"
+   }
+  ],
+  "wsbk": [
+   {
+    "id": "qgc6FMDjwo0",
+    "label": "Superbike 2026 · Gara 1 a Magny-Cours",
+    "title": "FULL HIGHLIGHTS: Race 1 at Magny-Cours 💪 | 2026 #FrenchWorldSBK 🇫🇷",
+    "channel": "WorldSBK"
+   }
+  ],
+  "champions-league": [
+   {
+    "id": "SkeFMwnSwQM",
+    "label": "I gol più belli della Champions League 2026/27 finora",
+    "title": "The BEST Champions League Goals So Far In 2026/27",
+    "channel": "UEFA"
+   }
+  ],
+  "eurocup": [
+   {
+    "id": "ybw_DqfdyHU",
+    "label": "Roma – Türk Telekom · EuroCup 2026/27",
+    "title": "Maxima Roma - Turk Telekom Ankara | Round 9 | BKT EuroCup 2026-27",
+    "channel": "EuroCup"
+   }
+  ],
+  "cdm-slittino": [
+   {
+    "id": "Ki_ZecjFpsA",
+    "label": "Coppa del Mondo di slittino 2025/26 · il meglio della stagione",
+    "title": "Epic Season Recap 🛷🔥 | Highlights of the 2025/2026 EBERSPÄCHER Luge World Cup",
+    "channel": "Luge World"
+   }
+  ],
+  "serie-a-femminile": [
+   {
+    "id": "ByLnikPVPCg",
+    "label": "Milan – Fiorentina 2-0 · Serie A Women 2026/27",
+    "title": "Milan-Fiorentina 2-0 | Grimshaw e Kanutte stendono la viola | #SerieAWomenAthora",
+    "channel": "Serie A Women"
+   }
+  ],
+  "masters-1000": [
+   {
+    "id": "pWYku2zpgKQ",
+    "label": "Sinner – Medvedev · finale Indian Wells 2026",
+    "title": "Jannik Sinner vs Daniil Medvedev For The Trophy 🏆 | Indian Wells 2026 Final Highlights",
+    "channel": "Tennis TV"
+   }
+  ],
+  "sei-nazioni": [
+   {
+    "id": "1oTrLRdt9FY",
+    "label": "Italia – Inghilterra 23-18 · Sei Nazioni 2026",
+    "title": "Guinness Men's Six Nations 2026, ITAvENG 23-18: highlights",
+    "channel": "Federazione Italiana Rugby"
+   }
+  ],
+  "nazionale-calcio": [
+   {
+    "id": "p1_ZNfGHJl4",
+    "label": "Italia – Francia 3-1 · Nations League 2026/27",
+    "title": "Show Azzurro a San Siro 🤩 Italia-Francia 3-1 | Highlights Nations League 2026/27",
+    "channel": "FIGC Azzurri e Azzurre"
+   }
+  ],
+  "diamond-league": [
+   {
+    "id": "YqO5e90T8m0",
+    "label": "Diamond League 2026 · meeting di Doha",
+    "title": "Doha 2026 - Extended Highlights - Wanda Diamond League",
+    "channel": "Wanda Diamond League"
+   }
+  ],
+  "conference-league": [
+   {
+    "id": "Cm3hbzDpsak",
+    "label": "I gol più belli della Conference League 2026/27",
+    "title": "These Conference League Goals Will Leave You Shocked!",
+    "channel": "UEFA"
+   }
+  ],
+  "cdm-scherma": [
+   {
+    "id": "LiJPZV8kQ9Q",
+    "label": "Macchi – Bianchi · finale fioretto, Grand Prix di Lima 2025",
+    "title": "Men's Final | Filippo Macchi 🇮🇹 vs. Guillaume Bianchi 🇮🇹 | 24/25 Lima Foil GP",
+    "channel": "FIE Fencing Channel"
+   }
+  ],
+  "europa-league": [
+   {
+    "id": "i0B7ICtQ8Nc",
+    "label": "I gol più belli della 6ª giornata delle coppe europee 2026/27",
+    "title": "The BEST Goals From Matchday 6 | Champions League, Europa League & Conference League",
+    "channel": "UEFA"
+   }
+  ],
+  "mondiali-curling": [
+   {
+    "id": "Zyotud-QIVw",
+    "label": "Canada – Svizzera · finale Mondiali femminili di curling 2025",
+    "title": "Gold medal game: Canada v Switzerland - LGT World Women's Curling Championship 2025 – Highlights",
+    "channel": "World Curling"
+   }
+  ],
+  "mondiali-freestyle": [
+   {
+    "id": "U3iLb7VHtQ8",
+    "label": "Mondiali di freestyle 2025 in Engadina · ski cross",
+    "title": "Fanny Smith regains World Gold medal after 12 years! | Engadin 2025",
+    "channel": "FIS Freestyle Skiing"
+   }
+  ],
+  "slam": [
+   {
+    "id": "Z99RntcbEtY",
+    "label": "Alcaraz – Djokovic · finale Australian Open 2026",
+    "title": "Carlos Alcaraz v Novak Djokovic Extended Highlights | Australian Open 2026 Final",
+    "channel": "Australian Open"
+   }
+  ],
+  "mondiali-sci-alpino": [
+   {
+    "id": "-WVuC8upzw0",
+    "label": "Mondiali di Saalbach 2025 · discesa maschile",
+    "title": "Von Allmen picks first ever Downhill win to snatch gold medal | Saalbach 2025",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "nba": [
+   {
+    "id": "toURQRL7YkI",
+    "label": "Timberwolves – Nuggets · NBA Christmas Day 2025",
+    "title": "EPIC OT XMAS ENDING Timberwolves vs Nuggets 👀 | December 25, 2025",
+    "channel": "NBA"
+   }
+  ],
+  "mondiali-biathlon": [
+   {
+    "id": "cYgvUB-G0Bw",
+    "label": "Mondiali di Lenzerheide 2025 · staffetta mista",
+    "title": "Lenzerheide 2025: Mixed Relay Highlights",
+    "channel": "Biathlonworld"
+   }
+  ],
+  "mondiali-snowboard": [
+   {
+    "id": "bzUlbxrEurI",
+    "label": "Mondiali di snowboard 2025 in Engadina · halfpipe",
+    "title": "James bests Japanese rivals to claim his 4th Halfpipe title | Engadin 2025",
+    "channel": "FIS Snowboarding"
+   }
+  ],
+  "mondiali-rugby": [
+   {
+    "id": "FykXCpCuhNM",
+    "label": "Nuova Zelanda – Sudafrica · finale Coppa del Mondo 2023",
+    "title": "EXTENDED HIGHLIGHTS! | Rugby World Cup 2023 final | New Zealand v South Africa",
+    "channel": "World Rugby"
+   }
+  ],
+  "cdm-bob": [
+   {
+    "id": "fDdvK-DFJ00",
+    "label": "Coppa del Mondo di bob 2026/27 · Innsbruck, bob a 4 (2ª manche)",
+    "title": "IBSF World Cup Innsbruck - 4-Man Bobsleigh - Heat 2",
+    "channel": "IBSF Bobsleigh & Skeleton"
+   }
+  ],
+  "mondiali-sci-fondo": [
+   {
+    "id": "Uw7TqF6OlIU",
+    "label": "Mondiali di Trondheim 2025 · la mass start di Klæbo",
+    "title": "Klaebo wins Mass to set historical milestone with 6 Gold out of 6 races | Trondheim 2025",
+    "channel": "FIS Cross Country"
+   }
+  ],
+  "coppa-italia-femminile": [
+   {
+    "id": "oTMoidHstc4",
+    "label": "Juventus – Roma 0-1 · Coppa Italia femminile 2025/26",
+    "title": "JUVENTUS 0-1 ROMA | COPPA ITALIA FEMMINILE 2025-26",
+    "channel": "AS Roma"
+   }
+  ],
+  "monumenti": [
+   {
+    "id": "9x6Fq4H9ers",
+    "label": "Milano-Sanremo 2026 · highlights",
+    "title": "PHOTO FINISH THRILLER AS BIG NAMES FIGHT FOR GLORY!🥵| Highlights Milano-Sanremo Crédit Agricole 2026",
+    "channel": "Giro d'Italia"
+   }
+  ],
+  "major-golf": [
+   {
+    "id": "sGh0Cjio85E",
+    "label": "Masters 2026 · il giro finale di Rory McIlroy",
+    "title": "Rory McIlroy’s Final Round | Every Single Shot | The 2026 Masters",
+    "channel": "The Masters"
+   }
+  ],
+  "mondiali-hockey-ghiaccio": [
+   {
+    "id": "8FkR2CnCp5Y",
+    "label": "Mondiali di hockey su ghiaccio 2026 · le finali",
+    "title": "Finals Recap | 2026 #MensWorlds",
+    "channel": "IIHF"
+   }
+  ],
+  "mondiale-calcio-femminile": [
+   {
+    "id": "fo64p5KXsVg",
+    "label": "Mondiali femminili 2023 · tutti i gol della Spagna campione",
+    "title": "Every Spain Goal | 2023 FIFA Women's World Cup",
+    "channel": "FIFA"
+   }
+  ],
+  "playoff-nfl": [
+   {
+    "id": "nyOXU3KfSMA",
+    "label": "Playoff NFL 2025/26 · tutte le partite del Wild Card Weekend",
+    "title": "Every Recap from Wild Card Weekend | 2025 NFL Season Playoffs",
+    "channel": "NFL"
+   }
+  ],
+  "coppa-italia": [
+   {
+    "id": "FXFABiWletc",
+    "label": "Lazio – Inter · finale Coppa Italia 2025/26",
+    "title": "Inter Lift Their 10th Coppa Italia | LAZIO-INTER | HIGHLIGHTS | Coppa Italia Frecciarossa 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "mondiali-salto": [
+   {
+    "id": "4tq_w7ZgNq4",
+    "label": "Mondiali di Trondheim 2025 · salto, l'oro di Prevc",
+    "title": "Prevc holds nerves to give Slovenia its 4th Gold Medal  | Trondheim 2025",
+    "channel": "FIS Ski Jumping"
+   }
+  ],
+  "mondiali-combinata-nordica": [
+   {
+    "id": "0KSMBkdz5wc",
+    "label": "Mondiali di Trondheim 2025 · l'ultimo oro di Riiber nel Gundersen",
+    "title": "Jarl Magnus Riiber performs his Last WSC Dance with dominant Gundersen Gold | Trondheim 2025",
+    "channel": "FIS Nordic Combined"
+   }
+  ],
+  "europei-ginnastica": [
+   {
+    "id": "6P7achXu6xc",
+    "label": "Europei di ginnastica artistica 2026 · finale all-around maschile",
+    "title": "2026 Men's Artistic Gymnastics Europeans - Recap All-Around competition",
+    "channel": "europeangymnastics"
+   }
+  ],
+  "mondiali-ciclismo": [
+   {
+    "id": "vpGOfWKHvz8",
+    "label": "Mondiali di ciclismo su strada 2026 · gara in linea élite uomini",
+    "title": "Men Elite Road Race Highlights | 2026 UCI Road World Championships | Tissot",
+    "channel": "UCI"
+   }
+  ],
+  "mondiali-pallamano": [
+   {
+    "id": "TS0V6hfujIk",
+    "label": "Croazia – Danimarca · finale Mondiali di pallamano 2025",
+    "title": "Croatia vs Denmark | Final | Highlights | 2025 IHF Men's World Championship",
+    "channel": "IHF"
+   }
+  ],
+  "qualificazioni-europeo-u19-calcio": [
+   {
+    "id": "vA6n1k8KHY4",
+    "label": "Italia – Serbia 2-0 · Europeo Under 19 2026",
+    "title": "Highlights: Italia-Serbia 2-0 | Under 19 EURO 2026",
+    "channel": "FIGC Azzurri e Azzurre"
+   }
+  ],
+  "qualificazioni-europeo-u17-calcio": [
+   {
+    "id": "VE60X6sfv9E",
+    "label": "Belgio – Italia, finale Europeo Under 17 2026",
+    "title": "Highlights: Belgio-Italia 1-1 (4-5 d.c.r.) | Finale | Under 17 Euro 2026",
+    "channel": "FIGC Azzurri e Azzurre"
+   }
+  ],
+  "cdm-arrampicata": [
+   {
+    "id": "t8WD4nvW2kc",
+    "label": "Coppa del Mondo boulder 2026 · finale maschile a Salt Lake City",
+    "title": "FROM DREAMS TO REALITY! 🤩 Men’s Boulder final ends in dramatic fashion in SLC 🇺🇸",
+    "channel": "World Climbing"
+   }
+  ],
+  "sei-nazioni-femminile": [
+   {
+    "id": "iF_qKLlsWlw",
+    "label": "Galles – Italia 24-43 · Sei Nazioni femminile 2026",
+    "title": "Guinness Women's Six Nations 2026, WALvITA 24-43 - highlights",
+    "channel": "Federazione Italiana Rugby"
+   }
+  ],
+  "americas-cup": [
+   {
+    "id": "AIhWhqXEnS4",
+    "label": "America's Cup · regata preliminare di Napoli, 2ª giornata",
+    "title": "RACE RECAP | DAY 2 | Louis Vuitton 38th America’s Cup - Preliminary Regatta Naples",
+    "channel": "Louis Vuitton 38th America's Cup Naples, Italy"
+   }
+  ],
+  "europei-baseball": [
+   {
+    "id": "SQBmTxbxmtw",
+    "label": "EuroBaseball 2023 · highlights della finale per l'oro",
+    "title": "48 EuroBaseball 2023: Highlights Gold Medal Game Spain VS Great Britain",
+    "channel": "WBSC Europe"
+   }
+  ],
+  "mondiali-ginnastica": [
+   {
+    "id": "fevNtJwGV58",
+    "label": "Mondiali di ginnastica ritmica 2026 · il concorso generale individuale",
+    "title": "The Catch-Up – 2026 RG Worlds - Individual All-Around",
+    "channel": "World Gymnastics Channel"
+   }
+  ],
+  "challenge-cup-rugby": [
+   {
+    "id": "G8hoiMVzR3g",
+    "label": "Benetton – Lione · Challenge Cup 2026/27",
+    "title": "NINE TRIES! | Benetton Rugby - LOU Rugby | EPCR Challenge Cup Instant Highlights",
+    "channel": "Investec Champions Cup & EPCR Challenge Cup"
+   }
+  ],
+  "cdm-skeleton": [
+   {
+    "id": "vyXpM2PgpAY",
+    "label": "Coppa del Mondo di skeleton 2026/27 · Innsbruck, 2ª manche maschile",
+    "title": "IBSF World Cup Innsbruck - Men's Skeleton - Heat 2",
+    "channel": "IBSF Bobsleigh & Skeleton"
+   }
+  ],
+  "cdm-sci-alpinismo": [
+   {
+    "id": "TXqDSVfQaN4",
+    "label": "Coppa del Mondo di sci alpinismo · sprint in Val Martello",
+    "title": "ISMF World Cup Val Martello | Sprint Highlights",
+    "channel": "ISMF Skimo"
+   }
+  ],
+  "maratone-major": [
+   {
+    "id": "NVxIzGBF2Zs",
+    "label": "Maratona di Tokyo 2026 · highlights",
+    "title": "東京マラソン2026 ハイライト／Tokyo Marathon 2026 Highlight Movie",
+    "channel": "東京マラソン財団 / Tokyo Marathon Foundation"
+   }
+  ],
+  "mondiali-sci-alpinismo": [
+   {
+    "id": "fLr459buI6A",
+    "label": "Mondiali di sci alpinismo 2025 a Morgins · staffetta mista",
+    "title": "Morgins World Championships | Mixed Relay Race Highlights 2025 | ISMF",
+    "channel": "ISMF Skimo"
+   }
+  ],
+  "cdm-pattinaggio-velocita": [
+   {
+    "id": "g3XuNzba1xk",
+    "label": "Coppa del Mondo 2026/27 · Stavanger, 2ª giornata",
+    "title": "Day 2 | World Cup Session | ISU Speed Skating World Cup | Stavanger 2026",
+    "channel": "Skating ISU"
+   }
+  ],
+  "mondiale-club-volley": [
+   {
+    "id": "qh--xaBc8i8",
+    "label": "Osaka – Perugia · finale Mondiale per club 2025",
+    "title": "Osaka Bluteon 🇯🇵 vs. Perugia 🇮🇹 - Gold Match | Club World Championships 2025 | Highlights",
+    "channel": "Volleyball World"
+   }
+  ],
+  "coppa-italia-volley-femminile": [
+   {
+    "id": "ZdLNkoGYrM8",
+    "label": "Conegliano – Scandicci · finale Coppa Italia 2026",
+    "title": "Conegliano - Scandicci | Torino, Final Coppa italia Frecciarossa 2026",
+    "channel": "Lega Volley Femminile"
+   }
+  ],
+  "united-cup": [
+   {
+    "id": "56wUPv5FW-I",
+    "label": "Hurkacz – Wawrinka · finale United Cup 2026",
+    "title": "Hubert Hurkacz v Stan Wawrinka Extended Highlights | United Cup 2026 Final",
+    "channel": "United Cup"
+   }
+  ],
+  "atp-500": [
+   {
+    "id": "XLyIURu_Yq0",
+    "label": "Medvedev – Nakashima · finale di Brisbane 2026",
+    "title": "Daniil Medvedev vs Brandon Nakashima For The Title! 🏆 | Brisbane 2026 Final Highlights",
+    "channel": "Tennis TV"
+   }
+  ],
+  "mondiali-vela": [
+   {
+    "id": "nFH87HLXDCU",
+    "label": "Mondiali di vela 2023 all'Aia · medal race ILCA 7",
+    "title": "ILCA 7 Medal Race | Allianz Sailing World Championships 2023",
+    "channel": "World Sailing TV"
+   }
+  ],
+  "coppa-italia-volley": [
+   {
+    "id": "KbNyqKbp4vw",
+    "label": "Finale Coppa Italia SuperLega 2026 · vince Verona",
+    "title": "Highlights | Finale Del Monte® Coppa Italia SuperLega | Trionfa Rana Verona",
+    "channel": "Lega Pallavolo Serie A"
+   }
+  ],
+  "europei-atletica-indoor": [
+   {
+    "id": "vwpjGssv6U8",
+    "label": "Europei indoor di Apeldoorn 2025 · 1ª giornata",
+    "title": "Day ONE Highlights | European Athletics Indoor Championships | Apeldoorn 2025",
+    "channel": "European Athletics"
+   }
+  ],
+  "world-tour": [
+   {
+    "id": "lX1vyFHdIkY",
+    "label": "Strade Bianche 2026 · la diretta integrale della gara",
+    "title": "LIVE🔴 Strade Bianche 2026 | Full Race Broadcast | Siena | UCI World Tour",
+    "channel": "Giro d'Italia"
+   }
+  ],
+  "cdm-tiro-con-l-arco": [
+   {
+    "id": "01nMS7ioAfc",
+    "label": "Finale di Coppa del Mondo 2026 a Saltillo · arco ricurvo maschile",
+    "title": "Recurve men highlights | Saltillo 2026 Hyundai Archery World Cup Final",
+    "channel": "World Archery"
+   }
+  ],
+  "cdm-tiro-a-segno": [
+   {
+    "id": "-MUyUlafh_E",
+    "label": "Finale di Coppa del Mondo 2026 a Roma · carabina 10 m donne",
+    "title": "Highlights | 10m Air Rifle Women Final - ISSF World Cup Final Rome 2026",
+    "channel": "ISSF - International Shooting Sport Federation"
+   }
+  ],
+  "grandi-giri-donne": [
+   {
+    "id": "Azp3iB8UvLM",
+    "label": "Giro d'Italia Women 2026 · 9ª tappa",
+    "title": "VOLLERING ATTACKS VAN DER BREGGEN IN THE ULTIMATE SHOWDOWN!! 😱😱 | Giro d'Italia Women 2026 - Stage 9",
+    "channel": "Giro d'Italia"
+   }
+  ],
+  "europeo-u21-calcio": [
+   {
+    "id": "GFZ0U3HLbHQ",
+    "label": "Italia – Polonia 6-2 · qualificazioni Europeo Under 21 2027",
+    "title": "Highlights: Italia-Polonia 6-2 | Under 21 | Qualificazioni U21 Euro 2027",
+    "channel": "FIGC Azzurri e Azzurre"
+   }
+  ],
+  "mondiali-lacrosse": [
+   {
+    "id": "DupWCNUCdwA",
+    "label": "Mondiali di lacrosse box 2024 · finale maschile",
+    "title": "Men's Gold Medal Highlights | 2024 World Lacrosse Box Championships",
+    "channel": "World Lacrosse"
+   }
+  ],
+  "mondiali-nuoto": [
+   {
+    "id": "HyEFU7A6OXg",
+    "label": "Mondiali di Singapore 2025 · Popovici nei 100 e 200 stile libero",
+    "title": "Popovici Dominates the 100m & 200m Freestyle | World Championships Singapore 2025",
+    "channel": "World Aquatics"
+   }
+  ],
+  "mondiali-volley": [
+   {
+    "id": "0w2XMAprDoE",
+    "label": "Turchia – Italia · finale Mondiali femminili 2025",
+    "title": "Türkiye 🇹🇷 vs. Italy 🇮🇹 - Final | Highlights | Women's World Championships 2025",
+    "channel": "Volleyball World"
+   }
+  ],
+  "mondiali-tiro": [
+   {
+    "id": "bVZiZWgv_Pk",
+    "label": "Mondiali di tiro a volo 2025 ad Atene · finale trap maschile",
+    "title": "Highlights & Interviews | Trap Men Final - ISSF World Championship Shotgun Athens",
+    "channel": "ISSF - International Shooting Sport Federation"
+   }
+  ],
+  "nfl": [
+   {
+    "id": "SWAC-z8sGjQ",
+    "label": "Chicago Bears – Green Bay Packers · NFL 2026",
+    "title": "Chicago Bears vs. Green Bay Packers Game Highlights | NFL 2026 Season Week 5",
+    "channel": "NFL"
+   }
+  ],
+  "europei-pattinaggio-velocita": [
+   {
+    "id": "G7Gfnl_c0lQ",
+    "label": "Europei 2026 a Tomaszów Mazowiecki · highlights",
+    "title": "Polish Power on Ice | Tomaszów Mazowiecki 2026 Highlights | #speedskating",
+    "channel": "Skating ISU"
+   }
+  ],
+  "cdm-tiro-a-volo": [
+   {
+    "id": "HYbpUeWKCsQ",
+    "label": "Coppa del Mondo 2026 a Lonato · finale trap femminile",
+    "title": "Highlights & Interviews | Trap Women Final - ISSF World Cup Shotgun Lonato 2026",
+    "channel": "ISSF - International Shooting Sport Federation"
+   }
+  ],
+  "mondiali-scherma": [
+   {
+    "id": "0fRvY26i1YQ",
+    "label": "Mondiali di Hong Kong 2026 · i fiorettisti azzurri campioni del mondo",
+    "title": "Mondiali Hong Kong 2026 Day 7 - I fiorettisti campioni del mondo",
+    "channel": "FederSchermaTV 1"
+   }
+  ],
+  "europei-equitazione": [
+   {
+    "id": "h3MpnotJ3RU",
+    "label": "Europei di salto ostacoli 2025 · vince Richard Vogel",
+    "title": "Bow down to Richard Vogel & United Touch S 👑 🌍 | Longines FEI Jumping European Championship™ 2025",
+    "channel": "FEI"
+   }
+  ],
+  "mondiali-canoa": [
+   {
+    "id": "BY9qHY6yGhc",
+    "label": "Mondiali di canoa velocità 2026 a Poznań · highlights",
+    "title": "Highlights / 2026 Canoe Sprint and Paracanoe World Championships Poznan Poland",
+    "channel": "Planet Canoe"
+   }
+  ],
+  "grand-prix-pattinaggio": [
+   {
+    "id": "fx9cEbBkMNc",
+    "label": "Finale Grand Prix 2026 a Chongqing · programma libero coppie",
+    "title": "Pairs Free Skating | ISU Figure Skating Grand Prix Final | Chongqing 2026",
+    "channel": "Skating ISU"
+   }
+  ],
+  "amichevoli-giovanili-calcio": [
+   {
+    "id": "MrI64hHm4_A",
+    "label": "Italia – Inghilterra 3-2 · amichevole Under 16",
+    "title": "Highlights: Italia-Inghilterra 3-2 | Under 16 | Amichevole",
+    "channel": "FIGC Azzurri e Azzurre"
+   }
+  ],
+  "europei-short-track": [
+   {
+    "id": "m4xbXZRRVZk",
+    "label": "Europei di short track 2026 a Tilburg · highlights",
+    "title": "DUTCH DOMINATION IN TILBURG 🇳🇱  TILBURG 2026 HIGHLIGHTS #europeanchampionship",
+    "channel": "Skating ISU"
+   }
+  ],
+  "europei-pattinaggio-figura": [
+   {
+    "id": "RXgolYJUkbU",
+    "label": "Europei di Sheffield 2026 · danza libera di Fournier Beaudry/Cizeron",
+    "title": "FOURNIER BEAUDRY / CIZERON (FRA) | Ice Dance Free Dance | Sheffield 2026 | #FigureSkating",
+    "channel": "Skating ISU"
+   }
+  ],
+  "coppa-italia-basket": [
+   {
+    "id": "xoFsbUOfBC8",
+    "label": "Milano – Tortona · finale Coppa Italia 2026",
+    "title": "EA7 Emporio Armani Milano - Bertram Derthona Tortona | PokerstarsNews Highlights Finale Coppa Italia",
+    "channel": "LBA"
+   }
+  ],
+  "mondiali-skeleton": [
+   {
+    "id": "LATgFGFIJxM",
+    "label": "Mondiali di Lake Placid 2025 · skeleton maschile, 4ª manche",
+    "title": "IBSF World Championships Lake Placid - Men's Skeleton - Heat 4",
+    "channel": "IBSF Bobsleigh & Skeleton"
+   }
+  ],
+  "coppa-mondo-pallanuoto": [
+   {
+    "id": "a5Ja269h5G8",
+    "label": "USA – Spagna · finale Coppa del Mondo di pallanuoto 2026",
+    "title": "Team USA takes home the title | Water Polo World Cup 2026 | Sydney | USA vs Spain",
+    "channel": "World Aquatics"
+   }
+  ],
+  "mondiali-pattinaggio-velocita": [
+   {
+    "id": "KO_2yZNYvaI",
+    "label": "Mondiali distanze singole 2025 a Hamar · Stolz nei 1000 m",
+    "title": "Unstoppable Jordan Stolz Triumphs Again! | Men’s 1000m | Hamar 2025 | #SpeedSkating",
+    "channel": "Skating ISU"
+   }
+  ],
+  "nazionale-basket": [
+   {
+    "id": "SuyXFENBnaY",
+    "label": "Italia – Turchia · qualificazioni Mondiali 2027",
+    "title": "Italy 🇮🇹 v Türkiye 🇹🇷 | Extended Highlights | FIBA Basketball World Cup 2027 European Qualifiers",
+    "channel": "FIBA Basketball"
+   }
+  ],
+  "mondiali-juniores-sci": [
+   {
+    "id": "QCkPfhg1rDM",
+    "label": "Mondiali juniores 2026 a Narvik · slalom maschile, 1ª manche",
+    "title": "LIVE I Narvik (NOR) - M - Slalom Run 1 - FIS Alpine Junior World Ski Championships",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "mondiali-short-track": [
+   {
+    "id": "lBLI-cGr09c",
+    "label": "Mondiali di short track 2026 a Montréal · highlights",
+    "title": "Finish Line Thriller! Rim Jongun Wins Gold After Penalty Drama | Montreal 2026 | #WorldShortTrack",
+    "channel": "Skating ISU"
+   }
+  ],
+  "mondiali-pattinaggio-figura": [
+   {
+    "id": "GDkYbg5rZJ4",
+    "label": "Mondiali di pattinaggio di figura 2026 a Praga · highlights",
+    "title": "A Golden Celebration of an EPIC Season 🥇 | ISU World Championships 2026 Highlights | #FigureSkating",
+    "channel": "Skating ISU"
+   }
+  ],
+  "mondiali-squash": [
+   {
+    "id": "NgnImzRA94M",
+    "label": "Ibrahim – Gawad · semifinale Mondiali di squash 2025/26",
+    "title": "🇪🇬 Ibrahim v Gawad 🇪🇬 | PSA World Championships 2025/26 | SEMI-FINAL HIGHLIGHTS",
+    "channel": "SQUASHTV"
+   }
+  ],
+  "mondiali-baseball": [
+   {
+    "id": "9tovwen2tQ0",
+    "label": "Cina – USA · Coppa del Mondo di softball femminile 2026",
+    "title": "HIGHLIGHTS | China vs USA | WBSC Women's Softball World Cup - Play-Offs",
+    "channel": "WBSC"
+   }
+  ],
+  "svns-world-championship": [
+   {
+    "id": "3HYGKo1YFyg",
+    "label": "Francia – Argentina · SVNS di rugby a 7, Città del Capo 2026",
+    "title": "EPIC BATTLE at the end 🔥| France v Argentina | HSBC SVNS Cape Town 2026 | Men's Match Highlights",
+    "channel": "World Rugby"
+   }
+  ],
+  "europei-nuoto": [
+   {
+    "id": "IETR6CSJhqM",
+    "label": "Europei di Parigi 2026 · il meglio del nuoto in acque libere",
+    "title": "HIGHLIGHTS | Open Water Swimming's Best Moments ⭐ | European Aquatics Championships Paris 2026",
+    "channel": "European Aquatics"
+   }
+  ],
+  "mondiali-surf": [
+   {
+    "id": "w8K1fWV4Jr0",
+    "label": "ISA World Surfing Games 2026 · highlights dell'8ª giornata",
+    "title": "Highlights - Competition Day 8 - 2026 ISA World Surfing Games",
+    "channel": "ISAsurfing"
+   }
+  ],
+  "eurolega-f4": [
+   {
+    "id": "MDWcq_KCkzY",
+    "label": "Olympiacos – Real Madrid · finale Final Four di Eurolega 2026",
+    "title": "OLYMPIACOS takes THE CROWN IN ATHENS | Olympiacos - Real Madrid | CHAMPIONSHIP GAME Highlights 2026",
+    "channel": "EUROLEAGUE BASKETBALL"
+   }
+  ],
+  "mondiali-judo": [
+   {
+    "id": "6oVNBNQY7nA",
+    "label": "Mondiali di judo 2026 · una giornata con Ryuga Tanaka",
+    "title": "Ryuga Tanaka takes us through his day on the Worlds tatami! 🇯🇵",
+    "channel": "International Judo Federation"
+   }
+  ],
+  "europei-basket": [
+   {
+    "id": "S4cxtXmAM8M",
+    "label": "Belgio – Spagna · finale EuroBasket femminile 2025",
+    "title": "WILD ENDING | Belgium vs. Spain | FIBA Basketball",
+    "channel": "FIBA Basketball"
+   }
+  ],
+  "open-italia-golf": [
+   {
+    "id": "jSPvCwo11As",
+    "label": "Open d'Italia 2026 · le ultime 9 buche",
+    "title": "DRAMATIC Final 9 Holes | 2026 DS Automobiles 83° Open d'Italia",
+    "channel": "DP World Tour"
+   }
+  ],
+  "mondiale-u19-basket": [
+   {
+    "id": "vMuyG9WmCeY",
+    "label": "USA – Germania · finale Mondiale Under 19 2025",
+    "title": "USA 🇺🇸 vs Germany 🇩🇪 | Final Game | Extended Highlights | FIBA U19 Basketball World Cup 2025",
+    "channel": "FIBA Basketball"
+   }
+  ],
+  "mondiali-pallanuoto": [
+   {
+    "id": "sTa8ifHcYbY",
+    "label": "Spagna – Ungheria · finale Mondiali maschili di pallanuoto 2025",
+    "title": "Highlights | Spain vs Hungary | Men's Gold Medal Match | World Aquatics Championships 2025",
+    "channel": "World Aquatics"
+   }
+  ],
+  "mondiali-nuoto-artistico": [
+   {
+    "id": "etyS7HGUXR8",
+    "label": "Mondiali 2025 · il singolo libero di Iris Tio Casas",
+    "title": "Iris Tio Casas - Hymne à l’amour | Women's Solo Free Routine | World Championships 2025",
+    "channel": "World Aquatics"
+   }
+  ],
+  "mondiali-badminton": [
+   {
+    "id": "VenZfrOOBgE",
+    "label": "Shi Yu Qi – Vitidsarn · finale Mondiali di badminton 2025",
+    "title": "World No.1 Shi Yu Qi encounters defending champion Kunlavut Vitidsarn",
+    "channel": "BWF TV"
+   }
+  ],
+  "giochi-panamericani-2027": [
+   {
+    "id": "iRtlwNsPMe0",
+    "label": "Giochi Panamericani Santiago 2023 · finali di arrampicata",
+    "title": "ESCALADA | Finales Santiago 2023",
+    "channel": "Panam Sports "
+   }
+  ],
+  "universiadi-2027": [
+   {
+    "id": "Yu8SU9QvOUw",
+    "label": "Universiadi Reno-Ruhr 2025 · cerimonia di apertura",
+    "title": "Spectacular Opening for the Rhine-Ruhr 2025 FISU World University Games",
+    "channel": "FISU"
+   }
+  ],
+  "mondiali-arrampicata": [
+   {
+    "id": "wxiMreMe-Ds",
+    "label": "Mondiali di arrampicata Seul 2025 · finale boulder femminile",
+    "title": "Women's Boulder final | Seoul 2025",
+    "channel": "World Climbing"
+   }
+  ],
+  "mondiali-canottaggio": [
+   {
+    "id": "SFLUaLjOmio",
+    "label": "Mondiali di canottaggio 2025 · finale A dell'otto maschile",
+    "title": "2025 World Rowing Championships - Men's Eight (M8+) - Final A",
+    "channel": "World Rowing"
+   }
+  ],
+  "mondiali-pista": [
+   {
+    "id": "NgUBllXVITM",
+    "label": "Mondiali su pista 2026 · highlights della 1ª giornata",
+    "title": "DAY 1 HIGHLIGHTS | 2026 @TISSOT UCI Track World Championships",
+    "channel": "UCI"
+   }
+  ],
+  "mondiali-basket": [
+   {
+    "id": "qK-r8xideiQ",
+    "label": "Germania – Serbia · finale Mondiali di basket 2023",
+    "title": "Germany 🇩🇪 vs Serbia 🇷🇸 | Full Game Highlights | FIBA Basketball World Cup 2023",
+    "channel": "FIBA Basketball"
+   }
+  ],
+  "mondiali-triathlon": [
+   {
+    "id": "RwJ0bos2PqQ",
+    "label": "Finale mondiale di triathlon 2026 a Pontevedra · gara maschile",
+    "title": "HIGHLIGHTS: MEN'S 2026 WORLD TRIATHLON CHAMPIONSHIPS PONTEVEDRA",
+    "channel": "World Triathlon"
+   }
+  ],
+  "mondiali-lotta": [
+   {
+    "id": "Nls59tBNq4I",
+    "label": "Mondiali di lotta 2026 · highlights della 7ª giornata",
+    "title": "World Wrestling Championships Highlight Show | Day Seven",
+    "channel": "United World Wrestling"
+   }
+  ],
+  "ryder-cup": [
+   {
+    "id": "g392qCh3dpM",
+    "label": "Ryder Cup 2025 · gli highlights dell'intera sfida",
+    "title": "Full Event Highlights | 2025 Ryder Cup",
+    "channel": "Ryder Cup"
+   }
+  ],
+  "mondiali-tiro-con-arco": [
+   {
+    "id": "Jn2YmuRMOJs",
+    "label": "Mondiali di tiro con l'arco 2025 · ricurvo femminile",
+    "title": "Recurve women's highlights | Gwangju 2025 Hyundai World Archery Championships",
+    "channel": "World Archery"
+   }
+  ],
+  "laver-cup": [
+   {
+    "id": "GViVpu4D0a4",
+    "label": "Laver Cup 2026 · i punti più belli",
+    "title": "Best Points of the Tournament | Laver Cup 2026",
+    "channel": "Laver Cup"
+   }
+  ],
+  "qualificazioni-la-2028": [
+   {
+    "id": "VJZaYuBdDdg",
+    "label": "L'Italia vince il preolimpico di softball Europa/Africa 2019",
+    "title": "Italy wins WBSC Softball Europe/Africa Olympic Qualifier, advances to Tokyo 2020",
+    "channel": "WBSC"
+   }
+  ],
+  "mondiali-cricket": [
+   {
+    "id": "AXkZRJNkOq8",
+    "label": "Finale Coppa del Mondo 2023 · il secolo di Travis Head",
+    "title": "Travis Head century powers Australia to World Cup glory | CWC23",
+    "channel": "ICC"
+   }
+  ],
+  "premier12": [
+   {
+    "id": "ApZ-RLBkZYU",
+    "label": "Taipei – Giappone · finale Premier12 2024",
+    "title": "HIGHLIGHTS | 🏆 Premier12 Championship Game | TPE vs JPN | WBSC Premier12 2024 presented by RAXUS",
+    "channel": "WBSC"
+   }
+  ],
+  "atp-finals": [
+   {
+    "id": "YiWjCKWBWog",
+    "label": "Alcaraz – Zverev · finale ATP Finals 2026",
+    "title": "THRILLING Carlos Alcaraz vs Alexander Zverev For The Title 🤩🏆 | Nitto ATP Finals 2026",
+    "channel": "Tennis TV"
+   }
+  ],
+  "campionati-italiani-pattinaggio-figura": [
+   {
+    "id": "vY_8n1FmrnI",
+    "label": "Campionati italiani assoluti 2023 a Brunico · libero maschile",
+    "title": "Campionati Italiani Assoluti 2023 - Brunico - Men - Free Skating",
+    "channel": "FISG"
+   }
+  ],
+  "six-kings-slam": [
+   {
+    "id": "o2xgSUKTdto",
+    "label": "Sinner – Alcaraz · finale Six Kings Slam 2024",
+    "title": "Jannik Sinner vs Carlos Alcaraz For The Six Kings Slam Title 🏆| Six Kings Slam Final Highlights",
+    "channel": "Tennis TV"
+   }
+  ],
+  "boclassic": [
+   {
+    "id": "R46LtTCkniw",
+    "label": "BOclassic 2025 · gare élite",
+    "title": "51th BOclassic Alto Adige | 31 12 2025 | Elite",
+    "channel": "BOclassicBZ"
+   }
+  ],
+  "campaccio": [
+   {
+    "id": "UZPvmQYRC60",
+    "label": "Campaccio 2026 · il racconto della 69ª edizione",
+    "title": "69° Campaccio ed. 2026 (Recap)",
+    "channel": "Campaccio Cross"
+   }
+  ],
+  "sei-nazioni-u20": [
+   {
+    "id": "MSOCofbhvJQ",
+    "label": "Galles – Italia 13-20 · Sei Nazioni Under 20 2026",
+    "title": "Six Nations U20 2026, WALvITA 13-20: highlights",
+    "channel": "Federazione Italiana Rugby"
+   }
+  ],
+  "ijf-world-tour": [
+   {
+    "id": "cVdYEG_V6Vo",
+    "label": "IJF World Tour di judo · una raccolta dei migliori ippon",
+    "title": "TOP IPPONS 🇯🇵",
+    "channel": "International Judo Federation"
+   }
+  ],
+  "mondiali-slittino": [
+   {
+    "id": "oPIKtVkYexU",
+    "label": "Mondiali di slittino 2025 a Whistler · singolo maschile, 2ª manche",
+    "title": "🔴 RELIVE Men's Singles Run 2 🇨🇦| 53rd FIL Luge World Championships in WHISTLER, CANADA",
+    "channel": "Luge World"
+   }
+  ],
+  "super-bowl": [
+   {
+    "id": "ksG9O8PHXbI",
+    "label": "Seahawks – Patriots · Super Bowl LX",
+    "title": "Seattle Seahawks vs New England Patriots | Super Bowl LX Game Highlights",
+    "channel": "NFL"
+   }
+  ],
+  "mondiali-bob": [
+   {
+    "id": "kbQMTN1AO-4",
+    "label": "Mondiali di bob 2025 a Lake Placid · bob a 4, 4ª manche",
+    "title": "IBSF World Championships Lake Placid - 4-Man Bobsleigh - Heat 4",
+    "channel": "IBSF Bobsleigh & Skeleton"
+   }
+  ],
+  "mondiali-pugilato": [
+   {
+    "id": "n95aK29GSnI",
+    "label": "Mondiali World Boxing 2025 a Liverpool · la giornata delle finali",
+    "title": "HIGHLIGHTS | Best bits from the final day of the World Boxing Championships 2025.",
+    "channel": "World Boxing"
+   }
+  ],
+  "champions-cup-rugby": [
+   {
+    "id": "iQPPJEJzXhY",
+    "label": "Leinster – Bordeaux-Bègles · finale Champions Cup 2026",
+    "title": "Champions! | Leinster Rugby vs Union Bordeaux Bègles | Investec Champions Cup Extended Highlights",
+    "channel": "Investec Champions Cup & EPCR Challenge Cup"
+   }
+  ],
+  "mondiali-tennistavolo": [
+   {
+    "id": "GfaSz4TKlpc",
+    "label": "Calderano – Wang Chuqin · finale Mondiali di tennistavolo 2025",
+    "title": "FULL MATCH | Hugo Calderano vs Wang Chuqin | MS FINAL | #ITTFWorlds2025",
+    "channel": "World Table Tennis"
+   }
+  ],
+  "europei-triathlon": [
+   {
+    "id": "oqtS6PPp430",
+    "label": "Europei sprint 2026 a Elbląg · staffetta mista élite (diretta)",
+    "title": "Europe Triathlon Sprint Championships | Elblag | Elite Mixed Relay",
+    "channel": "Europe Triathlon"
+   }
+  ],
+  "mondiali-taekwondo": [
+   {
+    "id": "jrrnsiwUfBg",
+    "label": "Il meglio del taekwondo mondiale 2025",
+    "title": "World Taekwondo 2025 Highlights",
+    "channel": "World Taekwondo"
+   }
+  ],
+  "mlb-all-star-game": [
+   {
+    "id": "RDZhdJA4Yh0",
+    "label": "MLB All-Star Game 2026 · highlights",
+    "title": "2026 MLB All-Star Game Full Game Highlights (NL vs. AL)",
+    "channel": "MLB"
+   }
+  ],
+  "supercoppa-uefa": [
+   {
+    "id": "5hFvlK8lrsk",
+    "label": "PSG – Aston Villa 2-1 · Supercoppa UEFA 2026",
+    "title": "PSG 2-1 Aston Villa | UEFA Super Cup Highlights",
+    "channel": "Aston Villa Football Club"
+   }
+  ],
+  "mondiali-pentathlon": [
+   {
+    "id": "6xnQ11RPsVg",
+    "label": "Mondiali di pentathlon moderno 2026 · semifinale A maschile",
+    "title": "UIPM 2026 Pentathlon World Championships – Men's Semi-final A Highlights",
+    "channel": "UIPM – World Pentathlon"
+   }
+  ],
+  "mondiali-sollevamento-pesi": [
+   {
+    "id": "DVI2MqajxqM",
+    "label": "Mondiali di Ashgabat 2018 · highlights dei 96 kg maschili",
+    "title": "Ashgabat 2018 Highlights | Men 96kg",
+    "channel": "International Weightlifting Federation"
+   }
+  ],
+  "dp-world-tour": [
+   {
+    "id": "3CW0LURew0E",
+    "label": "DP World Tour Championship 2026 · il giro finale",
+    "title": "Final Round DRAMA at the DP World Tour Championship",
+    "channel": "DP World Tour"
+   }
+  ],
+  "davis-cup": [
+   {
+    "id": "xuUrNSRGJRE",
+    "label": "Cobolli regala la Coppa Davis 2025 all'Italia · finale con la Spagna",
+    "title": "Cobolli EXCELLENCE wins the Davis Cup for Italy! 🏆 | v Spain | Highlights | 2025 Davis Cup Final 8",
+    "channel": "World Tennis "
+   }
+  ]
+ },
+ "sports": {
+  "arrampicata": [
+   {
+    "id": "t8WD4nvW2kc",
+    "label": "Per capire cos'è: finale boulder di Coppa del Mondo 2026",
+    "title": "FROM DREAMS TO REALITY! 🤩 Men’s Boulder final ends in dramatic fashion in SLC 🇺🇸",
+    "channel": "World Climbing"
+   }
+  ],
+  "atletica": [
+   {
+    "id": "vSk97E2nvrc",
+    "label": "Mondiali di Tokyo 2025 · le 10 migliori prestazioni maschili",
+    "title": "Men's Top 10 Tokyo Performances  | World Athletics Championships Tokyo 25",
+    "channel": "World Athletics"
+   }
+  ],
+  "badminton": [
+   {
+    "id": "VenZfrOOBgE",
+    "label": "Per capire cos'è: Shi Yu Qi – Vitidsarn, finale Mondiali 2025",
+    "title": "World No.1 Shi Yu Qi encounters defending champion Kunlavut Vitidsarn",
+    "channel": "BWF TV"
+   }
+  ],
+  "baseball": [
+   {
+    "id": "RDZhdJA4Yh0",
+    "label": "Per capire cos'è: MLB All-Star Game 2026",
+    "title": "2026 MLB All-Star Game Full Game Highlights (NL vs. AL)",
+    "channel": "MLB"
+   }
+  ],
+  "basket": [
+   {
+    "id": "GOEkkYwzOu0",
+    "label": "Le 10 migliori giocate di ottobre · Eurolega 2026/27",
+    "title": "Top 10 PLAYS | OCTOBER | EuroLeague 2026-27",
+    "channel": "EUROLEAGUE BASKETBALL"
+   }
+  ],
+  "biathlon": [
+   {
+    "id": "4sd784udk9k",
+    "label": "Per capire cos'è: inseguimento femminile di Coppa del Mondo 2026/27",
+    "title": "The last lap changed everything! 😳 | Women's Pursuit Highlights",
+    "channel": "Biathlonworld"
+   }
+  ],
+  "bob": [
+   {
+    "id": "fDdvK-DFJ00",
+    "label": "Per capire cos'è: bob a 4 in Coppa del Mondo a Innsbruck",
+    "title": "IBSF World Cup Innsbruck - 4-Man Bobsleigh - Heat 2",
+    "channel": "IBSF Bobsleigh & Skeleton"
+   }
+  ],
+  "calcio": [
+   {
+    "id": "E5qO9BfV3a8",
+    "label": "I gol più belli di ottobre · Serie A 2026/27",
+    "title": "Noslin, Castro, McTominay & MORE! | The Best Goals of October | Serie A 2026/27",
+    "channel": "Serie A"
+   }
+  ],
+  "canoa": [
+   {
+    "id": "BY9qHY6yGhc",
+    "label": "Per capire cos'è: Mondiali di canoa velocità 2026 a Poznań",
+    "title": "Highlights / 2026 Canoe Sprint and Paracanoe World Championships Poznan Poland",
+    "channel": "Planet Canoe"
+   }
+  ],
+  "canottaggio": [
+   {
+    "id": "SFLUaLjOmio",
+    "label": "Per capire cos'è: finale A dell'otto maschile ai Mondiali 2025",
+    "title": "2025 World Rowing Championships - Men's Eight (M8+) - Final A",
+    "channel": "World Rowing"
+   }
+  ],
+  "ciclismo": [
+   {
+    "id": "3ZwEJCqgVNU",
+    "label": "Giro d'Italia 2026 · 20ª tappa, l'arrivo a Piancavallo",
+    "title": "EVERYTHING IS DECIDED ON THE MIGHTY PIANCAVALLO!! 🥵😱 | Giro d'Italia 2026 - Stage 20 | Highlights",
+    "channel": "Giro d'Italia"
+   }
+  ],
+  "combinata-nordica": [
+   {
+    "id": "cIWOEgYvfkI",
+    "label": "Per capire cos'è: Coppa del Mondo di combinata nordica 2026/27",
+    "title": "First ever podium after not giving up | FIS Nordic Combined",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "cricket": [
+   {
+    "id": "AXkZRJNkOq8",
+    "label": "Per capire cos'è: finale Coppa del Mondo 2023, il secolo di Head",
+    "title": "Travis Head century powers Australia to World Cup glory | CWC23",
+    "channel": "ICC"
+   }
+  ],
+  "curling": [
+   {
+    "id": "Zyotud-QIVw",
+    "label": "Per capire cos'è: Canada – Svizzera, finale Mondiali femminili 2025",
+    "title": "Gold medal game: Canada v Switzerland - LGT World Women's Curling Championship 2025 – Highlights",
+    "channel": "World Curling"
+   }
+  ],
+  "equitazione": [
+   {
+    "id": "h3MpnotJ3RU",
+    "label": "Per capire cos'è: salto ostacoli, Richard Vogel campione d'Europa 2025",
+    "title": "Bow down to Richard Vogel & United Touch S 👑 🌍 | Longines FEI Jumping European Championship™ 2025",
+    "channel": "FEI"
+   }
+  ],
+  "f1": [
+   {
+    "id": "gYVEQWkpIMA",
+    "label": "Gran Premio di Abu Dhabi 2026 · highlights della gara",
+    "title": "Race Highlights | 2026 Abu Dhabi Grand Prix",
+    "channel": "FORMULA 1"
+   }
+  ],
+  "football-americano": [
+   {
+    "id": "ksG9O8PHXbI",
+    "label": "Per capire cos'è: Seahawks – Patriots, Super Bowl LX",
+    "title": "Seattle Seahawks vs New England Patriots | Super Bowl LX Game Highlights",
+    "channel": "NFL"
+   }
+  ],
+  "freestyle": [
+   {
+    "id": "yIwkCv_BooA",
+    "label": "Per capire cos'è: le gobbe in Coppa del Mondo a Ruka 2026",
+    "title": "Women's & Men's Moguls, Ruka (FIN) | Highlights | FIS Freestyle",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "ginnastica": [
+   {
+    "id": "6P7achXu6xc",
+    "label": "Per capire cos'è: all-around maschile agli Europei 2026",
+    "title": "2026 Men's Artistic Gymnastics Europeans - Recap All-Around competition",
+    "channel": "europeangymnastics"
+   }
+  ],
+  "golf": [
+   {
+    "id": "sGh0Cjio85E",
+    "label": "Masters 2026 · il giro finale di Rory McIlroy",
+    "title": "Rory McIlroy’s Final Round | Every Single Shot | The 2026 Masters",
+    "channel": "The Masters"
+   }
+  ],
+  "hockey-ghiaccio": [
+   {
+    "id": "8FkR2CnCp5Y",
+    "label": "Mondiali di hockey su ghiaccio 2026 · le finali",
+    "title": "Finals Recap | 2026 #MensWorlds",
+    "channel": "IIHF"
+   }
+  ],
+  "hockey-prato": [
+   {
+    "id": "rByiMLNqnTo",
+    "label": "Per capire cos'è: Argentina – Gran Bretagna, Pro League 2026/27",
+    "title": "FIH Hockey Men's Pro League Season 8: Highlights - Argentina vs Great Britain | Game 1",
+    "channel": "International Hockey Federation (FIH)"
+   }
+  ],
+  "judo": [
+   {
+    "id": "cVdYEG_V6Vo",
+    "label": "Per capire cos'è: una raccolta dei migliori ippon",
+    "title": "TOP IPPONS 🇯🇵",
+    "channel": "International Judo Federation"
+   }
+  ],
+  "lacrosse": [
+   {
+    "id": "DupWCNUCdwA",
+    "label": "Per capire cos'è: finale maschile dei Mondiali di lacrosse box 2024",
+    "title": "Men's Gold Medal Highlights | 2024 World Lacrosse Box Championships",
+    "channel": "World Lacrosse"
+   }
+  ],
+  "lotta": [
+   {
+    "id": "ov-ejavXAMU",
+    "label": "Per capire cos'è: le mosse più spettacolari dei Mondiali di lotta 2025",
+    "title": "Eight minutes of the craziest freestyle moves from the 2025 World Championships",
+    "channel": "United World Wrestling"
+   }
+  ],
+  "motogp": [
+   {
+    "id": "tLCgg0a-lkE",
+    "label": "I momenti migliori del GP di Valencia 2026",
+    "title": "Best MotoGP Moments 🥹 | 2026 Valencia GP",
+    "channel": "MotoGP"
+   }
+  ],
+  "multisport": [
+   {
+    "id": "Yu8SU9QvOUw",
+    "label": "Universiadi Reno-Ruhr 2025 · cerimonia di apertura",
+    "title": "Spectacular Opening for the Rhine-Ruhr 2025 FISU World University Games",
+    "channel": "FISU"
+   }
+  ],
+  "nuoto": [
+   {
+    "id": "HyEFU7A6OXg",
+    "label": "Mondiali di Singapore 2025 · Popovici nei 100 e 200 stile libero",
+    "title": "Popovici Dominates the 100m & 200m Freestyle | World Championships Singapore 2025",
+    "channel": "World Aquatics"
+   }
+  ],
+  "nuoto-artistico": [
+   {
+    "id": "etyS7HGUXR8",
+    "label": "Per capire cos'è: il singolo libero di Iris Tio Casas ai Mondiali 2025",
+    "title": "Iris Tio Casas - Hymne à l’amour | Women's Solo Free Routine | World Championships 2025",
+    "channel": "World Aquatics"
+   }
+  ],
+  "padel": [
+   {
+    "id": "kMaLD8WtHfo",
+    "label": "Per capire cos'è: i colpi migliori di Arturo Coello nel 2024",
+    "title": "BEST OF 2024: The No.1 Arturo Coello's best shots in 2024 👑🔥",
+    "channel": "Premier Padel"
+   }
+  ],
+  "pallamano": [
+   {
+    "id": "TS0V6hfujIk",
+    "label": "Per capire cos'è: Croazia – Danimarca, finale Mondiali 2025",
+    "title": "Croatia vs Denmark | Final | Highlights | 2025 IHF Men's World Championship",
+    "channel": "IHF"
+   }
+  ],
+  "pallanuoto": [
+   {
+    "id": "sTa8ifHcYbY",
+    "label": "Per capire cos'è: Spagna – Ungheria, finale Mondiali 2025",
+    "title": "Highlights | Spain vs Hungary | Men's Gold Medal Match | World Aquatics Championships 2025",
+    "channel": "World Aquatics"
+   }
+  ],
+  "pattinaggio-figura": [
+   {
+    "id": "GDkYbg5rZJ4",
+    "label": "Per capire cos'è: il meglio dei Mondiali di pattinaggio di figura 2026",
+    "title": "A Golden Celebration of an EPIC Season 🥇 | ISU World Championships 2026 Highlights | #FigureSkating",
+    "channel": "Skating ISU"
+   }
+  ],
+  "pattinaggio-velocita": [
+   {
+    "id": "G7Gfnl_c0lQ",
+    "label": "Per capire cos'è: gli Europei di pattinaggio di velocità 2026",
+    "title": "Polish Power on Ice | Tomaszów Mazowiecki 2026 Highlights | #speedskating",
+    "channel": "Skating ISU"
+   }
+  ],
+  "pentathlon": [
+   {
+    "id": "6xnQ11RPsVg",
+    "label": "Per capire cos'è: semifinale ai Mondiali di pentathlon moderno 2026",
+    "title": "UIPM 2026 Pentathlon World Championships – Men's Semi-final A Highlights",
+    "channel": "UIPM – World Pentathlon"
+   }
+  ],
+  "pugilato": [
+   {
+    "id": "n95aK29GSnI",
+    "label": "Per capire cos'è: la giornata finale dei Mondiali World Boxing 2025",
+    "title": "HIGHLIGHTS | Best bits from the final day of the World Boxing Championships 2025.",
+    "channel": "World Boxing"
+   }
+  ],
+  "rally-raid": [
+   {
+    "id": "Lps4wfGdKBk",
+    "label": "Per capire cos'è: il meglio del Mondiale rally-raid 2026",
+    "title": "W2RC - Short 2026 Season Highlights - #W2RC",
+    "channel": "World Rally-Raid Championship"
+   }
+  ],
+  "rugby": [
+   {
+    "id": "1oTrLRdt9FY",
+    "label": "Italia – Inghilterra 23-18 · Sei Nazioni 2026",
+    "title": "Guinness Men's Six Nations 2026, ITAvENG 23-18: highlights",
+    "channel": "Federazione Italiana Rugby"
+   }
+  ],
+  "salto": [
+   {
+    "id": "ES8HtT54O_I",
+    "label": "Per capire cos'è: il gran finale della Tournée dei 4 Trampolini 2026",
+    "title": "Epic 4Hills: Domen with a golden eagle and Daniel's comeback victory! | Highlights | FIS Ski Jumping",
+    "channel": "FIS Ski Jumping"
+   }
+  ],
+  "scherma": [
+   {
+    "id": "LiJPZV8kQ9Q",
+    "label": "Per capire cos'è: Macchi – Bianchi, finale di fioretto a Lima 2025",
+    "title": "Men's Final | Filippo Macchi 🇮🇹 vs. Guillaume Bianchi 🇮🇹 | 24/25 Lima Foil GP",
+    "channel": "FIE Fencing Channel"
+   }
+  ],
+  "sci-alpinismo": [
+   {
+    "id": "TXqDSVfQaN4",
+    "label": "Per capire cos'è: sprint di Coppa del Mondo in Val Martello",
+    "title": "ISMF World Cup Val Martello | Sprint Highlights",
+    "channel": "ISMF Skimo"
+   }
+  ],
+  "sci-alpino": [
+   {
+    "id": "dgScIuP2DHg",
+    "label": "Per capire cos'è: gigante maschile di Coppa del Mondo a Val d'Isère",
+    "title": "Men's Giant Slalom, Val d'Isère (FRA)| Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "sci-fondo": [
+   {
+    "id": "zs1Rpvt0NOg",
+    "label": "Per capire cos'è: sprint di Coppa del Mondo di fondo a Davos",
+    "title": "Men's & Women's Sprint Freestyle, Davos (SUI) | Highlights | FIS Cross-Country",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "short-track": [
+   {
+    "id": "lBLI-cGr09c",
+    "label": "Per capire cos'è: Mondiali di short track 2026 a Montréal",
+    "title": "Finish Line Thriller! Rim Jongun Wins Gold After Penalty Drama | Montreal 2026 | #WorldShortTrack",
+    "channel": "Skating ISU"
+   }
+  ],
+  "skeleton": [
+   {
+    "id": "vyXpM2PgpAY",
+    "label": "Per capire cos'è: skeleton in Coppa del Mondo a Innsbruck",
+    "title": "IBSF World Cup Innsbruck - Men's Skeleton - Heat 2",
+    "channel": "IBSF Bobsleigh & Skeleton"
+   }
+  ],
+  "slittino": [
+   {
+    "id": "Ki_ZecjFpsA",
+    "label": "Per capire cos'è: il meglio della Coppa del Mondo di slittino 2025/26",
+    "title": "Epic Season Recap 🛷🔥 | Highlights of the 2025/2026 EBERSPÄCHER Luge World Cup",
+    "channel": "Luge World"
+   }
+  ],
+  "snowboard": [
+   {
+    "id": "w2-KbHzAegw",
+    "label": "Per capire cos'è: snowboard cross in Coppa del Mondo a Cervinia",
+    "title": "French brothers share the podium with a legend | Highlights | FIS Snowboard Cross",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "sollevamento-pesi": [
+   {
+    "id": "DVI2MqajxqM",
+    "label": "Per capire cos'è: i 96 kg maschili ai Mondiali di Ashgabat 2018",
+    "title": "Ashgabat 2018 Highlights | Men 96kg",
+    "channel": "International Weightlifting Federation"
+   }
+  ],
+  "squash": [
+   {
+    "id": "if-mmfOFCyk",
+    "label": "Per capire cos'è: Coll – Asal, finale Hong Kong Open 2026",
+    "title": "🇳🇿 Coll v Asal 🇪🇬 | Hong Kong Open 2026 | FINAL HIGHLIGHTS",
+    "channel": "SQUASHTV"
+   }
+  ],
+  "superbike": [
+   {
+    "id": "qgc6FMDjwo0",
+    "label": "Superbike 2026 · Gara 1 a Magny-Cours",
+    "title": "FULL HIGHLIGHTS: Race 1 at Magny-Cours 💪 | 2026 #FrenchWorldSBK 🇫🇷",
+    "channel": "WorldSBK"
+   }
+  ],
+  "surf": [
+   {
+    "id": "w8K1fWV4Jr0",
+    "label": "Per capire cos'è: ISA World Surfing Games 2026",
+    "title": "Highlights - Competition Day 8 - 2026 ISA World Surfing Games",
+    "channel": "ISAsurfing"
+   }
+  ],
+  "taekwondo": [
+   {
+    "id": "jrrnsiwUfBg",
+    "label": "Per capire cos'è: il meglio del taekwondo mondiale 2025",
+    "title": "World Taekwondo 2025 Highlights",
+    "channel": "World Taekwondo"
+   }
+  ],
+  "tennis": [
+   {
+    "id": "xO9QFp0DFJI",
+    "label": "I 20 punti più incredibili della stagione ATP 2026",
+    "title": "Top 20 INCREDIBLE Points From The 2026 ATP Season So Far! 🤯",
+    "channel": "Tennis TV"
+   }
+  ],
+  "tennistavolo": [
+   {
+    "id": "GfaSz4TKlpc",
+    "label": "Per capire cos'è: Calderano – Wang Chuqin, finale Mondiali 2025",
+    "title": "FULL MATCH | Hugo Calderano vs Wang Chuqin | MS FINAL | #ITTFWorlds2025",
+    "channel": "World Table Tennis"
+   }
+  ],
+  "tiro": [
+   {
+    "id": "HYbpUeWKCsQ",
+    "label": "Per capire cos'è: finale trap femminile di Coppa del Mondo 2026",
+    "title": "Highlights & Interviews | Trap Women Final - ISSF World Cup Shotgun Lonato 2026",
+    "channel": "ISSF - International Shooting Sport Federation"
+   }
+  ],
+  "tiro-con-arco": [
+   {
+    "id": "01nMS7ioAfc",
+    "label": "Per capire cos'è: finale di Coppa del Mondo di arco ricurvo 2026",
+    "title": "Recurve men highlights | Saltillo 2026 Hyundai Archery World Cup Final",
+    "channel": "World Archery"
+   }
+  ],
+  "triathlon": [
+   {
+    "id": "RwJ0bos2PqQ",
+    "label": "Per capire cos'è: finale mondiale di triathlon 2026 a Pontevedra",
+    "title": "HIGHLIGHTS: MEN'S 2026 WORLD TRIATHLON CHAMPIONSHIPS PONTEVEDRA",
+    "channel": "World Triathlon"
+   }
+  ],
+  "tuffi": [
+   {
+    "id": "QS8aCaPDG4A",
+    "label": "Per capire cos'è: i migliori tuffi dalla piattaforma 10 m nel 2026",
+    "title": "All points are over 100: the best dives of the season | Men's 10m Platform | Diving World Cup 2026",
+    "channel": "World Aquatics"
+   }
+  ],
+  "vela": [
+   {
+    "id": "AIhWhqXEnS4",
+    "label": "Per capire cos'è: America's Cup, regata preliminare di Napoli",
+    "title": "RACE RECAP | DAY 2 | Louis Vuitton 38th America’s Cup - Preliminary Regatta Naples",
+    "channel": "Louis Vuitton 38th America's Cup Naples, Italy"
+   }
+  ],
+  "volley": [
+   {
+    "id": "QEyDaU8P-XM",
+    "label": "Bulgaria – Italia · finale Mondiali maschili di volley 2025",
+    "title": "Bulgaria 🇧🇬 vs. Italy 🇮🇹 | Gold Match - Highlights | Men's World Championships 2025",
+    "channel": "Volleyball World"
+   }
+  ]
+ }
 }
