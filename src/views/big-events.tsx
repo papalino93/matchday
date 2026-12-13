@@ -15,6 +15,10 @@ import { Chip, EmptyState, SectionTitle, SportIcon, TierBadge, TvIcon, tvShort }
 import type { Tier } from "@/lib/types";
 import { hotReason } from "@/lib/hot";
 import { statusOf } from "@/lib/events";
+import { eventTier } from "@/lib/prefs";
+
+/** Il livello più basso dell'evento: nelle righe si segna solo ciò che sta sopra (la tappa finale, la finale). */
+const minTier = (b: BigEvent) => Math.min(...b.events.map(eventTier));
 
 const LA28 = Date.UTC(2028, 6, 15, 2, 0);
 
@@ -314,7 +318,7 @@ export function BigEventView() {
             {italianEvents.map((e) => (
               <div key={e.id} className="px-2 sm:px-3">
                 <p className="text-xs text-muted pt-3 px-2">{longDate(dayKey(new Date(e.start)))}</p>
-                <EventRow e={e} prefs={prefs} now={now} inGroup groupTier={maxTier(b)} />
+                <EventRow e={e} prefs={prefs} now={now} inGroup groupTier={minTier(b)} groupName={b.name} />
               </div>
             ))}
           </div>
@@ -340,7 +344,7 @@ export function BigEventView() {
                 {k === today && <Chip tone="live">Oggi</Chip>}
               </h3>
               <div className="rounded-[var(--radius-card)] border border-line bg-navy-900/60 divide-y divide-line px-2 sm:px-3">
-                {list.map((e) => <EventRow key={e.id} e={e} prefs={prefs} now={now} inGroup groupTier={maxTier(b)} />)}
+                {list.map((e) => <EventRow key={e.id} e={e} prefs={prefs} now={now} inGroup groupTier={minTier(b)} groupName={b.name} />)}
               </div>
             </div>
           ))}

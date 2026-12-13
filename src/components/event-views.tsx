@@ -201,7 +201,7 @@ function TvTbd() {
 }
 
 /** Riga compatta stile tabellone. */
-export function EventRow({ e, prefs, now, showSport = false, inGroup = false, groupTier = 0, withDate = false, showComp = false }: { e: SportEvent; prefs: Prefs; now: number; showSport?: boolean; inGroup?: boolean; groupTier?: number; withDate?: boolean; showComp?: boolean }) {
+export function EventRow({ e, prefs, now, showSport = false, inGroup = false, groupTier = 0, groupName, withDate = false, showComp = false }: { e: SportEvent; prefs: Prefs; now: number; showSport?: boolean; inGroup?: boolean; groupTier?: number; groupName?: string; withDate?: boolean; showComp?: boolean }) {
   const st = statusOf(e, now);
   const mine = matchReason(prefs, e);
   const fav = mine === "team" || mine === "athlete" || mine === "competition";
@@ -233,14 +233,14 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
               <TeamDot id={marks[1]} />
             </span>
           )}
-          {(inGroup && !(e.homeId && e.awayId) ? rowTitle(e.title, competitionOf(e.competitionId).name) : e.title).replace(" – ", "\u00a0– ").replace(/ (U\d\d|Primavera|Women)\b/g, "\u00a0$1")}
+          {(inGroup && !(e.homeId && e.awayId) ? rowTitle(e.title, competitionOf(e.competitionId).name, groupName) : e.title).replace(" – ", "\u00a0– ").replace(/ (U\d\d|Primavera|Women)\b/g, "\u00a0$1")}
         </Link>
         {hot && st !== "finished" && <small className="block text-xs font-semibold text-rose-soft mt-0.5 truncate">🔥 {hot}</small>}
         <small className="block text-xs text-muted mt-0.5 truncate">
           {[
             showComp && compLabel(e),
             // "Semifinali" sotto "Europei di pallamano: semifinali" non aggiunge nulla
-            e.phase && !e.title.toLowerCase().includes(e.phase.toLowerCase())
+            e.phase && !sameText(e.title).includes(sameText(e.phase))
               ? // nel gruppo «Tour de Ski» la fase «Tour de Ski – Les Rousses» è «Les Rousses»
                 inGroup ? rowTitle(e.phase, competitionOf(e.competitionId).name) : e.phase
               : // senza fase da mostrare, una gara singola dice almeno dove si corre («Częstochowa»)
@@ -349,16 +349,24 @@ function TbdTime() {
   return <span className="inline-block text-sm font-bold leading-tight opacity-80 max-w-[7rem] text-center">Orario da definire</span>;
 }
 
+/** Per confronti: «Trieste → Trieste» e «Trieste – Trieste» dicono la stessa cosa. */
+const sameText = (t: string) => t.toLowerCase().replace(/\s*[→–-]\s*/g, " – ");
+
 /** La località di una gara, se non è già nel titolo: «St. Moritz (Svizzera)» → «St. Moritz». */
 function placeOf(e: SportEvent): string | undefined {
   const parts = (e.venue ?? "").split(/[,()]/).map((x) => x.trim()).filter(Boolean);
-  const t = e.title.toLowerCase();
+  const t = sameText(e.title);
   // «Centro storico, Bolzano» sotto «San Silvestro di Bolzano»: il posto è già detto
-  if (!parts.length || parts.some((x) => t.includes(x.toLowerCase()))) return undefined;
+  if (!parts.length || parts.some((x) => t.includes(sameText(x)))) return undefined;
   return parts[0].length <= 28 ? parts[0] : undefined;
 }
 
-export function rowTitle(title: string, comp: string): string {
+export function rowTitle(title: string, comp: string, group?: string): string {
+  // nella pagina «Giro d'Italia» la riga «Giro d'Italia, 1ª tappa: Trieste – Trieste» è «1ª tappa: Trieste – Trieste»
+  if (group && title.toLowerCase().startsWith(group.toLowerCase())) {
+    const rest = title.slice(group.length).replace(/^\s*(?:[,:·]|[–-](?=\s))\s*/, "");
+    if (rest && rest !== title.slice(group.length)) return rest.charAt(0).toUpperCase() + rest.slice(1);
+  }
   const m = title.match(/^(.+?)(?:\s[–-]\s|:\s)(.+)$/);
   // "Coppa del Mondo ciclocross" e "Coppa del Mondo di ciclocross" sono la stessa cosa
   // e "Coppa del Mondo – 3ª giornata" nel gruppo "Coppa del Mondo di pattinaggio di velocità" è "3ª giornata"
