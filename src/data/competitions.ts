@@ -25,7 +25,7 @@ const CURATED: Competition[] = [
   c("primavera-1", "Primavera 1", "calcio", 1),
   c("serie-a-femminile", "Serie A Femminile", "calcio", 1),
   c("mondiale-calcio-femminile", "Mondiale femminile", "calcio", 3),
-  c("nazionale-calcio", "Nazionale · qualificazioni e Nations League", "calcio", 2),
+  c("nazionale-calcio", "Qualificazioni e Nations League", "calcio", 2),
   c("premier-league", "Premier League", "calcio", 1),
   c("liga", "LaLiga", "calcio", 1),
 
