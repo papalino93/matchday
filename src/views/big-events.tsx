@@ -306,14 +306,15 @@ export function BigEventView() {
         </section>
       )}
 
-      {italianEvents.length > 0 && (
+      {/* se gli italiani sono in tutte le gare la sezione ripeterebbe il programma qui sotto */}
+      {italianEvents.length > 0 && b.events.some((e) => !e.italians) && (
         <section>
           <SectionTitle>🇮🇹 Da non perdere per l&apos;Italia</SectionTitle>
           <div className="rounded-[var(--radius-card)] border border-line bg-navy-900/60 divide-y divide-line">
             {italianEvents.map((e) => (
               <div key={e.id} className="px-2 sm:px-3">
                 <p className="text-xs text-muted pt-3 px-2">{longDate(dayKey(new Date(e.start)))}</p>
-                <EventRow e={e} prefs={prefs} now={now} />
+                <EventRow e={e} prefs={prefs} now={now} inGroup groupTier={maxTier(b)} />
               </div>
             ))}
           </div>
@@ -323,7 +324,7 @@ export function BigEventView() {
       <section>
         <div className="flex flex-wrap items-end justify-between gap-3 mb-3">
           <SectionTitle count={events.length}>Programma</SectionTitle>
-          {b.italians && (
+          {b.italians && b.events.some((e) => !e.italians) && (
             <button type="button" aria-pressed={onlyIt} onClick={() => setOnlyIt((v) => !v)}
               className={`rounded-full border px-4 py-2 text-sm font-semibold transition-colors ${onlyIt ? "bg-fg text-bg border-transparent" : "border-line hover:border-line-strong"}`}>
               🇮🇹 Solo con italiani
@@ -339,7 +340,7 @@ export function BigEventView() {
                 {k === today && <Chip tone="live">Oggi</Chip>}
               </h3>
               <div className="rounded-[var(--radius-card)] border border-line bg-navy-900/60 divide-y divide-line px-2 sm:px-3">
-                {list.map((e) => <EventRow key={e.id} e={e} prefs={prefs} now={now} />)}
+                {list.map((e) => <EventRow key={e.id} e={e} prefs={prefs} now={now} inGroup groupTier={maxTier(b)} />)}
               </div>
             </div>
           ))}

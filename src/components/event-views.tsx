@@ -337,7 +337,7 @@ export function EventList({ events, prefs, now, groups, className = "space-y-3" 
 
 /** Dentro un gruppo "Europei di cross", "Europei di cross – U20 donne" diventa "U20 donne". */
 export function rowTitle(title: string, comp: string): string {
-  const m = title.match(/^(.+?)\s[–-]\s(.+)$/);
+  const m = title.match(/^(.+?)(?:\s[–-]\s|:\s)(.+)$/);
   if (!m || m[1].toLowerCase() !== comp.toLowerCase()) return title;
   return m[2].charAt(0).toUpperCase() + m[2].slice(1);
 }
