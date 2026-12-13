@@ -67,6 +67,14 @@ export function EventView() {
   const sport = sportOf(e.sportId);
   const st = statusOf(e, now);
   const reason = matchReason(prefs, e);
+  const reasonLabel = (r: string) => {
+    const names =
+      r === "team" ? [e.homeId, e.awayId].filter((t): t is string => !!t && prefs.teams.includes(t)).map((t) => TEAM_BY_ID[t]?.name).filter(Boolean)
+      : r === "athlete" ? athletesOf(e).filter((a) => prefs.athletes.includes(a.id)).map((a) => a.name)
+      : [];
+    if (!names.length) return `✓ ${REASON_TEXT[r]}`;
+    return `♥ Segui ${names.length > 2 ? `${names.slice(0, 2).join(", ")} e altri ${names.length - 2}` : names.join(" e ")}`;
+  };
   const tier = eventTier(e);
   const teams = [e.homeId, e.awayId].filter((x): x is string => !!x && !!TEAM_BY_ID[x]);
   const athletes = athletesOf(e);
@@ -118,7 +126,7 @@ export function EventView() {
             <Crest id={e.awayId} />
           </div>
         )}
-        <h1 className="text-3xl sm:text-[40px] font-black leading-tight mt-6 text-balance">{e.title}</h1>
+        <h1 className="text-3xl sm:text-[40px] font-black leading-tight mt-6 text-balance">{e.title.replace(" – ", "\u00a0– ")}</h1>
         <div className="flex flex-wrap items-center gap-x-5 gap-y-2 mt-4">
           <span className="font-display font-extrabold text-2xl tabular-nums">{timeLabel(e)}</span>
           <span className="text-ink-soft">{longDate(k)}</span>
@@ -129,9 +137,9 @@ export function EventView() {
         {dateNote(e) && <p className="text-sm text-gold-tx mt-2">ⓘ {dateNote(e)}</p>}
         <div className="flex flex-wrap gap-1.5 mt-5">
           {hotReason(e) && st !== "finished" && <Chip tone="live">🔥 {hotReason(e)}</Chip>}
-          {reason && <Chip tone="fav">✓ {REASON_TEXT[reason]}</Chip>}
+          {reason && <Chip tone="fav">{reasonLabel(reason)}</Chip>}
           {isItalyNational(e) && <Chip tone="it">🇮🇹 Nazionale italiana</Chip>}
-          {e.italians && !isItalyNational(e) && <Chip tone="it">🇮🇹 Italiani in gara</Chip>}
+          {e.italians && !isItalyNational(e) && !(e.homeId && e.awayId) && <Chip tone="it">🇮🇹 Italiani in gara</Chip>}
         </div>
         {e.laQual && (
           <Link href="/olimpiadi#qualifiche" className="mt-4 flex items-start gap-3 rounded-2xl border border-gold/40 bg-gold/10 px-4 py-3 hover:bg-gold/15">

@@ -169,7 +169,7 @@ export function EventCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; now:
               <TeamDot id={marks[1]} className="size-5" />
             </span>
           )}
-          {e.title}
+          {e.title.replace(" – ", "\u00a0– ")}
         </Link>
       </h3>
       {e.description && <p className="text-sm text-ink-soft leading-relaxed line-clamp-3">{e.description}</p>}
