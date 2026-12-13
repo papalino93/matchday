@@ -56,6 +56,16 @@ const sportPhrase = (e: SportEvent) => {
 
 export { headTitle } from "./events";
 
+/** Il titolo in una frase: «Slalom maschile (sci alpino)» invece di «Sci alpino · Slalom maschile». */
+function proseTitle(e: SportEvent): string {
+  const h = headTitle(e);
+  // «Mondiale per club maschile · Finale» → «Mondiale per club maschile – finale»
+  const title = e.title.replace(/ · (\p{Lu})(?=\p{Ll})/u, (_, c: string) => ` – ${c.toLowerCase()}`);
+  if (h === e.title) return title;
+  const what = h.slice(0, h.length - e.title.length - 3);
+  return `${title} (${what === sportOf(e.sportId).name ? what.toLowerCase() : what})`;
+}
+
 /** Titolo e testo "La giornata", generati dagli eventi scelti. */
 export function describeDay(
   key: string,
@@ -105,13 +115,14 @@ export function describeDay(
   );
   if (timed.length > 1) {
     parts.push(
-      `Si comincia alle ${timeLabel(first)} con ${first.title}${first.id === last.id ? "" : ` e si chiude alle ${timeLabel(last)} con ${last.title}`}.`,
+      `Si comincia alle ${timeLabel(first)} con ${proseTitle(first)}${first.id === last.id ? "" : ` e si chiude alle ${timeLabel(last)} con ${proseTitle(last)}`}.`,
     );
     if (top.id !== first.id && top.id !== last.id)
-      parts.push(`Il momento clou: ${top.title} ${top.timeTbd ? "(orario da definire)" : `alle ${timeLabel(top)}`}.`);
+      parts.push(`Il momento clou: ${proseTitle(top)}${top.timeTbd ? ", orario da definire" : ` alle ${timeLabel(top)}`}.`);
   }
-  if (italians && sports.length > 1)
-    parts.push(italians === mine.length ? "Italiani in gara in tutti." : `Italiani in gara in ${italians === 1 ? "un evento" : `${italians} eventi`} su ${mine.length}.`);
+  // «italiani in tutti» non aggiunge niente (c'è già il contatore qui sotto): conta solo se è una parte
+  if (italians && italians < mine.length && sports.length > 1)
+    parts.push(`Italiani in gara in ${italians === 1 ? "un evento" : `${italians} eventi`} su ${mine.length}.`);
   // il testo di una gara finita può contenere il risultato: col no-spoiler resta fuori
   const spoiler = p.noSpoiler && !p.revealed.includes(top.id) && statusOf(top, now ?? Date.now()) === "finished";
   if (top.description && mine.length === 1 && !spoiler) parts.push(top.description);
@@ -120,8 +131,14 @@ export function describeDay(
     const live = mine.filter((e) => statusOf(e, now) === "live");
     const next = mine.find((e) => statusOf(e, now) === "upcoming" && !e.timeTbd);
     const started = mine.some((e) => statusOf(e, now) !== "upcoming");
-    if (live.length) parts.push(`In corso adesso: ${list(live.slice(0, 2).map((e) => e.title))}${live.length > 2 ? ` e altri ${live.length - 2}` : ""}.`);
-    else if (started && next) parts.push(`Il prossimo: ${next.title} alle ${timeLabel(next)}.`);
+    if (live.length) parts.push(
+        `In corso adesso: ${
+          live.length <= 2
+            ? list(live.map(proseTitle))
+            : `${live.slice(0, 2).map(proseTitle).join(", ")} e ${live.length === 3 ? "un altro" : `altri ${live.length - 2}`}`
+        }.`,
+      );
+    else if (started && next) parts.push(`Il prossimo: ${proseTitle(next)} alle ${timeLabel(next)}.`);
     else if (started && !mine.some((e) => statusOf(e, now) !== "finished")) parts.push("Per oggi è tutto: risultati e programma restano qui sotto.");
   }
   return { headline, text: parts.join(" ") };
