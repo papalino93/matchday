@@ -8,7 +8,7 @@ import { usePrefs } from "@/lib/store";
 import { useNow } from "@/lib/clock";
 import { addDays, dayKey, isValidDayKey, longDate, monthName, weekday } from "@/lib/time";
 import { matchReason } from "@/lib/prefs";
-import { eventsOfDay } from "@/data/events";
+import { COVERAGE, eventsOfDay } from "@/data/events";
 import { sportOf } from "@/data/sports";
 import { EventList, ViewSwitch } from "@/components/event-views";
 import { EmptyState } from "@/components/ui";
@@ -47,6 +47,8 @@ export function CalendarView() {
   const selEvents = mineOf(selected);
   const [y, m] = month.split("-").map(Number);
   const link = (d: string, mo = month) => `/calendario?m=${mo}&d=${d}`;
+  /** Giorni senza dati: prima dell'inizio o dopo l'ultimo aggiornamento del calendario. */
+  const uncovered = (k: string) => (!!COVERAGE.from && k < COVERAGE.from) || (!!COVERAGE.to && k > COVERAGE.to);
 
   return (
     <div className="pt-6">
@@ -61,7 +63,7 @@ export function CalendarView() {
           <Link href={link(`${shiftMonth(month, 1)}-01`, shiftMonth(month, 1))} scroll={false} aria-label="Mese successivo" className="size-10 rounded-full border border-line grid place-items-center hover:bg-fg/5">→</Link>
         </div>
       </div>
-      <DataNotice day={`${month}-28`} />
+      <DataNotice day={COVERAGE.from && first < COVERAGE.from ? first : `${month}-28`} />
 
       <div className="grid lg:grid-cols-[1.25fr_1fr] gap-6 mt-6 items-start">
         <div className="rounded-3xl border border-line bg-navy-900 p-2 sm:p-4">
@@ -75,6 +77,7 @@ export function CalendarView() {
               const sports = [...new Set(ev.map((e) => e.sportId))];
               const on = k === selected;
               const isToday = k === today;
+              const off = uncovered(k);
               return (
                 <Link
                   key={k}
@@ -84,13 +87,15 @@ export function CalendarView() {
                   className={`relative min-h-[64px] sm:min-h-[92px] rounded-xl sm:rounded-2xl p-1.5 sm:p-2 flex flex-col border transition-colors ${
                     on
                       ? "bg-gradient-to-br from-claret-hi to-claret border-transparent text-white on-color"
-                      : inMonth
-                        ? "border-line hover:border-line-strong bg-fg/[0.02]"
-                        : "border-transparent opacity-70"
+                      : !inMonth
+                        ? "border-transparent opacity-70"
+                        : off
+                          ? "border-dashed border-line text-muted hover:border-line-strong"
+                          : "border-line hover:border-line-strong bg-fg/[0.02]"
                   }`}
                 >
                   <span className="sr-only">
-                    {longDate(k)}{isToday ? " (oggi)" : ""}: {ev.length ? `${ev.length} ${ev.length === 1 ? "evento" : "eventi"}` : "nessun evento"}
+                    {longDate(k)}{isToday ? " (oggi)" : ""}: {ev.length ? `${ev.length} ${ev.length === 1 ? "evento" : "eventi"}` : off ? "fuori dal calendario di matchday" : "nessun evento"}
                   </span>
                   <span className="flex items-start justify-between gap-0.5" aria-hidden>
                     <span className={`font-display font-extrabold text-sm sm:text-base leading-none pt-0.5 ${isToday && !on ? "text-gold-tx" : ""}`}>
@@ -130,7 +135,7 @@ export function CalendarView() {
               <EventList events={selEvents} prefs={prefs} now={now} />
             </>
           ) : (
-            <EmptyState title="Nessun tuo evento in questo giorno.">
+            <EmptyState title={uncovered(selected) ? "Giorno fuori dal calendario di matchday." : "Nessun tuo evento in questo giorno."}>
               {eventsOfDay(selected).length > 0 && (
                 <Link href={selected === today ? "/" : `/?d=${selected}`} className="underline">
                   Ci sono {eventsOfDay(selected).length} altri eventi: guardali →
