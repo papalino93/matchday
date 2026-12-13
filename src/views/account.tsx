@@ -68,6 +68,8 @@ function TelegramButton({ label = "Accedi con Telegram" }: { botId?: string | nu
   const [link, setLink] = useState<{ token: string; url: string } | null>(resumed);
   const [state, setState] = useState<"idle" | "waiting" | "error" | "elsewhere">(resumed ? "waiting" : "idle");
   const [reload, setReload] = useState(0);
+  // se il link non si riesce a preparare il pulsante non deve restare grigio senza spiegazioni
+  const [loadError, setLoadError] = useState<"busy" | "down" | null>(null);
 
   // prepara il link appena il pulsante è visibile (così il tocco apre Telegram subito)
   useEffect(() => {
@@ -75,7 +77,11 @@ function TelegramButton({ label = "Accedi con Telegram" }: { botId?: string | nu
     let alive = true;
     const load = () =>
       api<{ token?: string; url?: string }>("/api/auth/telegram-bot", "POST", {}).then((r) => {
-        if (alive && r.ok && r.data.token && r.data.url) setLink({ token: r.data.token, url: r.data.url });
+        if (!alive) return;
+        if (r.ok && r.data.token && r.data.url) {
+          setLink({ token: r.data.token, url: r.data.url });
+          setLoadError(null);
+        } else setLoadError(r.status === 429 ? "busy" : "down");
       });
     load();
     const t = setInterval(load, 9 * 60000); // il codice dura 10 minuti
@@ -147,6 +153,14 @@ function TelegramButton({ label = "Accedi con Telegram" }: { botId?: string | nu
         <TelegramIcon />
         {label}
       </a>
+      {!link && loadError && (
+        <p role="alert" className="text-sm text-muted">
+          {loadError === "busy"
+            ? "Troppi tentativi da questa rete: riprova tra qualche minuto, oppure entra con il codice via email."
+            : "Telegram non risponde in questo momento: riprova tra poco, oppure entra con il codice via email."}{" "}
+          <button type="button" className="underline font-semibold text-fg" onClick={() => setReload((n) => n + 1)}>Riprova</button>
+        </p>
+      )}
       {state === "error" && <p role="alert" className="text-sm text-danger">Il collegamento è scaduto: tocca di nuovo il pulsante.</p>}
       {state === "elsewhere" && <p role="alert" className="text-sm text-danger">Questo Telegram è già collegato a un altro account matchday.</p>}
     </div>

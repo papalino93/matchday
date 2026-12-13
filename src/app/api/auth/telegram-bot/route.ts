@@ -14,7 +14,7 @@ export async function POST(req: Request) {
   const db = sql();
 
   if (typeof body.token !== "string") {
-    if (!(await rateLimit(`botlogin-ip:${clientIp(req)}`, 20, 3600)))
+    if (!(await rateLimit(`botlogin-ip:${clientIp(req)}`, 60, 3600)))
       return NextResponse.json({ error: "too_many" }, { status: 429 });
     const me = await currentUser();
     const token = newToken().slice(0, 32); // il parametro start accetta fino a 64 caratteri [A-Za-z0-9_-]
