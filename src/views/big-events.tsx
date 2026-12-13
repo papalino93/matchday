@@ -198,7 +198,7 @@ export function BigEventView() {
   if (!b)
     return (
       <div className="pt-10">
-        <EmptyState title="Evento non trovato">
+        <EmptyState title="Evento non trovato" heading>
           Forse è già concluso. <Link href="/grandi-eventi" className="underline">Vedi tutti i grandi eventi</Link>.
         </EmptyState>
       </div>

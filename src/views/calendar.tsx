@@ -34,7 +34,7 @@ export function CalendarView() {
   const qd = params.get("d");
   const selected = isValidDayKey(qd) ? qd : today;
   const qm = params.get("m");
-  const month = qm && /^\d{4}-\d{2}$/.test(qm) ? qm : monthKey(selected);
+  const month = qm && /^\d{4}-(0[1-9]|1[0-2])$/.test(qm) ? qm : monthKey(selected);
 
   const first = `${month}-01`;
   const lead = (weekday(first) + 6) % 7; // lunedì = 0

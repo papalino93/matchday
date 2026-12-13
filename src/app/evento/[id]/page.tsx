@@ -12,7 +12,7 @@ import { headTitle } from "@/lib/describe";
 export async function generateMetadata({ params }: PageProps<"/evento/[id]">): Promise<Metadata> {
   const { id } = await params;
   const e = eventById(decodeURIComponent(id));
-  if (!e) return { title: "Evento", robots: { index: false } };
+  if (!e) return { title: "Evento non trovato", robots: { index: false } };
   const c = competitionOf(e.competitionId);
   const when = `${longDate(dayKey(new Date(e.start)))}${e.timeTbd ? "" : `, ore ${timeLabel(e)}`}`;
   const tv = e.tv.length ? ` In TV: ${e.tv.map((t) => t.name).join(", ")}.` : "";

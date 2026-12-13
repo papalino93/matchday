@@ -58,8 +58,8 @@ export function EventView() {
   if (!e)
     return (
       <div className="pt-10">
-        <EmptyState title="Evento non trovato.">
-          Potrebbe essere stato spostato o rimosso dal calendario. <Link href="/" className="underline">Torna a Oggi</Link>
+        <EmptyState title="Evento non trovato" heading>
+          Potrebbe essere stato spostato o rimosso dal calendario. <Link href="/" className="underline">Torna a Oggi</Link>.
         </EmptyState>
       </div>
     );

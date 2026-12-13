@@ -4,18 +4,22 @@ import Link from "next/link";
 import { COVERAGE } from "@/data/events";
 import { longDate } from "@/lib/time";
 
+/** «domenica 12 dicembre», con l'anno se il giorno guardato è in un altro anno. */
+const withYear = (k: string, day: string) =>
+  `${longDate(k).toLowerCase()}${k.slice(0, 4) === day.slice(0, 4) ? "" : ` ${k.slice(0, 4)}`}`;
+
 export function DataNotice({ day }: { day?: string }) {
   if (day && COVERAGE.from && day < COVERAGE.from)
     return (
       <p role="note" className="text-xs text-muted bg-fg/[0.04] border border-line rounded-xl px-3 py-2 mt-4">
-        Il calendario di matchday parte da {longDate(COVERAGE.from).toLowerCase()}: per i giorni precedenti non abbiamo
+        Il calendario di matchday parte da {withYear(COVERAGE.from, day)}: per i giorni precedenti non abbiamo
         eventi.
       </p>
     );
   if (day && COVERAGE.to && day > COVERAGE.to)
     return (
       <p role="note" className="text-xs text-muted bg-fg/[0.04] border border-line rounded-xl px-3 py-2 mt-4">
-        Il calendario è aggiornato fino a {longDate(COVERAGE.to).toLowerCase()}: gli eventi successivi compariranno con
+        Il calendario è aggiornato fino a {withYear(COVERAGE.to, day)}: gli eventi successivi compariranno con
         i prossimi aggiornamenti.
       </p>
     );

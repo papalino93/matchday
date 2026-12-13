@@ -205,10 +205,12 @@ export function SectionTitle({ children, count, action }: { children: ReactNode;
   );
 }
 
-export function EmptyState({ title, children }: { title: string; children?: ReactNode }) {
+export function EmptyState({ title, children, heading }: { title: string; children?: ReactNode; heading?: boolean }) {
+  // `heading`: è il contenuto principale della pagina (es. «Evento non trovato»), quindi fa da h1
+  const Title = heading ? "h1" : "p";
   return (
     <div className="rounded-[var(--radius-card)] border border-dashed border-line-strong p-8 text-center">
-      <p className="font-display font-bold text-lg">{title}</p>
+      <Title className="font-display font-bold text-lg">{title}</Title>
       {children && <div className="text-sm text-muted mt-2 max-w-md mx-auto">{children}</div>}
     </div>
   );
