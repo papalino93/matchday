@@ -197,7 +197,10 @@ export function EventView() {
         </section>
         <section className="rounded-2xl border border-line bg-navy-900 p-5">
           <h2 className="tag text-gold-tx mb-3">{e.homeId && e.awayId ? "Dove si gioca" : "Dove"}</h2>
-          <p className="font-semibold">{e.venue ?? e.phase ?? "Sede non indicata"}</p>
+          <p className="font-semibold">
+            {/* senza stadio una partita dice almeno chi gioca in casa; la fase («8ª giornata») non è un luogo */}
+            {e.venue ?? (e.homeId && e.awayId ? `In casa: ${TEAM_BY_ID[e.homeId]?.name ?? e.title.split(" – ")[0]}` : e.phase) ?? "Sede non indicata"}
+          </p>
           <p className="text-sm text-muted mt-1">Orario in ora italiana.</p>
         </section>
       </div>

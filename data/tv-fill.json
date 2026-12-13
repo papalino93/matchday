@@ -13,7 +13,7 @@
     "url": "https://www.sportcal.com/newsletters/dazn-keeps-cev-champions-league-rights-in-italy-adds-european-champs"
    },
    "from": "2026-12-13",
-   "to": "2027-01-10"
+   "to": "2027-05-31"
   },
   "nba": {
    "tv": [
@@ -63,7 +63,7 @@
     "url": "https://www.calcioefinanza.it/2023/11/24/sky-diritti-tv-tennis-2028-atp-wta/"
    },
    "from": "2026-12-13",
-   "to": "2027-01-10"
+   "to": "2027-12-31"
   },
   "premier-padel": {
    "tv": [
@@ -224,7 +224,416 @@
    },
    "from": "2026-12-13",
    "to": "2027-01-10"
+  },
+  "europa-league": {
+   "tv": [
+    {
+     "name": "Sky Sport",
+     "free": false
+    },
+    {
+     "name": "NOW",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Calcio e Finanza (20/06/2026) – dove vedremo il calcio nel 2026/27: Europa League e Conference League tutte su Sky",
+    "url": "https://www.calcioefinanza.it/2026/06/20/partite-in-tv-2026-2027-dove-vederle/"
+   },
+   "from": "2026-12-13",
+   "to": "2027-05-31"
+  },
+  "conference-league": {
+   "tv": [
+    {
+     "name": "Sky Sport",
+     "free": false
+    },
+    {
+     "name": "NOW",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Calcio e Finanza (20/06/2026) – dove vedremo il calcio nel 2026/27: Europa League e Conference League tutte su Sky",
+    "url": "https://www.calcioefinanza.it/2026/06/20/partite-in-tv-2026-2027-dove-vederle/"
+   },
+   "from": "2026-12-13",
+   "to": "2027-06-05"
+  },
+  "masters-1000": {
+   "tv": [
+    {
+     "name": "Sky Sport",
+     "free": false
+    },
+    {
+     "name": "NOW",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Calcio e Finanza – Sky, diritti tv ATP e WTA fino al 2028",
+    "url": "https://www.calcioefinanza.it/2023/11/24/sky-diritti-tv-tennis-2028-atp-wta/"
+   },
+   "from": "2026-12-13",
+   "to": "2027-12-31"
+  },
+  "playoff-nfl": {
+   "tv": [
+    {
+     "name": "DAZN",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Calcio e Finanza (18/08/2026) – NFL 2026 su DAZN con il Game Pass, tutte le partite in diretta",
+    "url": "https://calcioefinanza.it/2026/08/18/nfl-game-pass-dazn-super-bowl/"
+   },
+   "from": "2027-01-01",
+   "to": "2027-02-15"
   }
  },
- "byEvent": {}
+ "byEvent": {
+  "2027-02-15--super-bowl-super-bowl-lxi": {
+   "tv": [
+    {
+     "name": "DAZN",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Calcio e Finanza (18/08/2026) – NFL 2026 su DAZN con il Game Pass, tutte le partite in diretta",
+    "url": "https://calcioefinanza.it/2026/08/18/nfl-game-pass-dazn-super-bowl/"
+   }
+  },
+  "2027-01-19--champions-league-aek-atene-roma": {
+   "tv": [
+    {
+     "name": "Sky Sport",
+     "free": false
+    },
+    {
+     "name": "NOW",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Calcio e Finanza (27/08/2026) – Champions 2026/27: Sky tutte le partite tranne la migliore del mercoledì, su Prime Video",
+    "url": "https://www.calcioefinanza.it/2026/08/27/dove-si-vedra-champions-league-2026-2027-tutte-le-informazioni/"
+   }
+  },
+  "2027-01-19--champions-league-inter-liverpool": {
+   "tv": [
+    {
+     "name": "Sky Sport",
+     "free": false
+    },
+    {
+     "name": "NOW",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Calcio e Finanza (27/08/2026) – Champions 2026/27: Sky tutte le partite tranne la migliore del mercoledì, su Prime Video",
+    "url": "https://www.calcioefinanza.it/2026/08/27/dove-si-vedra-champions-league-2026-2027-tutte-le-informazioni/"
+   }
+  },
+  "2027-01-20--champions-league-sabah-napoli": {
+   "tv": [
+    {
+     "name": "Sky Sport o Prime Video",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Calcio e Finanza (27/08/2026) – Champions 2026/27: Sky tutte le partite tranne la migliore del mercoledì, su Prime Video",
+    "url": "https://www.calcioefinanza.it/2026/08/27/dove-si-vedra-champions-league-2026-2027-tutte-le-informazioni/"
+   }
+  },
+  "2027-01-20--champions-league-como-psg": {
+   "tv": [
+    {
+     "name": "Sky Sport o Prime Video",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Calcio e Finanza (27/08/2026) – Champions 2026/27: Sky tutte le partite tranne la migliore del mercoledì, su Prime Video",
+    "url": "https://www.calcioefinanza.it/2026/08/27/dove-si-vedra-champions-league-2026-2027-tutte-le-informazioni/"
+   }
+  },
+  "2027-01-27--champions-league-roma-lilla": {
+   "tv": [
+    {
+     "name": "Sky Sport o Prime Video",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Calcio e Finanza (27/08/2026) – Champions 2026/27: Sky tutte le partite tranne la migliore del mercoledì, su Prime Video",
+    "url": "https://www.calcioefinanza.it/2026/08/27/dove-si-vedra-champions-league-2026-2027-tutte-le-informazioni/"
+   }
+  },
+  "2027-01-27--champions-league-barcellona-como": {
+   "tv": [
+    {
+     "name": "Sky Sport o Prime Video",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Calcio e Finanza (27/08/2026) – Champions 2026/27: Sky tutte le partite tranne la migliore del mercoledì, su Prime Video",
+    "url": "https://www.calcioefinanza.it/2026/08/27/dove-si-vedra-champions-league-2026-2027-tutte-le-informazioni/"
+   }
+  },
+  "2027-01-27--champions-league-napoli-viking": {
+   "tv": [
+    {
+     "name": "Sky Sport o Prime Video",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Calcio e Finanza (27/08/2026) – Champions 2026/27: Sky tutte le partite tranne la migliore del mercoledì, su Prime Video",
+    "url": "https://www.calcioefinanza.it/2026/08/27/dove-si-vedra-champions-league-2026-2027-tutte-le-informazioni/"
+   }
+  },
+  "2027-01-27--champions-league-slovan-bratislava-inter": {
+   "tv": [
+    {
+     "name": "Sky Sport o Prime Video",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Calcio e Finanza (27/08/2026) – Champions 2026/27: Sky tutte le partite tranne la migliore del mercoledì, su Prime Video",
+    "url": "https://www.calcioefinanza.it/2026/08/27/dove-si-vedra-champions-league-2026-2027-tutte-le-informazioni/"
+   }
+  },
+  "2027-02-16--champions-league-champions-league-spareggi-andata": {
+   "tv": [
+    {
+     "name": "Sky Sport",
+     "free": false
+    },
+    {
+     "name": "Prime Video",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Calcio e Finanza (27/08/2026) – Champions 2026/27: Sky tutte le partite tranne la migliore del mercoledì, su Prime Video",
+    "url": "https://www.calcioefinanza.it/2026/08/27/dove-si-vedra-champions-league-2026-2027-tutte-le-informazioni/"
+   }
+  },
+  "2027-02-23--champions-league-champions-league-spareggi-ritorno": {
+   "tv": [
+    {
+     "name": "Sky Sport",
+     "free": false
+    },
+    {
+     "name": "Prime Video",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Calcio e Finanza (27/08/2026) – Champions 2026/27: Sky tutte le partite tranne la migliore del mercoledì, su Prime Video",
+    "url": "https://www.calcioefinanza.it/2026/08/27/dove-si-vedra-champions-league-2026-2027-tutte-le-informazioni/"
+   }
+  },
+  "2027-03-09--champions-league-champions-league-ottavi-di-finale-andata": {
+   "tv": [
+    {
+     "name": "Sky Sport",
+     "free": false
+    },
+    {
+     "name": "Prime Video",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Calcio e Finanza (27/08/2026) – Champions 2026/27: Sky tutte le partite tranne la migliore del mercoledì, su Prime Video",
+    "url": "https://www.calcioefinanza.it/2026/08/27/dove-si-vedra-champions-league-2026-2027-tutte-le-informazioni/"
+   }
+  },
+  "2027-03-16--champions-league-champions-league-ottavi-di-finale-ritorno": {
+   "tv": [
+    {
+     "name": "Sky Sport",
+     "free": false
+    },
+    {
+     "name": "Prime Video",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Calcio e Finanza (27/08/2026) – Champions 2026/27: Sky tutte le partite tranne la migliore del mercoledì, su Prime Video",
+    "url": "https://www.calcioefinanza.it/2026/08/27/dove-si-vedra-champions-league-2026-2027-tutte-le-informazioni/"
+   }
+  },
+  "2027-04-06--champions-league-champions-league-quarti-di-finale-andata": {
+   "tv": [
+    {
+     "name": "Sky Sport",
+     "free": false
+    },
+    {
+     "name": "Prime Video",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Calcio e Finanza (27/08/2026) – Champions 2026/27: Sky tutte le partite tranne la migliore del mercoledì, su Prime Video",
+    "url": "https://www.calcioefinanza.it/2026/08/27/dove-si-vedra-champions-league-2026-2027-tutte-le-informazioni/"
+   }
+  },
+  "2027-04-13--champions-league-champions-league-quarti-di-finale-ritorno": {
+   "tv": [
+    {
+     "name": "Sky Sport",
+     "free": false
+    },
+    {
+     "name": "Prime Video",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Calcio e Finanza (27/08/2026) – Champions 2026/27: Sky tutte le partite tranne la migliore del mercoledì, su Prime Video",
+    "url": "https://www.calcioefinanza.it/2026/08/27/dove-si-vedra-champions-league-2026-2027-tutte-le-informazioni/"
+   }
+  },
+  "2027-04-27--champions-league-champions-league-semifinali-andata": {
+   "tv": [
+    {
+     "name": "Sky Sport",
+     "free": false
+    },
+    {
+     "name": "Prime Video",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Calcio e Finanza (27/08/2026) – Champions 2026/27: Sky tutte le partite tranne la migliore del mercoledì, su Prime Video",
+    "url": "https://www.calcioefinanza.it/2026/08/27/dove-si-vedra-champions-league-2026-2027-tutte-le-informazioni/"
+   }
+  },
+  "2027-05-04--champions-league-champions-league-semifinali-ritorno": {
+   "tv": [
+    {
+     "name": "Sky Sport",
+     "free": false
+    },
+    {
+     "name": "Prime Video",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Calcio e Finanza (27/08/2026) – Champions 2026/27: Sky tutte le partite tranne la migliore del mercoledì, su Prime Video",
+    "url": "https://www.calcioefinanza.it/2026/08/27/dove-si-vedra-champions-league-2026-2027-tutte-le-informazioni/"
+   }
+  },
+  "2027-09-07--champions-league-champions-league-2027-28-1-giornata": {
+   "tv": [
+    {
+     "name": "Sky Sport",
+     "free": false
+    },
+    {
+     "name": "Prime Video",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Sky Sport (20/11/2025) – Champions League 2027-2031 su Sky (184 partite su 203), le altre su Prime Video",
+    "url": "https://sport.sky.it/calcio/champions-league/2025/11/20/champions-league-2027-2031-su-sky"
+   }
+  },
+  "2027-10-12--champions-league-champions-league-2027-28-2-giornata": {
+   "tv": [
+    {
+     "name": "Sky Sport",
+     "free": false
+    },
+    {
+     "name": "Prime Video",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Sky Sport (20/11/2025) – Champions League 2027-2031 su Sky (184 partite su 203), le altre su Prime Video",
+    "url": "https://sport.sky.it/calcio/champions-league/2025/11/20/champions-league-2027-2031-su-sky"
+   }
+  },
+  "2027-10-26--champions-league-champions-league-2027-28-3-giornata": {
+   "tv": [
+    {
+     "name": "Sky Sport",
+     "free": false
+    },
+    {
+     "name": "Prime Video",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Sky Sport (20/11/2025) – Champions League 2027-2031 su Sky (184 partite su 203), le altre su Prime Video",
+    "url": "https://sport.sky.it/calcio/champions-league/2025/11/20/champions-league-2027-2031-su-sky"
+   }
+  },
+  "2027-11-02--champions-league-champions-league-2027-28-4-giornata": {
+   "tv": [
+    {
+     "name": "Sky Sport",
+     "free": false
+    },
+    {
+     "name": "Prime Video",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Sky Sport (20/11/2025) – Champions League 2027-2031 su Sky (184 partite su 203), le altre su Prime Video",
+    "url": "https://sport.sky.it/calcio/champions-league/2025/11/20/champions-league-2027-2031-su-sky"
+   }
+  },
+  "2027-11-23--champions-league-champions-league-2027-28-5-giornata": {
+   "tv": [
+    {
+     "name": "Sky Sport",
+     "free": false
+    },
+    {
+     "name": "Prime Video",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Sky Sport (20/11/2025) – Champions League 2027-2031 su Sky (184 partite su 203), le altre su Prime Video",
+    "url": "https://sport.sky.it/calcio/champions-league/2025/11/20/champions-league-2027-2031-su-sky"
+   }
+  },
+  "2027-12-07--champions-league-champions-league-2027-28-6-giornata": {
+   "tv": [
+    {
+     "name": "Sky Sport",
+     "free": false
+    },
+    {
+     "name": "Prime Video",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Sky Sport (20/11/2025) – Champions League 2027-2031 su Sky (184 partite su 203), le altre su Prime Video",
+    "url": "https://sport.sky.it/calcio/champions-league/2025/11/20/champions-league-2027-2031-su-sky"
+   }
+  }
+ }
 }
