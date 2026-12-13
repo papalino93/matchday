@@ -173,7 +173,7 @@ export function EventCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; now:
           {e.title.replace(" – ", "\u00a0– ").replace(/ (U\d\d|Primavera|Women)\b/g, "\u00a0$1")}
         </Link>
       </h3>
-      {e.description && <p className="text-sm text-ink-soft leading-relaxed line-clamp-3">{e.description}</p>}
+      {e.description && !(st === "finished" && prefs.noSpoiler && !prefs.revealed.includes(e.id)) && <p className="text-sm text-ink-soft leading-relaxed line-clamp-3">{e.description}</p>}
       <div className="flex flex-wrap gap-1.5">
         <Reasons e={e} prefs={prefs} />
         <TvChips e={e} />

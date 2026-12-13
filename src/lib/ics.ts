@@ -1,5 +1,5 @@
 import type { SportEvent } from "./types";
-import { durationMin, eventDetails, eventSummary } from "./events";
+import { durationMin, eventDetails, eventSummary, statusOf } from "./events";
 import { addDays, dayKey } from "./time";
 
 function esc(s: string) {
@@ -56,7 +56,8 @@ export function buildIcs(
         ? [`DTSTART;VALUE=DATE:${dayKey(s).replace(/-/g, "")}`, `DTEND;VALUE=DATE:${addDays(dayKey(s), 1).replace(/-/g, "")}`]
         : [`DTSTART:${fmt(s)}`, `DTEND:${fmt(end)}`]),
       `SUMMARY:${esc(eventSummary(e) + (e.timeTbd ? " (orario da definire)" : ""))}`,
-      `DESCRIPTION:${esc(`${eventDetails(e)}\n\n${url}`)}`,
+      // a gara finita il testo può contenere il risultato: nel calendario niente spoiler
+      `DESCRIPTION:${esc(`${eventDetails(e, statusOf(e, Date.now()) !== "finished")}\n\n${url}`)}`,
       `URL:${url}`,
     );
     if (e.venue) lines.push(`LOCATION:${esc(e.venue)}`);

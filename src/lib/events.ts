@@ -45,11 +45,11 @@ export function eventSummary(e: SportEvent): string {
   return `${sportOf(e.sportId).emoji} ${e.title}`;
 }
 
-export function eventDetails(e: SportEvent): string {
+export function eventDetails(e: SportEvent, withText = true): string {
   const c = competitionOf(e.competitionId);
   const parts = [`${sportOf(e.sportId).name} · ${c.name}${e.phase ? ` · ${e.phase}` : ""}`];
   if (e.tv.length) parts.push(`TV: ${e.tv.map((t) => t.name).join(", ")}`);
-  if (e.description) parts.push(e.description);
+  if (withText && e.description) parts.push(e.description);
   return parts.join("\n");
 }
 
