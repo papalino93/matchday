@@ -77,7 +77,8 @@ export function describeDay(
       text: `Tra i tuoi sport e preferiti ${when} non c'è nulla. In calendario però ${all.length === 1 ? "c'è un evento" : `ci sono ${all.length} eventi`}: ${list(sports)}. ${all.length === 1 ? "Lo trovi" : "Li trovi"} qui sotto.`,
     };
   }
-  const top = pickHighlight(p, mine)!;
+  // come la card in evidenza: a giornata iniziata conta ciò che è in corso o deve ancora iniziare
+  const top = pickHighlight(p, mine, key === today ? now : undefined)!;
   // per "si comincia… si chiude…" contano solo gli eventi con l'orario
   const timed = mine.filter((e) => !e.timeTbd);
   const first = timed[0];
