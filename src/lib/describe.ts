@@ -5,6 +5,7 @@ import { eventTier, isYouthEvent, type Prefs, matchReason } from "./prefs";
 import { longDate } from "./time";
 import { hotReason } from "./hot";
 import { headTitle, statusOf, timeLabel } from "./events";
+import { COVERAGE } from "@/data/events";
 
 const PRIORITY_SPORTS = new Set(["calcio", "tennis", "f1", "motogp", "sci-alpino", "ciclismo"]);
 
@@ -83,6 +84,18 @@ export function describeDay(
 ): { headline: string; text: string } {
   const when = key === today ? "oggi" : longDate(key).toLowerCase();
   if (!all.length) {
+    // giorno senza dati: non è «di riposo», semplicemente il calendario non ci arriva
+    const d = (k: string) => `${longDate(k).toLowerCase()}${k.slice(0, 4) === key.slice(0, 4) ? "" : ` ${k.slice(0, 4)}`}`;
+    if (COVERAGE.from && key < COVERAGE.from)
+      return {
+        headline: "Qui il calendario non arriva.",
+        text: `Il calendario di matchday parte da ${d(COVERAGE.from)}: per ${d(key)} non abbiamo eventi.`,
+      };
+    if (COVERAGE.to && key > COVERAGE.to)
+      return {
+        headline: "Qui il calendario non arriva ancora.",
+        text: `Il calendario è aggiornato fino a ${d(COVERAGE.to)}: gli eventi di ${d(key)} compariranno con i prossimi aggiornamenti.`,
+      };
     return {
       headline: "Giornata di riposo.",
       text: `${longDate(key)} non ci sono eventi in calendario. Un buon momento per sistemare le tue preferenze o guardare cosa arriva nei prossimi giorni.`,

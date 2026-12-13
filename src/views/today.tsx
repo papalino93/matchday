@@ -11,7 +11,7 @@ import { isWomenTeamEvent, isYouthEvent, matchReason, type Prefs } from "@/lib/p
 import type { SportEvent } from "@/lib/types";
 import { statusOf } from "@/lib/events";
 import { describeDay, pickHighlight, weight } from "@/lib/describe";
-import { dayNote, eventsOfDay, type DayNote } from "@/data/events";
+import { COVERAGE, dayNote, eventsOfDay, type DayNote } from "@/data/events";
 import { DayStrip } from "@/components/day-strip";
 import { CompetitionGroup, EventCard, EventList, FeatureCard, groupByCompetition, TimeList, ViewSwitch } from "@/components/event-views";
 import { useViewMode } from "@/lib/view-mode";
@@ -53,10 +53,14 @@ export function TodayView() {
   const cards = topCards(others, prefs);
   const rowsAfter = others.filter((e) => !cards.includes(e));
 
+  // l'anno solo quando il giorno guardato non è in quello corrente
+  const dateY = `${longDate(day)}${day.slice(0, 4) === today.slice(0, 4) ? "" : ` ${day.slice(0, 4)}`}`;
+
   return (
     <div className="pt-5">
       <DayStrip today={today} selected={day} hrefFor={(k) => (k === today ? "/" : `/?d=${k}`)} counts={counts} />
-      <DataNotice day={day} />
+      {/* da configurato, lo dice già il riassunto della giornata */}
+      {!prefs.onboarded && <DataNotice day={day} />}
 
       {!prefs.onboarded ? (
         <div className="mt-6">
@@ -70,7 +74,7 @@ export function TodayView() {
         <div className="relative overflow-hidden rounded-[28px] border border-line p-6 sm:p-8 hero-plain">
           <span aria-hidden className="absolute -right-16 -top-16 size-64 rounded-full border-[40px] border-gold/[0.07]" />
           <p className="tag text-gold-tx relative">
-            {relativeLabel(day, today) === longDate(day) ? longDate(day) : `${relativeLabel(day, today)} · ${longDate(day)}`}
+            {relativeLabel(day, today) === longDate(day) ? dateY : `${relativeLabel(day, today)} · ${dateY}`}
           </p>
           <h1 className="relative text-[28px] sm:text-4xl lg:text-[42px] font-black leading-[1.07] tracking-tight mt-3 mb-4 text-balance">
             {story.headline}
@@ -189,7 +193,7 @@ export function TodayView() {
         </>
       )}
 
-      {!all.length && <NextUp from={day} today={today} prefs={prefs} />}
+      {!all.length && !(COVERAGE.to && day > COVERAGE.to) && <NextUp from={day} today={today} prefs={prefs} />}
     </div>
   );
 }
@@ -243,7 +247,7 @@ function NextUp({ from, today, prefs }: { from: string; today: string; prefs: Pr
     <Link href={next.day === today ? "/" : `/?d=${next.day}`}
       className="mt-8 flex items-center justify-between gap-4 rounded-[var(--radius-card)] border border-line bg-navy-900 p-5 hover:border-line-strong transition-colors">
       <span className="min-w-0">
-        <span className="tag text-gold-tx block">Il prossimo per te · {label === longDate(next.day) ? longDate(next.day) : `${label}, ${longDate(next.day)}`}</span>
+        <span className="tag text-gold-tx block">Il prossimo per te · {label === longDate(next.day) || next.day < today ? longDate(next.day) : `${label}, ${longDate(next.day)}`}</span>
         <b className="font-display text-lg block mt-1 truncate">{next.e.title}</b>
         <span className="text-sm text-muted">{next.count === 1 ? "1 evento per te" : `${next.count} eventi per te`}</span>
       </span>
