@@ -93,3 +93,8 @@ export const SPORT_BY_ID: Record<string, Sport> = Object.fromEntries(
 export function sportOf(id: string): Sport {
   return SPORT_BY_ID[id] ?? { id, name: id, emoji: "🏅", group: "altri" };
 }
+
+/** Il nome dello sport dentro una frase: «sci alpino», ma «MotoGP» resta com'è. */
+export function sportInText(name: string): string {
+  return /\p{Lu}/u.test(name.slice(1)) ? name : name.toLowerCase();
+}

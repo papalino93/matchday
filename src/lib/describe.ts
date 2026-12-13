@@ -1,5 +1,5 @@
 import type { SportEvent } from "./types";
-import { sportOf } from "@/data/sports";
+import { sportInText, sportOf } from "@/data/sports";
 import { competitionOf } from "@/data/competitions";
 import { eventTier, isYouthEvent, type Prefs, matchReason } from "./prefs";
 import { longDate } from "./time";
@@ -50,7 +50,7 @@ function list(items: string[]): string {
 }
 
 const sportPhrase = (e: SportEvent) => {
-  const s = sportOf(e.sportId).name.toLowerCase();
+  const s = sportInText(sportOf(e.sportId).name);
   return `${s} (${competitionOf(e.competitionId).short ?? competitionOf(e.competitionId).name})`;
 };
 
@@ -59,11 +59,11 @@ export { headTitle } from "./events";
 /** Il titolo in una frase: «Slalom maschile (sci alpino)» invece di «Sci alpino · Slalom maschile». */
 function proseTitle(e: SportEvent): string {
   const h = headTitle(e);
-  // «Mondiale per club maschile · Finale» → «Mondiale per club maschile – finale»
-  const title = e.title.replace(/ · (\p{Lu})(?=\p{Ll})/u, (_, c: string) => ` – ${c.toLowerCase()}`);
+  // in una frase il «·» stona: «MotoGP · Gran Premio del Qatar · Gara» → «MotoGP – Gran Premio del Qatar – Gara»
+  const title = e.title.replaceAll(" · ", " – ");
   if (h === e.title) return title;
   const what = h.slice(0, h.length - e.title.length - 3);
-  return `${title} (${what === sportOf(e.sportId).name ? what.toLowerCase() : what})`;
+  return `${title} (${what === sportOf(e.sportId).name ? sportInText(what) : what})`;
 }
 
 /** Titolo e testo "La giornata", generati dagli eventi scelti. */
@@ -83,7 +83,7 @@ export function describeDay(
     };
   }
   if (!mine.length) {
-    const sports = [...new Set(all.map((e) => sportOf(e.sportId).name.toLowerCase()))].slice(0, 4);
+    const sports = [...new Set(all.map((e) => sportInText(sportOf(e.sportId).name)))].slice(0, 4);
     return {
       headline: "Niente di tuo, ma lo sport non si ferma.",
       text: `Tra i tuoi sport e preferiti ${when} non c'è nulla. In calendario però ${all.length === 1 ? "c'è un evento" : `ci sono ${all.length} eventi`}: ${list(sports)}. ${all.length === 1 ? "Lo trovi" : "Li trovi"} qui sotto.`,
@@ -95,7 +95,7 @@ export function describeDay(
   const timed = mine.filter((e) => !e.timeTbd);
   const first = timed[0];
   const last = timed[timed.length - 1];
-  const sports = [...new Set(mine.map((e) => sportOf(e.sportId).name.toLowerCase()))];
+  const sports = [...new Set(mine.map((e) => sportInText(sportOf(e.sportId).name)))];
   const italians = mine.filter((e) => e.italians).length;
 
   const headline =

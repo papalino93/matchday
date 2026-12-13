@@ -92,7 +92,7 @@ export function FeatureCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; no
     >
       <div className="flex items-center justify-between gap-3">
         <span className="tag flex flex-wrap items-center gap-x-2 gap-y-1 min-w-0">
-          {st === "live" ? <LiveBadge /> : st === "finished" ? "Concluso" : "In evidenza"} · {competitionShort(e.competitionId)}{e.phase && e.phase.length <= 24 ? ` · ${e.phase}` : ""}
+          {st === "live" ? <LiveBadge /> : st === "finished" ? "Concluso" : "In evidenza"} · {competitionShort(e.competitionId)}{e.phase && e.phase.length <= 24 && !e.title.toLowerCase().includes(e.phase.toLowerCase()) ? ` · ${e.phase}` : ""}
         </span>
         {matchReason(prefs, e) === "team" || matchReason(prefs, e) === "athlete" ? <span className="tag text-gold-tx shrink-0">♥ Preferito</span> : <TierBadge tier={eventTier(e)} name={comp.name} className="text-xs shrink-0" />}
       </div>

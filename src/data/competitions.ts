@@ -1,5 +1,5 @@
 import type { Competition, Tier } from "@/lib/types";
-import { SPORTS } from "./sports";
+import { SPORTS, sportInText } from "./sports";
 import real from "../../data/catalog.json";
 
 const c = (id: string, name: string, sportId: string | null, tier: Tier, short?: string): Competition => ({
@@ -93,8 +93,8 @@ const CURATED: Competition[] = [
 /** Mondiali ed Europei generati per ogni sport (fascia ★★★). */
 const NO_CHAMPIONSHIPS = new Set(["f1", "motogp", "superbike", "football-americano", "multisport", "rally-raid"]);
 const GENERATED: Competition[] = SPORTS.filter((s) => !NO_CHAMPIONSHIPS.has(s.id)).flatMap((s) => [
-  c(`mondiali-${s.id}`, `Mondiali di ${s.name.toLowerCase()}`, s.id, 3, "Mondiali"),
-  c(`europei-${s.id}`, `Europei di ${s.name.toLowerCase()}`, s.id, 3, "Europei"),
+  c(`mondiali-${s.id}`, `Mondiali di ${sportInText(s.name)}`, s.id, 3, "Mondiali"),
+  c(`europei-${s.id}`, `Europei di ${sportInText(s.name)}`, s.id, 3, "Europei"),
 ]);
 
 const known = new Set([...CURATED, ...GENERATED].map((x) => x.id));
@@ -122,5 +122,5 @@ export function competitionShort(id: string): string {
   const c = competitionOf(id);
   if (c.short !== "CdM") return c.short ?? c.name;
   const sport = SPORTS.find((s) => s.id === c.sportId);
-  return sport ? `CdM ${sport.name.toLowerCase()}` : c.name;
+  return sport ? `CdM ${sportInText(sport.name)}` : c.name;
 }

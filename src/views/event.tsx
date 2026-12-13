@@ -13,7 +13,7 @@ import { eventTier, isItalyNational, matchReason, sportPref, type SportPref } fr
 import { athletesOf, dateNote, googleCalendarUrl, statusOf, timeLabel } from "@/lib/events";
 import { buildIcs } from "@/lib/ics";
 import { eventById } from "@/data/events";
-import { sportOf } from "@/data/sports";
+import { sportInText, sportOf } from "@/data/sports";
 import { competitionOf } from "@/data/competitions";
 import { TEAM_BY_ID } from "@/data/entities";
 import { BellButton, Chip, EmptyState, LiveBadge, Result, SportIcon, TierBadge, TvIcon } from "@/components/ui";
@@ -276,7 +276,7 @@ export function EventView() {
               🙈 Nascondi {comp.name}
             </button>
             <button type="button" className="rounded-full border border-line px-3.5 py-2 text-[13px] font-semibold text-ink-soft hover:bg-fg/5"
-              onClick={() => { setPrevSport(prefs.sports[e.sportId] ?? null); update((p) => ({ ...p, sports: { ...p.sports, [e.sportId]: { ...sportPref(p, e.sportId), level: "never" } } })); showToast(`Non vedrai più eventi di ${sport.name.toLowerCase()} (lo riattivi in Preferenze).`); }}>
+              onClick={() => { setPrevSport(prefs.sports[e.sportId] ?? null); update((p) => ({ ...p, sports: { ...p.sports, [e.sportId]: { ...sportPref(p, e.sportId), level: "never" } } })); showToast(`Non vedrai più eventi di ${sportInText(sport.name)} (lo riattivi in Preferenze).`); }}>
               Nascondi tutto lo sport: {sport.name}
             </button>
           </div>
