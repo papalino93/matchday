@@ -141,6 +141,7 @@ export function FeatureCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; no
 /** Card editoriale. */
 export function EventCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; now: number }) {
   const st = statusOf(e, now);
+  const marks = e.homeId && e.awayId && hasMark(e.homeId) && hasMark(e.awayId) ? [e.homeId, e.awayId] : null;
   const comp = competitionOf(e.competitionId);
   const big = eventTier(e) >= 2;
   return (
@@ -162,6 +163,12 @@ export function EventCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; now:
       </div>
       <h3 className="text-lg font-extrabold leading-snug">
         <Link href={href(e)} className="after:absolute after:inset-0 after:rounded-[var(--radius-card)]">
+          {marks && (
+            <span className="inline-flex -space-x-1 align-[-3px] mr-2" aria-hidden>
+              <TeamDot id={marks[0]} className="size-5" />
+              <TeamDot id={marks[1]} className="size-5" />
+            </span>
+          )}
           {e.title}
         </Link>
       </h3>
@@ -171,10 +178,10 @@ export function EventCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; now:
         <TvChips e={e} />
       </div>
       <div className="mt-auto flex items-center justify-between gap-3 border-t border-line pt-3 text-xs text-muted">
-        <span className="truncate flex items-center gap-2">
+        <span className="truncate flex items-center gap-1.5">
           {st === "live" && <LiveBadge />}
-          {st === "finished" && !e.result && "Concluso"}
-          {st !== "live" && (e.venue ?? e.phase ?? "")}
+          {st === "finished" && !e.result && <span className="shrink-0">Concluso{e.venue || e.phase ? " ·" : ""}</span>}
+          {st !== "live" && <span className="truncate">{e.venue ?? e.phase ?? ""}</span>}
         </span>
         <span className="relative z-10 flex items-center gap-2">
           {!isLongResult(e) && <Result e={e} now={now} />}
