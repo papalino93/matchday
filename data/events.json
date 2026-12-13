@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T00:12:24.901Z",
+ "generatedAt": "2026-12-13T01:01:16.972Z",
  "from": "2026-12-12",
  "to": "2027-12-12",
  "days": {},
@@ -1815,10 +1815,6 @@
   {
    "label": "World Aquatics – sedi Budapest 2027",
    "url": "https://www.worldaquatics.com/news/4420368/mvm-dome-and-duna-arena-confirmed-as-main-venues-for-world-aquatics-championships-budapest-2027"
-  },
-  {
-   "label": "Wikipedia – Mondiali di nuoto Budapest 2027",
-   "url": "https://en.wikipedia.org/wiki/2027_World_Aquatics_Championships"
   },
   {
    "label": "Hedgehog Cycling – Tour de France 2027, tutte le tappe",
@@ -36609,24 +36605,6 @@
    ]
   },
   {
-   "id": "2027-06-26--mondiali-pallanuoto-mondiali-di-pallanuoto-2027-inizio-dei-tornei",
-   "sportId": "pallanuoto",
-   "competitionId": "mondiali-pallanuoto",
-   "start": "2027-06-26T10:00:00.000Z",
-   "title": "Mondiali di pallanuoto 2027: inizio dei tornei",
-   "phase": "Fase a gironi",
-   "italians": true,
-   "italyNational": true,
-   "timeTbd": true,
-   "venue": "MVM Dome, Budapest",
-   "tv": [],
-   "description": "Ai Mondiali di Budapest scattano i tornei maschile e femminile di pallanuoto alla MVM Dome (26 giugno-9 luglio).",
-   "laQual": "Le prime 2 non ancora qualificate vanno a LA 2028 (uomini e donne)",
-   "src": [
-    453
-   ]
-  },
-  {
    "id": "2027-06-26--mondiale-calcio-femminile-italia-venezuela-o-sudafrica",
    "sportId": "calcio",
    "competitionId": "mondiale-calcio-femminile",
@@ -36792,8 +36770,8 @@
    "tv": [],
    "description": "Grand Départ di venerdì dalla Scozia, tappa adatta ai velocisti con la sola côte de Melrose: in palio la prima maglia gialla.",
    "src": [
-    454,
-    455
+    453,
+    454
    ]
   },
   {
@@ -37018,8 +36996,8 @@
    "description": "Primi Mondiali di taekwondo in Asia centrale. Date indicative (7-13 luglio secondo i calendari di settore), non ancora pubblicate da World Taekwondo.",
    "laQual": "Punti di grado massimo (14) per il ranking olimpico che qualifica a LA 2028",
    "src": [
-    456,
-    457
+    455,
+    456
    ]
   },
   {
@@ -37072,8 +37050,8 @@
    "tv": [],
    "description": "Prima cronometro individuale, 38 km quasi piatti nella Valle della Loira.",
    "src": [
-    454,
-    455
+    453,
+    454
    ]
   },
   {
@@ -37125,25 +37103,6 @@
    "description": "Tappa di Coppa del Mondo (9-11 luglio).",
    "src": [
     398
-   ]
-  },
-  {
-   "id": "2027-07-09--mondiali-pallanuoto-mondiali-di-pallanuoto-2027-ultima-giornata",
-   "sportId": "pallanuoto",
-   "competitionId": "mondiali-pallanuoto",
-   "start": "2027-07-09T10:00:00.000Z",
-   "title": "Mondiali di pallanuoto 2027: ultima giornata",
-   "phase": "Finali",
-   "italians": true,
-   "italyNational": true,
-   "timeTbd": true,
-   "dateApprox": true,
-   "venue": "MVM Dome, Budapest",
-   "tv": [],
-   "description": "Giornata conclusiva del torneo di pallanuoto dei Mondiali di Budapest; programma delle finali non ancora dettagliato.",
-   "laQual": "Le prime 2 non ancora qualificate vanno a LA 2028 (uomini e donne)",
-   "src": [
-    453
    ]
   },
   {
@@ -37296,7 +37255,7 @@
    "description": "Prima regata del Match tra il defender Emirates Team New Zealand e il vincitore della Louis Vuitton Cup, al meglio delle 13 regate (vince chi arriva a 7).",
    "src": [
     427,
-    458
+    457
    ]
   },
   {
@@ -37340,8 +37299,8 @@
    "tv": [],
    "description": "Primo arrivo in salita nel Giura sul Grand Colombier, alla vigilia del riposo di Annecy.",
    "src": [
-    454,
-    455
+    453,
+    454
    ]
   },
   {
@@ -37501,8 +37460,8 @@
    "tv": [],
    "description": "Wrigley Field ospita la partita delle stelle per la quarta volta, record tra gli stadi in attività; il giorno prima c'è l'Home Run Derby. In Italia si gioca nella notte tra il 13 e il 14 luglio, ma la stagione 2027 è a rischio per lo scontro sul contratto collettivo.",
    "src": [
-    459,
-    460
+    458,
+    459
    ]
   },
   {
@@ -37518,8 +37477,8 @@
    "tv": [],
    "description": "Tappa alpina del 14 luglio con il primo arrivo della storia a Les Saisies.",
    "src": [
-    454,
-    455
+    453,
+    454
    ]
   },
   {
@@ -37536,8 +37495,8 @@
    "description": "Mondiali BWF (14-25 luglio), per la prima volta con formula olimpica: fase a gironi e poi eliminazione diretta in tutte e cinque le specialità.",
    "laQual": "Punti per il ranking olimpico BWF (finestra dal 3 maggio 2027)",
    "src": [
-    461,
-    462
+    460,
+    461
    ]
   },
   {
@@ -37587,8 +37546,8 @@
    "tv": [],
    "description": "Arrivo sulla Côte de la Croix-Neuve a Mende, frazione di media montagna.",
    "src": [
-    454,
-    455
+    453,
+    454
    ]
   },
   {
@@ -37745,7 +37704,7 @@
    "description": "Ultima giornata prevista del Match (la conclusione dipende dal punteggio).",
    "src": [
     427,
-    458
+    457
    ]
   },
   {
@@ -37761,8 +37720,8 @@
    "tv": [],
    "description": "Seconda cronometro individuale (33 km) dopo l'ultimo giorno di riposo: 71 km di crono in totale, record dal 2012.",
    "src": [
-    454,
-    455
+    453,
+    454
    ]
   },
   {
@@ -37825,8 +37784,8 @@
    "tv": [],
    "description": "Tappa regina pirenaica: Tourmalet e Col du Portet abbinati per la prima volta, con Soulor e Hourquette d'Ancizan.",
    "src": [
-    454,
-    455
+    453,
+    454
    ]
   },
   {
@@ -37860,8 +37819,8 @@
    "tv": [],
    "description": "Ultima tappa di montagna con il Col de Marie Blanque prima dell'arrivo a Laruns.",
    "src": [
-    454,
-    455
+    453,
+    454
    ]
   },
   {
@@ -37896,8 +37855,8 @@
    "description": "Si aprono i Giochi Panamericani di Lima (23 luglio-8 agosto, date spostate di una settimana): in molti sport valgono come qualificazione continentale per Los Angeles 2028.",
    "laQual": "Posti per LA 2028 in molti sport: arco, tiro, hockey, pallamano, triathlon...",
    "src": [
-    463,
-    464
+    462,
+    463
    ]
   },
   {
@@ -37942,8 +37901,8 @@
    "tv": [],
    "description": "Tappa conclusiva con circuito di Montmartre e arrivo sugli Champs-Élysées.",
    "src": [
-    454,
-    455
+    453,
+    454
    ]
   },
   {
@@ -37959,8 +37918,8 @@
    "tv": [],
    "description": "A Stoccarda (25-31 luglio) la 26ª edizione del campionato europeo femminile di softball.",
    "src": [
-    465,
-    466
+    464,
+    465
    ]
   },
   {
@@ -37977,8 +37936,8 @@
    "description": "Giornata conclusiva dei Mondiali di Mississauga.",
    "laQual": "Punti per il ranking olimpico BWF (finestra dal 3 maggio 2027)",
    "src": [
-    461,
-    462
+    460,
+    461
    ]
   },
   {
@@ -38057,8 +38016,8 @@
    "description": "A Londra al via gli Europei maschili e femminili (28 luglio-8 agosto): l'Italia è qualificata in entrambi i tornei; le azzurre nel girone D con Francia e Austria.",
    "laQual": "La migliore squadra non ancora qualificata conquista il posto per LA 2028",
    "src": [
-    467,
-    468
+    466,
+    467
    ]
   },
   {
@@ -38078,7 +38037,7 @@
    "description": "Esordio dell'Italia maschile agli Europei nel girone D a tre squadre; ore 10:30 indicate dal calendario (ora locale presumibile).",
    "laQual": "La migliore squadra non ancora qualificata conquista il posto per LA 2028",
    "src": [
-    467
+    466
    ]
   },
   {
@@ -38094,7 +38053,7 @@
    "tv": [],
    "description": "Partenza britannica del Tour de France Femmes 2027 (nove tappe), con passaggi a Manchester, Sheffield e Londra.",
    "src": [
-    469,
+    468,
     361
    ]
   },
@@ -38111,8 +38070,8 @@
    "tv": [],
    "description": "Ultima giornata degli Europei di softball femminile di Stoccarda con l'assegnazione del titolo.",
    "src": [
-    465,
-    466
+    464,
+    465
    ]
   },
   {
@@ -38175,8 +38134,8 @@
    "description": "Europei di salto ostacoli assegnati dalla FEI a Waregem per la prima metà di agosto; date indicative (1-8 agosto) da confermare.",
    "laQual": "Le prime 3 squadre non qualificate (gruppi A e B) vanno a LA 2028",
    "src": [
-    470,
-    471
+    469,
+    470
    ]
   },
   {
@@ -38192,8 +38151,8 @@
    "tv": [],
    "description": "Al via i FISU World University Games di Chungcheong (1-12 agosto): 18 sport in quattro città e province coreane.",
    "src": [
-    472,
-    473
+    471,
+    472
    ]
   },
   {
@@ -38231,7 +38190,7 @@
    "description": "Seconda e ultima partita del girone per l'Italia maschile; ore 13:45 indicate dal calendario (ora locale presumibile).",
    "laQual": "La migliore squadra non ancora qualificata conquista il posto per LA 2028",
    "src": [
-    467
+    466
    ]
   },
   {
@@ -38275,7 +38234,7 @@
    "tv": [],
    "description": "Ultima e più lunga tappa del Tour Femmes 2027 con arrivo in vetta al Puy de Dôme.",
    "src": [
-    469,
+    468,
     361
    ]
   },
@@ -38294,7 +38253,7 @@
    "description": "Si chiudono i Giochi Panamericani di Lima, qualificazione continentale delle Americhe per numerosi sport olimpici.",
    "laQual": "Posti per LA 2028 in molti sport: arco, tiro, hockey, pallamano, triathlon...",
    "src": [
-    463
+    462
    ]
   },
   {
@@ -38311,7 +38270,7 @@
    "description": "Finale maschile al Twickenham Stoop (ore 17:15 indicate dal calendario, ora locale presumibile).",
    "laQual": "La migliore squadra non ancora qualificata conquista il posto per LA 2028",
    "src": [
-    467
+    466
    ]
   },
   {
@@ -38327,8 +38286,8 @@
    "tv": [],
    "description": "La vincitrice della Champions League 2026-27 sfida quella dell'Europa League nella prima Supercoppa a gara secca mai giocata ad Amsterdam. Orario da ufficializzare.",
    "src": [
-    474,
-    475
+    473,
+    474
    ]
   },
   {
@@ -38346,7 +38305,7 @@
    "description": "A Seghedino (11-15 agosto) i Mondiali di canoa velocità, la tappa più pesante del ranking olimpico che a fine 2027 assegna la gran parte dei posti per Los Angeles 2028.",
    "laQual": "Punti x1,5 per il ranking olimpico che assegna 162 posti per LA 2028",
    "src": [
-    476
+    475
    ]
   },
   {
@@ -38398,7 +38357,7 @@
    "tv": [],
    "description": "Chiusura delle Universiadi estive 2027.",
    "src": [
-    472
+    471
    ]
   },
   {
@@ -38416,7 +38375,7 @@
    "laQual": "Il migliore non qualificato per genere in lead, boulder e speed va a LA 2028",
    "src": [
     398,
-    477
+    476
    ]
   },
   {
@@ -38518,7 +38477,7 @@
    "description": "Ultima giornata di finali a Seghedino: i risultati pesano una volta e mezza nel ranking olimpico, chiuso il 31 dicembre 2027.",
    "laQual": "Punti x1,5 per il ranking olimpico che assegna 162 posti per LA 2028",
    "src": [
-    476
+    475
    ]
   },
   {
@@ -38536,8 +38495,8 @@
    "description": "I Mondiali UIPM tornano a Budapest, che ospita anche la finale di Coppa del Mondo. Date indicative (17-23 agosto) non ancora ufficializzate dalla UIPM.",
    "laQual": "Il migliore per genere non ancora qualificato conquista il posto per LA 2028",
    "src": [
-    478,
-    479
+    477,
+    478
    ]
   },
   {
@@ -38554,8 +38513,8 @@
    "description": "Europei di dressage e para-dressage dal 18 al 22 agosto.",
    "laQual": "Le prime 3 squadre non qualificate (gruppi A e B) vanno a LA 2028",
    "src": [
-    480,
-    470
+    479,
+    469
    ]
   },
   {
@@ -38589,7 +38548,7 @@
    "description": "Al via negli Stati Uniti e in Canada il Mondiale femminile (20 agosto-5 settembre). L'Italia, campionessa in carica, è nel girone A con Belgio, Colombia e Porto Rico; calendario delle partite non ancora pubblicato.",
    "laQual": "Le prime 3 della classifica finale si qualificano per LA 2028",
    "src": [
-    481
+    480
    ]
   },
   {
@@ -38608,7 +38567,7 @@
    "laQual": "Il migliore non qualificato per genere in lead, boulder e speed va a LA 2028",
    "src": [
     398,
-    477
+    476
    ]
   },
   {
@@ -38644,8 +38603,8 @@
    "description": "Al via i Mondiali sul Rotsee (23-29 agosto), principale evento di qualificazione per Los Angeles 2028: qui si assegna gran parte delle carte olimpiche.",
    "laQual": "Assegna la maggior parte dei posti per LA 2028 (es. 10 barche nel singolo)",
    "src": [
-    482,
-    483
+    481,
+    482
    ]
   },
   {
@@ -38663,8 +38622,8 @@
    "description": "Weltklasse Zürich, ultimo appuntamento in calendario e unico su due giorni (25-26 agosto), formato previsto per la Finale in cui si assegnano i Diamond Trophy.",
    "src": [
     414,
-    484,
-    485
+    483,
+    484
    ]
   },
   {
@@ -38682,8 +38641,8 @@
    "description": "Al via i Mondiali élite su pista (26-30 agosto), parte dei Mondiali di ciclismo 2027 ma disputati nel velodromo vicino a Parigi.",
    "laQual": "Punti per il ranking olimpico UCI su pista (ottobre 2026-aprile 2028)",
    "src": [
-    486,
-    487
+    485,
+    486
    ]
   },
   {
@@ -38701,8 +38660,8 @@
    "description": "Le finali iridate di BMX racing dentro i Mondiali unificati dell'Alta Savoia: oltre al titolo c'è un pass olimpico per genere.",
    "laQual": "Un posto per genere alla nazione del migliore non ancora qualificata",
    "src": [
-    488,
-    489
+    487,
+    488
    ]
   },
   {
@@ -38719,7 +38678,7 @@
    "description": "In Qatar scatta la Coppa del Mondo FIBA a 32 squadre (27 agosto-12 settembre), con gare a Lusail, Al Rayyan e Al Wakrah. L'Italia è ancora in corsa per la qualificazione (verdetto a fine febbraio/inizio marzo).",
    "laQual": "7 pass diretti per LA 2028: le migliori di ogni continente",
    "src": [
-    490
+    489
    ]
   },
   {
@@ -38771,8 +38730,8 @@
    "description": "Prova in linea maschile dei 'Super Mondiali' di Alta Savoia Mont-Blanc, che assegnano 288 maglie iridate in 13 giorni.",
    "laQual": "Un posto alle 2 nazioni migliori ancora senza quota dal ranking UCI",
    "src": [
-    486,
-    487
+    485,
+    486
    ]
   },
   {
@@ -38840,8 +38799,8 @@
    "description": "Ultima giornata di finali dei Mondiali di Lucerna.",
    "laQual": "Assegna la maggior parte dei posti per LA 2028 (es. 10 barche nel singolo)",
    "src": [
-    482,
-    483
+    481,
+    482
    ]
   },
   {
@@ -38859,8 +38818,8 @@
    "description": "Ultima giornata dei Mondiali élite su pista a Saint-Quentin-en-Yvelines.",
    "laQual": "Punti per il ranking olimpico UCI su pista (ottobre 2026-aprile 2028)",
    "src": [
-    486,
-    487
+    485,
+    486
    ]
   },
   {
@@ -38878,8 +38837,8 @@
    "description": "Le cronometro élite si corrono attorno al lago di Annecy con partenza dal centro della città.",
    "laQual": "Le 10 nazioni meglio piazzate ottengono un posto nella crono di LA 2028",
    "src": [
-    486,
-    487
+    485,
+    486
    ]
   },
   {
@@ -38897,7 +38856,7 @@
    "tv": [],
    "description": "Team relay mista a cronometro, ultima prova contro il tempo del programma su strada.",
    "src": [
-    487
+    486
    ]
   },
   {
@@ -38915,8 +38874,8 @@
    "description": "A Les Gets (2-4 settembre) le prove iridate di cross-country olimpico, élite e under 23, che assegnano posti per Los Angeles 2028.",
    "laQual": "Primi 2 élite e primi 2 U23 senza quota danno un posto alla nazione",
    "src": [
-    488,
-    491
+    487,
+    490
    ]
   },
   {
@@ -38949,8 +38908,8 @@
    "tv": [],
    "description": "Vuelta in date eccezionali per i Mondiali in Alta Savoia: si parte dalla Galizia nell'Anno Xacobeo con una tappa in linea, non una crono. Percorso completo presentato il 14 gennaio 2027.",
    "src": [
-    492,
-    493
+    491,
+    492
    ]
   },
   {
@@ -39027,8 +38986,8 @@
    "description": "A Cluses le finali iridate del BMX freestyle park, una delle due tappe che assegnano posti olimpici per nazione.",
    "laQual": "Le 3 nazioni migliori per genere ottengono un posto per LA 2028",
    "src": [
-    488,
-    494
+    487,
+    493
    ]
   },
   {
@@ -39075,8 +39034,8 @@
    "description": "Esordio dell'Italia, vicecampione d'Europa in carica, agli Europei di baseball in Germania: girone D con Bulgaria, Austria e Croazia. Il torneo vale anche come tappa verso Los Angeles 2028.",
    "laQual": "Le prime 2 non qualificate vanno al torneo di qualificazione finale",
    "src": [
-    495,
-    496
+    494,
+    495
    ]
   },
   {
@@ -39094,8 +39053,8 @@
    "description": "La prova in linea femminile élite chiude i Mondiali 2027 di Alta Savoia.",
    "laQual": "Un posto alle 2 nazioni migliori ancora senza quota dal ranking UCI",
    "src": [
-    486,
-    487
+    485,
+    486
    ]
   },
   {
@@ -39143,7 +39102,7 @@
    "description": "All'Honda Center di Anaheim la finale del Mondiale femminile, con l'Italia campionessa uscente.",
    "laQual": "Le prime 3 della classifica finale si qualificano per LA 2028",
    "src": [
-    481
+    480
    ]
   },
   {
@@ -39162,8 +39121,8 @@
    "description": "Seconda partita del girone D per gli azzurri agli Europei di Ratisbona e Monaco.",
    "laQual": "Le prime 2 non qualificate vanno al torneo di qualificazione finale",
    "src": [
-    495,
-    496
+    494,
+    495
    ]
   },
   {
@@ -39211,8 +39170,8 @@
    "description": "Ultima gara del girone D per l'Italia prima della fase a eliminazione diretta.",
    "laQual": "Le prime 2 non qualificate vanno al torneo di qualificazione finale",
    "src": [
-    495,
-    496
+    494,
+    495
    ]
   },
   {
@@ -39228,7 +39187,7 @@
    "tv": [],
    "description": "1ª giornata della fase campionato della Champions League 2027-28, in programma il 7, 8 e 9 settembre; sorteggio della fase campionato il 26 agosto 2027. Squadre italiane e accoppiamenti ancora da definire.",
    "src": [
-    497
+    496
    ]
   },
   {
@@ -39278,7 +39237,7 @@
    "tv": [],
    "description": "Settimana delle finali mondiali (8-12 settembre): la Grand Final WTCS assegna i titoli élite su distanza sprint, olimpica e staffetta mista.",
    "src": [
-    498
+    497
    ]
   },
   {
@@ -39296,8 +39255,8 @@
    "description": "A Baku (9-25 settembre) gli Europei di pistola e carabina a 25 e 50 metri, che assegnano carte olimpiche per Los Angeles 2028.",
    "laQual": "Assegna 2 posti a LA 2028 per ognuna delle 4 gare olimpiche a 25/50 m",
    "src": [
-    499,
-    500
+    498,
+    499
    ]
   },
   {
@@ -39315,7 +39274,7 @@
    "description": "In Polonia comincia il Mondiale maschile (9-26 settembre). L'Italia, due volte campione in carica, è testa di serie del girone B con Canada, Repubblica Ceca ed Estonia; calendario delle partite non ancora pubblicato.",
    "laQual": "Le prime 3 della classifica finale si qualificano per LA 2028",
    "src": [
-    501
+    500
    ]
   },
   {
@@ -39331,8 +39290,8 @@
    "tv": [],
    "description": "Cerimonia d'apertura e prime batterie (100 m uomini, 800 m e 5000 m donne) al Nido d'Uccello: Mondiali dal 10 al 19 settembre.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -39348,8 +39307,8 @@
    "tv": [],
    "description": "Prime medaglie con la mezza maratona di marcia: donne all'01:00 e uomini alle 03:00 ora italiana.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -39418,8 +39377,8 @@
    "description": "Al via i Mondiali senior (11-19 settembre) nella città che un anno dopo vedrà le Olimpiadi: primo evento di qualificazione olimpica a Los Angeles 2028.",
    "laQual": "I 4 medagliati di ogni categoria olimpica conquistano il posto per LA 2028",
    "src": [
-    504,
-    505
+    503,
+    504
    ]
   },
   {
@@ -39435,8 +39394,8 @@
    "tv": [],
    "description": "Prima finale da stadio della rassegna iridata.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -39452,8 +39411,8 @@
    "tv": [],
    "description": "Finale della staffetta 4x400 mista.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -39497,8 +39456,8 @@
    "tv": [],
    "description": "La finale più attesa del day 2: si assegna il titolo dell'uomo più veloce del mondo.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -39515,8 +39474,8 @@
    "description": "Finale per il titolo europeo a Ratisbona; in mattinata (ore 12) la finale per il bronzo. L'Italia è vicecampione in carica, l'Olanda campione.",
    "laQual": "Le prime 2 non qualificate vanno al torneo di qualificazione finale",
    "src": [
-    495,
-    496
+    494,
+    495
    ]
   },
   {
@@ -39532,8 +39491,8 @@
    "tv": [],
    "description": "Maratona donne nella mattina di Pechino.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -39601,7 +39560,7 @@
    "tv": [],
    "description": "Ultima giornata delle finali mondiali di Amburgo.",
    "src": [
-    498
+    497
    ]
   },
   {
@@ -39618,7 +39577,7 @@
    "description": "Giornata conclusiva della Coppa del Mondo FIBA in Qatar con l'assegnazione del titolo mondiale.",
    "laQual": "7 pass diretti per LA 2028: le migliori di ogni continente",
    "src": [
-    490
+    489
    ]
   },
   {
@@ -39634,8 +39593,8 @@
    "tv": [],
    "description": "Finale del triplo uomini.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -39679,8 +39638,8 @@
    "tv": [],
    "description": "Finale dei 10.000 metri uomini.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -39696,8 +39655,8 @@
    "tv": [],
    "description": "Ultima prova del decathlon con l'assegnazione delle medaglie.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -39713,8 +39672,8 @@
    "tv": [],
    "description": "Si assegna il titolo mondiale dei 100 metri donne.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -39730,8 +39689,8 @@
    "tv": [],
    "description": "Finale del lungo donne.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -39747,8 +39706,8 @@
    "tv": [],
    "description": "Finale dei 5000 metri donne.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -39764,8 +39723,8 @@
    "tv": [],
    "description": "Debutto mondiale della staffetta 4x100 mista.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -39781,8 +39740,8 @@
    "tv": [],
    "description": "Finale dell'alto uomini.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -39798,8 +39757,8 @@
    "tv": [],
    "description": "Finale dei 100 hs donne; a seguire siepi uomini (15:55) e 800 m donne (16:18).",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -39815,8 +39774,8 @@
    "tv": [],
    "description": "Finale delle siepi uomini.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -39833,7 +39792,7 @@
    "description": "Europei senior di completo dal 15 al 19 settembre.",
    "laQual": "Le prime 2 squadre non qualificate (gruppi A e B) vanno a LA 2028",
    "src": [
-    506
+    505
    ]
   },
   {
@@ -39850,8 +39809,8 @@
    "description": "Al via i Mondiali di ritmica (15-19 settembre), terza edizione organizzata in Azerbaigian, nell'anno che precede Los Angeles 2028.",
    "laQual": "Prime 12 individualiste all-around e 4 squadre conquistano posti per LA 2028",
    "src": [
-    507,
-    508
+    506,
+    507
    ]
   },
   {
@@ -39867,8 +39826,8 @@
    "tv": [],
    "description": "Finale del lungo uomini.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -39884,8 +39843,8 @@
    "tv": [],
    "description": "Finale dei 1500 metri uomini.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -39901,8 +39860,8 @@
    "tv": [],
    "description": "Finale dei 400 hs uomini a chiudere il day 6.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -39918,8 +39877,8 @@
    "tv": [],
    "description": "Finale dell'asta uomini.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -39935,8 +39894,8 @@
    "tv": [],
    "description": "Finale dei 400 hs donne; poco prima (16:02) la finale dei 400 m uomini.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -39952,8 +39911,8 @@
    "tv": [],
    "description": "Edizione del centenario della sfida Europa-Stati Uniti (gare 17-19 settembre), per la prima volta nella Repubblica d'Irlanda dal 2006.",
    "src": [
-    509,
-    510
+    508,
+    509
    ]
   },
   {
@@ -39969,8 +39928,8 @@
    "tv": [],
    "description": "Finale del triplo donne.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -39986,8 +39945,8 @@
    "tv": [],
    "description": "Doppia finale dei 200 metri: donne alle 16:00 e uomini alle 16:15 ora italiana.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -40003,8 +39962,8 @@
    "tv": [],
    "description": "Le due maratone di marcia (42,195 km) partono insieme all'01:00 ora italiana.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -40054,8 +40013,8 @@
    "tv": [],
    "description": "Finale dell'asta donne.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -40071,8 +40030,8 @@
    "tv": [],
    "description": "Finale dei 10.000 metri donne.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -40088,8 +40047,8 @@
    "tv": [],
    "description": "Staffette 4x400: uomini alle 15:32, donne alle 15:47 ora italiana.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -40105,8 +40064,8 @@
    "tv": [],
    "description": "Maratona uomini nell'ultima mattina dei Mondiali.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -40122,8 +40081,8 @@
    "tv": [],
    "description": "Finale dell'alto donne in apertura dell'ultima sessione.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -40174,8 +40133,8 @@
    "description": "Ultima giornata dei Mondiali di ritmica di Baku.",
    "laQual": "Prime 12 individualiste all-around e 4 squadre conquistano posti per LA 2028",
    "src": [
-    507,
-    508
+    506,
+    507
    ]
   },
   {
@@ -40191,8 +40150,8 @@
    "tv": [],
    "description": "Giornata conclusiva con i singoli della Ryder Cup del centenario.",
    "src": [
-    509,
-    510
+    508,
+    509
    ]
   },
   {
@@ -40209,8 +40168,8 @@
    "description": "Ultima giornata dei Mondiali di Las Vegas.",
    "laQual": "I 4 medagliati di ogni categoria olimpica conquistano il posto per LA 2028",
    "src": [
-    504,
-    505
+    503,
+    504
    ]
   },
   {
@@ -40226,8 +40185,8 @@
    "tv": [],
    "description": "Finale del peso donne.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -40243,8 +40202,8 @@
    "tv": [],
    "description": "Finale dei 5000 metri uomini; alle 14:07 la finale del giavellotto uomini.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -40260,8 +40219,8 @@
    "tv": [],
    "description": "Finale dei 110 hs uomini.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -40277,8 +40236,8 @@
    "tv": [],
    "description": "Gran finale dei Mondiali con le staffette 4x100: donne alle 15:07, uomini alle 15:20 ora italiana.",
    "src": [
-    502,
-    503
+    501,
+    502
    ]
   },
   {
@@ -40296,8 +40255,8 @@
    "description": "Mondiali IWF 2027 assegnati a Yerevan, nel ciclo di qualificazione verso Los Angeles 2028. Date indicative (20 settembre-3 ottobre) da calendari non ufficiali.",
    "laQual": "Gara valida per la classifica di qualificazione olimpica (OQR) di LA 2028",
    "src": [
-    511,
-    512
+    510,
+    511
    ]
   },
   {
@@ -40332,7 +40291,7 @@
    "laQual": "Assegna 3 posti a LA 2028 per gara: fossa e skeet, uomini e donne",
    "src": [
     367,
-    513
+    512
    ]
   },
   {
@@ -40366,8 +40325,8 @@
    "tv": [],
    "description": "Al via la decima edizione della Laver Cup, la sfida a squadre tra Team Europe e Team World ideata da Roger Federer: tre giorni all'Intuit Dome di Los Angeles.",
    "src": [
-    514,
-    515
+    513,
+    514
    ]
   },
   {
@@ -40459,7 +40418,7 @@
    "tv": [],
    "description": "Ritorno al tradizionale arrivo di Madrid per l'ultima tappa della Vuelta 2027.",
    "src": [
-    492,
+    491,
     360
    ]
   },
@@ -40476,7 +40435,7 @@
    "tv": [],
    "description": "La maratona più veloce del mondo, prima edizione con il nuovo title sponsor Generali.",
    "src": [
-    516
+    515
    ]
   },
   {
@@ -40492,8 +40451,8 @@
    "tv": [],
    "description": "Ultima giornata della Laver Cup di Los Angeles: i match della domenica valgono più punti e di solito decidono chi alza il trofeo.",
    "src": [
-    514,
-    515
+    513,
+    514
    ]
   },
   {
@@ -40541,7 +40500,7 @@
    "description": "Alla Tauron Arena di Cracovia la finale del Mondiale maschile, con l'Italia a caccia del terzo titolo consecutivo.",
    "laQual": "Le prime 3 della classifica finale si qualificano per LA 2028",
    "src": [
-    501
+    500
    ]
   },
   {
@@ -40602,8 +40561,8 @@
    "tv": [],
    "description": "La Danimarca ritrova gli Europei su strada dieci anni dopo Herning 2017: si comincia con le cronometro a Silkeborg. Programma giorno per giorno non ancora pubblicato.",
    "src": [
-    517,
-    518
+    516,
+    517
    ]
   },
   {
@@ -40621,8 +40580,8 @@
    "description": "Iniziano i 55i Mondiali di artistica a Chengdu. Le fonti riportano date leggermente diverse (28 settembre-6 ottobre secondo Xinhua/Chengdu; il calendario FIG indica fine settembre-inizio ottobre).",
    "laQual": "Qualificazioni: 9 squadre per genere e diversi individualisti per LA 2028",
    "src": [
-    519,
-    520
+    518,
+    519
    ]
   },
   {
@@ -40640,8 +40599,8 @@
    "description": "Vicino a Barcellona cinque nazionali europee e una africana si giocano un posto diretto per il torneo olimpico di softball di Los Angeles 2028.",
    "laQual": "La vincitrice va a LA 2028; 2ª e 3ª al torneo di qualificazione finale",
    "src": [
-    521,
-    522
+    520,
+    521
    ]
   },
   {
@@ -40677,7 +40636,7 @@
    "tv": [],
    "description": "Si apre a Perth la Coppa del Mondo di rugby 2027 (1 ottobre-13 novembre), la prima a 24 squadre.",
    "src": [
-    523
+    522
    ]
   },
   {
@@ -40727,7 +40686,7 @@
    "tv": [],
    "description": "Si apre la Coppa del Mondo ODI 2027 (2 ottobre-21 novembre) ospitata da Sudafrica, Zimbabwe e Namibia.",
    "src": [
-    524
+    523
    ]
   },
   {
@@ -40788,8 +40747,8 @@
    "tv": [],
    "description": "Si chiudono a Herning gli Europei su strada, che assegnano 14 titoli tra cronometro e prove in linea; il calendario delle singole gare non è ancora ufficiale.",
    "src": [
-    517,
-    518
+    516,
+    517
    ]
   },
   {
@@ -40841,8 +40800,8 @@
    "description": "Ultima giornata del torneo di Sant Boi: chi vince stacca il pass olimpico, seconda e terza passano al torneo di qualificazione finale.",
    "laQual": "La vincitrice va a LA 2028; 2ª e 3ª al torneo di qualificazione finale",
    "src": [
-    521,
-    522
+    520,
+    521
    ]
   },
   {
@@ -40861,7 +40820,7 @@
    "tv": [],
    "description": "Esordio azzurro al Mondiale contro i campioni del mondo del Sudafrica ad Adelaide.",
    "src": [
-    523
+    522
    ]
   },
   {
@@ -40924,8 +40883,8 @@
    "description": "A Colorado Springs 16 squadre maschili e 16 femminili si giocano cinque dei sei posti olimpici per Los Angeles 2028, dove il lacrosse torna nel formato sixes.",
    "laQual": "Le prime 4 per genere (esclusi gli USA) si qualificano per LA 2028",
    "src": [
-    525,
-    526
+    524,
+    525
    ]
   },
   {
@@ -40977,8 +40936,8 @@
    "description": "Ultima giornata dei Mondiali di artistica di Chengdu (data da confermare in via definitiva dalla FIG).",
    "laQual": "Assegna 9 squadre per genere e posti individuali (all-around e attrezzi)",
    "src": [
-    519,
-    520
+    518,
+    519
    ]
   },
   {
@@ -40996,8 +40955,8 @@
    "description": "A Osijek (7-23 ottobre) gli Europei di fossa e skeet, con carte olimpiche in palio per Los Angeles 2028.",
    "laQual": "Assegna 2 posti a LA 2028 per gara: fossa e skeet, maschile e femminile",
    "src": [
-    499,
-    527
+    498,
+    526
    ]
   },
   {
@@ -41032,7 +40991,7 @@
    "tv": [],
    "description": "Classico del girone A tra All Blacks e padroni di casa allo Stadium Australia.",
    "src": [
-    523
+    522
    ]
   },
   {
@@ -41076,7 +41035,7 @@
    "tv": [],
    "description": "Major autunnale americana su percorso piatto.",
    "src": [
-    528
+    527
    ]
   },
   {
@@ -41093,8 +41052,8 @@
    "description": "Ultima giornata dei Mondiali sixes di Colorado Springs, principale torneo di qualificazione olimpica.",
    "laQual": "Le prime 4 per genere (esclusi gli USA) si qualificano per LA 2028",
    "src": [
-    525,
-    526
+    524,
+    525
    ]
   },
   {
@@ -41141,7 +41100,7 @@
    "tv": [],
    "description": "Seconda partita del girone per l'Italia, contro la Romania a Sydney.",
    "src": [
-    523
+    522
    ]
   },
   {
@@ -41157,7 +41116,7 @@
    "tv": [],
    "description": "2ª giornata della fase campionato della Champions League 2027-28, in programma il 12 e 13 ottobre; sorteggio della fase campionato il 26 agosto 2027. Squadre italiane e accoppiamenti ancora da definire.",
    "src": [
-    497
+    496
    ]
   },
   {
@@ -41323,7 +41282,7 @@
    "tv": [],
    "description": "Ultima partita del girone B per l'Italia, contro la Georgia a Newcastle; le prime due e le quattro migliori terze vanno agli ottavi.",
    "src": [
-    523
+    522
    ]
   },
   {
@@ -41338,7 +41297,7 @@
    "tv": [],
    "description": "Primo giorno degli ottavi (23-24 ottobre) a Sydney, Brisbane, Melbourne e Perth; la seconda del girone B gioca il 24 a Perth (12:45 italiane) contro la prima del girone F.",
    "src": [
-    523
+    522
    ]
   },
   {
@@ -41478,7 +41437,7 @@
    "tv": [],
    "description": "3ª giornata della fase campionato della Champions League 2027-28, in programma il 26 e 27 ottobre; sorteggio della fase campionato il 26 agosto 2027. Squadre italiane e accoppiamenti ancora da definire.",
    "src": [
-    497
+    496
    ]
   },
   {
@@ -41496,7 +41455,7 @@
    "laQual": "Assegna 3 posti a LA 2028 per ogni gara olimpica di carabina e pistola",
    "src": [
     367,
-    513
+    512
    ]
   },
   {
@@ -41511,7 +41470,7 @@
    "tv": [],
    "description": "Primi due quarti di finale a Sydney (07:45 italiane) e Brisbane (10:45); gli altri due il 31 ottobre.",
    "src": [
-    523
+    522
    ]
   },
   {
@@ -41729,7 +41688,7 @@
    "tv": [],
    "description": "4ª giornata della fase campionato della Champions League 2027-28, in programma il 2 e 3 novembre; sorteggio della fase campionato il 26 agosto 2027. Squadre italiane e accoppiamenti ancora da definire.",
    "src": [
-    497
+    496
    ]
   },
   {
@@ -41746,7 +41705,7 @@
    "tv": [],
    "description": "Si aprono a Québec i Mondiali femminili (3-14 novembre) con dieci squadre; l'Italia non è nel gruppo élite.",
    "src": [
-    529
+    528
    ]
   },
   {
@@ -41761,7 +41720,7 @@
    "tv": [],
    "description": "Prima semifinale allo Stadium Australia di Sydney.",
    "src": [
-    523
+    522
    ]
   },
   {
@@ -41776,7 +41735,7 @@
    "tv": [],
    "description": "Seconda semifinale allo Stadium Australia di Sydney.",
    "src": [
-    523
+    522
    ]
   },
   {
@@ -41896,9 +41855,9 @@
    "description": "Parte il Premier12 a 16 squadre, con l'Italia qualificata dal torneo di Barcellona: la migliore europea o oceaniana e la migliore asiatica vanno ai Giochi.",
    "laQual": "Pass per LA 2028 alla migliore asiatica e alla migliore d'Europa/Oceania",
    "src": [
+    529,
     530,
-    531,
-    522
+    521
    ]
   },
   {
@@ -41952,8 +41911,8 @@
    "description": "A Sofia (10-13 novembre) i Mondiali di trampolino elastico, primo evento di qualificazione per Los Angeles 2028.",
    "laQual": "I primi 8 per genere in finale danno un posto a LA 2028 (1 per nazione)",
    "src": [
-    532,
-    533
+    531,
+    532
    ]
   },
   {
@@ -41968,7 +41927,7 @@
    "tv": [],
    "description": "Finale della Coppa del Mondo allo Stadium Australia di Sydney (20:00 locali).",
    "src": [
-    523
+    522
    ]
   },
   {
@@ -42039,8 +41998,8 @@
    "description": "Ultima giornata a Sofia: le classifiche delle finali individuali assegnano i primi posti olimpici del trampolino.",
    "laQual": "I primi 8 per genere in finale danno un posto a LA 2028 (1 per nazione)",
    "src": [
-    532,
-    533
+    531,
+    532
    ]
   },
   {
@@ -42075,7 +42034,7 @@
    "tv": [],
    "description": "Giornata conclusiva dei Mondiali femminili di Québec. Orari delle finali da definire.",
    "src": [
-    529
+    528
    ]
   },
   {
@@ -42252,7 +42211,7 @@
    "tv": [],
    "description": "Finale della Coppa del Mondo ODI 2027.",
    "src": [
-    524
+    523
    ]
   },
   {
@@ -42270,8 +42229,8 @@
    "description": "Al Tokyo Dome le partite per le medaglie, dopo il Super Round del 18-20 novembre.",
    "laQual": "Pass per LA 2028 alla migliore asiatica e alla migliore d'Europa/Oceania",
    "src": [
-    530,
-    522
+    529,
+    521
    ]
   },
   {
@@ -42287,7 +42246,7 @@
    "tv": [],
    "description": "5ª giornata della fase campionato della Champions League 2027-28, in programma il 23 e 24 novembre; sorteggio della fase campionato il 26 agosto 2027. Squadre italiane e accoppiamenti ancora da definire.",
    "src": [
-    497
+    496
    ]
   },
   {
@@ -42373,7 +42332,7 @@
    "tv": [],
    "description": "Fase finale a otto squadre in Italia, nella settimana del 22-28 novembre; l'Italia partecipa di diritto come paese ospitante. Sede e date esatte non ancora ufficiali.",
    "src": [
-    534,
+    533,
     352
    ]
   },
@@ -42392,7 +42351,7 @@
    "description": "In Ungheria scatta il Mondiale femminile (30 novembre-19 dicembre), con fase finale a Budapest. Italia non qualificata al momento.",
    "laQual": "La campionessa del mondo va a LA 2028; le altre big ai tornei preolimpici",
    "src": [
-    535
+    534
    ]
   },
   {
@@ -42492,7 +42451,7 @@
    "tv": [],
    "description": "6ª giornata della fase campionato della Champions League 2027-28, in programma il 7 e 8 dicembre; sorteggio della fase campionato il 26 agosto 2027. Squadre italiane e accoppiamenti ancora da definire.",
    "src": [
-    497
+    496
    ]
   },
   {
@@ -42565,7 +42524,7 @@
    "tv": [],
    "description": "I campionati europei di corsa campestre tornano in Scozia a Bellahouston Park.",
    "src": [
-    536
+    535
    ]
   },
   {

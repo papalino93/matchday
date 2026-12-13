@@ -107,6 +107,7 @@ function athleteId(name, sport) {
 
 const files = readdirSync(RAW).filter((f) => f.endsWith(".json")).sort();
 const events = new Map();
+const sameEvent = new Map();
 // Sinonimi usati dalle ricerche → id del catalogo
 const SPORT_ALIAS = {
   "tiro-a-volo": "tiro", "tiro-a-segno": "tiro", "tiro-con-l-arco": "tiro-con-arco",
@@ -151,7 +152,10 @@ for (const f of files) {
     const awayId = teamId(r.away, r.sportId, r.competitionId);
     const athleteIds = (r.athletes ?? []).filter(Boolean).map((a) => athleteId(a, r.sportId));
     const key = homeId && awayId ? `${homeId}-${awayId}` : r.title;
-    const id = `${r.date}--${slug(`${r.competitionId}-${key}`)}`.slice(0, 120);
+    // lo stesso evento scritto due volte («Mondiali di pallanuoto 2027: inizio» e «Mondiali di pallanuoto: inizio») resta uno
+    const dupKey = `${r.date}|${slug(`${r.competitionId}-${String(key).replace(/\b20\d\d\b/g, "")}`)}`;
+    const id = sameEvent.get(dupKey) ?? `${r.date}--${slug(`${r.competitionId}-${key}`)}`.slice(0, 120);
+    sameEvent.set(dupKey, id);
     const ev = {
       id,
       sportId: r.sportId,

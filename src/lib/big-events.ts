@@ -13,7 +13,7 @@ const SPECIAL = new Set([
 ]);
 /** Stagioni intere, non "eventi": niente pagina speciale. */
 const EXCLUDE = new Set(["olimpiadi-la-2028", "olimpiadi-invernali-2030"]);
-const GAP_DAYS = 21;
+const GAP_DAYS = 25; // la Vuelta dura 23 giorni
 
 export type BigEvent = {
   slug: string;
@@ -28,13 +28,37 @@ export type BigEvent = {
   events: SportEvent[];
 };
 
+const NAMED_BY_TITLE = (compId: string) => compId.startsWith("grandi-giri") || compId === "major-golf";
+
+/**
+ * Il nome proprio dell'appuntamento, preso dal titolo: «Mondiali di ginnastica ritmica – inizio» → «Mondiali di ginnastica ritmica»,
+ * «Giro d'Italia, 3ª tappa» → «Giro d'Italia». Le partite («Italia – Spagna») non ne hanno.
+ */
+function baseTitle(e: SportEvent): string | null {
+  if (NAMED_BY_TITLE(e.competitionId)) return e.title.split(/[,:·–]/)[0].trim() || null;
+  if (!/^(Mondiali|Europei|Coppa del Mondo)\b/i.test(e.title)) return null;
+  return e.title.split(/ – |: /)[0].replace(/\s+\d{4}$/, "").trim() || null;
+}
+
+const STOP = new Set(["mondiali", "europei", "coppa", "mondo", "del", "della", "dei", "delle"]);
+
 function groupName(compId: string, events: SportEvent[]): string {
-  const comp = competitionOf(compId);
-  if (compId.startsWith("grandi-giri") || compId === "major-golf") {
-    const first = events[0].title.split(/[,:·–]/)[0].trim();
-    if (first) return first;
+  const compName = competitionOf(compId).name.replace(/\s*\([^)]*\)/g, "").trim();
+  const bases = new Set(events.map(baseTitle).filter((b): b is string => !!b));
+  if (NAMED_BY_TITLE(compId) && bases.size) return [...bases][0];
+  // stessa disciplina in tutto il gruppo: il nome più preciso («Mondiali di tiro a volo», non «Mondiali di tiro a segno e a volo»)
+  if (bases.size === 1) {
+    const [b] = bases;
+    if (b.length > 60) return compName;
+    const sig = (x: string) => x.toLowerCase().replace(/[()]/g, "").split(/\s+/).filter((w) => w.length >= 3 && !STOP.has(w));
+    const compWords = sig(compName);
+    const baseWords = sig(b);
+    // non aggiunge niente al nome della competizione («Mondiali su pista»): resta quello
+    if (baseWords.every((w) => compWords.includes(w))) return compName;
+    // sotto il nome le schede mostrano comunque sport e competizione («Mondiali Divisione I A» · Mondiali di hockey su ghiaccio)
+    return b;
   }
-  return comp.name.replace(/\s*\([^)]*\)/g, "").trim();
+  return compName;
 }
 
 function mainVenue(events: SportEvent[]): string | null {
@@ -65,8 +89,24 @@ export function bigEvents(fromKey = dayKey(new Date()), days = 380): BigEvent[] 
     const groups: SportEvent[][] = [];
     for (const e of list) {
       const g = groups[groups.length - 1];
-      if (g && daysApart(g[g.length - 1].start, e.start) <= GAP_DAYS) g.push(e);
+      const gap = g ? daysApart(g[g.length - 1].start, e.start) : Infinity;
+      // discipline diverse a più di qualche giorno di distanza (ritmica e artistica) sono due eventi distinti
+      const lastBase = g ? [...g].reverse().map(baseTitle).find(Boolean) : null;
+      const base = baseTitle(e);
+      const otherDiscipline = !!base && !!lastBase && base !== lastBase && gap > 4;
+      // inizio e finale dello stesso torneo lungo (Coppa del Mondo di cricket: 7 settimane)
+      const sameTournament = !!base && base === lastBase && gap <= 60;
+      if (g && (gap <= GAP_DAYS || sameTournament) && !otherDiscipline) g.push(e);
       else groups.push([e]);
+    }
+    // partite rimaste in coda a una disciplina (Divisione I) ma vicine al torneo che segue: vanno con quello
+    for (let i = 0; i + 1 < groups.length; i++) {
+      const g = groups[i];
+      let cut = g.length;
+      while (cut > 0 && !baseTitle(g[cut - 1])) cut--;
+      if (cut === 0 || cut === g.length) continue;
+      const next = groups[i + 1];
+      if (baseTitle(next[0]) && daysApart(g[cut].start, next[0].start) <= GAP_DAYS) groups[i + 1] = [...g.splice(cut), ...next];
     }
     for (const g of groups) {
       const from = dayKey(new Date(g[0].start));
