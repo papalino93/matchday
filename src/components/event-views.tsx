@@ -35,7 +35,7 @@ function Reasons({ e, prefs }: { e: SportEvent; prefs: Prefs }) {
   );
 }
 
-function Crest({ id }: { id?: string }) {
+export function Crest({ id }: { id?: string }) {
   const flag = flagOf(id);
   if (flag) return <Flag code={flag} className="size-14 sm:size-16 !ring-2 ring-fg/15" />;
   const t = id ? TEAM_BY_ID[id] : undefined;

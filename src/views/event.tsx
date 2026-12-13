@@ -17,6 +17,7 @@ import { sportOf } from "@/data/sports";
 import { competitionOf } from "@/data/competitions";
 import { TEAM_BY_ID } from "@/data/entities";
 import { BellButton, Chip, EmptyState, LiveBadge, Result, SportIcon, TierBadge, TvIcon } from "@/components/ui";
+import { Crest } from "@/components/event-views";
 
 const REASON_TEXT: Record<string, string> = {
   team: "Segui una delle squadre",
@@ -110,6 +111,13 @@ export function EventView() {
             <p className="font-display font-bold text-balance">{comp.name}{e.phase ? ` · ${e.phase}` : ""}</p>
           </div>
         </div>
+        {e.homeId && e.awayId && TEAM_BY_ID[e.homeId] && TEAM_BY_ID[e.awayId] && (
+          <div className="flex items-center gap-3 mt-6" aria-hidden>
+            <Crest id={e.homeId} />
+            <span className="font-display font-bold text-sm text-muted">vs</span>
+            <Crest id={e.awayId} />
+          </div>
+        )}
         <h1 className="text-3xl sm:text-[40px] font-black leading-tight mt-6 text-balance">{e.title}</h1>
         <div className="flex flex-wrap items-center gap-x-5 gap-y-2 mt-4">
           <span className="font-display font-extrabold text-2xl tabular-nums">{timeLabel(e)}</span>
