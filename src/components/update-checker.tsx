@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import { showToast } from "@/components/toast";
 
 const MINE = process.env.NEXT_PUBLIC_BUILD_SHA;
 
@@ -9,6 +10,18 @@ const MINE = process.env.NEXT_PUBLIC_BUILD_SHA;
  * Quando torni sull'app controlliamo se ne è uscita una nuova e, se sì, ricarichiamo.
  */
 export function UpdateChecker() {
+  // senza rete l'app mostra la copia salvata sul telefono: lo diciamo, e diciamo quando torna la rete
+  useEffect(() => {
+    const off = () => showToast("📡 Sei offline: stai vedendo i dati salvati sul telefono.");
+    const on = () => showToast("Di nuovo online.");
+    if (!navigator.onLine) off();
+    window.addEventListener("offline", off);
+    window.addEventListener("online", on);
+    return () => {
+      window.removeEventListener("offline", off);
+      window.removeEventListener("online", on);
+    };
+  }, []);
   useEffect(() => {
     if (!MINE || MINE === "dev") return;
     let stale = false;
