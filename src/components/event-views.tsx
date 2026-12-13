@@ -282,6 +282,7 @@ function compLabel(e: SportEvent): string | null {
   if (e.title.toLowerCase().startsWith(c.name.toLowerCase())) return null;
   // in fila per orario manca l'intestazione del gruppo: «Doppio femminile · CdM» non dice di che sport è
   const sport = sportOf(e.sportId).name;
+  if (isSportInitials(name, sport)) return sport;
   return e.homeId || norm(name).includes(norm(sport)) || norm(e.title).includes(norm(sport)) ? name : `${sport} · ${name}`;
 }
 
@@ -387,7 +388,13 @@ export function rowTitle(title: string, comp: string, group?: string): string {
 }
 
 /** "Sci alpino · Coppa del Mondo di sci alpino" → "Coppa del Mondo di sci alpino". */
+/** «F1» per «Formula 1»: la sigla della competizione non è che lo sport abbreviato. */
+function isSportInitials(comp: string, sport: string): boolean {
+  return comp.toLowerCase() === sport.split(/\s+/).map((w) => w[0]).join("").toLowerCase();
+}
+
 export function groupTitle(sport: string, comp: string): string {
+  if (isSportInitials(comp, sport)) return sport;
   return comp.toLowerCase().includes(sport.toLowerCase()) ? comp : `${sport} · ${comp}`;
 }
 
