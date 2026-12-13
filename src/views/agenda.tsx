@@ -128,7 +128,7 @@ export function AgendaView() {
 
         <div className="min-w-0 space-y-8">
           {days.length > 0 && (
-            <div className="flex justify-end -mb-4">
+            <div className="flex justify-end !mb-1">
               <ViewSwitch />
             </div>
           )}
