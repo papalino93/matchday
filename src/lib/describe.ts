@@ -54,6 +54,20 @@ const sportPhrase = (e: SportEvent) => {
   return `${s} (${competitionOf(e.competitionId).short ?? competitionOf(e.competitionId).name})`;
 };
 
+/**
+ * Il nome dell'evento da usare nel titolo: "Slalom maschile" da solo non dice di che gara si parla,
+ * quindi se il titolo non nomina la competizione la mettiamo davanti ("Tour de Ski · Sprint…").
+ */
+export function headTitle(e: SportEvent): string {
+  if (e.homeId && e.awayId) return e.title;
+  const c = competitionOf(e.competitionId);
+  const words = (t: string) => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").split(/[^a-z0-9]+/).filter((w) => w.length >= 3);
+  const inTitle = new Set(words(e.title));
+  const named = [...words(c.name), ...words(c.short ?? ""), ...words(sportOf(e.sportId).name)].some((w) => inTitle.has(w) && !["del", "della", "coppa", "mondo"].includes(w));
+  // "Tour de Ski" o "United Cup" bastano; per "Coppa del Mondo di slittino" è più chiaro lo sport
+  return named ? e.title : `${c.name.length <= 22 ? c.name : sportOf(e.sportId).name} · ${e.title}`;
+}
+
 /** Titolo e testo "La giornata", generati dagli eventi scelti. */
 export function describeDay(
   key: string,
@@ -88,10 +102,10 @@ export function describeDay(
 
   const headline =
     mine.length === 1
-      ? `${top.title}${top.timeTbd ? " (orario da definire)" : `, alle ${timeLabel(top)}`}.`
+      ? `${headTitle(top)}${top.timeTbd ? " (orario da definire)" : `, alle ${timeLabel(top)}`}.`
       : mine.length === 2
-        ? `${top.title} e un altro evento per te.`
-        : `${top.title} e altri ${mine.length - 1} eventi per te.`;
+        ? `${headTitle(top)} e un altro evento per te.`
+        : `${headTitle(top)} e altri ${mine.length - 1} eventi per te.`;
 
   const parts: string[] = [];
   parts.push(
