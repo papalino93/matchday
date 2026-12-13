@@ -178,7 +178,7 @@ export function EventView() {
             <ul className="space-y-2">
               {e.tv.map((t) => (
                 <li key={t.name} className="flex items-center justify-between gap-2">
-                  <span className="font-semibold inline-flex items-center gap-1.5"><TvIcon />{t.name}</span>
+                  <span className="font-semibold inline-flex items-center gap-1.5"><TvIcon />{t.name.replace(/\bdiscovery\+/gi, "discovery+")}</span>
                   {t.free ? <Chip tone="free">In chiaro</Chip> : <Chip>Abbonamento</Chip>}
                 </li>
               ))}

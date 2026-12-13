@@ -86,7 +86,7 @@ export function TvIcon({ className = "" }: { className?: string }) {
 
 /** Nome breve del canale: «Sportitalia (canale 60)» → «Sportitalia». */
 export function tvShort(name: string): string {
-  return name.replace(/\s*\(.*?\)\s*/g, " ").trim();
+  return name.replace(/\s*\(.*?\)\s*/g, " ").trim().replace(/\bdiscovery\+/gi, "discovery+");
 }
 
 /** Canali in forma breve, senza doppioni («Rai 2 / Rai Sport · DAZN»). */

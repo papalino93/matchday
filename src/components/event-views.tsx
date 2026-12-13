@@ -13,7 +13,7 @@ import { dayKey, hhmm, shortDay } from "@/lib/time";
 import { flagOf } from "@/lib/flags";
 import { useViewMode } from "@/lib/view-mode";
 import { kitBackground, kitOf } from "@/data/kits";
-import { BellButton, Chip, Flag, isLongResult, LiveBadge, Result, SportIcon, TierBadge, tierIcon, tierLabel, TvChips, TvLabel } from "./ui";
+import { BellButton, Chip, Flag, isLongResult, LiveBadge, Result, SportIcon, TierBadge, tierIcon, tierLabel, TvChips, TvIcon, TvLabel } from "./ui";
 
 const href = (e: SportEvent) => `/evento/${encodeURIComponent(e.id)}`;
 
@@ -194,6 +194,11 @@ export function EventCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; now:
   );
 }
 
+/** Canale non ancora annunciato: lo diciamo invece di lasciare il vuoto. */
+function TvTbd() {
+  return <span className="inline-flex items-center gap-1 italic"><TvIcon />TV da confermare</span>;
+}
+
 /** Riga compatta stile tabellone. */
 export function EventRow({ e, prefs, now, showSport = false, inGroup = false, groupTier = 0, withDate = false, showComp = false }: { e: SportEvent; prefs: Prefs; now: number; showSport?: boolean; inGroup?: boolean; groupTier?: number; withDate?: boolean; showComp?: boolean }) {
   const st = statusOf(e, now);
@@ -239,11 +244,11 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
             .filter(Boolean)
             .join(" · ")}
         </small>
-        {e.tv.length > 0 && st !== "finished" && <span className="sm:hidden block text-xs text-muted mt-0.5"><TvLabel e={e} className="max-w-full" /></span>}
+        {st !== "finished" && <span className="sm:hidden block text-xs text-muted mt-0.5">{e.tv.length ? <TvLabel e={e} className="max-w-full" /> : <TvTbd />}</span>}
         {isLongResult(e) && <Result e={e} now={now} className="relative z-10 mt-1.5 line-clamp-3" />}
       </span>
       <span className="hidden sm:flex justify-end text-[11px] text-muted max-w-[170px]">
-        <TvLabel e={e} />
+        {e.tv.length ? <TvLabel e={e} /> : st !== "finished" ? <TvTbd /> : null}
       </span>
       <span className="relative z-10 flex items-center gap-2 justify-end">
         {!isLongResult(e) && <Result e={e} now={now} className="text-sm" />}
