@@ -6,7 +6,7 @@
  * - crea squadre, atleti e competizioni nuove quando servono
  * - converte data+ora italiane in ISO UTC, scarta duplicati
  */
-import { readFileSync, writeFileSync, readdirSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync, readdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -228,6 +228,24 @@ for (const r of peopleRaw) {
 const peopleList = [...people.values()].sort((a, b) => a.name.localeCompare(b.name, "it"));
 writeFileSync(join(ROOT, "data/people.json"), JSON.stringify(peopleList) + "\n");
 console.log(`Persone: ${peopleList.length} (con squadre: ${peopleList.filter((x) => x.teamIds).length}, con competizioni: ${peopleList.filter((x) => x.compIds).length})`);
+
+// Canali TV trovati a parte (data/tv-fill.json): solo per gli eventi che non ne hanno, sempre con la fonte.
+const fillPath = join(ROOT, "data/tv-fill.json");
+if (existsSync(fillPath)) {
+  const fill = JSON.parse(readFileSync(fillPath, "utf8"));
+  let filled = 0;
+  for (const ev of events.values()) {
+    if (ev.tv.length) continue;
+    const day = ev.start.slice(0, 10);
+    const c = fill.byCompetition?.[ev.competitionId];
+    const hit = fill.byEvent?.[ev.id] ?? (c && (!c.from || day >= c.from) && (!c.to || day <= c.to) ? c : null);
+    if (!hit?.tv?.length) continue;
+    ev.tv = hit.tv.filter((t) => t?.name).map((t) => ({ name: t.name, free: !!t.free }));
+    if (hit.source?.url) ev.sources = [...(ev.sources ?? []), { label: hit.source.label || new URL(hit.source.url).hostname, url: hit.source.url }];
+    filled++;
+  }
+  console.log(`Canali TV aggiunti da tv-fill.json: ${filled}`);
+}
 
 const list = [...events.values()].sort((a, b) => a.start.localeCompare(b.start));
 const dates = list.map((e) => e.start.slice(0, 10)).sort();

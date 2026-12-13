@@ -184,7 +184,7 @@ export function EventView() {
               ))}
             </ul>
           ) : (
-            <p className="text-sm text-muted">Canale non ancora comunicato.</p>
+            <p className="text-sm text-muted"><span className="font-semibold text-fg">TV da confermare.</span> Il canale non è ancora stato annunciato: lo aggiungiamo appena è ufficiale.</p>
           )}
         </section>
         <section className="rounded-2xl border border-line bg-navy-900 p-5">
