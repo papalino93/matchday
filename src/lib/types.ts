@@ -79,6 +79,10 @@ export interface SportEvent {
   /** Sovrascrive la fascia della competizione (es. Kitzbühel). */
   tier?: Tier;
   venue?: string;
+  /** Fine prevista (ISO UTC) da programma ufficiale o fonte precisa. */
+  end?: string;
+  /** Da dove viene la fine prevista (es. «Programma ufficiale UCI»). */
+  endNote?: string;
   tv: TvChannel[];
   description?: string;
   sources?: { label: string; url: string }[];

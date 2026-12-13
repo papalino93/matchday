@@ -179,6 +179,8 @@ for (const f of files) {
       ...(r.result ? { result: String(r.result) } : {}),
       ...(r.laQual ? { laQual: String(r.laQual).trim().slice(0, 140) } : {}),
       ...(r.hot ? { hot: String(r.hot).trim().slice(0, 70) } : {}),
+      // fine prevista da un programma ufficiale o da una fonte precisa, con la sua spiegazione
+      ...(hasTime && /^\d{1,2}:\d{2}$/.test(r.endTime ?? "") ? { end: romeISO(r.endDate ?? r.date, r.endTime.padStart(5, "0")), ...(r.endNote ? { endNote: String(r.endNote).trim().slice(0, 140) } : {}) } : {}),
     };
     const prev = events.get(id);
     if (!prev || JSON.stringify(ev).length > JSON.stringify(prev).length) events.set(id, ev);
