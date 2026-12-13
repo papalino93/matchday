@@ -60,10 +60,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
       </head>
       <body className="min-h-full flex flex-col">
+        {/* per chi usa la tastiera: il primo Tab porta dritto al contenuto, saltando i menu */}
+        <a href="#contenuto" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-[calc(0.75rem+env(safe-area-inset-top))] focus:z-50 focus:rounded-full focus:bg-gold focus:text-deep focus:px-4 focus:py-2 focus:font-bold">
+          Salta al contenuto
+        </a>
         <Suspense fallback={<HeaderInner path="" />}>
           <SiteHeader />
         </Suspense>
-        <main className="flex-1 w-full max-w-[1200px] mx-auto px-4 sm:px-6 pb-28 lg:pb-12">{children}</main>
+        <main id="contenuto" tabIndex={-1} className="flex-1 outline-none w-full max-w-[1200px] mx-auto px-4 sm:px-6 pb-28 lg:pb-12">{children}</main>
         <SiteFooter />
         <AccountSync />
         <Toaster />
