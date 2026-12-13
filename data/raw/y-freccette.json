@@ -1,0 +1,1817 @@
+{
+ "generatedAt": "2026-12-13T12:00:00+01:00",
+ "notes": "Fonti: Wikipedia (programma per sessione del Mondiale 2026/27, risultati) e Flashscore per le date dei turni; calendario 2027 da Sky Sports (articolo 'Darts 2027 schedule and dates') e PDC (25/09/2026). Mondiale 2026/27: primo turno 11–19 dicembre (non 11, 14, 15, 18), secondo turno 20–23, pausa 24–26, terzo turno 27–29, quarto turno 29–30, quarti 1/1, semifinali 2/1, finale 3/1. Sessioni alle 12:30 e 19:00 GMT = 13:30 e 20:00 italiane; per ogni giorno l'orario è quello della prima sessione. Risultati solo per l'11 e il 12 dicembre (13 dicembre in corso). Nessun italiano nel tabellone da 128 giocatori (verificato sull'elenco qualificati di Wikipedia). TV: il Mondiale è in esclusiva su DAZN in Italia (Corriere dello Sport, Tuttosport); sessioni fino al 30 dicembre gratis con registrazione, dall'1 gennaio solo abbonati. Nessuna fonte affidabile sui diritti italiani 2027 per Premier League e altri major (in passato su DAZN): tv vuoto. Orari 2027 non ancora pubblicati: time null. Premier League 2027: 10 giocatori, nomi non ancora annunciati (di solito dopo il Mondiale). Coppie della World Cup 2027 non note: italians false. Non inclusi: Mondiale 2027/28 (dicembre 2027, date non ufficiali), tornei European Tour e Players Championship, North American Premier League.",
+ "newCompetitions": [],
+ "events": [
+  {
+   "sportId": "freccette",
+   "competitionId": "mondiali-freccette",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "timeTbd": false,
+   "dateApprox": false,
+   "title": "Mondiali PDC · Primo turno",
+   "home": null,
+   "away": null,
+   "phase": "Primo turno",
+   "venue": "Alexandra Palace (Great Hall), Londra",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN (gratis con registrazione)",
+     "free": true
+    }
+   ],
+   "description": "Il Mondiale PDC, il torneo di freccette più importante dell'anno: 128 giocatori a eliminazione diretta all'Alexandra Palace, partite a set, un milione di sterline al vincitore. Serata inaugurale (sessione unica alle 20:00 italiane): il campione in carica Luke Littler ha aperto la difesa del titolo battendo 3-0 Christian Kist.",
+   "sources": [
+    {
+     "label": "Wikipedia – 2027 PDC World Darts Championship",
+     "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+    },
+    {
+     "label": "PDC – Littler apre la difesa del titolo",
+     "url": "https://www.pdc.tv/news/2026/december/11/littler-opens-bid-third-consecutive-world-championship-crown/"
+    }
+   ],
+   "result": "Littler b. Kist 3-0; avanzano anche Cullen, Hopp e de Graaf"
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "mondiali-freccette",
+   "date": "2026-12-12",
+   "time": "13:30",
+   "timeTbd": false,
+   "dateApprox": false,
+   "title": "Mondiali PDC · Primo turno",
+   "home": null,
+   "away": null,
+   "phase": "Primo turno",
+   "venue": "Alexandra Palace (Great Hall), Londra",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN (gratis con registrazione)",
+     "free": true
+    }
+   ],
+   "description": "Due sessioni (13:30 e 20:00 italiane). Beau Greaves è diventata la seconda donna a vincere una partita al Mondiale PDC, travolgendo l'ottava testa di serie James Wade. Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
+   "sources": [
+    {
+     "label": "Wikipedia – 2027 PDC World Darts Championship",
+     "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+    },
+    {
+     "label": "PDC – Greaves batte Wade",
+     "url": "https://www.pdc.tv/news/2026/december/12/Greaves-thrashes-Wade-to-make-history-at-Ally-Pally/"
+    }
+   ],
+   "result": "Greaves b. Wade 3-0; Drayton b. Menzies 3-0 (prima testa di serie eliminata)"
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "mondiali-freccette",
+   "date": "2026-12-13",
+   "time": "13:30",
+   "timeTbd": false,
+   "dateApprox": false,
+   "title": "Mondiali PDC · Primo turno",
+   "home": null,
+   "away": null,
+   "phase": "Primo turno",
+   "venue": "Alexandra Palace (Great Hall), Londra",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN (gratis con registrazione)",
+     "free": true
+    }
+   ],
+   "description": "Due sessioni (13:30 e 20:00 italiane). In serata debutta il n. 2 del mondo Gian van Veen contro Fred Krueger; in campo anche Gary Anderson e Chris Dobey. Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
+   "sources": [
+    {
+     "label": "Wikipedia – 2027 PDC World Darts Championship",
+     "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+    },
+    {
+     "label": "Corriere dello Sport – Mondiale di freccette su DAZN",
+     "url": "https://www.corrieredellosport.it/news/tv-sport/2026/11/27-152881461/mondiale_di_freccette_dove_vederlo_in_tv"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "mondiali-freccette",
+   "date": "2026-12-14",
+   "time": "20:00",
+   "timeTbd": false,
+   "dateApprox": false,
+   "title": "Mondiali PDC · Primo turno",
+   "home": null,
+   "away": null,
+   "phase": "Primo turno",
+   "venue": "Alexandra Palace (Great Hall), Londra",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN (gratis con registrazione)",
+     "free": true
+    }
+   ],
+   "description": "Sessione unica serale (20:00 italiane) con Rob Cross, Ross Smith e Michael Smith. Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
+   "sources": [
+    {
+     "label": "Wikipedia – 2027 PDC World Darts Championship",
+     "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+    },
+    {
+     "label": "Corriere dello Sport – Mondiale di freccette su DAZN",
+     "url": "https://www.corrieredellosport.it/news/tv-sport/2026/11/27-152881461/mondiale_di_freccette_dove_vederlo_in_tv"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "mondiali-freccette",
+   "date": "2026-12-15",
+   "time": "13:30",
+   "timeTbd": false,
+   "dateApprox": false,
+   "title": "Mondiali PDC · Primo turno",
+   "home": null,
+   "away": null,
+   "phase": "Primo turno",
+   "venue": "Alexandra Palace (Great Hall), Londra",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN (gratis con registrazione)",
+     "free": true
+    }
+   ],
+   "description": "Due sessioni (13:30 e 20:00 italiane): tra gli altri Jonny Clayton, Ryan Searle e Damon Heta. Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
+   "sources": [
+    {
+     "label": "Wikipedia – 2027 PDC World Darts Championship",
+     "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+    },
+    {
+     "label": "Corriere dello Sport – Mondiale di freccette su DAZN",
+     "url": "https://www.corrieredellosport.it/news/tv-sport/2026/11/27-152881461/mondiale_di_freccette_dove_vederlo_in_tv"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "mondiali-freccette",
+   "date": "2026-12-16",
+   "time": "13:30",
+   "timeTbd": false,
+   "dateApprox": false,
+   "title": "Mondiali PDC · Primo turno",
+   "home": null,
+   "away": null,
+   "phase": "Primo turno",
+   "venue": "Alexandra Palace (Great Hall), Londra",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN (gratis con registrazione)",
+     "free": true
+    }
+   ],
+   "description": "Due sessioni (13:30 e 20:00 italiane): in serata Luke Humphries e Raymond van Barneveld, nel pomeriggio Josh Rock. Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
+   "sources": [
+    {
+     "label": "Wikipedia – 2027 PDC World Darts Championship",
+     "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+    },
+    {
+     "label": "Corriere dello Sport – Mondiale di freccette su DAZN",
+     "url": "https://www.corrieredellosport.it/news/tv-sport/2026/11/27-152881461/mondiale_di_freccette_dove_vederlo_in_tv"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "mondiali-freccette",
+   "date": "2026-12-17",
+   "time": "13:30",
+   "timeTbd": false,
+   "dateApprox": false,
+   "title": "Mondiali PDC · Primo turno",
+   "home": null,
+   "away": null,
+   "phase": "Primo turno",
+   "venue": "Alexandra Palace (Great Hall), Londra",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN (gratis con registrazione)",
+     "free": true
+    }
+   ],
+   "description": "Due sessioni (13:30 e 20:00 italiane): debuttano Gerwyn Price e Stephen Bunting. Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
+   "sources": [
+    {
+     "label": "Wikipedia – 2027 PDC World Darts Championship",
+     "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+    },
+    {
+     "label": "Corriere dello Sport – Mondiale di freccette su DAZN",
+     "url": "https://www.corrieredellosport.it/news/tv-sport/2026/11/27-152881461/mondiale_di_freccette_dove_vederlo_in_tv"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "mondiali-freccette",
+   "date": "2026-12-18",
+   "time": "13:30",
+   "timeTbd": false,
+   "dateApprox": false,
+   "title": "Mondiali PDC · Primo turno",
+   "home": null,
+   "away": null,
+   "phase": "Primo turno",
+   "venue": "Alexandra Palace (Great Hall), Londra",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN (gratis con registrazione)",
+     "free": true
+    }
+   ],
+   "description": "Due sessioni (13:30 e 20:00 italiane): in serata Michael van Gerwen e la sfida Keane Barry–Fallon Sherrock, nel pomeriggio Peter Wright. Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
+   "sources": [
+    {
+     "label": "Wikipedia – 2027 PDC World Darts Championship",
+     "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+    },
+    {
+     "label": "Corriere dello Sport – Mondiale di freccette su DAZN",
+     "url": "https://www.corrieredellosport.it/news/tv-sport/2026/11/27-152881461/mondiale_di_freccette_dove_vederlo_in_tv"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "mondiali-freccette",
+   "date": "2026-12-19",
+   "time": "13:30",
+   "timeTbd": false,
+   "dateApprox": false,
+   "title": "Mondiali PDC · Primo turno",
+   "home": null,
+   "away": null,
+   "phase": "Primo turno",
+   "venue": "Alexandra Palace (Great Hall), Londra",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN (gratis con registrazione)",
+     "free": true
+    }
+   ],
+   "description": "Ultima giornata del primo turno, due sessioni (13:30 e 20:00 italiane): tra gli altri Dave Chisnall–Lisa Ashton, Nathan Aspinall e Danny Noppert. Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
+   "sources": [
+    {
+     "label": "Wikipedia – 2027 PDC World Darts Championship",
+     "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+    },
+    {
+     "label": "Corriere dello Sport – Mondiale di freccette su DAZN",
+     "url": "https://www.corrieredellosport.it/news/tv-sport/2026/11/27-152881461/mondiale_di_freccette_dove_vederlo_in_tv"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "mondiali-freccette",
+   "date": "2026-12-20",
+   "time": "13:30",
+   "timeTbd": false,
+   "dateApprox": false,
+   "title": "Mondiali PDC · Secondo turno",
+   "home": null,
+   "away": null,
+   "phase": "Secondo turno",
+   "venue": "Alexandra Palace (Great Hall), Londra",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN (gratis con registrazione)",
+     "free": true
+    }
+   ],
+   "description": "Inizia il secondo turno (al meglio dei 5 set), due sessioni alle 13:30 e alle 20:00 italiane. Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
+   "sources": [
+    {
+     "label": "Wikipedia – 2027 PDC World Darts Championship",
+     "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+    },
+    {
+     "label": "Flashscore – Mondiali PDC 2027, programma",
+     "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-2027-schedule-results-and-where-to-watch/hr1VmLzo/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "mondiali-freccette",
+   "date": "2026-12-21",
+   "time": "13:30",
+   "timeTbd": false,
+   "dateApprox": false,
+   "title": "Mondiali PDC · Secondo turno",
+   "home": null,
+   "away": null,
+   "phase": "Secondo turno",
+   "venue": "Alexandra Palace (Great Hall), Londra",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN (gratis con registrazione)",
+     "free": true
+    }
+   ],
+   "description": "Secondo turno, due sessioni (13:30 e 20:00 italiane). Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
+   "sources": [
+    {
+     "label": "Wikipedia – 2027 PDC World Darts Championship",
+     "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+    },
+    {
+     "label": "Flashscore – Mondiali PDC 2027, programma",
+     "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-2027-schedule-results-and-where-to-watch/hr1VmLzo/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "mondiali-freccette",
+   "date": "2026-12-22",
+   "time": "13:30",
+   "timeTbd": false,
+   "dateApprox": false,
+   "title": "Mondiali PDC · Secondo turno",
+   "home": null,
+   "away": null,
+   "phase": "Secondo turno",
+   "venue": "Alexandra Palace (Great Hall), Londra",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN (gratis con registrazione)",
+     "free": true
+    }
+   ],
+   "description": "Secondo turno, due sessioni (13:30 e 20:00 italiane). Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
+   "sources": [
+    {
+     "label": "Wikipedia – 2027 PDC World Darts Championship",
+     "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+    },
+    {
+     "label": "Flashscore – Mondiali PDC 2027, programma",
+     "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-2027-schedule-results-and-where-to-watch/hr1VmLzo/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "mondiali-freccette",
+   "date": "2026-12-23",
+   "time": "13:30",
+   "timeTbd": false,
+   "dateApprox": false,
+   "title": "Mondiali PDC · Secondo turno",
+   "home": null,
+   "away": null,
+   "phase": "Secondo turno",
+   "venue": "Alexandra Palace (Great Hall), Londra",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN (gratis con registrazione)",
+     "free": true
+    }
+   ],
+   "description": "Ultima giornata prima della pausa natalizia, due sessioni (13:30 e 20:00 italiane). Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
+   "sources": [
+    {
+     "label": "Wikipedia – 2027 PDC World Darts Championship",
+     "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+    },
+    {
+     "label": "Flashscore – Mondiali PDC 2027, programma",
+     "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-2027-schedule-results-and-where-to-watch/hr1VmLzo/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "mondiali-freccette",
+   "date": "2026-12-27",
+   "time": "13:30",
+   "timeTbd": false,
+   "dateApprox": false,
+   "title": "Mondiali PDC · Terzo turno",
+   "home": null,
+   "away": null,
+   "phase": "Terzo turno",
+   "venue": "Alexandra Palace (Great Hall), Londra",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN (gratis con registrazione)",
+     "free": true
+    }
+   ],
+   "description": "Si riparte dopo Natale con il terzo turno (al meglio dei 7 set), due sessioni (13:30 e 20:00 italiane). Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
+   "sources": [
+    {
+     "label": "Wikipedia – 2027 PDC World Darts Championship",
+     "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+    },
+    {
+     "label": "Flashscore – Mondiali PDC 2027, programma",
+     "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-2027-schedule-results-and-where-to-watch/hr1VmLzo/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "mondiali-freccette",
+   "date": "2026-12-28",
+   "time": "13:30",
+   "timeTbd": false,
+   "dateApprox": false,
+   "title": "Mondiali PDC · Terzo turno",
+   "home": null,
+   "away": null,
+   "phase": "Terzo turno",
+   "venue": "Alexandra Palace (Great Hall), Londra",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN (gratis con registrazione)",
+     "free": true
+    }
+   ],
+   "description": "Terzo turno, due sessioni (13:30 e 20:00 italiane). Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
+   "sources": [
+    {
+     "label": "Wikipedia – 2027 PDC World Darts Championship",
+     "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+    },
+    {
+     "label": "Flashscore – Mondiali PDC 2027, programma",
+     "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-2027-schedule-results-and-where-to-watch/hr1VmLzo/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "mondiali-freccette",
+   "date": "2026-12-29",
+   "time": "13:30",
+   "timeTbd": false,
+   "dateApprox": false,
+   "title": "Mondiali PDC · Terzo e quarto turno",
+   "home": null,
+   "away": null,
+   "phase": "Terzo e quarto turno",
+   "venue": "Alexandra Palace (Great Hall), Londra",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN (gratis con registrazione)",
+     "free": true
+    }
+   ],
+   "description": "Pomeriggio (13:30) con le ultime partite del terzo turno, in serata (20:00) iniziano gli ottavi di finale (quarto turno). Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
+   "sources": [
+    {
+     "label": "Wikipedia – 2027 PDC World Darts Championship",
+     "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+    },
+    {
+     "label": "Flashscore – Mondiali PDC 2027, programma",
+     "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-2027-schedule-results-and-where-to-watch/hr1VmLzo/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "mondiali-freccette",
+   "date": "2026-12-30",
+   "time": "13:30",
+   "timeTbd": false,
+   "dateApprox": false,
+   "title": "Mondiali PDC · Quarto turno (ottavi di finale)",
+   "home": null,
+   "away": null,
+   "phase": "Quarto turno (ottavi di finale)",
+   "venue": "Alexandra Palace (Great Hall), Londra",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN (gratis con registrazione)",
+     "free": true
+    }
+   ],
+   "description": "Ottavi di finale al meglio dei 7 set, due sessioni (13:30 e 20:00 italiane). Ultima giornata gratuita su DAZN.",
+   "sources": [
+    {
+     "label": "Wikipedia – 2027 PDC World Darts Championship",
+     "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+    },
+    {
+     "label": "Flashscore – Mondiali PDC 2027, programma",
+     "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-2027-schedule-results-and-where-to-watch/hr1VmLzo/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "mondiali-freccette",
+   "date": "2027-01-01",
+   "time": "13:30",
+   "timeTbd": false,
+   "dateApprox": false,
+   "title": "Mondiali PDC · Quarti di finale",
+   "home": null,
+   "away": null,
+   "phase": "Quarti di finale",
+   "venue": "Alexandra Palace (Great Hall), Londra",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN",
+     "free": false
+    }
+   ],
+   "description": "Quarti di finale al meglio dei 9 set: due partite nel pomeriggio (13:30) e due in serata (20:00).",
+   "sources": [
+    {
+     "label": "Wikipedia – 2027 PDC World Darts Championship",
+     "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+    },
+    {
+     "label": "Flashscore – Mondiali PDC 2027, programma",
+     "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-2027-schedule-results-and-where-to-watch/hr1VmLzo/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "mondiali-freccette",
+   "date": "2027-01-02",
+   "time": "20:00",
+   "timeTbd": false,
+   "dateApprox": false,
+   "title": "Mondiali PDC · Semifinali",
+   "home": null,
+   "away": null,
+   "phase": "Semifinali",
+   "venue": "Alexandra Palace (Great Hall), Londra",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN",
+     "free": false
+    }
+   ],
+   "description": "Le due semifinali al meglio degli 11 set nella sessione serale (20:00 italiane).",
+   "sources": [
+    {
+     "label": "Wikipedia – 2027 PDC World Darts Championship",
+     "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+    },
+    {
+     "label": "Flashscore – Mondiali PDC 2027, programma",
+     "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-2027-schedule-results-and-where-to-watch/hr1VmLzo/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "mondiali-freccette",
+   "date": "2027-01-03",
+   "time": "20:00",
+   "timeTbd": false,
+   "dateApprox": false,
+   "title": "Mondiali PDC · Finale",
+   "home": null,
+   "away": null,
+   "phase": "Finale",
+   "venue": "Alexandra Palace (Great Hall), Londra",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": 3,
+   "tv": [
+    {
+     "name": "DAZN",
+     "free": false
+    }
+   ],
+   "description": "Finale al meglio dei 13 set, per la prima volta nella Great Hall: in palio il titolo mondiale e un milione di sterline. Luke Littler cerca il terzo titolo consecutivo.",
+   "sources": [
+    {
+     "label": "Wikipedia – 2027 PDC World Darts Championship",
+     "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+    },
+    {
+     "label": "Flashscore – Mondiali PDC 2027, programma",
+     "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-2027-schedule-results-and-where-to-watch/hr1VmLzo/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "premier-league-freccette",
+   "date": "2027-02-04",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "Premier League Darts · 1ª serata (Glasgow)",
+   "home": null,
+   "away": null,
+   "phase": "1ª serata",
+   "venue": "OVO Hydro, Glasgow",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Prima serata della Premier League di freccette, il campionato itinerante del giovedì sera tra i migliori giocatori PDC: dal 2027 i partecipanti salgono a dieci, con un mini-torneo a eliminazione (quarti, semifinali, finale) ogni sera.",
+   "sources": [
+    {
+     "label": "PDC – date Premier League 2027",
+     "url": "https://www.pdc.tv/news/2026/september/24/2027-betmgm-premier-league-tour-dates-confirmed/"
+    },
+    {
+     "label": "PDC – Premier League a dieci giocatori",
+     "url": "https://www.pdc.tv/news/2026/december/09/betmgm-premier-league-to-expand-to-ten-players-in-2027"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "premier-league-freccette",
+   "date": "2027-02-11",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "Premier League Darts · 2ª serata (Berlino)",
+   "home": null,
+   "away": null,
+   "phase": "2ª serata",
+   "venue": "Uber Arena, Berlino",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "2ª serata della Premier League di freccette a Berlino: ogni giovedì un mini-torneo a eliminazione che assegna punti per la classifica.",
+   "sources": [
+    {
+     "label": "PDC – date Premier League 2027",
+     "url": "https://www.pdc.tv/news/2026/september/24/2027-betmgm-premier-league-tour-dates-confirmed/"
+    },
+    {
+     "label": "Sky Sports – Premier League Darts 2027 date e sedi",
+     "url": "https://www.skysports.com/darts/news/13591406/premier-league-darts-2027-dates-and-venues-confirmed-glasgow-hosts-opener-finals-night-in-london-as-luke-littler-defends-title"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "premier-league-freccette",
+   "date": "2027-02-18",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "Premier League Darts · 3ª serata (Newcastle)",
+   "home": null,
+   "away": null,
+   "phase": "3ª serata",
+   "venue": "Utilita Arena, Newcastle",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "3ª serata della Premier League di freccette a Newcastle: ogni giovedì un mini-torneo a eliminazione che assegna punti per la classifica.",
+   "sources": [
+    {
+     "label": "PDC – date Premier League 2027",
+     "url": "https://www.pdc.tv/news/2026/september/24/2027-betmgm-premier-league-tour-dates-confirmed/"
+    },
+    {
+     "label": "Sky Sports – Premier League Darts 2027 date e sedi",
+     "url": "https://www.skysports.com/darts/news/13591406/premier-league-darts-2027-dates-and-venues-confirmed-glasgow-hosts-opener-finals-night-in-london-as-luke-littler-defends-title"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "premier-league-freccette",
+   "date": "2027-02-25",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "Premier League Darts · 4ª serata (Belfast)",
+   "home": null,
+   "away": null,
+   "phase": "4ª serata",
+   "venue": "The O2 Belfast, Belfast",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "4ª serata della Premier League di freccette a Belfast: ogni giovedì un mini-torneo a eliminazione che assegna punti per la classifica.",
+   "sources": [
+    {
+     "label": "PDC – date Premier League 2027",
+     "url": "https://www.pdc.tv/news/2026/september/24/2027-betmgm-premier-league-tour-dates-confirmed/"
+    },
+    {
+     "label": "Sky Sports – Premier League Darts 2027 date e sedi",
+     "url": "https://www.skysports.com/darts/news/13591406/premier-league-darts-2027-dates-and-venues-confirmed-glasgow-hosts-opener-finals-night-in-london-as-luke-littler-defends-title"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "premier-league-freccette",
+   "date": "2027-03-04",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "Premier League Darts · 5ª serata (Cardiff)",
+   "home": null,
+   "away": null,
+   "phase": "5ª serata",
+   "venue": "Utilita Arena, Cardiff",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "5ª serata della Premier League di freccette a Cardiff: ogni giovedì un mini-torneo a eliminazione che assegna punti per la classifica.",
+   "sources": [
+    {
+     "label": "PDC – date Premier League 2027",
+     "url": "https://www.pdc.tv/news/2026/september/24/2027-betmgm-premier-league-tour-dates-confirmed/"
+    },
+    {
+     "label": "Sky Sports – Premier League Darts 2027 date e sedi",
+     "url": "https://www.skysports.com/darts/news/13591406/premier-league-darts-2027-dates-and-venues-confirmed-glasgow-hosts-opener-finals-night-in-london-as-luke-littler-defends-title"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "premier-league-freccette",
+   "date": "2027-03-11",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "Premier League Darts · 6ª serata (Nottingham)",
+   "home": null,
+   "away": null,
+   "phase": "6ª serata",
+   "venue": "Motorpoint Arena, Nottingham",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "6ª serata della Premier League di freccette a Nottingham: ogni giovedì un mini-torneo a eliminazione che assegna punti per la classifica.",
+   "sources": [
+    {
+     "label": "PDC – date Premier League 2027",
+     "url": "https://www.pdc.tv/news/2026/september/24/2027-betmgm-premier-league-tour-dates-confirmed/"
+    },
+    {
+     "label": "Sky Sports – Premier League Darts 2027 date e sedi",
+     "url": "https://www.skysports.com/darts/news/13591406/premier-league-darts-2027-dates-and-venues-confirmed-glasgow-hosts-opener-finals-night-in-london-as-luke-littler-defends-title"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "premier-league-freccette",
+   "date": "2027-03-18",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "Premier League Darts · 7ª serata (Dublino)",
+   "home": null,
+   "away": null,
+   "phase": "7ª serata",
+   "venue": "3Arena, Dublino",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "7ª serata della Premier League di freccette a Dublino: ogni giovedì un mini-torneo a eliminazione che assegna punti per la classifica.",
+   "sources": [
+    {
+     "label": "PDC – date Premier League 2027",
+     "url": "https://www.pdc.tv/news/2026/september/24/2027-betmgm-premier-league-tour-dates-confirmed/"
+    },
+    {
+     "label": "Sky Sports – Premier League Darts 2027 date e sedi",
+     "url": "https://www.skysports.com/darts/news/13591406/premier-league-darts-2027-dates-and-venues-confirmed-glasgow-hosts-opener-finals-night-in-london-as-luke-littler-defends-title"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "premier-league-freccette",
+   "date": "2027-03-25",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "Premier League Darts · 8ª serata (Anversa)",
+   "home": null,
+   "away": null,
+   "phase": "8ª serata",
+   "venue": "AFAS Dome, Anversa",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "8ª serata della Premier League di freccette a Anversa: ogni giovedì un mini-torneo a eliminazione che assegna punti per la classifica.",
+   "sources": [
+    {
+     "label": "PDC – date Premier League 2027",
+     "url": "https://www.pdc.tv/news/2026/september/24/2027-betmgm-premier-league-tour-dates-confirmed/"
+    },
+    {
+     "label": "Sky Sports – Premier League Darts 2027 date e sedi",
+     "url": "https://www.skysports.com/darts/news/13591406/premier-league-darts-2027-dates-and-venues-confirmed-glasgow-hosts-opener-finals-night-in-london-as-luke-littler-defends-title"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "premier-league-freccette",
+   "date": "2027-04-01",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "Premier League Darts · 9ª serata (Brighton)",
+   "home": null,
+   "away": null,
+   "phase": "9ª serata",
+   "venue": "Brighton Centre, Brighton",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "9ª serata della Premier League di freccette a Brighton: ogni giovedì un mini-torneo a eliminazione che assegna punti per la classifica.",
+   "sources": [
+    {
+     "label": "PDC – date Premier League 2027",
+     "url": "https://www.pdc.tv/news/2026/september/24/2027-betmgm-premier-league-tour-dates-confirmed/"
+    },
+    {
+     "label": "Sky Sports – Premier League Darts 2027 date e sedi",
+     "url": "https://www.skysports.com/darts/news/13591406/premier-league-darts-2027-dates-and-venues-confirmed-glasgow-hosts-opener-finals-night-in-london-as-luke-littler-defends-title"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "premier-league-freccette",
+   "date": "2027-04-08",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "Premier League Darts · 10ª serata (Manchester)",
+   "home": null,
+   "away": null,
+   "phase": "10ª serata",
+   "venue": "AO Arena, Manchester",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "10ª serata della Premier League di freccette a Manchester: ogni giovedì un mini-torneo a eliminazione che assegna punti per la classifica.",
+   "sources": [
+    {
+     "label": "PDC – date Premier League 2027",
+     "url": "https://www.pdc.tv/news/2026/september/24/2027-betmgm-premier-league-tour-dates-confirmed/"
+    },
+    {
+     "label": "Sky Sports – Premier League Darts 2027 date e sedi",
+     "url": "https://www.skysports.com/darts/news/13591406/premier-league-darts-2027-dates-and-venues-confirmed-glasgow-hosts-opener-finals-night-in-london-as-luke-littler-defends-title"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "premier-league-freccette",
+   "date": "2027-04-15",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "Premier League Darts · 11ª serata (Rotterdam)",
+   "home": null,
+   "away": null,
+   "phase": "11ª serata",
+   "venue": "Rotterdam Ahoy, Rotterdam",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "11ª serata della Premier League di freccette a Rotterdam: ogni giovedì un mini-torneo a eliminazione che assegna punti per la classifica.",
+   "sources": [
+    {
+     "label": "PDC – date Premier League 2027",
+     "url": "https://www.pdc.tv/news/2026/september/24/2027-betmgm-premier-league-tour-dates-confirmed/"
+    },
+    {
+     "label": "Sky Sports – Premier League Darts 2027 date e sedi",
+     "url": "https://www.skysports.com/darts/news/13591406/premier-league-darts-2027-dates-and-venues-confirmed-glasgow-hosts-opener-finals-night-in-london-as-luke-littler-defends-title"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "premier-league-freccette",
+   "date": "2027-04-22",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "Premier League Darts · 12ª serata (Liverpool)",
+   "home": null,
+   "away": null,
+   "phase": "12ª serata",
+   "venue": "M&S Bank Arena, Liverpool",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "12ª serata della Premier League di freccette a Liverpool: ogni giovedì un mini-torneo a eliminazione che assegna punti per la classifica.",
+   "sources": [
+    {
+     "label": "PDC – date Premier League 2027",
+     "url": "https://www.pdc.tv/news/2026/september/24/2027-betmgm-premier-league-tour-dates-confirmed/"
+    },
+    {
+     "label": "Sky Sports – Premier League Darts 2027 date e sedi",
+     "url": "https://www.skysports.com/darts/news/13591406/premier-league-darts-2027-dates-and-venues-confirmed-glasgow-hosts-opener-finals-night-in-london-as-luke-littler-defends-title"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "premier-league-freccette",
+   "date": "2027-04-29",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "Premier League Darts · 13ª serata (Birmingham)",
+   "home": null,
+   "away": null,
+   "phase": "13ª serata",
+   "venue": "Utilita Arena, Birmingham",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "13ª serata della Premier League di freccette a Birmingham: ogni giovedì un mini-torneo a eliminazione che assegna punti per la classifica.",
+   "sources": [
+    {
+     "label": "PDC – date Premier League 2027",
+     "url": "https://www.pdc.tv/news/2026/september/24/2027-betmgm-premier-league-tour-dates-confirmed/"
+    },
+    {
+     "label": "Sky Sports – Premier League Darts 2027 date e sedi",
+     "url": "https://www.skysports.com/darts/news/13591406/premier-league-darts-2027-dates-and-venues-confirmed-glasgow-hosts-opener-finals-night-in-london-as-luke-littler-defends-title"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "premier-league-freccette",
+   "date": "2027-05-06",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "Premier League Darts · 14ª serata (Leeds)",
+   "home": null,
+   "away": null,
+   "phase": "14ª serata",
+   "venue": "First Direct Arena, Leeds",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "14ª serata della Premier League di freccette a Leeds: ogni giovedì un mini-torneo a eliminazione che assegna punti per la classifica.",
+   "sources": [
+    {
+     "label": "PDC – date Premier League 2027",
+     "url": "https://www.pdc.tv/news/2026/september/24/2027-betmgm-premier-league-tour-dates-confirmed/"
+    },
+    {
+     "label": "Sky Sports – Premier League Darts 2027 date e sedi",
+     "url": "https://www.skysports.com/darts/news/13591406/premier-league-darts-2027-dates-and-venues-confirmed-glasgow-hosts-opener-finals-night-in-london-as-luke-littler-defends-title"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "premier-league-freccette",
+   "date": "2027-05-13",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "Premier League Darts · 15ª serata (Aberdeen)",
+   "home": null,
+   "away": null,
+   "phase": "15ª serata",
+   "venue": "P&J Live, Aberdeen",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Ultima serata della fase a rotazione (ogni giocatore salta tre delle prime 15 serate): al termine il 9° e il 10° in classifica vengono eliminati.",
+   "sources": [
+    {
+     "label": "PDC – date Premier League 2027",
+     "url": "https://www.pdc.tv/news/2026/september/24/2027-betmgm-premier-league-tour-dates-confirmed/"
+    },
+    {
+     "label": "PDC – Premier League a dieci giocatori",
+     "url": "https://www.pdc.tv/news/2026/december/09/betmgm-premier-league-to-expand-to-ten-players-in-2027"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "premier-league-freccette",
+   "date": "2027-05-20",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "Premier League Darts · 16ª serata (Sheffield)",
+   "home": null,
+   "away": null,
+   "phase": "16ª serata",
+   "venue": "Utilita Arena, Sheffield",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Sedicesima serata: dopo la 15ª giornata i due ultimi in classifica sono eliminati e a Sheffield giocano solo i primi otto. I primi quattro della classifica finale vanno alla Finals Night di Londra.",
+   "sources": [
+    {
+     "label": "PDC – date Premier League 2027",
+     "url": "https://www.pdc.tv/news/2026/september/24/2027-betmgm-premier-league-tour-dates-confirmed/"
+    },
+    {
+     "label": "PDC – Premier League a dieci giocatori",
+     "url": "https://www.pdc.tv/news/2026/december/09/betmgm-premier-league-to-expand-to-ten-players-in-2027"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "premier-league-freccette",
+   "date": "2027-05-27",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "Premier League Darts · Finals Night",
+   "home": null,
+   "away": null,
+   "phase": "Finale",
+   "venue": "The O2, Londra",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Serata finale della Premier League di freccette: semifinali e finale tra i primi quattro della classifica per il titolo. Luke Littler è il campione in carica.",
+   "sources": [
+    {
+     "label": "Sky Sports – Premier League Darts 2027 date e sedi",
+     "url": "https://www.skysports.com/darts/news/13591406/premier-league-darts-2027-dates-and-venues-confirmed-glasgow-hosts-opener-finals-night-in-london-as-luke-littler-defends-title"
+    },
+    {
+     "label": "PDC – Premier League a dieci giocatori",
+     "url": "https://www.pdc.tv/news/2026/december/09/betmgm-premier-league-to-expand-to-ten-players-in-2027"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "pdc-major",
+   "date": "2027-01-27",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "Winmau World Masters · inizio",
+   "home": null,
+   "away": null,
+   "phase": "Primo turno",
+   "venue": "Milton Keynes",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Il World Masters, primo major televisivo della stagione PDC, con i migliori giocatori del ranking. Si gioca fino al 31 gennaio.",
+   "sources": [
+    {
+     "label": "Sky Sports – calendario darts 2027",
+     "url": "https://www.skysports.com/darts/news/13621500/darts-2027-schedule-and-dates-premier-league-world-matchplay-world-grand-prix-and-more-with-luke-littler-in-action"
+    },
+    {
+     "label": "PDC – calendario 2027",
+     "url": "https://www.pdc.tv/news/2026/september/25/european-open-historic-french-event-headline-2027-pdc-calendar/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "pdc-major",
+   "date": "2027-01-31",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "Winmau World Masters · finale",
+   "home": null,
+   "away": null,
+   "phase": "Finale",
+   "venue": "Milton Keynes",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Giornata conclusiva del Winmau World Masters, con semifinali e finale.",
+   "sources": [
+    {
+     "label": "Sky Sports – calendario darts 2027",
+     "url": "https://www.skysports.com/darts/news/13621500/darts-2027-schedule-and-dates-premier-league-world-matchplay-world-grand-prix-and-more-with-luke-littler-in-action"
+    },
+    {
+     "label": "PDC – calendario 2027",
+     "url": "https://www.pdc.tv/news/2026/september/25/european-open-historic-french-event-headline-2027-pdc-calendar/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "pdc-major",
+   "date": "2027-03-05",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "UK Open · inizio",
+   "home": null,
+   "away": null,
+   "phase": "Primo turno",
+   "venue": "Minehead",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "L'UK Open, l'«FA Cup delle freccette»: torneo aperto a professionisti e dilettanti qualificati, con sorteggio a ogni turno. Si gioca fino al 7 marzo.",
+   "sources": [
+    {
+     "label": "Sky Sports – calendario darts 2027",
+     "url": "https://www.skysports.com/darts/news/13621500/darts-2027-schedule-and-dates-premier-league-world-matchplay-world-grand-prix-and-more-with-luke-littler-in-action"
+    },
+    {
+     "label": "PDC – calendario 2027",
+     "url": "https://www.pdc.tv/news/2026/september/25/european-open-historic-french-event-headline-2027-pdc-calendar/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "pdc-major",
+   "date": "2027-03-07",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "UK Open · finale",
+   "home": null,
+   "away": null,
+   "phase": "Finale",
+   "venue": "Minehead",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Giornata conclusiva del UK Open, con semifinali e finale.",
+   "sources": [
+    {
+     "label": "Sky Sports – calendario darts 2027",
+     "url": "https://www.skysports.com/darts/news/13621500/darts-2027-schedule-and-dates-premier-league-world-matchplay-world-grand-prix-and-more-with-luke-littler-in-action"
+    },
+    {
+     "label": "PDC – calendario 2027",
+     "url": "https://www.pdc.tv/news/2026/september/25/european-open-historic-french-event-headline-2027-pdc-calendar/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "pdc-major",
+   "date": "2027-06-18",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "European Open · inizio",
+   "home": null,
+   "away": null,
+   "phase": "Primo turno",
+   "venue": "Salzburgarena, Salisburgo",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Prima edizione dell'European Open, nuovo torneo televisivo PDC con 160 giocatori e 750.000 sterline di montepremi. Si gioca fino al 20 giugno.",
+   "sources": [
+    {
+     "label": "Sky Sports – calendario darts 2027",
+     "url": "https://www.skysports.com/darts/news/13621500/darts-2027-schedule-and-dates-premier-league-world-matchplay-world-grand-prix-and-more-with-luke-littler-in-action"
+    },
+    {
+     "label": "PDC – calendario 2027",
+     "url": "https://www.pdc.tv/news/2026/september/25/european-open-historic-french-event-headline-2027-pdc-calendar/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "pdc-major",
+   "date": "2027-06-20",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "European Open · finale",
+   "home": null,
+   "away": null,
+   "phase": "Finale",
+   "venue": "Salzburgarena, Salisburgo",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Giornata conclusiva del European Open, con semifinali e finale.",
+   "sources": [
+    {
+     "label": "Sky Sports – calendario darts 2027",
+     "url": "https://www.skysports.com/darts/news/13621500/darts-2027-schedule-and-dates-premier-league-world-matchplay-world-grand-prix-and-more-with-luke-littler-in-action"
+    },
+    {
+     "label": "PDC – calendario 2027",
+     "url": "https://www.pdc.tv/news/2026/september/25/european-open-historic-french-event-headline-2027-pdc-calendar/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "pdc-major",
+   "date": "2027-07-17",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "World Matchplay · inizio",
+   "home": null,
+   "away": null,
+   "phase": "Primo turno",
+   "venue": "Winter Gardens, Blackpool",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Il World Matchplay, secondo torneo più prestigioso dopo il Mondiale: 32 giocatori in partite a leg, nella storica cornice dei Winter Gardens. Si gioca fino al 25 luglio.",
+   "sources": [
+    {
+     "label": "Sky Sports – calendario darts 2027",
+     "url": "https://www.skysports.com/darts/news/13621500/darts-2027-schedule-and-dates-premier-league-world-matchplay-world-grand-prix-and-more-with-luke-littler-in-action"
+    },
+    {
+     "label": "PDC – calendario 2027",
+     "url": "https://www.pdc.tv/news/2026/september/25/european-open-historic-french-event-headline-2027-pdc-calendar/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "pdc-major",
+   "date": "2027-07-25",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "World Matchplay · finale",
+   "home": null,
+   "away": null,
+   "phase": "Finale",
+   "venue": "Winter Gardens, Blackpool",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Giornata conclusiva del World Matchplay, con semifinali e finale (si gioca insieme al Women's World Matchplay).",
+   "sources": [
+    {
+     "label": "Sky Sports – calendario darts 2027",
+     "url": "https://www.skysports.com/darts/news/13621500/darts-2027-schedule-and-dates-premier-league-world-matchplay-world-grand-prix-and-more-with-luke-littler-in-action"
+    },
+    {
+     "label": "PDC – calendario 2027",
+     "url": "https://www.pdc.tv/news/2026/september/25/european-open-historic-french-event-headline-2027-pdc-calendar/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "pdc-major",
+   "date": "2027-09-16",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "World Series of Darts Finals · inizio",
+   "home": null,
+   "away": null,
+   "phase": "Primo turno",
+   "venue": "Amsterdam",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Le finali delle World Series, il circuito internazionale di tornei-esibizione della PDC. Si gioca fino al 19 settembre.",
+   "sources": [
+    {
+     "label": "Sky Sports – calendario darts 2027",
+     "url": "https://www.skysports.com/darts/news/13621500/darts-2027-schedule-and-dates-premier-league-world-matchplay-world-grand-prix-and-more-with-luke-littler-in-action"
+    },
+    {
+     "label": "PDC – calendario 2027",
+     "url": "https://www.pdc.tv/news/2026/september/25/european-open-historic-french-event-headline-2027-pdc-calendar/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "pdc-major",
+   "date": "2027-09-19",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "World Series of Darts Finals · finale",
+   "home": null,
+   "away": null,
+   "phase": "Finale",
+   "venue": "Amsterdam",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Giornata conclusiva del World Series of Darts Finals, con semifinali e finale.",
+   "sources": [
+    {
+     "label": "Sky Sports – calendario darts 2027",
+     "url": "https://www.skysports.com/darts/news/13621500/darts-2027-schedule-and-dates-premier-league-world-matchplay-world-grand-prix-and-more-with-luke-littler-in-action"
+    },
+    {
+     "label": "PDC – calendario 2027",
+     "url": "https://www.pdc.tv/news/2026/september/25/european-open-historic-french-event-headline-2027-pdc-calendar/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "pdc-major",
+   "date": "2027-09-27",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "World Grand Prix · inizio",
+   "home": null,
+   "away": null,
+   "phase": "Primo turno",
+   "venue": "Mattioli Arena, Leicester",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Il World Grand Prix, il major con la regola del «double in»: ogni leg va iniziato e chiuso colpendo un doppio. Si gioca fino al 3 ottobre.",
+   "sources": [
+    {
+     "label": "Sky Sports – calendario darts 2027",
+     "url": "https://www.skysports.com/darts/news/13621500/darts-2027-schedule-and-dates-premier-league-world-matchplay-world-grand-prix-and-more-with-luke-littler-in-action"
+    },
+    {
+     "label": "PDC – calendario 2027",
+     "url": "https://www.pdc.tv/news/2026/september/25/european-open-historic-french-event-headline-2027-pdc-calendar/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "pdc-major",
+   "date": "2027-10-03",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "World Grand Prix · finale",
+   "home": null,
+   "away": null,
+   "phase": "Finale",
+   "venue": "Mattioli Arena, Leicester",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Giornata conclusiva del World Grand Prix, con semifinali e finale.",
+   "sources": [
+    {
+     "label": "Sky Sports – calendario darts 2027",
+     "url": "https://www.skysports.com/darts/news/13621500/darts-2027-schedule-and-dates-premier-league-world-matchplay-world-grand-prix-and-more-with-luke-littler-in-action"
+    },
+    {
+     "label": "PDC – calendario 2027",
+     "url": "https://www.pdc.tv/news/2026/september/25/european-open-historic-french-event-headline-2027-pdc-calendar/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "pdc-major",
+   "date": "2027-10-26",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "European Championship · inizio",
+   "home": null,
+   "away": null,
+   "phase": "Primo turno",
+   "venue": "Dortmund",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Il Campionato Europeo PDC, riservato ai migliori del ranking European Tour: dal 2027 sale a 48 giocatori e sei giornate, con un milione di sterline di montepremi. Si gioca fino al 31 ottobre.",
+   "sources": [
+    {
+     "label": "Sky Sports – calendario darts 2027",
+     "url": "https://www.skysports.com/darts/news/13621500/darts-2027-schedule-and-dates-premier-league-world-matchplay-world-grand-prix-and-more-with-luke-littler-in-action"
+    },
+    {
+     "label": "PDC – calendario 2027",
+     "url": "https://www.pdc.tv/news/2026/september/25/european-open-historic-french-event-headline-2027-pdc-calendar/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "pdc-major",
+   "date": "2027-10-31",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "European Championship · finale",
+   "home": null,
+   "away": null,
+   "phase": "Finale",
+   "venue": "Dortmund",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Giornata conclusiva del European Championship, con semifinali e finale.",
+   "sources": [
+    {
+     "label": "Sky Sports – calendario darts 2027",
+     "url": "https://www.skysports.com/darts/news/13621500/darts-2027-schedule-and-dates-premier-league-world-matchplay-world-grand-prix-and-more-with-luke-littler-in-action"
+    },
+    {
+     "label": "PDC – calendario 2027",
+     "url": "https://www.pdc.tv/news/2026/september/25/european-open-historic-french-event-headline-2027-pdc-calendar/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "pdc-major",
+   "date": "2027-11-06",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "Grand Slam of Darts · inizio",
+   "home": null,
+   "away": null,
+   "phase": "Primo turno",
+   "venue": "Wolverhampton",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Il Grand Slam of Darts, che unisce vincitori dei tornei PDC e qualificati da altri circuiti, con fase a gironi e tabellone a eliminazione. Si gioca fino al 14 novembre.",
+   "sources": [
+    {
+     "label": "Sky Sports – calendario darts 2027",
+     "url": "https://www.skysports.com/darts/news/13621500/darts-2027-schedule-and-dates-premier-league-world-matchplay-world-grand-prix-and-more-with-luke-littler-in-action"
+    },
+    {
+     "label": "PDC – calendario 2027",
+     "url": "https://www.pdc.tv/news/2026/september/25/european-open-historic-french-event-headline-2027-pdc-calendar/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "pdc-major",
+   "date": "2027-11-14",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "Grand Slam of Darts · finale",
+   "home": null,
+   "away": null,
+   "phase": "Finale",
+   "venue": "Wolverhampton",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Giornata conclusiva del Grand Slam of Darts, con semifinali e finale.",
+   "sources": [
+    {
+     "label": "Sky Sports – calendario darts 2027",
+     "url": "https://www.skysports.com/darts/news/13621500/darts-2027-schedule-and-dates-premier-league-world-matchplay-world-grand-prix-and-more-with-luke-littler-in-action"
+    },
+    {
+     "label": "PDC – calendario 2027",
+     "url": "https://www.pdc.tv/news/2026/september/25/european-open-historic-french-event-headline-2027-pdc-calendar/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "pdc-major",
+   "date": "2027-11-26",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "Players Championship Finals · inizio",
+   "home": null,
+   "away": null,
+   "phase": "Primo turno",
+   "venue": "Minehead",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Le Players Championship Finals, ultimo major prima del Mondiale, con i migliori 64 della classifica dei tornei Players Championship. Si gioca fino al 28 novembre.",
+   "sources": [
+    {
+     "label": "Sky Sports – calendario darts 2027",
+     "url": "https://www.skysports.com/darts/news/13621500/darts-2027-schedule-and-dates-premier-league-world-matchplay-world-grand-prix-and-more-with-luke-littler-in-action"
+    },
+    {
+     "label": "PDC – calendario 2027",
+     "url": "https://www.pdc.tv/news/2026/september/25/european-open-historic-french-event-headline-2027-pdc-calendar/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "pdc-major",
+   "date": "2027-11-28",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "Players Championship Finals · finale",
+   "home": null,
+   "away": null,
+   "phase": "Finale",
+   "venue": "Minehead",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Giornata conclusiva del Players Championship Finals, con semifinali e finale.",
+   "sources": [
+    {
+     "label": "Sky Sports – calendario darts 2027",
+     "url": "https://www.skysports.com/darts/news/13621500/darts-2027-schedule-and-dates-premier-league-world-matchplay-world-grand-prix-and-more-with-luke-littler-in-action"
+    },
+    {
+     "label": "PDC – calendario 2027",
+     "url": "https://www.pdc.tv/news/2026/september/25/european-open-historic-french-event-headline-2027-pdc-calendar/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "world-cup-freccette",
+   "date": "2027-06-10",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "World Cup of Darts · inizio",
+   "home": null,
+   "away": null,
+   "phase": "Primo turno",
+   "venue": "Francoforte",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "La World Cup of Darts, il Mondiale a coppie per nazioni: due giocatori per Paese, fase a gironi e tabellone a eliminazione. L'Italia ha partecipato nel 2026 con Michele Turetta e Riccardo Castelli (nel 2024 arrivò ai quarti); le coppie 2027 non sono ancora note.",
+   "sources": [
+    {
+     "label": "Sky Sports – calendario darts 2027",
+     "url": "https://www.skysports.com/darts/news/13621500/darts-2027-schedule-and-dates-premier-league-world-matchplay-world-grand-prix-and-more-with-luke-littler-in-action"
+    },
+    {
+     "label": "PDC Europe – World Cup of Darts 2026",
+     "url": "https://www.pdc-europe.tv/news/betvictor-world-cup-of-darts-2026/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "freccette",
+   "competitionId": "world-cup-freccette",
+   "date": "2027-06-13",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": false,
+   "title": "World Cup of Darts · finale",
+   "home": null,
+   "away": null,
+   "phase": "Finale",
+   "venue": "Francoforte",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Giornata finale del Mondiale a coppie per nazioni. Nel 2026 ha vinto l'Inghilterra di Luke Littler e Luke Humphries.",
+   "sources": [
+    {
+     "label": "Sky Sports – calendario darts 2027",
+     "url": "https://www.skysports.com/darts/news/13621500/darts-2027-schedule-and-dates-premier-league-world-matchplay-world-grand-prix-and-more-with-luke-littler-in-action"
+    },
+    {
+     "label": "PDC Europe – World Cup of Darts 2026",
+     "url": "https://www.pdc-europe.tv/news/betvictor-world-cup-of-darts-2026/"
+    }
+   ],
+   "result": null
+  }
+ ]
+}
