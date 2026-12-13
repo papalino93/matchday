@@ -4,9 +4,9 @@ import { keepBrevoAlive } from "@/lib/server/email";
 import { sendPush, sendTelegram } from "@/lib/server/notify";
 import { eventsInRange } from "@/data/events";
 import { competitionOf } from "@/data/competitions";
-import { sportOf } from "@/data/sports";
 import { defaultPrefs, matchReason, type Prefs } from "@/lib/prefs";
 import { dayKey, hhmm } from "@/lib/time";
+import { eventSummary } from "@/lib/events";
 import { loadPeople } from "@/lib/people";
 
 const romeHour = (t: number) =>
@@ -72,7 +72,7 @@ export async function GET() {
       const when = mins <= 1 ? "Sta per iniziare" : mins < 60 ? `Tra ${mins} minuti` : `Alle ${hhmm(e.start)}`;
       const tv = e.tv.length ? ` · ${e.tv.map((t) => t.name).join(", ")}` : "";
       const note = {
-        title: `${sportOf(e.sportId).emoji} ${e.title}`,
+        title: eventSummary(e),
         body: `${when} · ${competitionOf(e.competitionId).name}${e.phase ? ` · ${e.phase}` : ""} · ore ${hhmm(e.start)}${tv}`,
         url: `/evento/${encodeURIComponent(e.id)}`,
       };
