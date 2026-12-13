@@ -154,6 +154,15 @@ export function PrefsView() {
       <div className="space-y-6 mt-4">
         <Card id="preferiti" title="Squadre, atleti e competizioni" intro="I loro eventi compaiono sempre, qualunque sia il livello scelto per lo sport. Negli sport individuali uomini e donne ci sono sempre, alla pari. Due cose invece entrano solo se le aggiungi qui: i club femminili di calcio e basket (es. Fiorentina Femminile, Serie A Women) e le giovanili (es. Fiorentina Primavera).">
           <FavoritesPicker />
+          <div className="mt-4 rounded-2xl border border-line bg-fg/[0.03] p-4 text-sm leading-relaxed">
+            <p className="font-display font-bold">Cosa succede quando aggiungi una squadra o un atleta</p>
+            <ul className="mt-2 space-y-1.5 text-ink-soft">
+              <li>♥ Le sue partite e gare entrano sempre nei tuoi eventi, in <b>Oggi</b> e in <b>Agenda</b>, segnate con il cuore.</li>
+              <li>⭐ Nella pagina <Link href="/seguiti" className="font-semibold text-gold-tx underline underline-offset-2">Seguiti</Link> trovi la sua scheda: la prossima gara, contro chi, a che ora, su che canale, e tutto il calendario.</li>
+              <li>🔔 Se hai <Link href="/account" className="font-semibold text-gold-tx underline underline-offset-2">attivato Telegram o le notifiche</Link>, ti avvisiamo prima di ogni sua gara, con l&apos;anticipo che scegli qui sotto.</li>
+              <li>🏃 Negli sport individuali una gara è sua quando è tra gli iscritti. Finché gli iscritti non escono, ti mostriamo comunque le gare della sua disciplina che di solito fa (per Battocletti: Europei di cross, Mondiali ed Europei di atletica), solo del suo sesso; in Seguiti sono segnate come «probabili».</li>
+            </ul>
+          </div>
           <div className="mt-4 border-t border-line">
             <Toggle id="italy" checked={prefs.italyNational} onChange={(v) => update((p) => ({ ...p, italyNational: v }))}
               label="🇮🇹 Segui tutte le nazionali italiane" hint="Partite e gare delle nazionali in ogni sport, maschili e femminili." />

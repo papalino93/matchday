@@ -55,7 +55,20 @@ export function HeaderInner({ path }: { path: string }) {
           ))}
         </nav>
         <div className="flex items-center gap-2 sm:gap-3 max-[359px]:gap-1.5">
-        <ThemeSwitch />
+        {/* sotto i 360 px il tema resta in Preferenze: in testata servono Seguiti e Account */}
+        <ThemeSwitch className="max-[359px]:hidden" />
+        <Link
+          href="/seguiti"
+          aria-label="Seguiti: le tue squadre e i tuoi atleti"
+          title="Seguiti"
+          className={`size-10 rounded-full border grid place-items-center transition-colors ${
+            path.startsWith("/seguiti") ? "bg-gold text-deep border-transparent" : "border-line hover:border-line-strong"
+          }`}
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" aria-hidden>
+            <path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z" />
+          </svg>
+        </Link>
         <Link
           href="/account"
           aria-label="Account"

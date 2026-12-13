@@ -14,6 +14,24 @@ export interface Person {
   clubs?: string[];
   /** Competizioni a cui partecipa di solito (sport individuali). */
   compIds?: string[];
+  /** Sesso, quando è noto: evita di proporre gare dell'altro sesso. */
+  gender?: "f" | "m";
+}
+
+/** Sesso della gara dal titolo; null se mista, per entrambi o non detto. */
+export function eventGender(e: SportEvent): "f" | "m" | null {
+  const t = e.title;
+  const f = /\b(femminil[ei]|donne|women|wta|ladies)\b/i.test(t);
+  const m = /\b(maschil[ei]|uomini|men|atp)\b/i.test(t);
+  return f && !m ? "f" : m && !f ? "m" : null;
+}
+
+/** Gara della sua disciplina senza lista iscritti: di solito c'è, ma non è confermato. */
+export function usualEventFor(x: Person, e: SportEvent): boolean {
+  if (!x.compIds?.includes(e.competitionId) || x.sportId !== e.sportId || e.homeId || e.athleteIds?.length) return false;
+  if (x.italian && !e.italians) return false;
+  const g = eventGender(e);
+  return !(x.gender && g && g !== x.gender);
 }
 
 let byId: Record<string, Person> | null = null;
@@ -59,14 +77,7 @@ export function followedPersonFor(athletes: string[], e: SportEvent): Person | u
     const x = byId[id];
     if (!x) continue;
     if (x.teamIds && ((e.homeId && x.teamIds.includes(e.homeId)) || (e.awayId && x.teamIds.includes(e.awayId)))) return x;
-    if (
-      x.compIds?.includes(e.competitionId) &&
-      x.sportId === e.sportId &&
-      !e.homeId &&
-      !e.athleteIds?.length &&
-      (!x.italian || e.italians)
-    )
-      return x;
+    if (usualEventFor(x, e)) return x;
   }
   return undefined;
 }

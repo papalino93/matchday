@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T08:53:34.858Z",
+ "generatedAt": "2026-12-13T09:02:59.199Z",
  "from": "2026-12-12",
  "to": "2027-12-12",
  "days": {},
@@ -3335,6 +3335,13 @@
    "description": "Gara giovanile sui 5 km agli Europei di corsa campestre di Belgrado, con titolo individuale e classifica a squadre; l'Italia schiera sei atleti. Diretta streaming gratuita su Eurovision Sport (TV italiana non confermata).",
    "end": "2026-12-13T09:25:00.000Z",
    "endNote": "Stima: durata ufficiale delle stesse gare a Lagoa 2025, sui percorsi più lunghi di Belgrado",
+   "videos": [
+    {
+     "id": "zOhqlPWdxbg",
+     "label": "Edizione 2025 · Gara U20 donne a Lagoa",
+     "channel": "European Athletics"
+    }
+   ],
    "src": [
     41,
     42,
@@ -3370,6 +3377,13 @@
     }
    ],
    "description": "Slalom di Coppa del Mondo a Val d'Isère: 1ª manche alle 10:00, 2ª manche alle 13:00. Primo slalom del mese di dicembre per gli uomini.",
+   "videos": [
+    {
+     "id": "PxuWYLfb4DI",
+     "label": "Edizione 2025 · Slalom di Val d'Isère",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     9,
     3
@@ -3407,6 +3421,13 @@
    "description": "Gara giovanile sui 5 km agli Europei di corsa campestre di Belgrado, con titolo individuale e classifica a squadre; l'Italia schiera sei atleti. Diretta streaming gratuita su Eurovision Sport (TV italiana non confermata).",
    "end": "2026-12-13T09:55:00.000Z",
    "endNote": "Stima: durata ufficiale delle stesse gare a Lagoa 2025, sui percorsi più lunghi di Belgrado",
+   "videos": [
+    {
+     "id": "TENq8OTh8mE",
+     "label": "Edizione 2025 · Gara U20 uomini a Lagoa",
+     "channel": "European Athletics"
+    }
+   ],
    "src": [
     41,
     42,
@@ -3567,6 +3588,13 @@
    "description": "Gara giovanile sui 6,5 km agli Europei di corsa campestre di Belgrado, con titolo individuale e classifica a squadre; l'Italia schiera sei atleti. Diretta streaming gratuita su Eurovision Sport (TV italiana non confermata).",
    "end": "2026-12-13T10:55:00.000Z",
    "endNote": "Stima: durata ufficiale delle stesse gare a Lagoa 2025, sui percorsi più lunghi di Belgrado",
+   "videos": [
+    {
+     "id": "9_2QEMWrAOI",
+     "label": "Edizione 2025 · Gara U23 donne a Lagoa",
+     "channel": "European Athletics"
+    }
+   ],
    "src": [
     41,
     42,
@@ -3707,6 +3735,13 @@
    "description": "Gara giovanile sui 6,5 km agli Europei di corsa campestre di Belgrado, con titolo individuale e classifica a squadre; l'Italia schiera sei atleti. Diretta streaming gratuita su Eurovision Sport (TV italiana non confermata).",
    "end": "2026-12-13T11:30:00.000Z",
    "endNote": "Stima: durata ufficiale delle stesse gare a Lagoa 2025, sui percorsi più lunghi di Belgrado",
+   "videos": [
+    {
+     "id": "rq8xGhriP84",
+     "label": "Edizione 2025 · Gara U23 uomini a Lagoa",
+     "channel": "European Athletics"
+    }
+   ],
    "src": [
     41,
     42,
@@ -3823,6 +3858,13 @@
    "description": "Nadia Battocletti difende il titolo europeo di cross conquistato a Lagoa 2025 (secondo successo consecutivo); in gara anche la classifica a squadre sugli 8 km.",
    "end": "2026-12-13T12:10:00.000Z",
    "endNote": "Stima: durata ufficiale delle stesse gare a Lagoa 2025, sui percorsi più lunghi di Belgrado",
+   "videos": [
+    {
+     "id": "5JJZ_ukM6HY",
+     "label": "Edizione 2025 · Gara senior donne a Lagoa",
+     "channel": "European Athletics"
+    }
+   ],
    "src": [
     42,
     41,
@@ -4350,6 +4392,13 @@
     }
    ],
    "description": "Finale della FIFA U-17 World Cup Qatar 2026: per l'Italia di Daniele Franceschini, campione d'Europa in carica, è la prima finale mondiale di categoria della sua storia. Gli Azzurrini hanno vinto il Gruppo E a punteggio pieno ed eliminato Tagikistan, Belgio, Brasile (ai rigori) e Francia (3-0).",
+   "videos": [
+    {
+     "id": "bSb2nJePgyM",
+     "label": "Europeo U17 2026 · Italia – Spagna 1-1, 5-3 ai rigori",
+     "channel": "FIGC Azzurri e Azzurre"
+    }
+   ],
    "src": [
     54,
     68
@@ -4567,6 +4616,13 @@
     }
    ],
    "description": "Il supergigante chiude la trasferta americana delle donne a Beaver Creek. Partenza alle 11:00 locali (19:00 italiane).",
+   "videos": [
+    {
+     "id": "us6iwfALrDc",
+     "label": "Edizione 2024 · Supergigante femminile di Beaver Creek",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     33,
     3
@@ -5306,6 +5362,13 @@
     }
    ],
    "description": "Discesa di recupero sulla Saslong che sostituisce quella annullata a Beaver Creek il 3 dicembre: la Val Gardena ospita così due discese e un supergigante in tre giorni.",
+   "videos": [
+    {
+     "id": "Kb_1IARD5cQ",
+     "label": "Edizione 2025 · Discesa della Saslong",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     86
    ]
@@ -5564,6 +5627,13 @@
     }
    ],
    "description": "Primo dei due supergiganti di St. Moritz, tappa engadinese che apre il trittico europeo delle velociste.",
+   "videos": [
+    {
+     "id": "rPE_yohiOFY",
+     "label": "Edizione 2025 · Supergigante di St. Moritz",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     94
    ]
@@ -5662,6 +5732,13 @@
     }
    ],
    "description": "Il classico supergigante della Saslong, appuntamento storico della velocità in Coppa del Mondo in Val Gardena.",
+   "videos": [
+    {
+     "id": "URJtYHELz0M",
+     "label": "Edizione 2025 · Supergigante della Saslong",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     86
    ]
@@ -5723,6 +5800,18 @@
    "tv": [],
    "description": "A Katowice le semifinali dell'Europeo femminile (alle 17:45 e alle 20:30): il torneo vale come qualificazione europea per Los Angeles 2028. Italia non presente.",
    "laQual": "Qualificazione europea: in palio il posto continentale per LA 2028",
+   "videos": [
+    {
+     "id": "ctvKdqKWFNM",
+     "label": "Edizione 2024 · Semifinale Ungheria – Norvegia",
+     "channel": "EHF Home of Handball"
+    },
+    {
+     "id": "FM95mVWrPs0",
+     "label": "Edizione 2024 · Semifinale Francia – Danimarca",
+     "channel": "EHF Home of Handball"
+    }
+   ],
    "src": [
     102,
     103
@@ -5987,6 +6076,13 @@
     }
    ],
    "description": "Secondo supergigante in due giorni a St. Moritz, occasione per le azzurre della velocità di muovere la classifica di specialità.",
+   "videos": [
+    {
+     "id": "rPE_yohiOFY",
+     "label": "Edizione 2025 · Supergigante di St. Moritz",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     94
    ]
@@ -6107,6 +6203,13 @@
     }
    ],
    "description": "La discesa della Saslong, una delle classiche del circo bianco con i celebri salti delle Gobbe del Cammello; gara simbolo del weekend gardenese.",
+   "videos": [
+    {
+     "id": "-OE7gQfrPa4",
+     "label": "Edizione 2025 · Seconda discesa della Saslong",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     86
    ]
@@ -6146,6 +6249,18 @@
    "description": "Quarta prova di Coppa del Mondo, apre il blocco natalizio di sette gare in sedici giorni. Élite donne alle 13:40, élite uomini alle 15:10 (ora italiana).",
    "end": "2026-12-19T15:10:00.000Z",
    "endNote": "Élite uomini alle 15:10 + 60' da regolamento UCI (in Coppa 2025-26 sono durate tra 56' e 63')",
+   "videos": [
+    {
+     "id": "WXLFJQiHeqU",
+     "label": "Edizione 2025 · Anversa, élite uomini",
+     "channel": "UCI"
+    },
+    {
+     "id": "ndwDv-fex-s",
+     "label": "Edizione 2025 · Anversa, élite donne",
+     "channel": "UCI"
+    }
+   ],
    "src": [
     55,
     111,
@@ -6539,6 +6654,13 @@
     }
    ],
    "description": "Il gigante della Gran Risa, una delle classiche della specialità: 1ª manche alle 10:30, 2ª manche alle 13:30.",
+   "videos": [
+    {
+     "id": "sfXgzcrv0ZM",
+     "label": "Edizione 2025 · Gigante della Gran Risa",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     121
    ]
@@ -6804,6 +6926,18 @@
    "description": "Quinta prova sulle dune di sabbia di Koksijde, una delle tappe più tecniche del circuito. Élite donne alle 13:40, élite uomini alle 15:10 (ora italiana).",
    "end": "2026-12-20T15:10:00.000Z",
    "endNote": "Élite uomini alle 15:10 + 60' da regolamento UCI (in Coppa 2025-26 sono durate tra 56' e 63')",
+   "videos": [
+    {
+     "id": "9C1HNTdzICQ",
+     "label": "Edizione 2025 · Koksijde, élite uomini",
+     "channel": "UCI"
+    },
+    {
+     "id": "Em1BN4c_r8o",
+     "label": "Edizione 2025 · Koksijde, élite donne",
+     "channel": "UCI"
+    }
+   ],
    "src": [
     55,
     125,
@@ -7253,6 +7387,13 @@
     }
    ],
    "description": "Finale per il titolo mondiale per club (la finale per il terzo posto è alle 14:30); Perugia difende il titolo vinto nel 2025 a Belém.",
+   "videos": [
+    {
+     "id": "qh--xaBc8i8",
+     "label": "Edizione 2025 · Finale Osaka Bluteon – Perugia",
+     "channel": "Volleyball World"
+    }
+   ],
    "src": [
     77,
     78,
@@ -7350,6 +7491,13 @@
    "tv": [],
    "description": "Finale dell'Europeo femminile: la squadra campione si prende il posto europeo per i Giochi di Los Angeles 2028.",
    "laQual": "La campionessa d'Europa si qualifica per LA 2028",
+   "videos": [
+    {
+     "id": "aIcOAbS4vfU",
+     "label": "Edizione 2024 · Finale Danimarca – Norvegia",
+     "channel": "EHF Home of Handball"
+    }
+   ],
    "src": [
     102,
     103
@@ -7565,6 +7713,13 @@
     }
    ],
    "description": "Slalom in notturna sulla Gran Risa: 1ª manche alle 17:45, 2ª manche alle 21:00. Apre la settimana prenatalizia degli slalomisti in Italia.",
+   "videos": [
+    {
+     "id": "C_hFWt50kTw",
+     "label": "Edizione 2025 · Slalom della Gran Risa, manche vincente",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     121
    ]
@@ -7762,6 +7917,13 @@
     }
    ],
    "description": "La classica 3Tre in notturna sul Canalone Miramonti: 1ª manche alle 17:45, 2ª manche alle 21:00. Ultima gara maschile prima di Natale.",
+   "videos": [
+    {
+     "id": "__e-TYDhFSI",
+     "label": "Edizione 2026 · Slalom notturno del Canalone Miramonti",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     141
    ]
@@ -8160,6 +8322,18 @@
    "description": "Tradizionale tappa di Santo Stefano sul circuito di Gavere. Élite donne alle 13:40, élite uomini alle 15:10 (ora italiana).",
    "end": "2026-12-26T15:10:00.000Z",
    "endNote": "Élite uomini alle 15:10 + 60' da regolamento UCI (in Coppa 2025-26 sono durate tra 56' e 63')",
+   "videos": [
+    {
+     "id": "x1n60-AW20A",
+     "label": "Edizione 2025 · Gavere, élite uomini",
+     "channel": "UCI"
+    },
+    {
+     "id": "AyvxU1Ch8zM",
+     "label": "Edizione 2025 · Gavere, élite donne",
+     "channel": "UCI"
+    }
+   ],
    "src": [
     55,
     151,
@@ -8507,6 +8681,18 @@
    "description": "Settima prova sulla cittadella di Namur, tra le gare più dure della stagione. Élite donne alle 13:40, élite uomini alle 15:10 (ora italiana).",
    "end": "2026-12-27T15:10:00.000Z",
    "endNote": "Élite uomini alle 15:10 + 60' da regolamento UCI (in Coppa 2025-26 sono durate tra 56' e 63')",
+   "videos": [
+    {
+     "id": "Gbp9cyaXUlU",
+     "label": "Edizione 2025 · Namur, élite uomini",
+     "channel": "UCI"
+    },
+    {
+     "id": "0ltVyx2pCH8",
+     "label": "Edizione 2025 · Namur, élite donne",
+     "channel": "UCI"
+    }
+   ],
    "src": [
     55,
     163,
@@ -8790,6 +8976,13 @@
     }
    ],
    "description": "La discesa della Stelvio, tra le più dure del calendario, tradizionale appuntamento tra Natale e Capodanno. Prove cronometrate il 26 e 27 dicembre.",
+   "videos": [
+    {
+     "id": "kke0g3zBONA",
+     "label": "Edizione 2024 · Discesa della Stelvio",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     173
    ]
@@ -8874,6 +9067,13 @@
     }
    ],
    "description": "Supergigante sulla Stelvio che chiude il 2026 della velocità maschile.",
+   "videos": [
+    {
+     "id": "lhqoPlMG7Ww",
+     "label": "Edizione 2024 · Supergigante della Stelvio",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     173
    ]
@@ -8891,6 +9091,18 @@
    "description": "Unica tappa francese della Coppa del Mondo, nel turno infrasettimanale tra Natale e Capodanno. Élite donne alle 13:40, élite uomini alle 15:10 (ora italiana).",
    "end": "2026-12-29T15:10:00.000Z",
    "endNote": "Élite uomini alle 15:10 + 60' da regolamento UCI (in Coppa 2025-26 sono durate tra 56' e 63')",
+   "videos": [
+    {
+     "id": "4_01b1I2wjQ",
+     "label": "Edizione 2024 · Besançon, élite uomini",
+     "channel": "UCI"
+    },
+    {
+     "id": "QKspVAtYGmA",
+     "label": "Edizione 2024 · Besançon, élite donne",
+     "channel": "UCI"
+    }
+   ],
    "src": [
     55,
     176,
@@ -8914,6 +9126,13 @@
     }
    ],
    "description": "Apertura della 75ª Tournée maschile; qualificazione il 28 dicembre alle 17:45.",
+   "videos": [
+    {
+     "id": "wdqRsG01hc0",
+     "label": "Edizione 2025 · Oberstdorf, apertura della Tournée",
+     "channel": "FIS Ski Jumping"
+    }
+   ],
    "src": [
     174,
     175,
@@ -9147,6 +9366,13 @@
     }
    ],
    "description": "Seconda tappa della Tournée femminile a San Silvestro; qualificazione alle 12:15.",
+   "videos": [
+    {
+     "id": "DmuiZFffGOY",
+     "label": "Edizione 2025 · Garmisch-Partenkirchen, gara femminile",
+     "channel": "FIS Ski Jumping"
+    }
+   ],
    "src": [
     179,
     175,
@@ -9186,6 +9412,13 @@
     }
    ],
    "description": "Il Tour de Ski parte per la prima volta dalla Francia: sprint in classico, qualificazioni alle 11:45 e finali maschili alle 14:15.",
+   "videos": [
+    {
+     "id": "dvqrRp30zDw",
+     "label": "Tour de Ski 2025/26 · Sprint d'apertura a Dobbiaco",
+     "channel": "FIS Cross Country"
+    }
+   ],
    "src": [
     180,
     181,
@@ -9209,6 +9442,13 @@
     }
    ],
    "description": "Il tradizionale salto di Capodanno, seconda tappa della Tournée maschile.",
+   "videos": [
+    {
+     "id": "5MrD08-kRK8",
+     "label": "Edizione 2026 · Garmisch-Partenkirchen, gara di Capodanno",
+     "channel": "FIS Ski Jumping"
+    }
+   ],
    "src": [
     179,
     175,
@@ -9262,6 +9502,13 @@
     }
    ],
    "description": "Il 2027 maschile si apre con il gigante di Kranjska Gora: 1ª manche alle 10:00, 2ª manche alle 13:00.",
+   "videos": [
+    {
+     "id": "ade6wwxseKY",
+     "label": "Edizione 2026 · Gigante di Kranjska Gora",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     185
    ]
@@ -9299,6 +9546,13 @@
     }
    ],
    "description": "Seconda tappa del Tour: 20 km mass start a tecnica classica per le donne.",
+   "videos": [
+    {
+     "id": "bB0wxN_0Sog",
+     "label": "Tour de Ski 2025/26 · Gara a tecnica classica a Dobbiaco",
+     "channel": "FIS Cross Country"
+    }
+   ],
    "src": [
     180,
     181,
@@ -9506,6 +9760,13 @@
     }
    ],
    "description": "Seconda tappa del Tour: 20 km mass start a tecnica classica per gli uomini.",
+   "videos": [
+    {
+     "id": "bB0wxN_0Sog",
+     "label": "Tour de Ski 2025/26 · Gara a tecnica classica a Dobbiaco",
+     "channel": "FIS Cross Country"
+    }
+   ],
    "src": [
     180,
     181,
@@ -9900,6 +10161,13 @@
     }
    ],
    "description": "Slalom a Kranjska Gora: 1ª manche alle 10:00, 2ª manche alle 13:00.",
+   "videos": [
+    {
+     "id": "hTHNUxlLnaw",
+     "label": "Edizione 2026 · Slalom di Kranjska Gora",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     185
    ]
@@ -10175,6 +10443,18 @@
    "description": "Nona prova di Coppa del Mondo nella sabbia della 'Kuil' di Zonhoven, ultima gara del periodo natalizio. Élite donne alle 13:40, élite uomini alle 15:10 (ora italiana).",
    "end": "2027-01-03T15:10:00.000Z",
    "endNote": "Élite uomini alle 15:10 + 60' da regolamento UCI (in Coppa 2025-26 sono durate tra 56' e 63')",
+   "videos": [
+    {
+     "id": "R-djBOp4oO8",
+     "label": "Edizione 2026 · Zonhoven, élite uomini",
+     "channel": "UCI"
+    },
+    {
+     "id": "EBjO-euF70E",
+     "label": "Edizione 2026 · Zonhoven, élite donne",
+     "channel": "UCI"
+    }
+   ],
    "src": [
     55,
     197,
@@ -10375,6 +10655,13 @@
     }
    ],
    "description": "Terza tappa della Tournée maschile sul trampolino del Bergisel.",
+   "videos": [
+    {
+     "id": "Dw5vBYM-OVM",
+     "label": "Edizione 2025 · Bergisel di Innsbruck",
+     "channel": "FIS Ski Jumping"
+    }
+   ],
    "src": [
     187,
     175,
@@ -11179,6 +11466,13 @@
     }
    ],
    "description": "Seconda heat mass start della stagione, inserita nel Tour de Ski.",
+   "videos": [
+    {
+     "id": "zyDVWORzdD8",
+     "label": "Tour de Ski 2025/26 · 5 km heat mass start a Dobbiaco",
+     "channel": "FIS Cross Country"
+    }
+   ],
    "src": [
     203,
     181,
@@ -11337,6 +11631,13 @@
     }
    ],
    "description": "Heat mass start maschile a Oberstdorf, ultima tappa tedesca prima del trasferimento in Val di Fiemme.",
+   "videos": [
+    {
+     "id": "zyDVWORzdD8",
+     "label": "Tour de Ski 2025/26 · 5 km heat mass start a Dobbiaco",
+     "channel": "FIS Cross Country"
+    }
+   ],
    "src": [
     203,
     181,
@@ -11427,6 +11728,13 @@
     }
    ],
    "description": "Finale dell'Epifania che assegna il Torneo dei 4 trampolini maschile.",
+   "videos": [
+    {
+     "id": "ES8HtT54O_I",
+     "label": "Edizione 2026 · Finale di Bischofshofen",
+     "channel": "FIS Ski Jumping"
+    }
+   ],
    "src": [
     204,
     175,
@@ -12215,6 +12523,13 @@
     }
    ],
    "description": "Il gigante del Chuenisbärgli, una delle gare più prestigiose della specialità: 1ª manche alle 10:30, 2ª manche alle 13:30.",
+   "videos": [
+    {
+     "id": "LPlj_nDK8iY",
+     "label": "Edizione 2026 · Gigante del Chuenisbärgli",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     223
    ]
@@ -12267,6 +12582,13 @@
     }
    ],
    "description": "Discesa femminile in Val di Fassa, tappa italiana della velocità di inizio gennaio; prove il 7 e 8 gennaio.",
+   "videos": [
+    {
+     "id": "BhKWJUc4IrY",
+     "label": "Edizione 2026 · Discesa della Val di Fassa",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     224
    ]
@@ -12306,6 +12628,13 @@
    "venue": "Estádio Algarve, Loulé-Faro (Portogallo)",
    "tv": [],
    "description": "Al via la 49ª Dakar, spostata dall'Arabia Saudita a un percorso Portogallo-Marocco per motivi di sicurezza: prologo e prima speciale in Algarve, arrivo a Marrakech il 23 gennaio.",
+   "videos": [
+    {
+     "id": "mC8nTqrLZMg",
+     "label": "Edizione 2026 · Il prologo",
+     "channel": "World Rally-Raid Championship"
+    }
+   ],
    "src": [
     227,
     228
@@ -12890,6 +13219,18 @@
    "venue": "Ken Rosewall Arena, Sydney",
    "tv": [],
    "description": "Finale della quinta edizione della United Cup, la competizione mista a squadre che apre la stagione ATP e WTA.",
+   "videos": [
+    {
+     "id": "0-8GjU84dd8",
+     "label": "Finale 2026 · Swiatek – Bencic",
+     "channel": "United Cup"
+    },
+    {
+     "id": "v3nj4539mro",
+     "label": "Finale 2026 · Hurkacz – Wawrinka",
+     "channel": "United Cup"
+    }
+   ],
    "src": [
     183,
     192
@@ -12920,6 +13261,13 @@
     }
    ],
    "description": "Slalom di Adelboden: 1ª manche alle 10:30, 2ª manche alle 13:30. Apre il blocco delle grandi classiche di gennaio.",
+   "videos": [
+    {
+     "id": "l8H8v3i8b0Y",
+     "label": "Edizione 2026 · Slalom di Adelboden",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     223
    ]
@@ -12972,6 +13320,13 @@
     }
    ],
    "description": "Supergigante femminile in Val di Fassa a chiusura del weekend trentino.",
+   "videos": [
+    {
+     "id": "AgT0DkoreLA",
+     "label": "Edizione 2026 · Supergigante della Val di Fassa",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     224
    ]
@@ -13253,6 +13608,13 @@
     }
    ],
    "description": "La tradizionale scalata dell'Alpe Cermis assegna il Tour de Ski maschile.",
+   "videos": [
+    {
+     "id": "-40WMJbCInU",
+     "label": "Tour de Ski 2025/26 · Final Climb dell'Alpe Cermis",
+     "channel": "FIS Cross Country"
+    }
+   ],
    "src": [
     220,
     181,
@@ -13519,6 +13881,13 @@
     }
    ],
    "description": "Salita finale dell'Alpe Cermis che decide il Tour de Ski femminile.",
+   "videos": [
+    {
+     "id": "-40WMJbCInU",
+     "label": "Tour de Ski 2025/26 · Final Climb dell'Alpe Cermis",
+     "channel": "FIS Cross Country"
+    }
+   ],
    "src": [
     220,
     181,
@@ -14652,6 +15021,13 @@
     }
    ],
    "description": "Supergigante maschile a Wengen, nel weekend del Lauberhorn, una delle classiche più prestigiose della Coppa del Mondo. Partenza alle 12:30 (ora italiana).",
+   "videos": [
+    {
+     "id": "5bZ78llppwM",
+     "label": "Edizione 2026 · Supergigante del Lauberhorn",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     278
    ]
@@ -14994,6 +15370,13 @@
     }
    ],
    "description": "Discesa libera maschile a Wengen, nel weekend del Lauberhorn, una delle classiche più prestigiose della Coppa del Mondo. Partenza alle 12:30 (ora italiana).",
+   "videos": [
+    {
+     "id": "5eD95VUnvTk",
+     "label": "Edizione 2026 · Discesa del Lauberhorn",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     278
    ]
@@ -15145,6 +15528,13 @@
     }
    ],
    "description": "Slalom maschile a Wengen, nel weekend del Lauberhorn, una delle classiche più prestigiose della Coppa del Mondo. 1ª manche alle 10:00, 2ª manche alle 13:00 (ora italiana).",
+   "videos": [
+    {
+     "id": "oSSl05UJuBo",
+     "label": "Edizione 2026 · Slalom di Wengen",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     278
    ]
@@ -16183,6 +16573,18 @@
    "description": "Prova di Coppa del Mondo di ciclocross, gare élite maschili e femminili.",
    "end": "2027-01-17T15:10:00.000Z",
    "endNote": "Élite uomini alle 15:10 + 60' da regolamento UCI (in Coppa 2025-26 sono durate tra 56' e 63')",
+   "videos": [
+    {
+     "id": "Z06-dJoFqvs",
+     "label": "Edizione 2026 · Benidorm, élite uomini",
+     "channel": "UCI"
+    },
+    {
+     "id": "uJHYaGWTA2w",
+     "label": "Edizione 2026 · Benidorm, élite donne",
+     "channel": "UCI"
+    }
+   ],
    "src": [
     302,
     303,
@@ -16685,6 +17087,13 @@
     }
    ],
    "description": "Supergigante maschile a Kitzbühel, la classica più celebre del circuito (sulla Streif). Partenza alle 11:30 (ora italiana).",
+   "videos": [
+    {
+     "id": "T5xYvsKSGUA",
+     "label": "Edizione 2026 · Supergigante di Kitzbühel",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     313
    ]
@@ -16890,6 +17299,13 @@
     }
    ],
    "description": "Slalom gigante femminile di Coppa del Mondo di sci alpino a Jasná. 1ª manche alle 10:00, 2ª manche alle 13:30 (ora italiana).",
+   "videos": [
+    {
+     "id": "POtwjDiRzm0",
+     "label": "Edizione 2024 · Gigante di Jasná",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     319
    ]
@@ -16921,6 +17337,13 @@
     }
    ],
    "description": "Discesa libera maschile a Kitzbühel, la classica più celebre del circuito (sulla Streif). Partenza alle 11:30 (ora italiana).",
+   "videos": [
+    {
+     "id": "RRBHDMnXaGk",
+     "label": "Edizione 2026 · Discesa della Streif",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     313
    ]
@@ -16938,6 +17361,13 @@
    "venue": "Marrakech (Marocco)",
    "tv": [],
    "description": "Ultima tappa e arrivo a Marrakech della 49ª Dakar, la prima su un percorso Portogallo-Marocco dopo gli anni in Arabia Saudita.",
+   "videos": [
+    {
+     "id": "2ugziNAH-pc",
+     "label": "Edizione 2026 · L'ultima tappa",
+     "channel": "World Rally-Raid Championship"
+    }
+   ],
    "src": [
     227,
     228
@@ -17289,6 +17719,13 @@
     }
    ],
    "description": "Slalom femminile di Coppa del Mondo di sci alpino a Jasná. 1ª manche alle 09:30, 2ª manche alle 12:15 (ora italiana).",
+   "videos": [
+    {
+     "id": "-bWIq_Uzaug",
+     "label": "Edizione 2024 · Slalom di Jasná",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     319
    ]
@@ -17318,6 +17755,13 @@
     }
    ],
    "description": "Slalom maschile a Kitzbühel, la classica più celebre del circuito (sul Ganslern). 1ª manche alle 10:30, 2ª manche alle 13:30 (ora italiana).",
+   "videos": [
+    {
+     "id": "qyft2zIdOQU",
+     "label": "Edizione 2026 · Slalom del Ganslern",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     313
    ]
@@ -18277,6 +18721,18 @@
    "description": "Ultima prova della Coppa del Mondo 2026-27: si assegnano le classifiche finali. Élite donne alle 13:40, élite uomini alle 15:10 (ora italiana).",
    "end": "2027-01-24T15:10:00.000Z",
    "endNote": "Élite uomini alle 15:10 + 60' da regolamento UCI (in Coppa 2025-26 sono durate tra 56' e 63')",
+   "videos": [
+    {
+     "id": "HzkKxbxVVZ0",
+     "label": "Edizione 2026 · Hoogerheide, élite uomini",
+     "channel": "UCI"
+    },
+    {
+     "id": "2zyH3mKGhvk",
+     "label": "Edizione 2026 · Hoogerheide, élite donne",
+     "channel": "UCI"
+    }
+   ],
    "src": [
     302,
     324,
@@ -18392,6 +18848,13 @@
     }
    ],
    "description": "Slalom gigante maschile in notturna sulla Planai di Schladming, una delle serate più seguite della stagione. 1ª manche alle 17:45, 2ª manche alle 20:45 (ora italiana).",
+   "videos": [
+    {
+     "id": "29XVC33M-nU",
+     "label": "Edizione 2026 · Gigante notturno della Planai",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     325
    ]
@@ -18588,6 +19051,13 @@
     }
    ],
    "description": "Slalom maschile in notturna sulla Planai di Schladming, una delle serate più seguite della stagione. 1ª manche alle 17:45, 2ª manche alle 20:45 (ora italiana).",
+   "videos": [
+    {
+     "id": "ekUpd7nGih0",
+     "label": "Edizione 2026 · Slalom notturno della Planai",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     325
    ]
@@ -18993,6 +19463,13 @@
    "description": "Apertura dei Mondiali di ciclocross di Ostenda (29-31 gennaio) con la team relay mista.",
    "end": "2027-01-29T12:25:00.000Z",
    "endNote": "Staffetta: 47'–50' per la squadra vincitrice ai Mondiali 2025 e 2026",
+   "videos": [
+    {
+     "id": "dV6fPnhDulY",
+     "label": "Mondiali 2026 · Staffetta mista a Hulst",
+     "channel": "UCI"
+    }
+   ],
    "src": [
     333,
     334
@@ -19229,6 +19706,13 @@
    "venue": "Melbourne Park, Melbourne",
    "tv": [],
    "description": "Finale del singolare femminile, nel sabato conclusivo del torneo.",
+   "videos": [
+    {
+     "id": "7CeEeluu9Q4",
+     "label": "Edizione 2026 · Finale Sabalenka – Rybakina",
+     "channel": "Australian Open"
+    }
+   ],
    "src": [
     295,
     296
@@ -19354,6 +19838,13 @@
    "description": "Titolo iridato élite donne sul tracciato di 3,4 km tra ippodromo e spiaggia. In mattinata juniores donne (11:05) e U23 uomini (13:10).",
    "end": "2027-01-30T15:00:00.000Z",
    "endNote": "50' da regolamento UCI (vincitrici ai Mondiali 2025 e 2026 in 54' e 49')",
+   "videos": [
+    {
+     "id": "GFXXzt5KRe8",
+     "label": "Mondiali 2026 · Élite donne a Hulst",
+     "channel": "UCI"
+    }
+   ],
    "src": [
     333,
     58

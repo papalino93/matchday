@@ -1,6 +1,70 @@
 {
  "_note": "Video ufficiali per «Rivedi», per id evento. Controllo: node scripts/check-videos.mjs --write",
  "events": {
+  "2026-12-13--cdm-sci-slalom-maschile": [
+   {
+    "id": "PxuWYLfb4DI",
+    "label": "Edizione 2025 · Slalom di Val d'Isère",
+    "title": "Slalom Mastery by Haugan | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2026-12-13--cdm-sci-supergigante-femminile": [
+   {
+    "id": "us6iwfALrDc",
+    "label": "Edizione 2024 · Supergigante femminile di Beaver Creek",
+    "title": "Goggia makes her move in Beaver Creek | FIS Alpine World Cup 24-25",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2026-12-13--cross-europei-europei-di-cross-senior-donne": [
+   {
+    "id": "5JJZ_ukM6HY",
+    "label": "Edizione 2025 · Gara senior donne a Lagoa",
+    "title": "Battocletti 🇮🇹 bids for HISTORY | RACE REPLAY | 2025 SPAR European Cross Country Championships",
+    "channel": "European Athletics"
+   }
+  ],
+  "2026-12-13--cross-europei-europei-di-cross-u20-donne": [
+   {
+    "id": "zOhqlPWdxbg",
+    "label": "Edizione 2025 · Gara U20 donne a Lagoa",
+    "title": "FITZGERALD 🇬🇧 destroys the field | Race REPLAY | 2025 U20 Women European Cross Country Championships",
+    "channel": "European Athletics"
+   }
+  ],
+  "2026-12-13--cross-europei-europei-di-cross-u20-uomini": [
+   {
+    "id": "TENq8OTh8mE",
+    "label": "Edizione 2025 · Gara U20 uomini a Lagoa",
+    "title": "DOWN TO THE WIRE ⏱️ | U20 Men’s Race REPLAY | SPAR European Cross Country Championships 2025",
+    "channel": "European Athletics"
+   }
+  ],
+  "2026-12-13--cross-europei-europei-di-cross-u23-donne": [
+   {
+    "id": "9_2QEMWrAOI",
+    "label": "Edizione 2025 · Gara U23 donne a Lagoa",
+    "title": "SPAIN ON TOP 🇪🇸 | U23 Women’s Race REPLAY | SPAR European Cross Country Championships 2025",
+    "channel": "European Athletics"
+   }
+  ],
+  "2026-12-13--cross-europei-europei-di-cross-u23-uomini": [
+   {
+    "id": "rq8xGhriP84",
+    "label": "Edizione 2025 · Gara U23 uomini a Lagoa",
+    "title": "NICK GRIGGS ON FIRE 🔥 | U23 Men’s Race REPLAY | SPAR European Cross Country Championships 2025",
+    "channel": "European Athletics"
+   }
+  ],
+  "2026-12-13--mondiale-u17-calcio-italia-u17-spagna-u17": [
+   {
+    "id": "bSb2nJePgyM",
+    "label": "Europeo U17 2026 · Italia – Spagna 1-1, 5-3 ai rigori",
+    "title": "Highlights: Italia-Spagna 1-1 (5-3 d.c.r.) | Semifinale | Under 17 EURO 2026",
+    "channel": "FIGC Azzurri e Azzurre"
+   }
+  ],
   "2026-12-13--serie-a-inter-torino": [
    {
     "id": "7RyJydBkliQ",
@@ -65,6 +129,44 @@
     "channel": "Serie A"
    }
   ],
+  "2026-12-17--cdm-sci-discesa-libera-maschile": [
+   {
+    "id": "Kb_1IARD5cQ",
+    "label": "Edizione 2025 · Discesa della Saslong",
+    "title": "A Milestone in the Val Gardena Fog | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2026-12-18--cdm-sci-supergigante-femminile": [
+   {
+    "id": "rPE_yohiOFY",
+    "label": "Edizione 2025 · Supergigante di St. Moritz",
+    "title": "Robinson Claims First Super-G Victory | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2026-12-18--cdm-sci-supergigante-maschile": [
+   {
+    "id": "URJtYHELz0M",
+    "label": "Edizione 2025 · Supergigante della Saslong",
+    "title": "Zabystran Stuns the Field in Val Gardena | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2026-12-18--europei-pallamano-europei-femminili-di-pallamano-semifinali": [
+   {
+    "id": "ctvKdqKWFNM",
+    "label": "Edizione 2024 · Semifinale Ungheria – Norvegia",
+    "title": "Hungary 🆚 Norway | Highlights | Women’s EHF EURO 2024",
+    "channel": "EHF Home of Handball"
+   },
+   {
+    "id": "FM95mVWrPs0",
+    "label": "Edizione 2024 · Semifinale Francia – Danimarca",
+    "title": "France 🆚 Denmark | Highlights | Women’s EHF EURO 2024",
+    "channel": "EHF Home of Handball"
+   }
+  ],
   "2026-12-18--serie-a-frosinone-lazio": [
    {
     "id": "O896LEY0Qy8",
@@ -79,6 +181,36 @@
     "label": "Ultimo precedente · Lecce – Inter 0-2, febbraio 2026",
     "title": "LECCE-INTER 0-2 | HIGHLIGHTS | Inter Strengthen Lead At The Top | Serie A 2025/26",
     "channel": "Serie A"
+   }
+  ],
+  "2026-12-19--cdm-sci-discesa-libera-maschile": [
+   {
+    "id": "-OE7gQfrPa4",
+    "label": "Edizione 2025 · Seconda discesa della Saslong",
+    "title": "When It Finally Clicked in Downhill No. 2 | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2026-12-19--cdm-sci-supergigante-femminile": [
+   {
+    "id": "rPE_yohiOFY",
+    "label": "Edizione 2025 · Supergigante di St. Moritz",
+    "title": "Robinson Claims First Super-G Victory | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2026-12-19--ciclocross-coppa-del-mondo-ciclocross-anversa": [
+   {
+    "id": "WXLFJQiHeqU",
+    "label": "Edizione 2025 · Anversa, élite uomini",
+    "title": "Antwerpen - Men Elite Highlights | 2025/26 Cyclo-cross World Cup",
+    "channel": "UCI"
+   },
+   {
+    "id": "ndwDv-fex-s",
+    "label": "Edizione 2025 · Anversa, élite donne",
+    "title": "Antwerpen - Women Elite Highlights | 2025/26 Cyclo-cross World Cup",
+    "channel": "UCI"
    }
   ],
   "2026-12-19--serie-a-milan-como": [
@@ -103,6 +235,44 @@
     "label": "Ultimo precedente · Parma – Sassuolo 1-0, maggio 2026",
     "title": "Pellegrino Ends Parma Season On A High | PARMA-SASSUOLO | HIGHLIGHTS | Serie A 2025/26",
     "channel": "Serie A"
+   }
+  ],
+  "2026-12-20--cdm-sci-slalom-gigante-maschile": [
+   {
+    "id": "sfXgzcrv0ZM",
+    "label": "Edizione 2025 · Gigante della Gran Risa",
+    "title": "Two Runs, One Commitment in Alta Badia | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2026-12-20--ciclocross-coppa-del-mondo-ciclocross-koksijde": [
+   {
+    "id": "9C1HNTdzICQ",
+    "label": "Edizione 2025 · Koksijde, élite uomini",
+    "title": "Koksijde - Men Elite Highlights | 2025/26 Cyclo-cross World Cup",
+    "channel": "UCI"
+   },
+   {
+    "id": "Em1BN4c_r8o",
+    "label": "Edizione 2025 · Koksijde, élite donne",
+    "title": "Koksijde - Women Elite Highlights | 2025/26 Cyclo-cross World Cup",
+    "channel": "UCI"
+   }
+  ],
+  "2026-12-20--europei-pallamano-europei-femminili-di-pallamano-finale": [
+   {
+    "id": "aIcOAbS4vfU",
+    "label": "Edizione 2024 · Finale Danimarca – Norvegia",
+    "title": "Denmark 🆚 Norway | Highlights | Women’s EHF EURO 2024",
+    "channel": "EHF Home of Handball"
+   }
+  ],
+  "2026-12-20--mondiale-club-volley-mondiale-per-club-maschile-finale": [
+   {
+    "id": "qh--xaBc8i8",
+    "label": "Edizione 2025 · Finale Osaka Bluteon – Perugia",
+    "title": "Osaka Bluteon 🇯🇵 vs. Perugia 🇮🇹 - Gold Match | Club World Championships 2025 | Highlights",
+    "channel": "Volleyball World"
    }
   ],
   "2026-12-20--serie-a-atalanta-napoli": [
@@ -145,12 +315,126 @@
     "channel": "Lega B"
    }
   ],
+  "2026-12-21--cdm-sci-slalom-maschile-notturno": [
+   {
+    "id": "C_hFWt50kTw",
+    "label": "Edizione 2025 · Slalom della Gran Risa, manche vincente",
+    "title": "MCGRATH Slalom Winning Run in Alta Badia | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
   "2026-12-22--supercoppa-italiana-inter-lazio": [
    {
     "id": "FXFABiWletc",
     "label": "Ultimo precedente · Lazio – Inter 0-2, maggio 2026",
     "title": "Inter Lift Their 10th Coppa Italia | LAZIO-INTER | HIGHLIGHTS | Coppa Italia Frecciarossa 2025/26",
     "channel": "Serie A"
+   }
+  ],
+  "2026-12-23--cdm-sci-slalom-maschile-notturno-3tre": [
+   {
+    "id": "__e-TYDhFSI",
+    "label": "Edizione 2026 · Slalom notturno del Canalone Miramonti",
+    "title": "Fast and Technical Night in Madonna di Campiglio | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2026-12-26--ciclocross-coppa-del-mondo-ciclocross-gavere": [
+   {
+    "id": "x1n60-AW20A",
+    "label": "Edizione 2025 · Gavere, élite uomini",
+    "title": "Gavere - Men Elite Highlights | 2025/26 Cyclo-cross World Cup",
+    "channel": "UCI"
+   },
+   {
+    "id": "AyvxU1Ch8zM",
+    "label": "Edizione 2025 · Gavere, élite donne",
+    "title": "Gavere - Women Elite Highlights | 2025/26 Cyclo-cross World Cup",
+    "channel": "UCI"
+   }
+  ],
+  "2026-12-27--ciclocross-coppa-del-mondo-ciclocross-namur": [
+   {
+    "id": "Gbp9cyaXUlU",
+    "label": "Edizione 2025 · Namur, élite uomini",
+    "title": "Namur - Men Elite Highlights | 2025/26 Cyclo-cross World Cup",
+    "channel": "UCI"
+   },
+   {
+    "id": "0ltVyx2pCH8",
+    "label": "Edizione 2025 · Namur, élite donne",
+    "title": "Namur - Women Elite Highlights | 2025/26 Cyclo-cross World Cup",
+    "channel": "UCI"
+   }
+  ],
+  "2026-12-28--cdm-sci-discesa-libera-maschile": [
+   {
+    "id": "kke0g3zBONA",
+    "label": "Edizione 2024 · Discesa della Stelvio",
+    "title": "Alexis Monney stuns field to clinch his maiden World Cup win | FIS Alpine World Cup 24-25",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2026-12-29--cdm-salto-torneo-dei-4-trampolini-maschile-oberstdorf": [
+   {
+    "id": "wdqRsG01hc0",
+    "label": "Edizione 2025 · Oberstdorf, apertura della Tournée",
+    "title": "Oberstdorf ignites the start of the Four Hills Tournament! | Highlights | FIS Ski Jumping",
+    "channel": "FIS Ski Jumping"
+   }
+  ],
+  "2026-12-29--cdm-sci-supergigante-maschile": [
+   {
+    "id": "lhqoPlMG7Ww",
+    "label": "Edizione 2024 · Supergigante della Stelvio",
+    "title": "Fredrik Moeller stuns field to claim maiden World Cup win in Bormio | FIS Alpine World Cup 24-25",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2026-12-29--ciclocross-coppa-del-mondo-ciclocross-besancon": [
+   {
+    "id": "4_01b1I2wjQ",
+    "label": "Edizione 2024 · Besançon, élite uomini",
+    "title": "Besançon - Men Elite Highlights | 2024/25 UCI Cyclo-cross World Cup",
+    "channel": "UCI"
+   },
+   {
+    "id": "QKspVAtYGmA",
+    "label": "Edizione 2024 · Besançon, élite donne",
+    "title": "Besançon - Women Elite Highlights | 2024/25 UCI Cyclo-cross World Cup",
+    "channel": "UCI"
+   }
+  ],
+  "2026-12-31--cdm-salto-torneo-dei-4-trampolini-femminile-garmisch-partenkirchen": [
+   {
+    "id": "DmuiZFffGOY",
+    "label": "Edizione 2025 · Garmisch-Partenkirchen, gara femminile",
+    "title": "Two Nights Tour first stop Garmisch - Women compete for the win! | Highlights | FIS Ski Jumping",
+    "channel": "FIS Ski Jumping"
+   }
+  ],
+  "2027-01-01--cdm-salto-torneo-dei-4-trampolini-maschile-garmisch-partenkirchen": [
+   {
+    "id": "5MrD08-kRK8",
+    "label": "Edizione 2026 · Garmisch-Partenkirchen, gara di Capodanno",
+    "title": "Amazing effort at the second stop of the 4 Hills Tournament! | Highlights | FIS Ski Jumping",
+    "channel": "FIS Ski Jumping"
+   }
+  ],
+  "2027-01-01--tour-de-ski-sprint-a-tecnica-classica-tappa-1": [
+   {
+    "id": "dvqrRp30zDw",
+    "label": "Tour de Ski 2025/26 · Sprint d'apertura a Dobbiaco",
+    "title": "Sprint King Strikes First in Tour de Ski Opener | Highlights | FIS Cross Country",
+    "channel": "FIS Cross Country"
+   }
+  ],
+  "2027-01-02--cdm-sci-slalom-gigante-maschile": [
+   {
+    "id": "ade6wwxseKY",
+    "label": "Edizione 2026 · Gigante di Kranjska Gora",
+    "title": "Can Odermatt Hold Pinheiro Braathen Off? | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
    }
   ],
   "2027-01-02--serie-a-cagliari-genoa": [
@@ -191,6 +475,52 @@
     "label": "Ultimo precedente · Torino – Venezia 1-1, maggio 2025",
     "title": "TORINO-VENEZIA 1-1 | HIGHLIGHTS | All Square in Turin | Serie A 2024/25",
     "channel": "Serie A"
+   }
+  ],
+  "2027-01-02--tour-de-ski-20-km-mass-start-classica-femminile-tappa-2": [
+   {
+    "id": "bB0wxN_0Sog",
+    "label": "Tour de Ski 2025/26 · Gara a tecnica classica a Dobbiaco",
+    "title": "Whose grip held best in sunny Toblach? | Highlights | FIS Cross Country",
+    "channel": "FIS Cross Country"
+   }
+  ],
+  "2027-01-02--tour-de-ski-20-km-mass-start-classica-maschile-tappa-2": [
+   {
+    "id": "bB0wxN_0Sog",
+    "label": "Tour de Ski 2025/26 · Gara a tecnica classica a Dobbiaco",
+    "title": "Whose grip held best in sunny Toblach? | Highlights | FIS Cross Country",
+    "channel": "FIS Cross Country"
+   }
+  ],
+  "2027-01-03--cdm-salto-torneo-dei-4-trampolini-maschile-innsbruck": [
+   {
+    "id": "Dw5vBYM-OVM",
+    "label": "Edizione 2025 · Bergisel di Innsbruck",
+    "title": "Kraft triumphs in Innsbruck to set up exciting Vierschanzen finale | FIS Ski Jumping World Cup 24-25",
+    "channel": "FIS Ski Jumping"
+   }
+  ],
+  "2027-01-03--cdm-sci-slalom-maschile": [
+   {
+    "id": "hTHNUxlLnaw",
+    "label": "Edizione 2026 · Slalom di Kranjska Gora",
+    "title": "Kranjska Gora Slalom Decided by 0.04s | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2027-01-03--ciclocross-coppa-del-mondo-ciclocross-zonhoven": [
+   {
+    "id": "R-djBOp4oO8",
+    "label": "Edizione 2026 · Zonhoven, élite uomini",
+    "title": "Zonhoven - Men Elite Highlights | 2025/26 Cyclo-cross World Cup",
+    "channel": "UCI"
+   },
+   {
+    "id": "EBjO-euF70E",
+    "label": "Edizione 2026 · Zonhoven, élite donne",
+    "title": "Zonhoven - Women Elite Highlights | 2025/26 Cyclo-cross World Cup",
+    "channel": "UCI"
    }
   ],
   "2027-01-03--serie-a-bologna-juventus": [
@@ -257,6 +587,14 @@
     "channel": "Serie A"
    }
   ],
+  "2027-01-06--cdm-salto-torneo-dei-4-trampolini-maschile-bischofshofen": [
+   {
+    "id": "ES8HtT54O_I",
+    "label": "Edizione 2026 · Finale di Bischofshofen",
+    "title": "Epic 4Hills: Domen with a golden eagle and Daniel's comeback victory! | Highlights | FIS Ski Jumping",
+    "channel": "FIS Ski Jumping"
+   }
+  ],
   "2027-01-06--serie-a-atalanta-como": [
    {
     "id": "V--akVVsmbw",
@@ -297,6 +635,22 @@
     "channel": "Serie A"
    }
   ],
+  "2027-01-06--tour-de-ski-5-km-heat-mass-start-tl-femminile-tappa-5": [
+   {
+    "id": "zyDVWORzdD8",
+    "label": "Tour de Ski 2025/26 · 5 km heat mass start a Dobbiaco",
+    "title": "Who Played This New Race Perfectly? | Highlights | FIS Cross Country",
+    "channel": "FIS Cross Country"
+   }
+  ],
+  "2027-01-06--tour-de-ski-5-km-heat-mass-start-tl-maschile-tappa-5": [
+   {
+    "id": "zyDVWORzdD8",
+    "label": "Tour de Ski 2025/26 · 5 km heat mass start a Dobbiaco",
+    "title": "Who Played This New Race Perfectly? | Highlights | FIS Cross Country",
+    "channel": "FIS Cross Country"
+   }
+  ],
   "2027-01-07--serie-a-napoli-cagliari": [
    {
     "id": "7w0eK1GdwQY",
@@ -311,6 +665,30 @@
     "label": "Ultimo precedente · Udinese – Sassuolo 1-2, febbraio 2026",
     "title": "UDINESE-SASSUOLO | HIGHLIGHTS | A Comeback in Two Minutes | SERIE A 2025/26",
     "channel": "Serie A"
+   }
+  ],
+  "2027-01-09--cdm-sci-discesa-libera-femminile": [
+   {
+    "id": "BhKWJUc4IrY",
+    "label": "Edizione 2026 · Discesa della Val di Fassa",
+    "title": "A Dream Race in Val di Fassa for Pirovano | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2027-01-09--cdm-sci-slalom-gigante-maschile": [
+   {
+    "id": "LPlj_nDK8iY",
+    "label": "Edizione 2026 · Gigante del Chuenisbärgli",
+    "title": "Another Masterclass by Odermatt in Adelboden | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2027-01-09--dakar-dakar-2027-partenza-e-prologo": [
+   {
+    "id": "mC8nTqrLZMg",
+    "label": "Edizione 2026 · Il prologo",
+    "title": "Prologue Highlights - Dakar 2026 #W2RC",
+    "channel": "World Rally-Raid Championship"
    }
   ],
   "2027-01-09--serie-a-bologna-genoa": [
@@ -335,6 +713,22 @@
     "label": "Ultimo precedente · Roma – Milan 1-1, gennaio 2026",
     "title": "ROMA-MILAN 1-1 | HIGHLIGHTS | Pellegrini Saves Roma From the Spot | SERIE A 2025/26",
     "channel": "Serie A"
+   }
+  ],
+  "2027-01-10--cdm-sci-slalom-maschile": [
+   {
+    "id": "l8H8v3i8b0Y",
+    "label": "Edizione 2026 · Slalom di Adelboden",
+    "title": "The Attacking Croissant Wins Over The Vikings in Adelboden | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2027-01-10--cdm-sci-supergigante-femminile": [
+   {
+    "id": "AgT0DkoreLA",
+    "label": "Edizione 2026 · Supergigante della Val di Fassa",
+    "title": "Italy Celebrates: Curtoni Returns, Zenere Debuts | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
    }
   ],
   "2027-01-10--serie-a-como-lazio": [
@@ -385,6 +779,36 @@
     "channel": "AS Roma"
    }
   ],
+  "2027-01-10--tour-de-ski-final-climb-femminile-10-km-mass-start-tl-tappa-8": [
+   {
+    "id": "-40WMJbCInU",
+    "label": "Tour de Ski 2025/26 · Final Climb dell'Alpe Cermis",
+    "title": "Did this climb destroy everyone? | Highlights | FIS Cross Country",
+    "channel": "FIS Cross Country"
+   }
+  ],
+  "2027-01-10--tour-de-ski-final-climb-maschile-10-km-mass-start-tl-tappa-8": [
+   {
+    "id": "-40WMJbCInU",
+    "label": "Tour de Ski 2025/26 · Final Climb dell'Alpe Cermis",
+    "title": "Did this climb destroy everyone? | Highlights | FIS Cross Country",
+    "channel": "FIS Cross Country"
+   }
+  ],
+  "2027-01-10--united-cup-finale-united-cup": [
+   {
+    "id": "0-8GjU84dd8",
+    "label": "Finale 2026 · Swiatek – Bencic",
+    "title": "Iga Swiatek v Belinda Bencic Highlights | United Cup 2026 Final",
+    "channel": "United Cup"
+   },
+   {
+    "id": "v3nj4539mro",
+    "label": "Finale 2026 · Hurkacz – Wawrinka",
+    "title": "Hubert Hurkacz v Stan Wawrinka Highlights | United Cup 2026 Final",
+    "channel": "United Cup"
+   }
+  ],
   "2027-01-11--serie-a-cagliari-sassuolo": [
    {
     "id": "0uUFGZMKvlY",
@@ -415,6 +839,44 @@
     "label": "Ultimo precedente a San Siro · Milan – Monza 2-0, maggio 2025",
     "title": "MILAN-MONZA 2-0 | HIGHLIGHTS | João Félix Free-Kick Sees Milan Finish Strong | Serie A 2024/25",
     "channel": "Serie A"
+   }
+  ],
+  "2027-01-15--cdm-sci-supergigante-maschile": [
+   {
+    "id": "5bZ78llppwM",
+    "label": "Edizione 2026 · Supergigante del Lauberhorn",
+    "title": "Franzoni’s Surprise Win in Wengen from Bib 1 | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2027-01-16--cdm-sci-discesa-libera-maschile": [
+   {
+    "id": "5eD95VUnvTk",
+    "label": "Edizione 2026 · Discesa del Lauberhorn",
+    "title": "Perfect Four: Odermatt in Wengen | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2027-01-17--cdm-sci-slalom-maschile": [
+   {
+    "id": "oSSl05UJuBo",
+    "label": "Edizione 2026 · Slalom di Wengen",
+    "title": "McGrath On Top, Kristoffersen Writes History | Highlights| FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2027-01-17--ciclocross-coppa-del-mondo-di-ciclocross-benidorm": [
+   {
+    "id": "Z06-dJoFqvs",
+    "label": "Edizione 2026 · Benidorm, élite uomini",
+    "title": "Benidorm - Men Elite Highlights | 2025/26 Cyclo-cross World Cup",
+    "channel": "UCI"
+   },
+   {
+    "id": "uJHYaGWTA2w",
+    "label": "Edizione 2026 · Benidorm, élite donne",
+    "title": "Benidorm - Women Elite Highlights | 2025/26 Cyclo-cross World Cup",
+    "channel": "UCI"
    }
   ],
   "2027-01-17--serie-a-atalanta-roma": [
@@ -497,6 +959,68 @@
     "channel": "Serie A"
    }
   ],
+  "2027-01-22--cdm-sci-supergigante-maschile": [
+   {
+    "id": "T5xYvsKSGUA",
+    "label": "Edizione 2026 · Supergigante di Kitzbühel",
+    "title": "Switzerland Ahead of Austria in Kitzbuehel | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2027-01-23--cdm-sci-discesa-libera-maschile": [
+   {
+    "id": "RRBHDMnXaGk",
+    "label": "Edizione 2026 · Discesa della Streif",
+    "title": "Kitzbühel Crowns a New Winner | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2027-01-23--cdm-sci-slalom-gigante-femminile": [
+   {
+    "id": "POtwjDiRzm0",
+    "label": "Edizione 2024 · Gigante di Jasná",
+    "title": "Sara Hector back to winning ways in Jasna | Audi FIS Alpine World Cup 23-24",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2027-01-23--dakar-dakar-2027-arrivo": [
+   {
+    "id": "2ugziNAH-pc",
+    "label": "Edizione 2026 · L'ultima tappa",
+    "title": "W2RC - Dakar 2026 - Stage 13 Highlights",
+    "channel": "World Rally-Raid Championship"
+   }
+  ],
+  "2027-01-24--cdm-sci-slalom-femminile": [
+   {
+    "id": "-bWIq_Uzaug",
+    "label": "Edizione 2024 · Slalom di Jasná",
+    "title": "Shiffrin wins Slalom in Jasna to earn her 150th career podium | Audi FIS Alpine World Cup 23-24",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2027-01-24--cdm-sci-slalom-maschile": [
+   {
+    "id": "qyft2zIdOQU",
+    "label": "Edizione 2026 · Slalom del Ganslern",
+    "title": "Feller Wins at Home | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2027-01-24--ciclocross-coppa-del-mondo-di-ciclocross-hoogerheide": [
+   {
+    "id": "HzkKxbxVVZ0",
+    "label": "Edizione 2026 · Hoogerheide, élite uomini",
+    "title": "Hoogerheide - Men Elite Highlights | 2025/26 Cyclo-cross World Cup",
+    "channel": "UCI"
+   },
+   {
+    "id": "2zyH3mKGhvk",
+    "label": "Edizione 2026 · Hoogerheide, élite donne",
+    "title": "Hoogerheide - Women Elite Highlights | 2025/26 Cyclo-cross World Cup",
+    "channel": "UCI"
+   }
+  ],
   "2027-01-24--serie-a-bologna-atalanta": [
    {
     "id": "LYOXkS8JqM0",
@@ -577,12 +1101,52 @@
     "channel": "Serie A"
    }
   ],
+  "2027-01-26--cdm-sci-slalom-gigante-maschile": [
+   {
+    "id": "29XVC33M-nU",
+    "label": "Edizione 2026 · Gigante notturno della Planai",
+    "title": "Night Show in Schladming's Giant Slalom | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
   "2027-01-26--coppa-italia-atalanta-udinese": [
    {
     "id": "LC95Zw3EVdw",
     "label": "Ultimo precedente a Bergamo · Atalanta – Udinese 2-2, marzo 2026",
     "title": "ATALANTA-UDINESE | HIGHLIGHTS | Incredible Comeback In Bergamo! | Serie A 2025/26",
     "channel": "Serie A"
+   }
+  ],
+  "2027-01-27--cdm-sci-slalom-maschile": [
+   {
+    "id": "ekUpd7nGih0",
+    "label": "Edizione 2026 · Slalom notturno della Planai",
+    "title": "Kristoffersen Has Done It for the 5th Time | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2027-01-29--mondiali-ciclocross-mondiali-di-ciclocross-staffetta-a-squadre": [
+   {
+    "id": "dV6fPnhDulY",
+    "label": "Mondiali 2026 · Staffetta mista a Hulst",
+    "title": "Mixed Team Relay Highlights | 2026 Rabobank UCI Cyclo-cross World Championships",
+    "channel": "UCI"
+   }
+  ],
+  "2027-01-30--mondiali-ciclocross-mondiali-di-ciclocross-elite-femminile": [
+   {
+    "id": "GFXXzt5KRe8",
+    "label": "Mondiali 2026 · Élite donne a Hulst",
+    "title": "Women Elite Highlights | 2026 Rabobank UCI Cyclo-cross World Championships",
+    "channel": "UCI"
+   }
+  ],
+  "2027-01-30--slam-australian-open-finale-singolare-femminile": [
+   {
+    "id": "7CeEeluu9Q4",
+    "label": "Edizione 2026 · Finale Sabalenka – Rybakina",
+    "title": "Aryna Sabalenka v Elena Rybakina Highlights | Australian Open 2026 Final",
+    "channel": "Australian Open"
    }
   ]
  }

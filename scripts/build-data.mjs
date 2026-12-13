@@ -227,8 +227,32 @@ for (const r of peopleRaw) {
   if (!merged.born) delete merged.born;
   people.set(id, merged);
 }
+// sesso di chi fa sport individuali: serve a non proporre a chi segue Sinner la finale femminile.
+// 1) dal ruolo («· femminile», «WTA»…), 2) elenco fisso dei più seguiti, 3) dal nome di battesimo,
+// solo se nel database quel nome è sempre dello stesso sesso
+const GENDER_FIXED = {
+  antonelli: "m", bagnaia: "m", bezzecchi: "m", ganna: "m", "milan-jonathan": "m", pogacar: "m", "elisa-longo-borghini": "f",
+  vittozzi: "f", giacomel: "m", tamberi: "m", furlani: "m", battocletti: "f", "larissa-iapichino": "f", ceccon: "m",
+  "sara-curtis": "f", "simona-quadarella": "f", pilato: "f", paltrinieri: "m", macchi: "m", errigo: "f", "paola-egonu": "f",
+};
+const roleGender = (r = "") => (/femminil|\bWTA\b|\bdonne\b/i.test(r) ? "f" : /maschil|\bATP\b|\buomini\b/i.test(r) ? "m" : null);
+const firstName = (n) => norm(n).split(/\s+/)[0];
+const byFirst = new Map();
+for (const x of people.values()) {
+  const g = GENDER_FIXED[x.id] ?? roleGender(x.role);
+  if (!g) continue;
+  const f = firstName(x.name);
+  byFirst.set(f, (byFirst.get(f) ?? "") .includes(g) ? byFirst.get(f) : (byFirst.get(f) ?? "") + g);
+}
+let gendered = 0;
+for (const x of people.values()) {
+  const fromName = byFirst.get(firstName(x.name));
+  const g = GENDER_FIXED[x.id] ?? roleGender(x.role) ?? (fromName === "f" || fromName === "m" ? fromName : null);
+  if (g) { x.gender = g; gendered++; } else delete x.gender;
+}
 const peopleList = [...people.values()].sort((a, b) => a.name.localeCompare(b.name, "it"));
 writeFileSync(join(ROOT, "data/people.json"), JSON.stringify(peopleList) + "\n");
+console.log(`Persone con sesso noto: ${gendered}`);
 console.log(`Persone: ${peopleList.length} (con squadre: ${peopleList.filter((x) => x.teamIds).length}, con competizioni: ${peopleList.filter((x) => x.compIds).length})`);
 
 // Canali TV trovati a parte (data/tv-fill.json): solo per gli eventi che non ne hanno, sempre con la fonte.
