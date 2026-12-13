@@ -33,7 +33,7 @@ Come il giro giornaliero, più il rinnovo dei 12 mesi successivi:
 2. Rinnova i calendari dei prossimi 12 mesi per area, con al massimo 6 sotto-agenti in parallelo
    (uno per area, ciascuno riscrive il proprio file `data/raw/y-<area>.json` seguendo `BRIEF.md` + `BRIEF-12M.md`):
    `y-calcio` (Serie A, coppe europee, nazionali, femminile, Primavera), `y-squadre` (basket, volley, rugby, pallanuoto, pallamano),
-   `y-invernali`, `y-motori-tennis`, `y-ciclismo-atletica-acqua`, `y-olimpici` (+ `giovanili` per le nazionali giovanili italiane).
+   `y-invernali`, `y-motori-tennis` (+ `y-freccette`: Mondiali PDC, Premier League, major, World Cup), `y-ciclismo-atletica-acqua`, `y-olimpici` (+ `giovanili` per le nazionali giovanili italiane).
    Ogni sotto-agente: conserva gli eventi già presenti e verificati, aggiunge quelli appena pubblicati, corregge date/orari cambiati,
    toglie gli eventi cancellati, sposta in avanti la finestra (da oggi a oggi + 12 mesi).
 3. Gli eventi passati da più di 7 giorni possono restare (servono per i risultati) ma non serve aggiornarli.

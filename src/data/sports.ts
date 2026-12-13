@@ -76,6 +76,7 @@ export const SPORTS: Sport[] = [
   { id: "multisport", name: "Multisport", emoji: "🏟️", group: "altri" },
   { id: "superbike", name: "Superbike", emoji: "🏍️", group: "altri" },
   { id: "padel", name: "Padel", emoji: "🎾", group: "altri" },
+  { id: "freccette", name: "Freccette", emoji: "🎯", group: "altri" },
   { id: "football-americano", name: "Football americano", emoji: "🏈", group: "altri" },
 ];
 

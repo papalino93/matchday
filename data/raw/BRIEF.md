@@ -63,7 +63,7 @@ Scrivi un file JSON valido (UTF-8) nel percorso che ti è stato indicato:
 - Gli sport validi (sportId): calcio, tennis, f1, motogp, ciclismo, basket, volley, sci-alpino,
   rugby, atletica, nuoto, tuffi, pallanuoto, scherma, ginnastica, biathlon, sci-fondo, salto,
   combinata-nordica, freestyle, snowboard, pattinaggio-figura, pattinaggio-velocita, short-track,
-  hockey-ghiaccio, curling, bob, slittino, skeleton, sci-alpinismo, football-americano, padel,
+  hockey-ghiaccio, curling, bob, slittino, skeleton, sci-alpinismo, football-americano, padel, freccette,
   e gli altri sport olimpici in kebab-case italiano.
 
 ## competitionId esistenti
@@ -120,4 +120,8 @@ Scrivi un file JSON valido (UTF-8) nel percorso che ti è stato indicato:
 - pallanuoto-serie-a = Serie A1 pallanuoto (sport pallanuoto, fascia 1)
 - nfl = NFL (sport football-americano, fascia 1)
 - premier-padel = Premier Padel (sport padel, fascia 1)
+- mondiali-freccette = Mondiali di freccette PDC (sport freccette, fascia 3)
+- premier-league-freccette = Premier League di freccette (sport freccette, fascia 2)
+- pdc-major = Tornei major PDC (sport freccette, fascia 2)
+- world-cup-freccette = World Cup of Darts (sport freccette, fascia 2)
 - mondiali-<sport>, europei-<sport> per ogni sport (fascia 3)

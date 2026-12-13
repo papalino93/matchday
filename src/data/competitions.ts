@@ -88,14 +88,22 @@ const CURATED: Competition[] = [
   c("pallanuoto-serie-a", "Serie A1 pallanuoto", "pallanuoto", 1),
   c("nfl", "NFL", "football-americano", 1),
   c("premier-padel", "Premier Padel", "padel", 1),
+  c("mondiali-freccette", "Mondiali di freccette PDC", "freccette", 3, "Mondiali PDC"),
+  c("premier-league-freccette", "Premier League di freccette", "freccette", 2, "Premier League Darts"),
+  c("pdc-major", "Tornei major PDC", "freccette", 2, "Major PDC"),
+  c("world-cup-freccette", "World Cup of Darts", "freccette", 2, "World Cup of Darts"),
 ];
 
 /** Mondiali ed Europei generati per ogni sport (fascia ★★★). */
 const NO_CHAMPIONSHIPS = new Set(["f1", "motogp", "superbike", "football-americano", "multisport", "rally-raid"]);
-const GENERATED: Competition[] = SPORTS.filter((s) => !NO_CHAMPIONSHIPS.has(s.id)).flatMap((s) => [
-  c(`mondiali-${s.id}`, `Mondiali di ${sportInText(s.name)}`, s.id, 3, "Mondiali"),
-  c(`europei-${s.id}`, `Europei di ${sportInText(s.name)}`, s.id, 3, "Europei"),
-]);
+const curatedIds = new Set(CURATED.map((x) => x.id));
+const GENERATED: Competition[] = SPORTS.filter((s) => !NO_CHAMPIONSHIPS.has(s.id))
+  .flatMap((s) => [
+    c(`mondiali-${s.id}`, `Mondiali di ${sportInText(s.name)}`, s.id, 3, "Mondiali"),
+    c(`europei-${s.id}`, `Europei di ${sportInText(s.name)}`, s.id, 3, "Europei"),
+  ])
+  // una competizione curata con lo stesso id (es. "Mondiali di freccette PDC") vince su quella generata
+  .filter((x) => !curatedIds.has(x.id));
 
 const known = new Set([...CURATED, ...GENERATED].map((x) => x.id));
 const EXTRA = (real.competitions as Competition[])
