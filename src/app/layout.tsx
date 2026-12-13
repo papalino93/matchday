@@ -27,11 +27,11 @@ const openSans = Open_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "matchday · la tua agenda sportiva",
+    default: "matchday · sport in TV oggi: orari e canali, giorno per giorno",
     template: "%s · matchday",
   },
   description:
-    "Tutti gli eventi sportivi che ti interessano, giorno per giorno: squadre, atleti, grandi eventi e Olimpiadi, con orari, canali TV e promemoria.",
+    "Lo sport in TV oggi e nei prossimi giorni: partite e gare con orari in ora italiana e canali TV. Calcio, tennis, sci, Formula 1, MotoGP, ciclismo, volley e Olimpiadi: segui le tue squadre e i tuoi atleti. Gratis.",
   applicationName: "matchday",
   openGraph: {
     type: "website",

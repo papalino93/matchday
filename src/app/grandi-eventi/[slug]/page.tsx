@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { PageSkeleton } from "@/components/ui";
+import { BigEventFallback, JsonLd, bigEventJsonLd } from "@/components/seo";
 import { BigEventView } from "@/views/big-events";
 import { allBigEventSlugs, findBigEvent } from "@/lib/big-events";
 
@@ -16,10 +17,15 @@ export async function generateMetadata({ params }: PageProps<"/grandi-eventi/[sl
   return { title: b.name, description: desc, openGraph: { title: `${b.name} · matchday`, description: desc } };
 }
 
-export default function Page() {
+export default async function Page({ params }: PageProps<"/grandi-eventi/[slug]">) {
+  const { slug } = await params;
+  const b = findBigEvent(decodeURIComponent(slug));
   return (
-    <Suspense fallback={<PageSkeleton />}>
-      <BigEventView />
-    </Suspense>
+    <>
+      {b && <JsonLd data={bigEventJsonLd(b)} />}
+      <Suspense fallback={b ? <BigEventFallback b={b} /> : <PageSkeleton />}>
+        <BigEventView />
+      </Suspense>
+    </>
   );
 }

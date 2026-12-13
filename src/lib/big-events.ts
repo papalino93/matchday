@@ -150,7 +150,7 @@ export function allBigEventSlugs(): string[] {
 
 let everything: BigEvent[] | null = null;
 /** Tutti i grandi eventi del calendario, senza dipendere dall'ora corrente (i dati sono fissi: si calcolano una volta). */
-function allBigEvents(): BigEvent[] {
+export function allBigEvents(): BigEvent[] {
   return (everything ??= bigEvents(addDays(COVERAGE.from ?? "2026-12-01", -30), ALL_DAYS));
 }
 

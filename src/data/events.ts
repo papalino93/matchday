@@ -33,6 +33,11 @@ export function eventsInRange(from: string, days: number): SportEvent[] {
   return out;
 }
 
+/** Tutti gli id, per pre-generare le pagine evento (HTML completo già per Google). */
+export function allEventIds(): string[] {
+  return REAL.map((e) => e.id);
+}
+
 export function eventById(id: string): SportEvent | undefined {
   return REAL.find((e) => e.id === id);
 }
