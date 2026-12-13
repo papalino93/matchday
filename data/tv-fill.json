@@ -292,6 +292,52 @@
    },
    "from": "2027-01-01",
    "to": "2027-02-15"
+  },
+  "eurolega": {
+   "tv": [
+    {
+     "name": "Sky Sport",
+     "free": false
+    },
+    {
+     "name": "NOW",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Sky Sport (20/06/2025) – Eurolega ed EuroCup in esclusiva su Sky fino al 2027/28: tutte le gare di Milano e Virtus",
+    "url": "https://sport.sky.it/basket/2025/06/20/eurolega-eurocup-basket-su-sky"
+   },
+   "from": "2026-12-13",
+   "to": "2027-05-31"
+  },
+  "lba": {
+   "tv": [
+    {
+     "name": "LBA TV",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Sky Sport (26/09/2026) – LBA 2026/27: tutte le partite su LBA TV, le più attese su Sky Sport Basket",
+    "url": "https://sport.sky.it/basket/serie-a/2026/09/26/lba-stagione-2026-27-partite"
+   },
+   "from": "2026-12-13",
+   "to": "2027-06-30"
+  },
+  "serie-a1-femminile-volley": {
+   "tv": [
+    {
+     "name": "DAZN",
+     "free": false
+    }
+   ],
+   "source": {
+    "label": "Il Post (03/10/2026) – Serie A1 femminile di volley 2026/27: tutte le partite su DAZN, una per turno in chiaro su Rai",
+    "url": "https://ilpost.it/2026/10/03/campionato-italiano-femminile-serie-a1-pallavolo-lvf-spike-media"
+   },
+   "from": "2026-12-13",
+   "to": "2027-05-31"
   }
  },
  "byEvent": {
