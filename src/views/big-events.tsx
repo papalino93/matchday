@@ -323,7 +323,7 @@ export function BigEventView() {
         <div className="space-y-5">
           {[...days.entries()].map(([k, list]) => (
             <div key={k} id={`giorno-${k}`} className="scroll-mt-[calc(6rem+env(safe-area-inset-top))]">
-              <h3 className={`sticky top-[calc(4rem+env(safe-area-inset-top))] z-10 -mx-1 px-1 py-2 bg-navy-950/90 backdrop-blur font-display font-bold flex items-baseline gap-2 ${k < today ? "text-muted" : ""}`}>
+              <h3 className={`sticky top-[calc(4rem+env(safe-area-inset-top))] z-20 -mx-1 px-1 py-2 bg-navy-950/90 backdrop-blur font-display font-bold flex items-baseline gap-2 ${k < today ? "text-muted" : ""}`}>
                 <span className="text-2xl tabular-nums">{dayNum(k)}</span>
                 <span className="text-sm uppercase tracking-wider text-muted">{weekdayShort(k)} · {monthName(Number(k.slice(5, 7)))}</span>
                 {k === today && <Chip tone="live">Oggi</Chip>}

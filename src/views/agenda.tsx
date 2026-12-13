@@ -135,7 +135,7 @@ export function AgendaView() {
           {days.length ? (
             days.map(([k, list]) => (
               <section key={k} aria-labelledby={`d-${k}`}>
-                <h2 id={`d-${k}`} className="sticky top-[calc(4rem+env(safe-area-inset-top))] z-10 -mx-4 px-4 sm:mx-0 sm:px-0 py-2 bg-navy-950/85 backdrop-blur font-display font-extrabold text-lg flex items-baseline gap-2">
+                <h2 id={`d-${k}`} className="sticky top-[calc(4rem+env(safe-area-inset-top))] z-20 -mx-4 px-4 sm:mx-0 sm:px-0 py-2 bg-navy-950/85 backdrop-blur font-display font-extrabold text-lg flex items-baseline gap-2">
                   {relativeLabel(k, today) === longDate(k) ? longDate(k) : relativeLabel(k, today)}
                   {relativeLabel(k, today) !== longDate(k) && <span className="text-sm font-semibold text-muted">{longDate(k)}</span>}
                   <span className="ml-auto text-xs font-semibold text-muted">{list.length} {list.length === 1 ? "evento" : "eventi"}</span>
