@@ -89,10 +89,11 @@ export function describeDay(
     };
   }
   if (!mine.length) {
-    const sports = [...new Set(all.map((e) => sportInText(sportOf(e.sportId).name)))].slice(0, 4);
+    const allSports = [...new Set(all.map((e) => sportInText(sportOf(e.sportId).name)))];
+    const sports = allSports.length > 4 ? `, tra cui ${list(allSports.slice(0, 4))}` : `: ${list(allSports)}`;
     return {
       headline: "Niente di tuo, ma lo sport non si ferma.",
-      text: `Tra i tuoi sport e preferiti ${when} non c'è nulla. In calendario però ${all.length === 1 ? "c'è un evento" : `ci sono ${all.length} eventi`}: ${list(sports)}. ${all.length === 1 ? "Lo trovi" : "Li trovi"} qui sotto.`,
+      text: `Tra i tuoi sport e preferiti ${when} non c'è nulla. In calendario però ${all.length === 1 ? "c'è un evento" : `ci sono ${all.length} eventi`}${sports}. ${all.length === 1 ? "Lo trovi" : "Li trovi"} qui sotto.`,
     };
   }
   // come la card in evidenza: a giornata iniziata conta ciò che è in corso o deve ancora iniziare
