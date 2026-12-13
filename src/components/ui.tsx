@@ -95,12 +95,22 @@ export function tvLine(e: SportEvent, max = 3): string {
 }
 
 /** Canali TV di un evento: icona + nomi, sempre allineati. */
-export function TvLabel({ e, max = 3, className = "" }: { e: SportEvent; max?: number; className?: string }) {
+export function TvLabel({ e, max = 3, className = "", wrap = false }: { e: SportEvent; max?: number; className?: string; wrap?: boolean }) {
   if (!e.tv.length) return null;
   return (
     <span className={`inline-flex items-center gap-1 min-w-0 ${className}`}>
-      <TvIcon />
-      <span className="truncate">{tvLine(e, max)}</span>
+      {wrap ? (
+        // in colonna stretta il canale va a capo invece di essere tagliato, con l'icona attaccata al testo
+        <span className="line-clamp-2 text-right">
+          <TvIcon className="inline align-[-0.17em] mr-1" />
+          {tvLine(e, max)}
+        </span>
+      ) : (
+        <>
+          <TvIcon />
+          <span className="truncate">{tvLine(e, max)}</span>
+        </>
+      )}
       <span className="sr-only">{e.tv.some((t) => t.free) ? " (in chiaro)" : ""}</span>
     </span>
   );

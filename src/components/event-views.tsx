@@ -262,7 +262,7 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
         {isLongResult(e) && <Result e={e} now={now} className="relative z-10 mt-1.5 line-clamp-3" />}
       </span>
       <span className="hidden @[34rem]:flex justify-end text-[11px] text-muted max-w-[170px]">
-        {e.tv.length ? <TvLabel e={e} /> : st !== "finished" ? <TvTbd /> : null}
+        {e.tv.length ? <TvLabel e={e} wrap /> : st !== "finished" ? <TvTbd /> : null}
       </span>
       <span className="relative z-10 flex items-center gap-2 justify-end">
         {!isLongResult(e) && <Result e={e} now={now} className="text-sm" />}
