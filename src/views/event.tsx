@@ -67,7 +67,8 @@ export function EventView() {
   const comp = competitionOf(e.competitionId);
   const sport = sportOf(e.sportId);
   const st = statusOf(e, now);
-  const hub = bigEventOf(e.id);
+  // con una sola gara la pagina del grande evento direbbe le stesse cose di questa
+  const hub = ((h) => (h && h.events.length > 1 ? h : undefined))(bigEventOf(e.id));
   const reason = matchReason(prefs, e);
   const reasonLabel = (r: string) => {
     const names =
@@ -203,7 +204,7 @@ export function EventView() {
             <span className="block text-xs text-muted">Fa parte di</span>
             <b className="font-display">{hub.name}</b>
             <span className="block text-sm text-ink-soft">
-              {hub.events.length === 1 ? "La pagina dell'evento" : `Tutti i ${hub.events.length} appuntamenti`}, italiani in gara e canali TV
+              Tutti i {hub.events.length} appuntamenti, italiani in gara e canali TV
             </span>
           </span>
           <span aria-hidden className="text-gold-tx font-bold">→</span>
