@@ -18,6 +18,7 @@ import { competitionOf } from "@/data/competitions";
 import { TEAM_BY_ID } from "@/data/entities";
 import { BellButton, Chip, EmptyState, LiveBadge, Result, SportIcon, TierBadge, TvIcon } from "@/components/ui";
 import { Crest } from "@/components/event-views";
+import { VideoLinks } from "@/components/videos";
 import { bigEventOf } from "@/lib/big-events";
 
 const REASON_TEXT: Record<string, string> = {
@@ -234,6 +235,8 @@ export function EventView() {
           )}
         </section>
       )}
+
+      {e.videos?.length ? <VideoLinks videos={e.videos} className="mt-6" /> : null}
 
       {(teams.length > 0 || athletes.length > 0) && (
         <section className="mt-6">

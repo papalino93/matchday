@@ -12,7 +12,8 @@ import { sportOf } from "@/data/sports";
 import { competitionOf } from "@/data/competitions";
 import { EventRow } from "@/components/event-views";
 import { Chip, EmptyState, SectionTitle, SportIcon, TierBadge, TvIcon, tvShort } from "@/components/ui";
-import type { Tier } from "@/lib/types";
+import type { SportEvent, Tier } from "@/lib/types";
+import { VideoLinks } from "@/components/videos";
 import { hotReason } from "@/lib/hot";
 import { statusOf } from "@/lib/events";
 import { eventTier } from "@/lib/prefs";
@@ -313,6 +314,8 @@ export function BigEventView() {
         </section>
       )}
 
+      {hubVideos(b).length > 0 && <VideoLinks videos={hubVideos(b)} />}
+
       {/* se gli italiani sono in tutte le gare la sezione ripeterebbe il programma qui sotto */}
       {italianEvents.length > 0 && b.events.some((e) => !e.italians) && (
         <section>
@@ -366,4 +369,10 @@ export function BigEventView() {
       )}
     </div>
   );
+}
+
+/** I video delle gare del grande evento, senza doppioni: al massimo quattro. */
+function hubVideos(b: BigEvent): NonNullable<SportEvent["videos"]> {
+  const seen = new Set<string>();
+  return b.events.flatMap((e) => e.videos ?? []).filter((v) => !seen.has(v.id) && seen.add(v.id)).slice(0, 4);
 }

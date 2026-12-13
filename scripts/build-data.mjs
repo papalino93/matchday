@@ -249,6 +249,22 @@ if (existsSync(fillPath)) {
   console.log(`Canali TV aggiunti da tv-fill.json: ${filled}`);
 }
 
+// Video ufficiali «Rivedi» (data/videos.json): solo quelli già controllati da scripts/check-videos.mjs,
+// che ci scrive il canale vero preso da YouTube.
+const videosPath = join(ROOT, "data/videos.json");
+if (existsSync(videosPath)) {
+  const vids = JSON.parse(readFileSync(videosPath, "utf8"));
+  let withVideo = 0;
+  for (const [id, vl] of Object.entries(vids.events ?? {})) {
+    const ev = events.get(id);
+    const ok = (vl ?? []).filter((v) => /^[\w-]{11}$/.test(v?.id ?? "") && v.channel).slice(0, 2);
+    if (!ev || !ok.length) continue;
+    ev.videos = ok.map((v) => ({ id: v.id, label: String(v.label || v.title).trim().slice(0, 80), channel: v.channel }));
+    withVideo++;
+  }
+  console.log(`Eventi con video: ${withVideo}`);
+}
+
 const list = [...events.values()].sort((a, b) => a.start.localeCompare(b.start));
 const dates = list.map((e) => e.start.slice(0, 10)).sort();
 const prev = JSON.parse(readFileSync(join(ROOT, "data/events.json"), "utf8"));

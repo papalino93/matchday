@@ -84,6 +84,8 @@ export interface SportEvent {
   /** Da dove viene la fine prevista (es. «Programma ufficiale UCI»). */
   endNote?: string;
   tv: TvChannel[];
+  /** Video ufficiali su YouTube da rivedere (edizione precedente, ultimo precedente). */
+  videos?: { id: string; label: string; channel: string }[];
   description?: string;
   sources?: { label: string; url: string }[];
   result?: string;
