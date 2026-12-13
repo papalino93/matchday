@@ -6,7 +6,7 @@ import { OTHER_SPORTS, SPORTS, TOP_SPORTS, sportOf } from "@/data/sports";
 import { competitionsOfSport, COMPETITIONS } from "@/data/competitions";
 import { ATHLETES, TEAM_BY_ID, TEAMS } from "@/data/entities";
 import { allPeople, loadPeople, peopleReady } from "@/lib/people";
-import { defaultSportPref, sportPref, type Level, type Prefs, type SportPref } from "@/lib/prefs";
+import { defaultSportPref, isOptInCompetition, sportPref, type Level, type Prefs, type SportPref } from "@/lib/prefs";
 import { toggleIn, usePrefs } from "@/lib/store";
 import { tierIcon, tierLabel } from "./ui";
 
@@ -78,8 +78,9 @@ function bigSummary(comps: Competition[], minTier: 2 | 3): string {
 }
 
 /** Senza eccezioni, la competizione si vede con il livello scelto per lo sport? */
-function autoVisible(sp: SportPref, tier: number): boolean {
-  return sp.level === "always" || (sp.level === "big" && tier >= sp.minTier);
+function autoVisible(sp: SportPref, c: { id: string; tier: number; sportId?: string | null }): boolean {
+  if (isOptInCompetition(c.id, c.sportId ?? undefined)) return false;
+  return sp.level === "always" || (sp.level === "big" && c.tier >= sp.minTier);
 }
 
 function setSport(p: Prefs, id: string, patch: Partial<SportPref>): Prefs {
@@ -143,6 +144,7 @@ export function SportRow({ sport, defaultOpen = false }: { sport: Sport; default
                         {c.name}
                         <span className="block text-[11px] text-muted">
                           {tierLabel(c.tier, c.name) ? `${tierIcon(c.tier)} ${tierLabel(c.tier, c.name)}` : "Stagione regolare"}
+                          {isOptInCompetition(c.id, sport.id) ? " · solo se la scegli" : ""}
                         </span>
                       </span>
                       <span aria-hidden className={`shrink-0 inline-flex items-center gap-1 rounded-full text-xs font-semibold whitespace-nowrap ${
@@ -151,7 +153,7 @@ export function SportRow({ sport, defaultOpen = false }: { sport: Sport; default
                             : o === "exclude" ? "bg-fg/10 text-fg px-2.5 py-1"
                               : "text-muted"
                       }`}>
-                        {fav ? "♥ Preferita" : o === "include" ? "Sempre" : o === "exclude" ? "🙈 Nascosta" : autoVisible(sp, c.tier) ? "Si vede" : "Non si vede"}
+                        {fav ? "♥ Preferita" : o === "include" ? "Sempre" : o === "exclude" ? "🙈 Nascosta" : autoVisible(sp, c) ? "Si vede" : "Non si vede"}
                         <span className="text-[10px] opacity-70">▾</span>
                       </span>
                       {/* menu nativo invisibile sopra tutta la riga: si tocca ovunque */}
@@ -171,7 +173,7 @@ export function SportRow({ sport, defaultOpen = false }: { sport: Sport; default
                         }}
                         className="absolute inset-0 w-full h-full opacity-0 cursor-pointer"
                       >
-                        <option value="">Come lo sport ({autoVisible(sp, c.tier) ? "ora si vede" : "ora non si vede"})</option>
+                        <option value="">Come lo sport ({autoVisible(sp, c) ? "ora si vede" : "ora non si vede"})</option>
                         <option value="include">Mostra sempre</option>
                         <option value="exclude">Nascondi</option>
                         <option value="fav">♥ Preferita (mostra sempre e metti in evidenza)</option>

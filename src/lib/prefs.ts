@@ -144,6 +144,11 @@ export function isYouthEvent(e: SportEvent): boolean {
 /** Sport di squadra in cui il femminile si vede solo se lo scegli (squadra o competizione). */
 const WOMEN_OPT_IN = new Set(["calcio", "basket", "calcio-a5", "pallanuoto", "hockey-ghiaccio", "football-americano"]);
 const WOMEN_RE = /(^|-)(femminile|women|donne|wsl|nwsl|liga-f)(-|$)/;
+/** Competizione che non entra mai da sola (giovanili; femminile negli sport di squadra). */
+export function isOptInCompetition(compId: string, sportId?: string): boolean {
+  return YOUTH_RE.test(compId) || (!!sportId && WOMEN_OPT_IN.has(sportId) && WOMEN_RE.test(compId));
+}
+
 export function isWomenTeamEvent(e: SportEvent): boolean {
   if (!WOMEN_OPT_IN.has(e.sportId)) return false;
   if ([e.homeId, e.awayId].some((id) => id && TEAM_BY_ID[id]?.category === "femminile")) return true;
