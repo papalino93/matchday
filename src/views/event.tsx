@@ -10,7 +10,7 @@ import { toggleIn, usePrefs } from "@/lib/store";
 import { useNow } from "@/lib/clock";
 import { dayKey, longDate } from "@/lib/time";
 import { eventTier, isItalyNational, matchReason, sportPref, type SportPref } from "@/lib/prefs";
-import { athletesOf, dateNote, googleCalendarUrl, statusOf, timeLabel } from "@/lib/events";
+import { athletesOf, dateNote, googleCalendarUrl, headTitle, statusOf, timeLabel } from "@/lib/events";
 import { buildIcs } from "@/lib/ics";
 import { eventById } from "@/data/events";
 import { sportInText, sportOf } from "@/data/sports";
@@ -94,10 +94,10 @@ export function EventView() {
   };
   const share = async () => {
     const url = `${origin}/evento/${encodeURIComponent(e.id)}`;
-    const text = `${sport.emoji} ${e.title} · ${longDate(k)} ore ${timeLabel(e)}`;
+    const text = `${sport.emoji} ${headTitle(e)} · ${longDate(k)}${e.timeTbd ? " (orario da definire)" : `, ore ${timeLabel(e)}`}`;
     if (navigator.share) {
       try {
-        await navigator.share({ title: e.title, text, url });
+        await navigator.share({ title: headTitle(e), text, url });
       } catch {
         /* annullato */
       }
@@ -163,12 +163,17 @@ export function EventView() {
             <BellButton e={e} now={now} compact />
           </div>
         )}
-        <a href={googleCalendarUrl(e, origin)} target="_blank" rel="noopener noreferrer" className="rounded-full border border-line px-4 py-2 text-sm font-semibold hover:bg-fg/5">
-          📅 Google Calendar
-        </a>
-        <button type="button" onClick={downloadIcs} className="rounded-full border border-line px-4 py-2 text-sm font-semibold hover:bg-fg/5">
-          ⬇️ File .ics (Apple, Outlook)
-        </button>
+        {/* a gara finita metterla in calendario non serve */}
+        {st !== "finished" && (
+          <>
+            <a href={googleCalendarUrl(e, origin)} target="_blank" rel="noopener noreferrer" className="rounded-full border border-line px-4 py-2 text-sm font-semibold hover:bg-fg/5">
+              📅 Google Calendar
+            </a>
+            <button type="button" onClick={downloadIcs} className="rounded-full border border-line px-4 py-2 text-sm font-semibold hover:bg-fg/5">
+              ⬇️ File .ics (Apple, Outlook)
+            </button>
+          </>
+        )}
         <button type="button" onClick={share} className="rounded-full border border-line px-4 py-2 text-sm font-semibold hover:bg-fg/5">
           {copied ? "✓ Link copiato" : "↗ Condividi"}
         </button>

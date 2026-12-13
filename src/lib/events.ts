@@ -2,7 +2,7 @@ import type { SportEvent } from "./types";
 import { sportOf } from "@/data/sports";
 import { competitionOf } from "@/data/competitions";
 import { ATHLETE_BY_ID, TEAM_BY_ID } from "@/data/entities";
-import { hhmm } from "./time";
+import { addDays, dayKey, hhmm } from "./time";
 
 /** Durata indicativa per sport, in minuti. */
 const DURATION: Record<string, number> = {
@@ -59,8 +59,11 @@ export function googleCalendarUrl(e: SportEvent, origin: string): string {
   const end = new Date(s.getTime() + durationMin(e) * 60000);
   const q = new URLSearchParams({
     action: "TEMPLATE",
-    text: eventSummary(e),
-    dates: `${fmt(s)}/${fmt(end)}`,
+    text: eventSummary(e) + (e.timeTbd ? " (orario da definire)" : ""),
+    // senza orario ufficiale: evento di tutto il giorno, come nel file .ics
+    dates: e.timeTbd
+      ? `${dayKey(s).replace(/-/g, "")}/${addDays(dayKey(s), 1).replace(/-/g, "")}`
+      : `${fmt(s)}/${fmt(end)}`,
     details: `${eventDetails(e)}\n\n${origin}/evento/${encodeURIComponent(e.id)}`,
     location: e.venue ?? "",
   });
@@ -84,7 +87,8 @@ export function dateNote(e: SportEvent): string | null {
  * quindi se il titolo non nomina la competizione la mettiamo davanti ("Tour de Ski · Sprint…").
  */
 export function headTitle(e: SportEvent): string {
-  if (e.homeId && e.awayId) return e.title;
+  // partite e titoli già composti («Australian Open · finale singolare maschile») si spiegano da soli
+  if ((e.homeId && e.awayId) || e.title.includes(" · ")) return e.title;
   const c = competitionOf(e.competitionId);
   const words = (t: string) => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").split(/[^a-z0-9]+/).filter((w) => w.length >= 3);
   const inTitle = new Set(words(e.title));
