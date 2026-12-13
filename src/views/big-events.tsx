@@ -61,10 +61,12 @@ function bigHot(b: BigEvent): string | null {
 }
 
 /** Il nome della competizione aggiunge qualcosa solo se ha parole che il titolo non dice già. */
-function sameName(comp: string, title: string): boolean {
+function sameName(comp: string, title: string, sport = ""): boolean {
   const words = (t: string) => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").split(/[^a-z0-9]+/).filter((w) => w.length > 2);
   const inTitle = new Set(words(title));
-  return words(comp).every((w) => inTitle.has(w));
+  // lo sport è già scritto sopra: «Europei di pattinaggio di velocità» sotto «Europei allround e sprint» non aggiunge nulla
+  const inSport = new Set(words(sport));
+  return words(comp).every((w) => inTitle.has(w) || inSport.has(w));
 }
 
 function BigCard({ b, today, followed }: { b: BigEvent; today: string; followed: boolean }) {
@@ -85,7 +87,7 @@ function BigCard({ b, today, followed }: { b: BigEvent; today: string; followed:
       </div>
       <div>
         <h3 className="text-xl font-black leading-tight text-balance group-hover:text-gold-tx transition-colors">{b.name}</h3>
-        {!sameName(comp.name, b.name) && <p className="text-sm text-muted mt-0.5">{comp.name}</p>}
+        {!sameName(comp.name, b.name, sportOf(b.sportId).name) && <p className="text-sm text-muted mt-0.5">{comp.name}</p>}
       </div>
       <p className="text-sm text-ink-soft">
         {range(b)}
