@@ -254,10 +254,15 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
 }
 
 /** Nome breve della competizione, se il titolo non lo dice già. */
+const norm = (x: string) => x.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+
 function compLabel(e: SportEvent): string | null {
   const c = competitionOf(e.competitionId);
   const name = c.short ?? c.name;
-  return e.title.toLowerCase().startsWith(c.name.toLowerCase()) ? null : name;
+  if (e.title.toLowerCase().startsWith(c.name.toLowerCase())) return null;
+  // in fila per orario manca l'intestazione del gruppo: «Doppio femminile · CdM» non dice di che sport è
+  const sport = sportOf(e.sportId).name;
+  return e.homeId || norm(name).includes(norm(sport)) || norm(e.title).includes(norm(sport)) ? name : `${sport} · ${name}`;
 }
 
 /** Tutti gli eventi in fila per orario, con sport e competizione su ogni riga. */
