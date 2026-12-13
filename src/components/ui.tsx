@@ -132,7 +132,12 @@ export function BellButton({ e, now, compact = false }: { e: SportEvent; now: nu
         if (on) return showToast("Promemoria rimosso.");
         const u = getAccount().user;
         const ways = u ? [u.telegramNotify && u.telegram ? "Telegram" : "", u.pushDevices ? "notifiche" : ""].filter(Boolean) : [];
-        if (ways.length) showToast(`🔔 Ti avvisiamo ${prefs.reminderMinutes} minuti prima su ${ways.join(" e ")}.`);
+        if (ways.length)
+          showToast(
+            e.timeTbd
+              ? `🔔 Fatto: quando l'orario sarà ufficiale ti avvisiamo ${prefs.reminderMinutes} minuti prima su ${ways.join(" e ")}.`
+              : `🔔 Ti avvisiamo ${prefs.reminderMinutes} minuti prima su ${ways.join(" e ")}.`,
+          );
         else if (u) showToast("🔔 Promemoria salvato. Attiva Telegram o le notifiche per riceverlo.", { href: "/account", cta: "Attiva" });
         else showToast("🔔 Promemoria salvato. Per riceverlo accedi oppure collega il calendario del telefono (Preferenze).", { href: "/account", cta: "Attiva gli avvisi" });
       }}
