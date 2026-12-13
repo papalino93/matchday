@@ -18,6 +18,7 @@ import { competitionOf } from "@/data/competitions";
 import { TEAM_BY_ID } from "@/data/entities";
 import { BellButton, Chip, EmptyState, LiveBadge, Result, SportIcon, TierBadge, TvIcon } from "@/components/ui";
 import { Crest } from "@/components/event-views";
+import { bigEventOf } from "@/lib/big-events";
 
 const REASON_TEXT: Record<string, string> = {
   team: "Segui una delle squadre",
@@ -66,6 +67,7 @@ export function EventView() {
   const comp = competitionOf(e.competitionId);
   const sport = sportOf(e.sportId);
   const st = statusOf(e, now);
+  const hub = bigEventOf(e.id);
   const reason = matchReason(prefs, e);
   const reasonLabel = (r: string) => {
     const names =
@@ -193,6 +195,20 @@ export function EventView() {
           <p className="text-sm text-muted mt-1">Orario in ora italiana.</p>
         </section>
       </div>
+
+      {hub && (
+        <Link href={`/grandi-eventi/${hub.slug}`} className="mt-4 flex items-center gap-3 rounded-2xl border border-gold/40 bg-gold/[0.07] px-4 py-3 hover:bg-gold/[0.12] transition-colors">
+          <span aria-hidden className="text-2xl">🏆</span>
+          <span className="flex-1 min-w-0">
+            <span className="block text-xs text-muted">Fa parte di</span>
+            <b className="font-display">{hub.name}</b>
+            <span className="block text-sm text-ink-soft">
+              {hub.events.length === 1 ? "La pagina dell'evento" : `Tutti i ${hub.events.length} appuntamenti`}, italiani in gara e canali TV
+            </span>
+          </span>
+          <span aria-hidden className="text-gold-tx font-bold">→</span>
+        </Link>
+      )}
 
       {e.description && (
         <section className="mt-6">

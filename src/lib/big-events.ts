@@ -145,12 +145,23 @@ export function bigEventBySlug(slug: string, fromKey?: string): BigEvent | undef
 
 /** Tutti gli slug possibili (anche eventi appena conclusi), per generare le pagine. */
 export function allBigEventSlugs(): string[] {
-  return bigEvents(addDays(COVERAGE.from ?? "2026-12-01", -30), ALL_DAYS).map((b) => b.slug);
+  return allBigEvents().map((b) => b.slug);
+}
+
+let everything: BigEvent[] | null = null;
+/** Tutti i grandi eventi del calendario, senza dipendere dall'ora corrente (i dati sono fissi: si calcolano una volta). */
+function allBigEvents(): BigEvent[] {
+  return (everything ??= bigEvents(addDays(COVERAGE.from ?? "2026-12-01", -30), ALL_DAYS));
+}
+
+/** Il grande evento di cui fa parte una gara, se c'è. */
+export function bigEventOf(eventId: string): BigEvent | undefined {
+  return allBigEvents().find((b) => b.events.some((e) => e.id === eventId));
 }
 
 /** Ricerca senza dipendere dall'ora corrente (per metadati e pagine statiche). */
 export function findBigEvent(slug: string): BigEvent | undefined {
-  const all = bigEvents(addDays(COVERAGE.from ?? "2026-12-01", -30), ALL_DAYS);
+  const all = allBigEvents();
   // un vecchio link senza data ("cross-europei") porta alla prima edizione in calendario
   return all.find((b) => b.slug === slug) ?? all.find((b) => b.competitionId === slug);
 }
