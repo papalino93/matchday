@@ -170,7 +170,8 @@ export function EventCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; now:
               <TeamDot id={marks[1]} className="size-5" />
             </span>
           )}
-          {e.title.replace(" – ", "\u00a0– ").replace(/ (U\d\d|Primavera|Women)\b/g, "\u00a0$1")}
+          {/* la competizione è già scritta sopra: "Staffetta mista", non "Europei di cross – staffetta mista" */}
+          {(e.homeId && e.awayId ? e.title : rowTitle(e.title, comp.name)).replace(" – ", "\u00a0– ").replace(/ (U\d\d|Primavera|Women)\b/g, "\u00a0$1")}
         </Link>
       </h3>
       {e.description && !(st === "finished" && prefs.noSpoiler && !prefs.revealed.includes(e.id)) && <p className="text-sm text-ink-soft leading-relaxed line-clamp-3">{e.description}</p>}
