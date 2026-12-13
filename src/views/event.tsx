@@ -138,7 +138,7 @@ export function EventView() {
         <div className="flex flex-wrap gap-1.5 mt-5">
           {hotReason(e) && st !== "finished" && <Chip tone="live">🔥 {hotReason(e)}</Chip>}
           {reason && <Chip tone="fav">{reasonLabel(reason)}</Chip>}
-          {isItalyNational(e) && <Chip tone="it">🇮🇹 Nazionale italiana</Chip>}
+          {isItalyNational(e) && reason !== "italy" && <Chip tone="it">🇮🇹 Nazionale italiana</Chip>}
           {e.italians && !isItalyNational(e) && !(e.homeId && e.awayId) && <Chip tone="it">🇮🇹 Italiani in gara</Chip>}
         </div>
         {e.laQual && (
