@@ -21,6 +21,8 @@ const nextConfig: NextConfig = {
   // Bandiere: file statici che non cambiano mai di contenuto, li teniamo in cache una settimana.
   async headers() {
     return [
+      // il service worker va sempre ricontrollato, così ogni aggiornamento arriva subito
+      { source: "/sw.js", headers: [{ key: "Cache-Control", value: "no-cache" }] },
       { source: "/flags/:file*", headers: [{ key: "Cache-Control", value: "public, max-age=604800, stale-while-revalidate=86400" }] },
     ];
   },
