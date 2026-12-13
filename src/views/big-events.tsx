@@ -14,6 +14,7 @@ import { EventRow } from "@/components/event-views";
 import { Chip, EmptyState, SectionTitle, SportIcon, TierBadge, TvIcon, tvShort } from "@/components/ui";
 import type { Tier } from "@/lib/types";
 import { hotReason } from "@/lib/hot";
+import { statusOf } from "@/lib/events";
 
 const LA28 = Date.UTC(2028, 6, 15, 2, 0);
 
@@ -214,7 +215,9 @@ export function BigEventView() {
   const withText = b.events.filter((e) => e.description);
   const nextWithText = withText.filter((e) => dayKey(new Date(e.start)) >= today);
   const introEvent = nextWithText.find((e) => e.italians) ?? nextWithText[0] ?? withText[withText.length - 1];
-  const intro = introEvent?.description;
+  // a gara finita il testo può contenere il risultato: col no-spoiler niente presentazione
+  const introSpoils = prefs.noSpoiler && !!introEvent && statusOf(introEvent, now) === "finished" && !prefs.revealed.includes(introEvent.id);
+  const intro = introSpoils ? undefined : introEvent?.description;
   const firstUpcoming = [...days.keys()].find((k) => k >= today);
 
   return (

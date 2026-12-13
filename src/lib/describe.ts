@@ -109,7 +109,9 @@ export function describeDay(
   }
   if (italians && sports.length > 1)
     parts.push(italians === mine.length ? "Italiani in gara in tutti." : `Italiani in gara in ${italians === 1 ? "un evento" : `${italians} eventi`} su ${mine.length}.`);
-  if (top.description && mine.length === 1) parts.push(top.description);
+  // il testo di una gara finita può contenere il risultato: col no-spoiler resta fuori
+  const spoiler = p.noSpoiler && !p.revealed.includes(top.id) && statusOf(top, now ?? Date.now()) === "finished";
+  if (top.description && mine.length === 1 && !spoiler) parts.push(top.description);
   // a giornata iniziata: cosa succede adesso
   if (key === today && now !== undefined && mine.length > 1) {
     const live = mine.filter((e) => statusOf(e, now) === "live");
