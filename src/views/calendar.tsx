@@ -97,7 +97,7 @@ export function CalendarView() {
                       {Number(k.slice(8))}
                     </span>
                     {ev.length > 0 && (
-                      <span aria-hidden className={`text-[9px] sm:text-[10px] font-bold rounded-full min-w-3.5 sm:min-w-4 h-3.5 sm:h-4 px-1 grid place-items-center leading-none ${on ? "bg-white text-claret" : "bg-gold text-deep"}`}>
+                      <span aria-hidden className={`text-[9px] sm:text-[10px] font-bold rounded-full min-w-3.5 sm:min-w-4 h-3.5 sm:h-4 px-1 grid place-items-center leading-none max-sm:absolute max-sm:-top-1.5 max-sm:-right-1.5 max-sm:ring-2 max-sm:ring-navy-950 ${on ? "bg-white text-claret" : "bg-gold text-deep"}`}>
                         {ev.length}
                       </span>
                     )}
