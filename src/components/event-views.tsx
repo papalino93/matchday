@@ -208,7 +208,7 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
         {withDate ? (
           <span className="leading-tight">
             <span className="block whitespace-nowrap text-[11px] font-bold uppercase tracking-wide text-gold-tx">{shortDay(dayKey(new Date(e.start)))}</span>
-            {e.timeTbd ? <span className="text-muted">—</span> : hhmm(e.start)}
+            {e.timeTbd ? <span className="sr-only">orario da definire</span> : hhmm(e.start)}
           </span>
         ) : (
           timeLabel(e, true)
