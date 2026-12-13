@@ -47,7 +47,9 @@ export function pickHighlight(p: Prefs, events: SportEvent[], now?: number): Spo
 
 function list(items: string[]): string {
   if (items.length <= 1) return items[0] ?? "";
-  return `${items.slice(0, -1).join(", ")} e ${items[items.length - 1]}`;
+  const lastItem = items[items.length - 1];
+  // «e» eufonica: «Lazio – Roma ed Europei di cross»
+  return `${items.slice(0, -1).join(", ")} ${/^[eE]/.test(lastItem) ? "ed" : "e"} ${lastItem}`;
 }
 
 /** «sci alpino (Coppa del Mondo)», ma «formula 1» e non «formula 1 (F1)». */
@@ -133,12 +135,16 @@ export function describeDay(
         ? `${mine.length} appuntamenti di ${sports[0]}.`
         : `${mine.length} appuntamenti tra ${list(sports)}.`,
   );
+  let topLive = false;
   if (timed.length > 1) {
     parts.push(
       `Si comincia alle ${timeLabel(first)} con ${proseTitle(first)}${first.id === last.id ? "" : ` e si chiude alle ${timeLabel(last)} con ${proseTitle(last)}`}.`,
     );
-    if (top.id !== first.id && top.id !== last.id)
-      parts.push(`Il momento clou: ${proseTitle(top)}${top.timeTbd ? ", orario da definire" : ` alle ${timeLabel(top)}`}.`);
+    if (top.id !== first.id && top.id !== last.id) {
+      // se il momento clou è in corso lo si dice qui, non due volte
+      topLive = key === today && now !== undefined && statusOf(top, now) === "live";
+      parts.push(`Il momento clou: ${proseTitle(top)}${topLive ? ", in corso adesso" : top.timeTbd ? ", orario da definire" : ` alle ${timeLabel(top)}`}.`);
+    }
   }
   // «italiani in tutti» non aggiunge niente (c'è già il contatore qui sotto): conta solo se è una parte
   if (italians && italians < mine.length && sports.length > 1)
@@ -148,17 +154,17 @@ export function describeDay(
   if (top.description && mine.length === 1 && !spoiler) parts.push(top.description);
   // a giornata iniziata: cosa succede adesso
   if (key === today && now !== undefined && mine.length > 1) {
-    const live = mine.filter((e) => statusOf(e, now) === "live");
+    const live = mine.filter((e) => statusOf(e, now) === "live" && !(topLive && e.id === top.id));
     const next = mine.find((e) => statusOf(e, now) === "upcoming" && !e.timeTbd);
     const started = mine.some((e) => statusOf(e, now) !== "upcoming");
     if (live.length) parts.push(
-        `In corso adesso: ${
+        `In corso adesso${topLive ? " anche" : ""}: ${
           live.length <= 2
             ? list(live.map((e) => proseTitle(e)))
             : `${live.slice(0, 2).map((e) => proseTitle(e)).join(", ")} e ${live.length === 3 ? "un altro" : `altri ${live.length - 2}`}`
         }.`,
       );
-    else if (started && next) parts.push(`Il prossimo: ${proseTitle(next)} alle ${timeLabel(next)}.`);
+    else if (started && next && !topLive) parts.push(`Il prossimo: ${proseTitle(next)} alle ${timeLabel(next)}.`);
     else if (started && !mine.some((e) => statusOf(e, now) !== "finished")) parts.push("Per oggi è tutto: risultati e programma restano qui sotto.");
   }
   return { headline, text: parts.join(" ") };
