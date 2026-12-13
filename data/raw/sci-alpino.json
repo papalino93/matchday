@@ -39,9 +39,14 @@
         {
           "label": "FIS – risultati HP maschile Secret Garden",
           "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=FS&raceid=19702"
+        },
+        {
+          "label": "FIS – Brown e Melville Ives vincono a Secret Garden",
+          "url": "https://www.fis-ski.com/freeski-park-and-pipe/news/2026-27/brown-and-melville-ives-dominate-freeski-halfpipe-world-cup-season-opener-in-secret-garden"
         }
       ],
-      "result": "Donne: 1. Indra Brown (AUS), 2. Liu Yishan (CHN), 3. Amy Fraser (CAN). Uomini: 1. Finley Melville Ives (NZL), 2. Matthew Labaugh (USA), 3. Hunter Hess (USA)."
+      "result": "Donne: 1. Indra Brown (AUS), 2. Liu Yishan (CHN), 3. Amy Fraser (CAN). Uomini: 1. Finley Melville Ives (NZL), 2. Matthew Labaugh (USA), 3. Hunter Hess (USA).",
+      "recap": "Apertura di stagione dell'halfpipe a Secret Garden: tra le donne vince la sedicenne australiana Indra Brown con 91.00 punti, 4.75 in più della cinese Liu Yishan, al primo podio in Coppa, terza la canadese Amy Fraser. Tra gli uomini il neozelandese Finley Melville Ives, campione del mondo in carica, si impone con 92.75 al rientro dopo la frattura della clavicola rimediata a Milano Cortina 2026, davanti agli statunitensi Matthew Labaugh (89.75) e Hunter Hess (88.00)."
     },
     {
       "sportId": "snowboard",
@@ -74,9 +79,14 @@
         {
           "label": "FIS – risultati SBX femminile Cervinia",
           "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25491"
+        },
+        {
+          "label": "FISI – SBX Cervinia, Groblechner ottava",
+          "url": "https://www.fisi.org/sbx-chollet-e-baff-firmano-il-debutto-stagionale-a-cervinia-cresce-groblechner-che-e-ottava/"
         }
       ],
-      "result": "Donne: 1. Josie Baff (AUS), 2. Léa Casta (FRA), 3. Fiona Caiolo Serra (FRA); migliore italiana Sofia Groblechner 8ª. Uomini: 1. Aidan Chollet (FRA), 2. Alessandro Hämmerle (AUT), 3. Jonas Chollet (FRA); miglior italiano Filippo Ferrari 21°."
+      "result": "Donne: 1. Josie Baff (AUS), 2. Léa Casta (FRA), 3. Fiona Caiolo Serra (FRA); migliore italiana Sofia Groblechner 8ª. Uomini: 1. Aidan Chollet (FRA), 2. Alessandro Hämmerle (AUT), 3. Jonas Chollet (FRA); miglior italiano Filippo Ferrari 21°.",
+      "recap": "Si apre a Cervinia la Coppa del Mondo di snowboard cross: tra le donne vince l'australiana Josie Baff davanti alle francesi Léa Casta e Fiona Caiolo Serra, tra gli uomini il francese Aidan Chollet supera sul filo l'austriaco Alessandro Hämmerle, con il fratello Jonas terzo. Migliore azzurra Sofia Groblechner, ottava dopo la semifinale e la small final: è il suo miglior risultato in Coppa. Fuori ai quarti Michela Moioli, frenata da un fastidio al ginocchio, e Lisa Francesia Boirai."
     },
     {
       "sportId": "freestyle",
@@ -102,9 +112,14 @@
         {
           "label": "FIS – risultati gobbe maschili Ruka",
           "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=FS&raceid=19478"
+        },
+        {
+          "label": "FIS – Gravenfors vince a Ruka",
+          "url": "https://www.fis-ski.com/freestyle/news/moguls-aerials-2026-27/gravenfors-pieces-together-ruka-world-cup-win-at-site-of-broken-collarbone"
         }
       ],
-      "result": "Donne: 1. Jaelin Kauf (USA), 2. Rino Yanagimoto (JPN), 3. Alli Macuga (USA). Uomini: 1. Filip Gravenfors (SWE), 2. Benjamin Cavet (FRA), 3. Julien Viel (CAN)."
+      "result": "Donne: 1. Jaelin Kauf (USA), 2. Rino Yanagimoto (JPN), 3. Alli Macuga (USA). Uomini: 1. Filip Gravenfors (SWE), 2. Benjamin Cavet (FRA), 3. Julien Viel (CAN).",
+      "recap": "Lo svedese Filip Gravenfors vince le gobbe di Ruka, primo successo in Coppa del Mondo dopo 13 podi: 83.51 punti in superfinale, 2.84 più del francese Benjamin Cavet, terzo il canadese Julien Viel. Gravenfors vince sulla pista dove meno di 11 mesi fa si era rotto la clavicola alla vigilia delle Olimpiadi. Tra le donne la statunitense Jaelin Kauf (78.42) batte di 0.12 la giapponese Rino Yanagimoto; terza Alli Macuga, quarta Perrine Laffont."
     },
     {
       "sportId": "sci-alpino",
@@ -145,9 +160,14 @@
         {
           "label": "FIS – risultati GS Val d'Isère",
           "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131706"
+        },
+        {
+          "label": "SciareMag – Pinheiro Braathen vince il gigante, Vinatzer decimo",
+          "url": "https://www.sciaremag.it/garesci/val-disere-pinheiro-braathen-vince-il-gigante-vinatzer-decimo/"
         }
       ],
-      "result": "1. Lucas Pinheiro Braathen (BRA), 2. Loïc Meillard (SUI) +0.44, 3. River Radamus (USA) +0.50; miglior italiano Alex Vinatzer 10°."
+      "result": "1. Lucas Pinheiro Braathen (BRA), 2. Loïc Meillard (SUI) +0.44, 3. River Radamus (USA) +0.50; miglior italiano Alex Vinatzer 10°.",
+      "recap": "Lucas Pinheiro Braathen domina il gigante di Val d'Isère: il brasiliano, al comando dalla prima manche, vince in 2'06\"66 davanti allo svizzero Loïc Meillard (+0.44) e allo statunitense River Radamus (+0.50); Marco Odermatt è sesto a 1.04. Miglior azzurro Alex Vinatzer, che risale dal 19° al 10° posto a 1.39 grazie al terzo tempo nella seconda manche; 27° Simon Talacci."
     },
     {
       "sportId": "freestyle",
@@ -176,9 +196,14 @@
         {
           "label": "FIS – risultati ski cross maschile Val Thorens",
           "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=FS&raceid=19530"
+        },
+        {
+          "label": "FISI – Deromedis vince a Val Thorens",
+          "url": "https://www.fisi.org/deromedis-vince-alla-maniera-dei-forti-lo-skicross-di-val-thorens-e-il-successo-numero-9-in-coppa-del-mondo/"
         }
       ],
-      "result": "Uomini: 1. Simone Deromedis (ITA), 2. Tim Hronek (GER), 3. Florian Fischer (GER). Donne: 1. Sandra Näslund (SWE), 2. Fanny Smith (SUI), 3. Katrin Ofner (AUT); Jole Galli 6ª."
+      "result": "Uomini: 1. Simone Deromedis (ITA), 2. Tim Hronek (GER), 3. Florian Fischer (GER). Donne: 1. Sandra Näslund (SWE), 2. Fanny Smith (SUI), 3. Katrin Ofner (AUT); Jole Galli 6ª.",
+      "recap": "Simone Deromedis vince lo skicross di Val Thorens: il campione olimpico, quinto in gara-1, supera tutti i turni dagli ottavi e in finale batte tre tedeschi, Tim Hronek, Florian Fischer e Florian Wilmsmann. È il suo nono successo in Coppa del Mondo e vale il pettorale di leader con 145 punti. Fuori agli ottavi Tomasoni, Zorzi e Zuech. Tra le donne vince la svedese Sandra Näslund su Fanny Smith e Katrin Ofner; sesta Jole Galli."
     },
     {
       "sportId": "snowboard",
@@ -222,9 +247,14 @@
         {
           "label": "FIS – risultati PGS maschile Cortina",
           "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25597"
+        },
+        {
+          "label": "FISI – March e Caffont terzi a Cortina",
+          "url": "https://www.fisi.org/march-e-caffont-doppio-terzo-posto-azzurro-nel-pgs-di-cortina-dalmasso-e-4-a/"
         }
       ],
-      "result": "Donne: 1. Sofiya Nadyrshina (AIN), 2. Zuzana Maderova (CZE), 3. Elisa Caffont (ITA), 4. Lucia Dalmasso (ITA). Uomini: 1. Sangho Lee (KOR), 2. Tim Mastnak (SLO), 3. Aaron March (ITA)."
+      "result": "Donne: 1. Sofiya Nadyrshina (AIN), 2. Zuzana Maderova (CZE), 3. Elisa Caffont (ITA), 4. Lucia Dalmasso (ITA). Uomini: 1. Sangho Lee (KOR), 2. Tim Mastnak (SLO), 3. Aaron March (ITA).",
+      "recap": "Doppio terzo posto azzurro nel parallelo in notturna di Cortina. Tra le donne vince Sofiya Nadyrshina su Zuzana Maderova, mentre il derby italiano della small final va a Elisa Caffont, che batte Lucia Dalmasso; settima Elisa Fava. Tra gli uomini successo del coreano Sangho Lee su Tim Mastnak, con Aaron March terzo dopo aver battuto Fabian Obmann nella finalina: March sale al secondo posto in Coppa del Mondo dietro Benjamin Karl."
     },
     {
       "sportId": "sci-alpino",
@@ -264,9 +294,14 @@
         {
           "label": "OA Sport – calendario sport invernali 7-13 dicembre",
           "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        },
+        {
+          "label": "Sky Sport – discesa femminile Beaver Creek",
+          "url": "https://sport.sky.it/altri-sport/sci/2026/12/12/coppa-mondo-sci-discesa-libera-femminile-beaver-creek-risultati-classifiche-oggi"
         }
       ],
-      "result": null
+      "result": "1ª Hütter (AUT) · 3ª Goggia",
+      "recap": "Cornelia Hütter concede il bis a Beaver Creek: l'austriaca vince in 1:09.32 la seconda discesa, una gara sprint su pista accorciata dopo una nevicata, davanti alla ceca Ester Ledecká (+0.22). Terza Sofia Goggia a 37 centesimi, al primo podio stagionale; quinta Laura Pirovano (+0.78), 11ª Nicol Delago, 12ª Marta Bassino."
     },
     {
       "sportId": "freestyle",
@@ -299,9 +334,14 @@
         {
           "label": "OA Sport – calendario sport invernali 7-13 dicembre",
           "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        },
+        {
+          "label": "NeveItalia – slopestyle Breckenridge",
+          "url": "https://www.neveitalia.it/freestyle/news/questa-volta-miro-tabanelli-deve-accontentarsi-di-un-11-posto-lo-slopestyle-di-breckenridge-porta-la-firma-di-forehand"
         }
       ],
-      "result": null
+      "result": "Uomini: 1° Forehand (USA), 11° Miro Tabanelli. Donne: 1ª Wolf (AUT)",
+      "recap": "Lo statunitense Mac Forehand vince lo slopestyle di Breckenridge con 80.25 punti, davanti al norvegese Sebastian Schjerve (71.19) e al canadese Alexander Henderson. Giornata complicata per Miro Tabanelli: primo in qualifica, in finale non va oltre i 45.48 punti della prima run e chiude 11°. Tra le donne vince l'austriaca Lara Wolf (68.44) su Lainey Belle Steen e Marin Hamill; Maria Gasslitter è la prima esclusa dalla finale."
     },
     {
       "sportId": "sci-alpino",

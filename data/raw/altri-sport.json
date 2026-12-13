@@ -63,9 +63,14 @@
     {
      "label": "Eurosport – Benetton-Lyon",
      "url": "https://www.eurosport.de/rugby/challenge-cup/2026-2027/benetton-rugby-treviso-lyon_mtc21908094/live.shtml"
+    },
+    {
+     "label": "Benetton Rugby – Benetton-Lione 43-19",
+     "url": "https://benettonrugby.it/i-leoni-battono-nettamente-lione-43-19-e-conquistano-5-punti-in-challenge-cup/"
     }
    ],
-   "result": "43-19"
+   "result": "43-19",
+   "recap": "Il Benetton travolge il Lione a Monigo e centra la prima vittoria europea della stagione, con bonus offensivo: 5 punti nel Pool 2 dopo il ko con il Castres. Sei mete dei Leoni, con la doppietta di Louis Lynagh (6' e 25') e le marcature di Gallagher, Bernasconi, Marin e, allo scadere, Cannone; Umaga preciso al piede. All'intervallo era già 26-12."
   },
   {
    "sportId": "atletica",

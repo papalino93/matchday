@@ -111,8 +111,8 @@ export function CalendarView() {
                     <>
                       <span className="mt-auto flex flex-wrap gap-0.5 text-[11px] sm:text-sm leading-none" aria-hidden>
                         {sports.slice(0, 3).map((s, i) => <span key={s} className={i === 2 ? "hidden sm:inline" : ""}>{sportOf(s).emoji}</span>)}
-                        {sports.length > 2 && <span className="text-[10px] text-muted sm:hidden">+{sports.length - 2}</span>}
-                        {sports.length > 3 && <span className="text-[10px] text-muted hidden sm:inline">+{sports.length - 3}</span>}
+                        {sports.length > 2 && <span className="text-[10px] text-ink-soft sm:hidden">+{sports.length - 2}</span>}
+                        {sports.length > 3 && <span className="text-[10px] text-ink-soft hidden sm:inline">+{sports.length - 3}</span>}
                       </span>
                     </>
                   )}

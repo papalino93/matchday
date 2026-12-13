@@ -69,9 +69,14 @@
         {
           "label": "OA Sport – calendario sport invernali 7-13 dicembre",
           "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        },
+        {
+          "label": "OA Sport – doppio maschile PyeongChang",
+          "url": "https://www.oasport.it/2026/12/slittino-mueller-haugsjaa-dominano-il-doppio-di-pyeongchang-italiani-fuori-dal-podio/"
         }
       ],
-      "result": null
+      "result": "1° Mueller/Haugsjaa (USA) · 6° Rieder/Kainzwaldner",
+      "recap": "Gli statunitensi Marcus Mueller/Ansel Haugsjaa dominano il doppio di PyeongChang con il miglior tempo in entrambe le manche (1:32.214), davanti agli austriaci Steu/Kindl (+0.333) e agli americani Di Gregorio/Hollander (+0.504). Italia fuori dal podio: sesti i campioni olimpici Rieder/Kainzwaldner a 0.637, settimi Nagler/Malleier a 0.684. Mueller/Haugsjaa comandano la Coppa del Mondo con 185 punti."
     },
     {
       "sportId": "combinata-nordica",
@@ -106,9 +111,14 @@
         {
           "label": "OA Sport – calendario sport invernali 7-13 dicembre",
           "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        },
+        {
+          "label": "OA Sport – Gundersen femminile Val di Fiemme",
+          "url": "https://www.oasport.it/2026/12/combinata-nordica-la-scatenata-ida-marie-hagen-domina-anche-lindividual-gundersen-in-val-di-fiemme/"
         }
       ],
-      "result": null
+      "result": "1ª Hagen (NOR) · 15ª Dejori",
+      "recap": "La norvegese Ida Marie Hagen, in testa già dopo il salto, domina la Gundersen di Val di Fiemme e chiude la 5 km in 14:30.3, con 1:15.3 sulla statunitense Alexa Brabec e 2:06.3 sull'altra americana Annika Malacinski. Migliore delle azzurre Daniela Dejori, quindicesima a 4:16.5; ventisettesima Giada Delugan. Hagen guida la Coppa del Mondo con 400 punti, Dejori è decima."
     },
     {
       "sportId": "slittino",
@@ -139,9 +149,14 @@
         {
           "label": "OA Sport – calendario sport invernali 7-13 dicembre",
           "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        },
+        {
+          "label": "Sportface – singolo femminile PyeongChang",
+          "url": "https://news.sportface.it/sport-invernali/slittino/slittino-coppa-del-mondo-pyeongchang-singolo-femminile-farquharson-hofer-zoggeler/2833974"
         }
       ],
-      "result": null
+      "result": "1ª Farquharson (USA) · 7ª Hofer",
+      "recap": "La statunitense Ashley Farquharson vince il singolo di PyeongChang in 1:32.407, con 82 millesimi sull'austriaca Madeleine Egle e 172 sulla tedesca Julia Taubitz. Migliore delle azzurre Verena Hofer, settima a 0.732 come dopo la prima manche; Nina Zöggeler, decima a metà gara, chiude tredicesima a 1.021."
     },
     {
       "sportId": "combinata-nordica",
@@ -176,9 +191,14 @@
         {
           "label": "OA Sport – calendario sport invernali 7-13 dicembre",
           "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        },
+        {
+          "label": "OA Sport – Gundersen maschile Val di Fiemme",
+          "url": "https://www.oasport.it/2026/12/combinata-nordica-assolo-di-stefan-rettenegger-nellindividual-gundersen-in-val-di-fiemme/"
         }
       ],
-      "result": null
+      "result": "1° Rettenegger (AUT) · 32° Senoner",
+      "recap": "L'austriaco Stefan Rettenegger, primo dopo il salto, vince in solitaria la Gundersen 10 km di Val di Fiemme in 25:38.7, con 37 secondi sul tedesco Vinzenz Geiger, risalito dall'ottavo posto, e 41.5 sull'estone Kristjan Ilves. Unico azzurro al via, Manuel Senoner chiude 32° a 4:32.8. Rettenegger allunga in Coppa del Mondo: 630 punti, 68 in più di Jens Luraas Oftebro."
     },
     {
       "sportId": "pattinaggio-figura",
@@ -213,9 +233,14 @@
         {
           "label": "ISU – risultati coppie GPF 2026",
           "url": "https://results.isu.org/results/season2627/gpf2026/CAT003RS.htm"
+        },
+        {
+          "label": "NBC Sports – risultati Finale Grand Prix 2026",
+          "url": "https://www.nbcsports.com/olympics/news/grand-prix-final-results-2026-figure-skating"
         }
       ],
-      "result": "1. Hase/Volodin (GER) 214.76; 2. Metelkina/Berulava (GEO) 210.59; 3. Pereira/Michaud (CAN) 205.24"
+      "result": "1. Hase/Volodin (GER) 214.76; 2. Metelkina/Berulava (GEO) 210.59; 3. Pereira/Michaud (CAN) 205.24",
+      "recap": "I tedeschi Minerva Hase/Nikita Volodin vincono la Finale Grand Prix di Chongqing con 214.76 punti complessivi, davanti ai georgiani Anastasiia Metelkina/Luka Berulava (210.59) e ai canadesi Lia Pereira/Trennt Michaud (205.24). Quarti gli altri tedeschi Annika Hocke/Robert Kunkel; nessuna coppia italiana in gara."
     },
     {
       "sportId": "bob",
@@ -250,9 +275,14 @@
         {
           "label": "OA Sport – calendario sport invernali 7-13 dicembre",
           "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        },
+        {
+          "label": "OA Sport – monobob Igls",
+          "url": "https://www.oasport.it/2026/12/monobob-doppietta-statunitense-a-igls-lisa-bucwitz-rimane-in-vetta-alla-generale/"
         }
       ],
-      "result": null
+      "result": "1ª Love-Powell (USA) · 2ª Bujnowski · 3ª Buckwitz",
+      "recap": "Kaysha Love-Powell vince il monobob di Igls in 1:51.68, con il record della pista nella seconda manche (55.73), davanti a Kristen Bujnowski (+0.31). Terza la tedesca Lisa Buckwitz (+0.33), che resta in testa alla Coppa del Mondo con 620 punti; quarta l'austriaca Katrin Beierl, vincitrice della tappa precedente."
     },
     {
       "sportId": "biathlon",
@@ -285,9 +315,14 @@
         {
           "label": "OA Sport – calendario sport invernali 7-13 dicembre",
           "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        },
+        {
+          "label": "Eurosport – inseguimento femminile Le Grand-Bornand",
+          "url": "https://www.eurosport.it/biathlon/annecy-le-grand-bornand/2026/maren-kirkeeide-vince-linseguimento-femminile-a-le-grand-bornand-davanti-a-elvira-oeberg-e-oceane-michelon-quarto-posto-per-lazzurra-lisa-vittozzi_sto23363942/story.shtml"
         }
       ],
-      "result": null
+      "result": "1ª Kirkeeide (NOR) · 4ª Vittozzi",
+      "recap": "La norvegese Maren Kirkeeide vince l'inseguimento di Le Grand-Bornand senza errori al tiro in 27'14\", prima vittoria individuale della stagione, davanti alla svedese Elvira Öberg (+18\") e alla francese Océane Michelon (+24\"). Lisa Vittozzi, uscita seconda dall'ultimo poligono con un solo errore, viene superata nell'ultimo giro e chiude quarta a 34\": è il secondo quarto posto consecutivo, ma resta seconda nella classifica generale. 38ª Samuela Comola."
     },
     {
       "sportId": "pattinaggio-figura",
@@ -322,9 +357,14 @@
         {
           "label": "ISU – risultati donne GPF 2026",
           "url": "https://results.isu.org/results/season2627/gpf2026/CAT002RS.htm"
+        },
+        {
+          "label": "NBC Sports – risultati Finale Grand Prix 2026",
+          "url": "https://www.nbcsports.com/olympics/news/grand-prix-final-results-2026-figure-skating"
         }
       ],
-      "result": "1. Mao Shimada (JPN) 247.42; 2. Ami Nakai (JPN) 234.41; 3. Mone Chiba (JPN) 224.40"
+      "result": "1. Mao Shimada (JPN) 247.42; 2. Ami Nakai (JPN) 234.41; 3. Mone Chiba (JPN) 224.40",
+      "recap": "Tripletta giapponese nella Finale Grand Prix di Chongqing: Mao Shimada vince con 247.42 punti complessivi davanti ad Ami Nakai (234.41) e Mone Chiba (224.40). Nessuna italiana in gara."
     },
     {
       "sportId": "salto",
@@ -355,9 +395,14 @@
         {
           "label": "OA Sport – calendario sport invernali 7-13 dicembre",
           "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        },
+        {
+          "label": "OA Sport – trampolino grande femminile Titisee-Neustadt",
+          "url": "https://www.oasport.it/2026/12/prevc-torna-a-vincere-a-titisee-neustadt-e-allunga-in-coppa-del-mondo-midtskogen-rimonta-dallottavo-posto-ito-sul-podio/"
         }
       ],
-      "result": null
+      "result": "1ª Prevc (SLO) · 31ª Malsiner",
+      "recap": "Nika Prevc torna alla vittoria a Titisee-Neustadt: terza dopo la prima serie, la slovena rimonta e vince con 279,5 punti davanti alla norvegese Ingvild Synnøve Midtskogen (276,8), risalita dall'ottavo posto, e alla giapponese Yuki Ito (275,6). Prevc allunga in Coppa del Mondo a 480 punti, 59 in più di Midtskogen. Azzurre fuori dopo il primo salto: Jessica Malsiner 31ª per nove decimi, Martina Zanitzer 36ª."
     },
     {
       "sportId": "pattinaggio-velocita",
@@ -383,9 +428,14 @@
         {
           "label": "ISU – calendario speed skating 2026/27",
           "url": "https://isu-skating.com/speed-skating/news/isu-speed-skating-event-calendar-202627/"
+        },
+        {
+          "label": "NeveItalia – Lorello secondo nei 5000 a Stavanger",
+          "url": "https://www.neveitalia.it/sport/speedskating/news/riccardo-lorello-e-secondo-nei-5000-metri-a-stavanger-malfatti-e-linda-rossi-3000-sono-quarti"
         }
       ],
-      "result": null
+      "result": "5000 m: 1° Eitrem (NOR), 2° Lorello · 3000 m: 1ª Wiklund (NOR), 4ª Linda Rossi",
+      "recap": "Nei 5000 metri di Stavanger Riccardo Lorello è secondo in 6'12\"216, primo podio individuale in carriera in Coppa del Mondo, dietro al norvegese Sander Eitrem (6'09\"975, record della pista) e davanti al ceco Metoděj Jílek; quarto Michele Malfatti, ottavo Davide Ghiotto. Nei 3000 metri femminili vince la norvegese Ragne Wiklund davanti alle olandesi Marijke Groenewoud e Joy Beune, con Linda Rossi quarta a quattro centesimi dal podio."
     },
     {
       "sportId": "sci-fondo",
@@ -420,9 +470,14 @@
         {
           "label": "OA Sport – calendario sport invernali 7-13 dicembre",
           "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        },
+        {
+          "label": "FISI – Graz quarto nella sprint di Davos",
+          "url": "https://www.fisi.org/graz-ad-un-passo-dal-podio-nella-sprint-tl-di-davos-davide-e-4o/"
         }
       ],
-      "result": null
+      "result": "Uomini: 1° Heggen (NOR), 4° Graz. Donne: 1ª Svahn (SWE), 14ª De Martin Pinter",
+      "recap": "A Davos il norvegese Lars Heggen vince la sprint a skating davanti a Johannes Høsflot Klæbo e allo statunitense Gus Schumacher. Davide Graz, ripescato come lucky loser dalla semifinale, è quarto alla prima finale in carriera: è il suo miglior risultato individuale in Coppa del Mondo; 13° Martino Carollo. Tra le donne domina la svedese Linn Svahn (2'43\"63) su Gina Del Rio (+1\"45) e Sonjaa Schmidt (+3\"11); azzurre tutte fuori ai quarti, migliore Iris De Martin Pinter 14ª."
     },
     {
       "sportId": "biathlon",
@@ -455,9 +510,14 @@
         {
           "label": "OA Sport – calendario sport invernali 7-13 dicembre",
           "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        },
+        {
+          "label": "Fondoitalia – inseguimento maschile Le Grand-Bornand",
+          "url": "https://www.fondoitalia.it/2026/12/12/biathlon-lagreid-conquista-linseguimento-di-le-grand-bornand-ma-giacomel-secondo/"
         }
       ],
-      "result": null
+      "result": "1° Lægreid (NOR) · 2° Giacomel",
+      "recap": "Il norvegese Sturla Holm Lægreid vince l'inseguimento di Le Grand-Bornand senza errori al tiro, in 29'53\"9. Secondo Tommaso Giacomel: partito nono a 45\", con un solo errore chiude a 6\"8, primo podio individuale della stagione. Terzo lo svedese Sebastian Samuelsson, promosso dopo che la giuria ha accolto il ricorso contro il francese Eric Perrot per un cambio di corsia nella volata finale. Ventesimo Nicola Romanin con 20/20 al tiro."
     },
     {
       "sportId": "bob",
@@ -492,9 +552,14 @@
         {
           "label": "OA Sport – calendario sport invernali 7-13 dicembre",
           "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        },
+        {
+          "label": "OA Sport – bob a 4 Igls",
+          "url": "https://www.oasport.it/2026/12/bob-a-4-patrick-baumgartner-in-top5-a-igls-nel-consueto-festival-tedesco/"
         }
       ],
-      "result": null
+      "result": "1° Friedrich (GER) · 5° Baumgartner",
+      "recap": "Tripletta tedesca nel bob a quattro di Igls: Francesco Friedrich vince in 1:42.67 con il miglior tempo in entrambe le manche, davanti a Maximilian Illmann (+0.30) e Adam Ammour (+0.43). Patrick Baumgartner, settimo dopo la prima manche, risale al quinto posto a 0.57 e resta terzo nella classifica di Coppa del Mondo con 528 punti; Friedrich comanda con 660."
     },
     {
       "sportId": "salto",
@@ -525,9 +590,14 @@
         {
           "label": "OA Sport – calendario sport invernali 7-13 dicembre",
           "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        },
+        {
+          "label": "Fondoitalia – salto Titisee-Neustadt",
+          "url": "https://www.fondoitalia.it/2026/12/12/salto-con-gli-sci-coppa-del-mondo-a-titisee-neustadt-lindvik-vince-tra-gli-uomini-prevc-al-femminile/"
         }
       ],
-      "result": null
+      "result": "1° Lindvik (NOR) · 49° Insam",
+      "recap": "Il norvegese Marius Lindvik vince in rimonta a Titisee-Neustadt: terzo dopo la prima serie, chiude con 307,9 punti davanti al giapponese Ryoyu Kobayashi (303,4) e all'austriaco Stephan Embacher (303,1). Giornata negativa per l'Italia: Alex Insam, unico azzurro in gara, è 49° con 112 metri e non accede alla seconda serie; Cecon, Bresadola e Gartner non avevano superato le qualificazioni."
     },
     {
       "sportId": "slittino",
@@ -558,9 +628,14 @@
         {
           "label": "OA Sport – calendario sport invernali 7-13 dicembre",
           "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        },
+        {
+          "label": "Sportface – doppio femminile PyeongChang",
+          "url": "https://news.sportface.it/sport-invernali/slittino/slittino-coppa-del-mondo-pyeongchang-doppio-podio-votter-oberhofer-falkensteiner-huber/2833975"
         }
       ],
-      "result": null
+      "result": "1° Forgan/Kirkby (USA) · 2° Vötter/Oberhofer · 3° Falkensteiner/Huber",
+      "recap": "Doppio podio azzurro a PyeongChang: vincono le statunitensi Chevonne Forgan/Sophia Kirkby in 1:33.918, davanti alle campionesse olimpiche Andrea Vötter/Marion Oberhofer, seconde a 0.391 dopo essere state terze a metà gara, e a Nadia Falkensteiner/Annalena Huber, terze a 1.175 e al primo podio in Coppa del Mondo. In classifica generale Forgan/Kirkby comandano con 170 punti, Vötter/Oberhofer sono seconde a 145 alla pari con Storch/Patz."
     },
     {
       "sportId": "slittino",

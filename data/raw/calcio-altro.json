@@ -45,9 +45,14 @@
         {
           "label": "MondoPrimavera – 14ª giornata live e risultati",
           "url": "https://www.mondoprimavera.com/primavera-1/quattordicesima-giornata-risultati-cronache-marcatori"
+        },
+        {
+          "label": "Parma Calcio – Primavera 1, Parma-Lecce 2-3",
+          "url": "https://www.parmacalcio1913.com/en/main-news/primavera-1-parma-lecce-2-3/"
         }
       ],
-      "result": "2-3"
+      "result": "2-3",
+      "recap": "Il Lecce vince in casa del Parma una partita ricca di gol. Laerke porta avanti i salentini al 5', il Parma la ribalta con De Martis (25') e Scarlato (40'), ma Di Pasquale pareggia su rigore al 44'. Nel finale, all'87', Esposito firma il gol del 3-2 per il Lecce."
     },
     {
       "sportId": "calcio",
@@ -78,9 +83,14 @@
         {
           "label": "MondoPrimavera – 14ª giornata live e risultati",
           "url": "https://www.mondoprimavera.com/primavera-1/quattordicesima-giornata-risultati-cronache-marcatori"
+        },
+        {
+          "label": "MilanNews – Sassuolo-Milan Primavera 1-1",
+          "url": "https://www.milannews.it/la-primavera/primavera-sassuolo-milan-finisce-1-1-racconto-match-639321"
         }
       ],
-      "result": "1-1"
+      "result": "1-1",
+      "recap": "Pareggio tra Sassuolo e Milan. I neroverdi passano al 63' con il rigore di Daldum, i rossoneri rispondono al 70' sfruttando una mischia in area nata da una conclusione di Cullotta. Un punto a testa: il Sassuolo sale a 14 punti."
     },
     {
       "sportId": "calcio",
@@ -113,7 +123,8 @@
           "url": "https://www.figc.it/it/serie-a-women/news/Date-e-orari-dalla-7-alla-9-giornata-domenica-15-novembre-il-derby-di-Como-e-Inter-Juventus-aw0x3wqw"
         }
       ],
-      "result": "2-0"
+      "result": "2-0",
+      "recap": "Esordio vincente per Bruzzano sulla panchina del Milan: 2-0 alla Fiorentina. Sblocca Grimshaw al 45', approfittando di un errore viola in impostazione, raddoppia Kanutte Fornes al 71' su assist di Koivisto. La Fiorentina interrompe una serie di tre vittorie consecutive in campionato e resta a 16 punti."
     },
     {
       "sportId": "calcio",
@@ -144,9 +155,14 @@
         {
           "label": "MondoPrimavera – 14ª giornata live e risultati",
           "url": "https://www.mondoprimavera.com/primavera-1/quattordicesima-giornata-risultati-cronache-marcatori"
+        },
+        {
+          "label": "MondoPrimavera – Juventus-Roma 0-1",
+          "url": "https://www.mondoprimavera.com/primavera-1/juventus-roma-cronaca-live-formazioni-tabellio-12-dicembre-2026"
         }
       ],
-      "result": "0-1"
+      "result": "0-1",
+      "recap": "La Roma vince a Vinovo e resta in testa alla Primavera 1. Decide al 54' Falcetta con un sinistro a giro sotto l'incrocio; al 62' Paratici colpisce anche un palo, mentre al 75' Kilvinger respinge un colpo di testa di Lopez. Per la Juventus prosegue il momento senza vittorie."
     },
     {
       "sportId": "calcio",
@@ -177,9 +193,14 @@
         {
           "label": "MondoPrimavera – 14ª giornata live e risultati",
           "url": "https://www.mondoprimavera.com/primavera-1/quattordicesima-giornata-risultati-cronache-marcatori"
+        },
+        {
+          "label": "Bologna FC – Primavera, Bologna-Genoa 0-2",
+          "url": "https://www.bolognafc.it/primavera-bologna-genoa-0-2/"
         }
       ],
-      "result": "0-2"
+      "result": "0-2",
+      "recap": "Il Genoa passa in casa del Bologna decidendo la partita nella ripresa: Robinho Junior sblocca al 59', Mastro Pietro chiude i conti all'86' in contropiede. Nel finale espulso Lai. Il Bologna resta a 21 punti, settimo."
     },
     {
       "sportId": "calcio",
@@ -218,9 +239,14 @@
         {
           "label": "FIGC – Date e orari 7ª-9ª giornata Serie A Women",
           "url": "https://www.figc.it/it/serie-a-women/news/Date-e-orari-dalla-7-alla-9-giornata-domenica-15-novembre-il-derby-di-Como-e-Inter-Juventus-aw0x3wqw"
+        },
+        {
+          "label": "Inter – Roma-Inter Women 0-4",
+          "url": "https://www.inter.it/it/notizie/roma-inter-women-serie-a-women-2026-27"
         }
       ],
-      "result": "0-4"
+      "result": "0-4",
+      "recap": "L'Inter travolge la capolista Roma al Tre Fontane. Apre Vilhjálmsdóttir al 28', raddoppia Raphino al 36', Glionna firma il tris nella ripresa dopo una traversa nel primo tempo e ancora Raphino chiude al 63'. Per la Roma, a punteggio pieno nelle prime otto giornate, è la prima sconfitta in campionato dopo 25 risultati utili consecutivi: le giallorosse restano in testa con 24 punti, le nerazzurre salgono a 22."
     },
     {
       "sportId": "calcio",
@@ -253,7 +279,8 @@
           "url": "https://www.figc.it/it/serie-a-women/news/Date-e-orari-dalla-7-alla-9-giornata-domenica-15-novembre-il-derby-di-Como-e-Inter-Juventus-aw0x3wqw"
         }
       ],
-      "result": "2-1"
+      "result": "2-1",
+      "recap": "La Juventus rimonta il Como: ospiti avanti all'8' con Nielsen, poi le bianconere ribaltano il risultato nella ripresa con Bartel al 47' e Redondo al 61'. È la quinta vittoria consecutiva in campionato per la Juventus, che sale al terzo posto con 18 punti."
     },
     {
       "sportId": "calcio",

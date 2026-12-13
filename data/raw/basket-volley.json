@@ -47,9 +47,14 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25444"
+        },
+        {
+          "label": "OA Sport – 11ª giornata LBA",
+          "url": "https://www.oasport.it/2026/12/basket-vittorie-importanti-per-trento-verona-e-scafati-in-serie-a-napoli-batte-la-bc-roma/"
         }
       ],
-      "result": null
+      "result": "89-86",
+      "recap": "Trento supera Tortona 89-86 al termine di un finale tiratissimo. Avanti 42-36 all'intervallo, la squadra di casa tocca il +12 sull'84-72 nell'ultimo quarto, ma Tortona rientra fino all'87-86 a pochi secondi dalla sirena; Brown (22 punti) chiude dalla lunetta e l'ultimo tiro di Vital (24 punti) non entra."
     },
     {
       "sportId": "basket",
@@ -76,9 +81,14 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25441"
+        },
+        {
+          "label": "OA Sport – 11ª giornata LBA",
+          "url": "https://www.oasport.it/2026/12/basket-vittorie-importanti-per-trento-verona-e-scafati-in-serie-a-napoli-batte-la-bc-roma/"
         }
       ],
-      "result": null
+      "result": "69-79",
+      "recap": "Napoli rimonta dal -15 e vince 79-69 sul campo della BC Roma. I padroni di casa toccano il 40-25 nel primo tempo, poi Dowtin (19 punti) e Spissu guidano il rientro e Jakimovski (21 punti) chiude la partita con le triple dell'ultimo quarto. Napoli aggancia la Virtus Bologna in testa alla classifica a 18 punti, in attesa della gara dei bolognesi."
     },
     {
       "sportId": "basket",
@@ -105,9 +115,14 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25442"
+        },
+        {
+          "label": "OA Sport – 11ª giornata LBA",
+          "url": "https://www.oasport.it/2026/12/basket-vittorie-importanti-per-trento-verona-e-scafati-in-serie-a-napoli-batte-la-bc-roma/"
         }
       ],
-      "result": null
+      "result": "81-76",
+      "recap": "Verona torna alla vittoria battendo Cantù 81-76. Trascinata dai 32 punti di Melendez, la Tezenis tocca il +9 nella ripresa e si fa riprendere sul 72-72, poi Zampini segna la tripla del 79-76 a 32 secondi dalla fine e Melendez stoppa Grazulis. Per Cantù è l'undicesima sconfitta in altrettante giornate."
     },
     {
       "sportId": "basket",
@@ -134,9 +149,14 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25446"
+        },
+        {
+          "label": "OA Sport – 11ª giornata LBA",
+          "url": "https://www.oasport.it/2026/12/basket-vittorie-importanti-per-trento-verona-e-scafati-in-serie-a-napoli-batte-la-bc-roma/"
         }
       ],
-      "result": null
+      "result": "97-94",
+      "recap": "Scafati batte la Reyer Venezia 97-94 con un finale al cardiopalma. Venezia, avanti 52-46 all'intervallo dopo un secondo quarto da 34-18, è ancora avanti nel finale, ma Scafati chiude con un parziale di 9-0 negli ultimi 90 secondi tra i liberi di Moore (22 punti) e il canestro di Johnson su rimbalzo offensivo; l'ultimo tiro di Candi si ferma sul ferro."
     },
     {
       "sportId": "volley",
@@ -167,9 +187,14 @@
         {
           "label": "Lega Volley Femminile – match center",
           "url": "https://www.legavolleyfemminile.it/match-center/748073/"
+        },
+        {
+          "label": "Tuttosport – Chieri-Scandicci 2-3",
+          "url": "https://www.tuttosport.com/news/pallavolo/femminile/pallavolo-femminile-a1/2026/12/12-153253323/scandicci_va_a_vincere_a_chieri_dopo_dura_lotta"
         }
       ],
-      "result": null
+      "result": "2-3",
+      "recap": "Scandicci vince al tie-break sul campo di Chieri (25-23, 23-25, 29-27, 23-25, 14-16). Le piemontesi, avanti due volte nel conto dei set, cedono al quinto; per Scandicci decisiva Van Ryk, MVP con 31 punti, ben supportata da Bergmann (22). A Chieri non bastano i 27 punti di Németh e i 23 di Eggleston."
     },
     {
       "sportId": "basket",

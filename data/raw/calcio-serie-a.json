@@ -39,9 +39,14 @@
         {
           "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
           "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "ANSA – Cagliari-Venezia 0-0",
+          "url": "https://ansa.it/sito/notizie/sport/calcio/2026/12/12/serie-a-tra-cagliari-e-venezia-vince-la-paura-0-0-tra-i-fischi_82fa8c69-30bd-4e19-a84f-384533fc0bda.html"
         }
       ],
-      "result": "0-0"
+      "result": "0-0",
+      "recap": "Pareggio a reti bianche all'Unipol Domus, tra i fischi del pubblico all'intervallo e al 90'. Il migliore in campo è il portiere del Venezia Filip Stankovic, decisivo con quattro parate, l'ultima nel finale su un colpo di testa di Grandu, il più pericoloso dei rossoblù. Il Cagliari interrompe una serie di tre sconfitte consecutive (sette ko nelle ultime otto giornate), il Venezia allunga la sua striscia positiva."
     },
     {
       "sportId": "calcio",
@@ -72,9 +77,14 @@
         {
           "label": "TuttoMercatoWeb – programma TV fino alla 19ª giornata",
           "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-19a-giornata-serie-2300919"
+        },
+        {
+          "label": "Eurosport – pagelle Lecce-Sassuolo 0-1",
+          "url": "https://www.eurosport.it/calcio/serie-a/2026-2027/le-pagelle-di-lecce-sassuolo-0-1-thorstvedt-segna-il-gol-decisivo-matic-professore-jamil-siebert-non-basta-danilo-veiga-delude_sto23363923/story.shtml"
         }
       ],
-      "result": "0-1"
+      "result": "0-1",
+      "recap": "Il Sassuolo espugna il Via del Mare con il gol di Kristian Thorstvedt al 34', su assist di Sulemana. Poco prima dell'intervallo il VAR annulla per fuorigioco il possibile raddoppio di Laurienté. I neroverdi tornano a vincere in campionato per la prima volta dal 12 settembre e lasciano, almeno per ora, la zona retrocessione; il Lecce resta senza vittorie in casa e si avvicina alla zona calda."
     },
     {
       "sportId": "calcio",
@@ -109,9 +119,14 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Sky Sport – Como-Bologna 2-1",
+          "url": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-15/como-bologna/risultato-gol"
         }
       ],
-      "result": null
+      "result": "2-1",
+      "recap": "Il Como rimonta il Bologna al Sinigaglia. Ospiti avanti al 31' con il colpo di testa di Ferguson su cross di Miranda, poi la reazione dei lariani: al 70' pareggia Jacobo Ramón su calcio d'angolo di Nico Paz, al 76' Álex Valle firma il 2-1 su imbucata di Douvikas. Il Como torna alla vittoria dopo tre partite e sale a 32 punti; il Bologna, fermo a 22, perde in campionato per la prima volta dal 17 ottobre."
     },
     {
       "sportId": "calcio",
