@@ -49,19 +49,25 @@ function list(items: string[]): string {
   return `${items.slice(0, -1).join(", ")} e ${items[items.length - 1]}`;
 }
 
+/** «sci alpino (CdM)», ma «formula 1» e non «formula 1 (F1)». */
 const sportPhrase = (e: SportEvent) => {
-  const s = sportInText(sportOf(e.sportId).name);
-  return `${s} (${competitionOf(e.competitionId).short ?? competitionOf(e.competitionId).name})`;
+  const name = sportOf(e.sportId).name;
+  const c = competitionOf(e.competitionId);
+  const label = c.short === "CdM" ? "Coppa del Mondo" : (c.short ?? c.name);
+  const norm = (x: string) => x.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
+  const initials = name.split(/\s+/).map((w) => (/^\d+$/.test(w) ? w : w[0])).join("");
+  const same = norm(name).includes(norm(label)) || norm(label).includes(norm(name)) || norm(label) === norm(initials);
+  return same ? sportInText(name) : `${sportInText(name)} (${label})`;
 };
 
 export { headTitle } from "./events";
 
 /** Il titolo in una frase: «Slalom maschile (sci alpino)» invece di «Sci alpino · Slalom maschile». */
-function proseTitle(e: SportEvent): string {
+function proseTitle(e: SportEvent, withWhat = true): string {
   const h = headTitle(e);
   // in una frase il «·» stona: «MotoGP · Gran Premio del Qatar · Gara» → «MotoGP – Gran Premio del Qatar – Gara»
   const title = e.title.replaceAll(" · ", " – ");
-  if (h === e.title) return title;
+  if (h === e.title || !withWhat) return title;
   const what = h.slice(0, h.length - e.title.length - 3);
   return `${title} (${what === sportOf(e.sportId).name ? sportInText(what) : what})`;
 }
@@ -108,7 +114,7 @@ export function describeDay(
   const parts: string[] = [];
   parts.push(
     mine.length === 1
-      ? `Un solo appuntamento ${when}: ${top.title}, ${sportPhrase(top)}.`
+      ? `Un solo appuntamento ${when}: ${proseTitle(top, false)}, ${sportPhrase(top)}.`
       : sports.length === 1
         ? `${mine.length} appuntamenti di ${sports[0]}.`
         : `${mine.length} appuntamenti tra ${list(sports)}.`,
@@ -134,8 +140,8 @@ export function describeDay(
     if (live.length) parts.push(
         `In corso adesso: ${
           live.length <= 2
-            ? list(live.map(proseTitle))
-            : `${live.slice(0, 2).map(proseTitle).join(", ")} e ${live.length === 3 ? "un altro" : `altri ${live.length - 2}`}`
+            ? list(live.map((e) => proseTitle(e)))
+            : `${live.slice(0, 2).map((e) => proseTitle(e)).join(", ")} e ${live.length === 3 ? "un altro" : `altri ${live.length - 2}`}`
         }.`,
       );
     else if (started && next) parts.push(`Il prossimo: ${proseTitle(next)} alle ${timeLabel(next)}.`);
