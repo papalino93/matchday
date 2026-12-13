@@ -2,6 +2,7 @@
 
 import { hotReason } from "@/lib/hot";
 import Link from "next/link";
+import { Fragment } from "react";
 import type { SportEvent } from "@/lib/types";
 import { competitionOf } from "@/data/competitions";
 import { sportOf } from "@/data/sports";
@@ -261,11 +262,24 @@ function compLabel(e: SportEvent): string | null {
 
 /** Tutti gli eventi in fila per orario, con sport e competizione su ogni riga. */
 export function TimeList({ events, prefs, now }: { events: SportEvent[]; prefs: Prefs; now: number }) {
-  const sorted = [...events].sort((a, b) => a.start.localeCompare(b.start) || a.title.localeCompare(b.title));
+  const sorted = [...events].sort((a, b) => Number(!!a.timeTbd) - Number(!!b.timeTbd) || a.start.localeCompare(b.start) || a.title.localeCompare(b.title));
+  // Linea «Adesso» tra ciò che è già iniziato e ciò che deve ancora iniziare (solo se ci sono entrambi).
+  const nowIso = new Date(now).toISOString();
+  const cut = sorted.findIndex((e) => !e.timeTbd && e.start > nowIso);
+  const showNow = cut > 0 && sorted.slice(0, cut).some((e) => !e.timeTbd);
   return (
     <section className="rounded-2xl border border-line overflow-hidden">
-      {sorted.map((e) => (
-        <EventRow key={e.id} e={e} prefs={prefs} now={now} showSport showComp />
+      {sorted.map((e, i) => (
+        <Fragment key={e.id}>
+          {showNow && i === cut && (
+            <div className="flex items-center gap-2 px-3.5 sm:px-4 py-1.5 border-t border-line bg-navy-950 text-[11px] font-bold uppercase tracking-wider text-rose-soft">
+              <span className="live-dot" aria-hidden />
+              Adesso · {hhmm(nowIso)}
+              <span className="h-px flex-1 bg-rose-soft/40" aria-hidden />
+            </div>
+          )}
+          <EventRow e={e} prefs={prefs} now={now} showSport showComp />
+        </Fragment>
       ))}
     </section>
   );
