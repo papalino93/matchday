@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import type { Competition, Sport } from "@/lib/types";
-import { OTHER_SPORTS, SPORTS, TOP_SPORTS, sportOf } from "@/data/sports";
+import { OTHER_SPORTS, TOP_SPORTS, sportOf } from "@/data/sports";
 import { competitionsOfSport, COMPETITIONS } from "@/data/competitions";
 import { ATHLETES, TEAM_BY_ID, TEAMS } from "@/data/entities";
 import { allPeople, loadPeople, peopleReady } from "@/lib/people";
@@ -294,9 +294,11 @@ export function SportList({ query = "", openId }: { query?: string; openId?: str
 
 /* ---------- Preferiti: squadre, atleti, competizioni ---------- */
 type FavKind = "team" | "athlete" | "competition";
-interface FavItem { id: string; kind: FavKind; name: string; sub: string; emoji: string }
+interface FavItem { id: string; kind: FavKind; name: string; sub: string; emoji: string; italian?: boolean; known?: number }
 
 const CAT_LABEL = { maschile: "", femminile: " · femminile", giovanile: " · giovanile" } as const;
+
+const TOP_IDS = new Set(TOP_SPORTS.map((s) => s.id));
 
 /** Le persone del database esteso, con ruolo e squadra per riconoscerle. */
 function personItems(): FavItem[] {
@@ -304,7 +306,9 @@ function personItems(): FavItem[] {
     const teams = (x.teamIds ?? []).map((id) => TEAM_BY_ID[id]?.name).filter(Boolean) as string[];
     const where = [...teams, ...(x.clubs ?? [])].slice(0, 2).join(", ");
     return {
-      id: x.id, kind: "athlete" as const, name: x.name, emoji: sportOf(x.sportId).emoji,
+      id: x.id, kind: "athlete" as const, name: x.name, emoji: sportOf(x.sportId).emoji, italian: x.italian,
+      // quanto è probabile che sia «quello» che cerchi: prima squadra seguita e sport tra i più seguiti
+      known: ((x.teamIds ?? []).some((id) => TEAM_BY_ID[id]?.category === "maschile") ? 0.04 : 0) + (TOP_IDS.has(x.sportId) ? 0.02 : 0),
       sub: [sportOf(x.sportId).name, x.role, where, x.italian ? "🇮🇹" : ""].filter(Boolean).join(" · "),
     };
   });
@@ -330,7 +334,7 @@ function rank(it: FavItem, nq: string): number {
 export function allFavItems(): FavItem[] {
   return [
     ...TEAMS.map((t) => ({ id: t.id, kind: "team" as const, name: t.name, sub: `${sportOf(t.sportId).name}${CAT_LABEL[t.category]}${t.italyNational ? " · Nazionale" : ""}`, emoji: sportOf(t.sportId).emoji })),
-    ...ATHLETES.map((a) => ({ id: a.id, kind: "athlete" as const, name: a.name, sub: `${sportOf(a.sportId).name}${a.italian ? " · 🇮🇹" : ""}`, emoji: sportOf(a.sportId).emoji })),
+    ...ATHLETES.map((a) => ({ id: a.id, kind: "athlete" as const, name: a.name, sub: `${sportOf(a.sportId).name}${a.italian ? " · 🇮🇹" : ""}`, emoji: sportOf(a.sportId).emoji, italian: a.italian })),
     ...COMPETITIONS.filter((c) => !c.id.startsWith("mondiali-") && !c.id.startsWith("europei-")).map((c) => ({
       id: c.id, kind: "competition" as const, name: c.name, sub: `${c.sportId ? sportOf(c.sportId).name : "Multi-sport"}${tierLabel(c.tier, c.name) ? ` · ${tierIcon(c.tier)} ${tierLabel(c.tier, c.name)}` : ""}`, emoji: c.sportId ? sportOf(c.sportId).emoji : "🏅",
     })),
@@ -373,8 +377,9 @@ export function FavoritesPicker() {
   const results = nq
     ? items
         .filter((it) => (kind === "all" || it.kind === kind) && (norm(it.name).includes(nq) || (nq.length >= 3 && norm(it.sub).includes(nq))))
-        .map((it) => [it, rank(it, nq) + (it.kind === "athlete" ? 0.5 : 0)] as const)
-        .sort((a, b) => a[1] - b[1])
+        // a parità di corrispondenza: prima i nomi più noti (schede di base), poi gli italiani
+        .map((it) => [it, rank(it, nq) + (it.kind === "athlete" ? 0.5 : 0) - (staticAthletes.has(it.id) ? 0.12 : 0) - (it.italian ? 0.06 : 0) - (it.known ?? 0)] as const)
+        .sort((a, b) => a[1] - b[1] || a[0].name.localeCompare(b[0].name, "it"))
         .map(([it]) => it)
         .slice(0, 40)
     : kind === "athlete"
