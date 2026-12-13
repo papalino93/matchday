@@ -69,11 +69,15 @@ export async function GET() {
       if (!fresh.length) continue;
 
       const mins = Math.round((start - now) / 60000);
-      const when = mins <= 1 ? "Sta per iniziare" : mins < 60 ? `Tra ${mins} minuti` : `Alle ${hhmm(e.start)}`;
-      const tv = e.tv.length ? ` · ${e.tv.map((t) => t.name).join(", ")}` : "";
+      const at = hhmm(e.start);
+      const when =
+        mins < -1 ? `È iniziato alle ${at}` : mins <= 1 ? `Sta per iniziare (ore ${at})` : mins < 60 ? `Tra ${mins} minuti, alle ${at}` : `Alle ${at}`;
+      const tv = e.tv.length ? ` · 📺 ${e.tv.map((t) => t.name).join(", ")}` : "";
+      // la fase solo se non è già nel titolo («Finale» in «Mondiale per club · Finale»)
+      const phase = e.phase && !e.title.toLowerCase().includes(e.phase.toLowerCase()) ? ` · ${e.phase}` : "";
       const note = {
         title: eventSummary(e),
-        body: `${when} · ${competitionOf(e.competitionId).name}${e.phase ? ` · ${e.phase}` : ""} · ore ${hhmm(e.start)}${tv}`,
+        body: `${when} · ${competitionOf(e.competitionId).name}${phase}${tv}`,
         url: `/evento/${encodeURIComponent(e.id)}`,
       };
       if (u.has_push) await sendPush(u.id, note, e.id);
