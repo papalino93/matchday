@@ -130,9 +130,9 @@ export function FeatureCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; no
         </div>
       )}
 
-      <div className="flex items-center justify-between gap-3 text-[13px] text-white/90">
-        {e.tv.length ? <TvLabel e={e} className="max-w-[70%]" /> : <span className="shrink-0 truncate">{sportOf(e.sportId).name}</span>}
-        <span className="min-w-0 truncate text-right">{e.venue ?? e.phase ?? ""}</span>
+      <div className="flex flex-col items-start gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-3 text-[13px] text-white/90">
+        {e.tv.length ? <TvLabel e={e} className="max-w-full sm:max-w-[60%]" /> : <span className="shrink-0 truncate">{sportOf(e.sportId).name}</span>}
+        <span className="min-w-0 max-w-full truncate sm:text-right">{e.venue ?? e.phase ?? ""}</span>
       </div>
     </Link>
   );
