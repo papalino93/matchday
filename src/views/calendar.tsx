@@ -10,7 +10,7 @@ import { addDays, dayKey, isValidDayKey, longDate, monthName, weekday } from "@/
 import { matchReason } from "@/lib/prefs";
 import { eventsOfDay } from "@/data/events";
 import { sportOf } from "@/data/sports";
-import { CompetitionGroup, groupByCompetition } from "@/components/event-views";
+import { EventList, ViewSwitch } from "@/components/event-views";
 import { EmptyState } from "@/components/ui";
 import { DataNotice } from "@/components/notices";
 
@@ -123,11 +123,12 @@ export function CalendarView() {
             <Link href={selected === today ? "/" : `/?d=${selected}`} className="text-sm text-gold-tx hover:underline shrink-0">Apri la giornata →</Link>
           </div>
           {selEvents.length ? (
-            <div className="space-y-3">
-              {groupByCompetition(selEvents).map((g) => (
-                <CompetitionGroup key={g[0].id} events={g} prefs={prefs} now={now} />
-              ))}
-            </div>
+            <>
+              <div className="mb-3 flex justify-end">
+                <ViewSwitch />
+              </div>
+              <EventList events={selEvents} prefs={prefs} now={now} />
+            </>
           ) : (
             <EmptyState title="Nessun tuo evento in questo giorno.">
               {eventsOfDay(selected).length > 0 && (

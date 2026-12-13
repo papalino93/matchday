@@ -10,7 +10,7 @@ import { addDays, dayKey, longDate, relativeLabel } from "@/lib/time";
 import { eventTier, isFavorite, matchReason } from "@/lib/prefs";
 import { eventsInRange } from "@/data/events";
 import { SPORT_BY_ID } from "@/data/sports";
-import { CompetitionGroup, groupByCompetition } from "@/components/event-views";
+import { EventList, ViewSwitch } from "@/components/event-views";
 import { EmptyState } from "@/components/ui";
 import { DataNotice } from "@/components/notices";
 import { FollowingBar } from "@/components/following";
@@ -127,6 +127,11 @@ export function AgendaView() {
         </aside>
 
         <div className="min-w-0 space-y-8">
+          {days.length > 0 && (
+            <div className="flex justify-end -mb-4">
+              <ViewSwitch />
+            </div>
+          )}
           {days.length ? (
             days.map(([k, list]) => (
               <section key={k} aria-labelledby={`d-${k}`}>
@@ -135,11 +140,7 @@ export function AgendaView() {
                   {relativeLabel(k, today) !== longDate(k) && <span className="text-sm font-semibold text-muted">{longDate(k)}</span>}
                   <span className="ml-auto text-xs font-semibold text-muted">{list.length} {list.length === 1 ? "evento" : "eventi"}</span>
                 </h2>
-                <div className="space-y-3 mt-2">
-                  {groupByCompetition(list).map((g) => (
-                    <CompetitionGroup key={g[0].id} events={g} prefs={prefs} now={now} />
-                  ))}
-                </div>
+                <EventList events={list} prefs={prefs} now={now} className="space-y-3 mt-2" />
               </section>
             ))
           ) : (

@@ -10,6 +10,7 @@ import { eventTier, isItalyNational, matchReason, type Prefs } from "@/lib/prefs
 import { athletesOf, statusOf, timeLabel } from "@/lib/events";
 import { dayKey, hhmm, shortDay } from "@/lib/time";
 import { flagOf } from "@/lib/flags";
+import { useViewMode } from "@/lib/view-mode";
 import { kitBackground, kitOf } from "@/data/kits";
 import { BellButton, Chip, Flag, isLongResult, LiveBadge, Result, SportIcon, TierBadge, tierIcon, tierLabel, TvChips, TvLabel } from "./ui";
 
@@ -186,7 +187,7 @@ export function EventCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; now:
 }
 
 /** Riga compatta stile tabellone. */
-export function EventRow({ e, prefs, now, showSport = false, inGroup = false, groupTier = 0, withDate = false }: { e: SportEvent; prefs: Prefs; now: number; showSport?: boolean; inGroup?: boolean; groupTier?: number; withDate?: boolean }) {
+export function EventRow({ e, prefs, now, showSport = false, inGroup = false, groupTier = 0, withDate = false, showComp = false }: { e: SportEvent; prefs: Prefs; now: number; showSport?: boolean; inGroup?: boolean; groupTier?: number; withDate?: boolean; showComp?: boolean }) {
   const st = statusOf(e, now);
   const mine = matchReason(prefs, e);
   const fav = mine === "team" || mine === "athlete" || mine === "competition";
@@ -221,10 +222,11 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
         {hot && st !== "finished" && <small className="block text-xs font-semibold text-rose-soft mt-0.5 truncate">🔥 {hot}</small>}
         <small className="block text-xs text-muted mt-0.5 truncate">
           {[
+            showComp && compLabel(e),
             e.phase,
             e.italians && (italiansCount ? `🇮🇹 ${italiansCount === 1 ? athletesOf(e).find((a) => a.italian)!.name : `${italiansCount} italiani`}` : "🇮🇹"),
             e.laQual && "🎟️ LA 2028",
-            eventTier(e) !== groupTier && eventTier(e) >= 2 && `${tierIcon(eventTier(e))} ${tierLabel(eventTier(e), competitionOf(e.competitionId).name)}`,
+            eventTier(e) !== groupTier && eventTier(e) >= 2 && (showComp ? tierIcon(eventTier(e)) : `${tierIcon(eventTier(e))} ${tierLabel(eventTier(e), competitionOf(e.competitionId).name)}`),
           ]
             .filter(Boolean)
             .join(" · ")}
@@ -239,6 +241,53 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
         {!isLongResult(e) && <Result e={e} now={now} className="text-sm" />}
         <BellButton e={e} now={now} compact />
       </span>
+    </div>
+  );
+}
+
+/** Nome breve della competizione, se il titolo non lo dice già. */
+function compLabel(e: SportEvent): string | null {
+  const c = competitionOf(e.competitionId);
+  const name = c.short ?? c.name;
+  return e.title.toLowerCase().startsWith(c.name.toLowerCase()) ? null : name;
+}
+
+/** Tutti gli eventi in fila per orario, con sport e competizione su ogni riga. */
+export function TimeList({ events, prefs, now }: { events: SportEvent[]; prefs: Prefs; now: number }) {
+  const sorted = [...events].sort((a, b) => a.start.localeCompare(b.start) || a.title.localeCompare(b.title));
+  return (
+    <section className="rounded-2xl border border-line overflow-hidden">
+      {sorted.map((e) => (
+        <EventRow key={e.id} e={e} prefs={prefs} now={now} showSport showComp />
+      ))}
+    </section>
+  );
+}
+
+/** Interruttore «Per sport / Per orario» (la scelta vale per tutte le liste e resta salvata). */
+export function ViewSwitch({ className = "" }: { className?: string }) {
+  const [mode, setMode] = useViewMode();
+  return (
+    <div role="group" aria-label="Come ordinare gli eventi" className={`inline-flex shrink-0 rounded-full border border-line p-0.5 text-xs font-semibold ${className}`}>
+      {([["sport", "Per sport"], ["time", "Per orario"]] as const).map(([k, label]) => (
+        <button key={k} type="button" aria-pressed={mode === k} onClick={() => setMode(k)}
+          className={`rounded-full px-3 py-1.5 transition-colors ${mode === k ? "bg-fg text-bg" : "text-muted hover:text-fg"}`}>
+          {label}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+/** Lista di eventi nella vista scelta: gruppi per competizione oppure fila unica per orario. */
+export function EventList({ events, prefs, now, groups, className = "space-y-3" }: { events: SportEvent[]; prefs: Prefs; now: number; groups?: SportEvent[][]; className?: string }) {
+  const [mode] = useViewMode();
+  if (mode === "time") return <TimeList events={events} prefs={prefs} now={now} />;
+  return (
+    <div className={className}>
+      {(groups ?? groupByCompetition(events)).map((g) => (
+        <CompetitionGroup key={g[0].id} events={g} prefs={prefs} now={now} />
+      ))}
     </div>
   );
 }

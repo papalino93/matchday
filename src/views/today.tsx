@@ -13,7 +13,8 @@ import { statusOf } from "@/lib/events";
 import { describeDay, pickHighlight, weight } from "@/lib/describe";
 import { dayNote, eventsOfDay, type DayNote } from "@/data/events";
 import { DayStrip } from "@/components/day-strip";
-import { CompetitionGroup, EventCard, FeatureCard, groupByCompetition } from "@/components/event-views";
+import { CompetitionGroup, EventCard, EventList, FeatureCard, groupByCompetition, TimeList, ViewSwitch } from "@/components/event-views";
+import { useViewMode } from "@/lib/view-mode";
 import { EmptyState, SectionTitle } from "@/components/ui";
 import { DataNotice, WelcomeCard } from "@/components/notices";
 import { FollowingBar } from "@/components/following";
@@ -30,6 +31,7 @@ export function TodayView() {
   const day = isValidDayKey(qd) ? qd : today;
   const [showRest, setShowRest] = useState<string | null>(null);
   const [restFilter, setRestFilter] = useState<RestFilter>("all");
+  const [mode] = useViewMode();
 
   const all = eventsOfDay(day);
   const mine = all.filter((e) => matchReason(prefs, e));
@@ -97,27 +99,36 @@ export function TodayView() {
       {others.length > 0 && (
         <>
           <SectionTitle count={others.length}>{highlight ? "Gli altri tuoi eventi" : "I tuoi eventi"}</SectionTitle>
-          {/* telefono: righe compatte per competizione, si legge tutto a colpo d'occhio */}
-          <div className="space-y-3 sm:hidden">
-            {groupByCompetition(others).map((g) => (
-              <CompetitionGroup key={g[0].id} events={g} prefs={prefs} now={now} />
-            ))}
+          <div className="-mt-1 mb-4 flex justify-end">
+            <ViewSwitch />
           </div>
-          {/* tablet e computer: le card per i più importanti, il resto in righe */}
-          <div className="hidden sm:grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {cards.map((e) => (
-              <EventCard key={e.id} e={e} prefs={prefs} now={now} />
-            ))}
-          </div>
-          {rowsAfter.length > 0 && (
-            <div className="hidden sm:block mt-6">
-              <h3 className="tag text-muted mb-3">E poi, sempre per te</h3>
-              <div className="lg:columns-2 gap-4 [&>section]:mb-4 [&>section]:break-inside-avoid">
-                {groupByCompetition(rowsAfter).map((g) => (
+          {mode === "time" ? (
+            <TimeList events={others} prefs={prefs} now={now} />
+          ) : (
+            <>
+              {/* telefono: righe compatte per competizione, si legge tutto a colpo d'occhio */}
+              <div className="space-y-3 sm:hidden">
+                {groupByCompetition(others).map((g) => (
                   <CompetitionGroup key={g[0].id} events={g} prefs={prefs} now={now} />
                 ))}
               </div>
-            </div>
+              {/* tablet e computer: le card per i più importanti, il resto in righe */}
+              <div className="hidden sm:grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                {cards.map((e) => (
+                  <EventCard key={e.id} e={e} prefs={prefs} now={now} />
+                ))}
+              </div>
+              {rowsAfter.length > 0 && (
+                <div className="hidden sm:block mt-6">
+                  <h3 className="tag text-muted mb-3">E poi, sempre per te</h3>
+                  <div className="lg:columns-2 gap-4 [&>section]:mb-4 [&>section]:break-inside-avoid">
+                    {groupByCompetition(rowsAfter).map((g) => (
+                      <CompetitionGroup key={g[0].id} events={g} prefs={prefs} now={now} />
+                    ))}
+                  </div>
+                </div>
+              )}
+            </>
           )}
         </>
       )}
@@ -164,11 +175,7 @@ export function TodayView() {
                 ))}
               </div>
               {restShown.length ? (
-                <div className="grid gap-3 lg:grid-cols-2 items-start">
-                  {restGroups(restShown, prefs, now).map((g) => (
-                    <CompetitionGroup key={g[0].id} events={g} prefs={prefs} now={now} />
-                  ))}
-                </div>
+                <EventList events={restShown} groups={restGroups(restShown, prefs, now)} prefs={prefs} now={now} className="grid gap-3 lg:grid-cols-2 items-start" />
               ) : (
                 <EmptyState title="Nessun evento con questo filtro." />
               )}
