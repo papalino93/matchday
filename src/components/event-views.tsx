@@ -110,7 +110,7 @@ export function FeatureCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; no
             {st === "finished" && e.result && !isLongResult(e) ? (
               <Result e={e} now={now} className="!text-2xl sm:!text-3xl !bg-black/20" />
             ) : (
-              <span className="font-display font-black text-4xl sm:text-5xl tabular-nums">{timeLabel(e, true)}</span>
+              <span className="font-display font-black text-4xl sm:text-5xl tabular-nums">{e.timeTbd ? <TbdTime /> : timeLabel(e, true)}</span>
             )}
           </div>
           <div className="flex-1 flex flex-col items-center gap-2 text-center min-w-0">
@@ -122,7 +122,7 @@ export function FeatureCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; no
         <div>
           <div className="flex items-center gap-3 mb-2">
             <span className="text-3xl" aria-hidden>{sportOf(e.sportId).emoji}</span>
-            <span className="font-display font-black text-4xl tabular-nums">{timeLabel(e, true)}</span>
+            <span className="font-display font-black text-4xl tabular-nums">{e.timeTbd ? <TbdTime /> : timeLabel(e, true)}</span>
           </div>
           <h3 className="text-2xl sm:text-[28px] font-black leading-tight">{e.title}</h3>
           {athletesOf(e).length > 0 && (
@@ -159,7 +159,7 @@ export function EventCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; now:
           <span className="truncate">{groupTitle(sportOf(e.sportId).name, comp.short ?? comp.name)}</span>
         </div>
         <span className={`font-display font-extrabold text-xl tabular-nums ${st === "live" ? "text-rose-soft" : ""}`}>
-          {timeLabel(e, true)}
+          {e.timeTbd ? <TbdTime /> : timeLabel(e, true)}
         </span>
       </div>
       <h3 className="text-lg font-extrabold leading-snug">
@@ -216,6 +216,8 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
             <span className="block whitespace-nowrap text-[11px] font-bold uppercase tracking-wide text-gold-tx">{shortDay(dayKey(new Date(e.start)))}</span>
             {e.timeTbd ? <span className="sr-only">orario da definire</span> : hhmm(e.start)}
           </span>
+        ) : e.timeTbd ? (
+          <span className="text-[11px] font-bold leading-tight text-muted">da<br />definire<span className="sr-only"> l&apos;orario</span></span>
         ) : (
           timeLabel(e, true)
         )}
@@ -336,9 +338,16 @@ export function EventList({ events, prefs, now, groups, className = "space-y-3" 
 }
 
 /** Dentro un gruppo "Europei di cross", "Europei di cross – U20 donne" diventa "U20 donne". */
+/** Al posto dell'ora, quando non è ancora stata comunicata: meglio dirlo che mostrare un trattino. */
+function TbdTime() {
+  return <span className="inline-block text-sm font-bold leading-tight opacity-80 max-w-[7rem] text-center">Orario da definire</span>;
+}
+
 export function rowTitle(title: string, comp: string): string {
   const m = title.match(/^(.+?)(?:\s[–-]\s|:\s)(.+)$/);
-  if (!m || m[1].toLowerCase() !== comp.toLowerCase()) return title;
+  // "Coppa del Mondo ciclocross" e "Coppa del Mondo di ciclocross" sono la stessa cosa
+  const key = (t: string) => t.toLowerCase().split(/[^a-zà-ú0-9]+/).filter((w) => w.length > 2).join(" ");
+  if (!m || key(m[1]) !== key(comp)) return title;
   return m[2].charAt(0).toUpperCase() + m[2].slice(1);
 }
 
