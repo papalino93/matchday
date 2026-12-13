@@ -240,7 +240,11 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
           {[
             showComp && compLabel(e),
             // "Semifinali" sotto "Europei di pallamano: semifinali" non aggiunge nulla
-            e.phase && !e.title.toLowerCase().includes(e.phase.toLowerCase()) && e.phase,
+            e.phase && !e.title.toLowerCase().includes(e.phase.toLowerCase())
+              ? // nel gruppo «Tour de Ski» la fase «Tour de Ski – Les Rousses» è «Les Rousses»
+                inGroup ? rowTitle(e.phase, competitionOf(e.competitionId).name) : e.phase
+              : // senza fase da mostrare, una gara singola dice almeno dove si corre («Częstochowa»)
+                !(e.homeId && e.awayId) && placeOf(e),
             e.italians && (italiansCount ? `🇮🇹 ${italiansCount === 1 ? athletesOf(e).find((a) => a.italian)!.name : `${italiansCount} italiani`}` : "🇮🇹"),
             e.laQual && "🎟️ LA 2028",
             eventTier(e) !== groupTier && eventTier(e) >= 2 && (showComp ? tierIcon(eventTier(e)) : `${tierIcon(eventTier(e))} ${tierLabel(eventTier(e), competitionOf(e.competitionId).name)}`),
@@ -343,6 +347,15 @@ export function EventList({ events, prefs, now, groups, className = "space-y-3" 
 /** Al posto dell'ora, quando non è ancora stata comunicata: meglio dirlo che mostrare un trattino. */
 function TbdTime() {
   return <span className="inline-block text-sm font-bold leading-tight opacity-80 max-w-[7rem] text-center">Orario da definire</span>;
+}
+
+/** La località di una gara, se non è già nel titolo: «St. Moritz (Svizzera)» → «St. Moritz». */
+function placeOf(e: SportEvent): string | undefined {
+  const parts = (e.venue ?? "").split(/[,()]/).map((x) => x.trim()).filter(Boolean);
+  const t = e.title.toLowerCase();
+  // «Centro storico, Bolzano» sotto «San Silvestro di Bolzano»: il posto è già detto
+  if (!parts.length || parts.some((x) => t.includes(x.toLowerCase()))) return undefined;
+  return parts[0].length <= 28 ? parts[0] : undefined;
 }
 
 export function rowTitle(title: string, comp: string): string {
