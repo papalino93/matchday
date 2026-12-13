@@ -104,6 +104,11 @@ export function longDate(key: string): string {
   return `${weekdayLong(key)} ${d} ${MONTHS[m - 1]}`;
 }
 
+/** Data lunga, con l'anno quando non è quello di riferimento (di solito oggi). */
+export function longDateY(key: string, ref: string): string {
+  return key.slice(0, 4) === ref.slice(0, 4) ? longDate(key) : `${longDate(key)} ${key.slice(0, 4)}`;
+}
+
 /** "20:45" in ora italiana. */
 export function hhmm(iso: string): string {
   const p = romeParts(new Date(iso));

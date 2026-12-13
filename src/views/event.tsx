@@ -8,7 +8,7 @@ import { browser } from "react-dom";
 import { useParams, useRouter } from "next/navigation";
 import { toggleIn, usePrefs } from "@/lib/store";
 import { useNow } from "@/lib/clock";
-import { dayKey, longDate } from "@/lib/time";
+import { dayKey, longDateY } from "@/lib/time";
 import { eventTier, isItalyNational, matchReason, sportPref, type SportPref } from "@/lib/prefs";
 import { athletesOf, dateNote, googleCalendarUrl, headTitle, statusOf, timeLabel } from "@/lib/events";
 import { buildIcs } from "@/lib/ics";
@@ -82,6 +82,7 @@ export function EventView() {
   const teams = [e.homeId, e.awayId].filter((x): x is string => !!x && !!TEAM_BY_ID[x]);
   const athletes = athletesOf(e);
   const k = dayKey(new Date(e.start));
+  const today = dayKey(new Date(now));
   const origin = window.location.origin;
 
   const downloadIcs = () => {
@@ -94,7 +95,7 @@ export function EventView() {
   };
   const share = async () => {
     const url = `${origin}/evento/${encodeURIComponent(e.id)}`;
-    const text = `${sport.emoji} ${headTitle(e)} · ${longDate(k)}${e.timeTbd ? " (orario da definire)" : `, ore ${timeLabel(e)}`}`;
+    const text = `${sport.emoji} ${headTitle(e)} · ${longDateY(k, today)}${e.timeTbd ? " (orario da definire)" : `, ore ${timeLabel(e)}`}`;
     if (navigator.share) {
       try {
         await navigator.share({ title: headTitle(e), text, url });
@@ -132,7 +133,7 @@ export function EventView() {
         <h1 className="text-3xl sm:text-[40px] font-black leading-tight mt-6 text-balance">{e.title.replace(" – ", "\u00a0– ").replace(/ (U\d\d|Primavera|Women)\b/g, "\u00a0$1")}</h1>
         <div className="flex flex-wrap items-center gap-x-5 gap-y-2 mt-4">
           <span className="font-display font-extrabold text-2xl tabular-nums">{timeLabel(e)}</span>
-          <span className="text-ink-soft">{longDate(k)}</span>
+          <span className="text-ink-soft">{longDateY(k, today)}</span>
           {st === "live" && <LiveBadge />}
           {st === "finished" && <span className="tag text-muted">Concluso</span>}
           <Result e={e} now={now} className="text-lg" />

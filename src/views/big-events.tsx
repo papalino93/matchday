@@ -7,7 +7,7 @@ import { browser } from "react-dom";
 import { usePrefs, toggleIn } from "@/lib/store";
 import { useNow } from "@/lib/clock";
 import { bigEvents, findBigEvent, maxTier, type BigEvent } from "@/lib/big-events";
-import { dayKey, daysBetween, dayNum, longDate, monthName, weekdayShort } from "@/lib/time";
+import { dayKey, daysBetween, dayNum, longDateY, monthName, weekdayShort } from "@/lib/time";
 import { sportOf } from "@/data/sports";
 import { competitionOf } from "@/data/competitions";
 import { EventRow } from "@/components/event-views";
@@ -291,7 +291,7 @@ export function BigEventView() {
               <p className="tag text-gold-tx">{nextWithText.length ? "Il prossimo appuntamento" : "Com'è andata"}</p>
               {introEvent && (
                 <Link href={`/evento/${introEvent.id}`} className="block font-display font-bold mt-1 hover:text-gold-tx">
-                  {introEvent.title} · {longDate(dayKey(new Date(introEvent.start)))}
+                  {introEvent.title} · {longDateY(dayKey(new Date(introEvent.start)), today)}
                 </Link>
               )}
               <p className="mt-2 leading-relaxed text-ink-soft">{intro}</p>
@@ -317,7 +317,7 @@ export function BigEventView() {
           <div className="rounded-[var(--radius-card)] border border-line bg-navy-900/60 divide-y divide-line">
             {italianEvents.map((e) => (
               <div key={e.id} className="px-2 sm:px-3">
-                <p className="text-xs text-muted pt-3 px-2">{longDate(dayKey(new Date(e.start)))}</p>
+                <p className="text-xs text-muted pt-3 px-2">{longDateY(dayKey(new Date(e.start)), today)}</p>
                 <EventRow e={e} prefs={prefs} now={now} inGroup groupTier={minTier(b)} groupName={b.name} />
               </div>
             ))}
