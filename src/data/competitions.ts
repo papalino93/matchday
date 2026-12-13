@@ -116,3 +116,11 @@ export function competitionsOfSport(sportId: string): Competition[] {
 export function competitionOf(id: string): Competition {
   return COMPETITION_BY_ID[id] ?? { id, name: id, sportId: null, tier: 1 };
 }
+
+/** Nome breve che si capisce anche da solo: "CdM" diventa "CdM sci alpino", "CdM biathlon"… */
+export function competitionShort(id: string): string {
+  const c = competitionOf(id);
+  if (c.short !== "CdM") return c.short ?? c.name;
+  const sport = SPORTS.find((s) => s.id === c.sportId);
+  return sport ? `CdM ${sport.name.toLowerCase()}` : c.name;
+}

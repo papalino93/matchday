@@ -4,7 +4,7 @@ import { hotReason } from "@/lib/hot";
 import Link from "next/link";
 import { Fragment, useState } from "react";
 import type { SportEvent } from "@/lib/types";
-import { competitionOf } from "@/data/competitions";
+import { competitionOf, competitionShort } from "@/data/competitions";
 import { sportOf } from "@/data/sports";
 import { TEAM_BY_ID } from "@/data/entities";
 import { eventTier, isItalyNational, matchReason, type Prefs } from "@/lib/prefs";
@@ -27,7 +27,7 @@ function Reasons({ e, prefs }: { e: SportEvent; prefs: Prefs }) {
       {hot && r !== null && prefs.hotMoments !== false && <Chip tone="fav">🔥 {hot}</Chip>}
       {r === "team" && favTeam && <Chip tone="fav">♥ {TEAM_BY_ID[favTeam]?.name}</Chip>}
       {r === "athlete" && favAth && <Chip tone="fav">♥ {athletesOf(e).find((a) => a.id === favAth)?.name}</Chip>}
-      {r === "competition" && <Chip tone="fav">♥ {competitionOf(e.competitionId).short ?? competitionOf(e.competitionId).name}</Chip>}
+      {r === "competition" && <Chip tone="fav">♥ {competitionShort(e.competitionId)}</Chip>}
       {isItalyNational(e) && <Chip tone="it">🇮🇹 Nazionale</Chip>}
       {eventTier(e) >= 2 && <Chip tone="gold">{tierIcon(eventTier(e))} {tierLabel(eventTier(e), competitionOf(e.competitionId).name)}</Chip>}
       {e.italians && !isItalyNational(e) && e.athleteIds?.length ? <Chip tone="it">🇮🇹 Italiani in gara</Chip> : null}
@@ -92,7 +92,7 @@ export function FeatureCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; no
     >
       <div className="flex items-center justify-between gap-3">
         <span className="tag flex flex-wrap items-center gap-x-2 gap-y-1 min-w-0">
-          {st === "live" ? <LiveBadge /> : st === "finished" ? "Concluso" : "In evidenza"} · {comp.short ?? comp.name}{e.phase && e.phase.length <= 24 ? ` · ${e.phase}` : ""}
+          {st === "live" ? <LiveBadge /> : st === "finished" ? "Concluso" : "In evidenza"} · {competitionShort(e.competitionId)}{e.phase && e.phase.length <= 24 ? ` · ${e.phase}` : ""}
         </span>
         {matchReason(prefs, e) === "team" || matchReason(prefs, e) === "athlete" ? <span className="tag text-gold-tx shrink-0">♥ Preferito</span> : <TierBadge tier={eventTier(e)} name={comp.name} className="text-xs shrink-0" />}
       </div>
@@ -124,7 +124,7 @@ export function FeatureCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; no
             <span className="text-3xl" aria-hidden>{sportOf(e.sportId).emoji}</span>
             <span className="font-display font-black text-4xl tabular-nums">{e.timeTbd ? <TbdTime /> : timeLabel(e, true)}</span>
           </div>
-          <h3 className="text-2xl sm:text-[28px] font-black leading-tight">{e.title}</h3>
+          <h3 className="text-2xl sm:text-[28px] font-black leading-tight">{rowTitle(e.title, comp.name)}</h3>
           {athletesOf(e).length > 0 && (
             <p className="text-sm text-white/80 mt-1">{athletesOf(e).map((a) => a.name).join(", ")}</p>
           )}

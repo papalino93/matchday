@@ -3,7 +3,7 @@
 import Link from "next/link";
 import type { Prefs } from "@/lib/prefs";
 import { ATHLETE_BY_ID, TEAM_BY_ID } from "@/data/entities";
-import { competitionOf } from "@/data/competitions";
+import { competitionShort } from "@/data/competitions";
 import { sportOf } from "@/data/sports";
 
 /** Riga "Cosa segui": rende visibile e modificabile in un tocco quello che decide i tuoi eventi. */
@@ -11,7 +11,7 @@ export function FollowingBar({ prefs, className = "" }: { prefs: Prefs; classNam
   const items: string[] = [
     ...prefs.teams.map((id) => TEAM_BY_ID[id]?.name).filter(Boolean),
     ...prefs.athletes.map((id) => ATHLETE_BY_ID[id]?.name).filter(Boolean),
-    ...prefs.favCompetitions.map((id) => competitionOf(id).short ?? competitionOf(id).name),
+    ...prefs.favCompetitions.map((id) => competitionShort(id)),
   ] as string[];
   if (prefs.italyNational) items.push("🇮🇹 Nazionali");
   if (prefs.laQualifiers) items.push("🎟️ Qualifiche LA 2028");
