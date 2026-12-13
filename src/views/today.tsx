@@ -19,7 +19,7 @@ import { EmptyState, SectionTitle } from "@/components/ui";
 import { DataNotice, WelcomeCard } from "@/components/notices";
 import { FollowingBar } from "@/components/following";
 
-type RestFilter = "all" | "free" | "it" | "minor";
+type RestFilter = "all" | "free" | "it" | "youth" | "women";
 
 export function TodayView() {
   use(browser("Le preferenze sono salvate nel browser."));
@@ -42,11 +42,20 @@ export function TodayView() {
   const story: DayNote = mine.length && note ? note : auto;
   const weekendOpen = prefs.weekendAll && isWeekend(day);
   const restOpen = weekendOpen || showRest === day;
-  // giovanili e squadre femminili (calcio, basket…) solo se le cerchi: hanno un filtro tutto loro
-  const minor = (e: SportEvent) => isYouthEvent(e) || isWomenTeamEvent(e);
-  const minorCount = rest.filter(minor).length;
+  // giovanili e club femminili degli sport di squadra (calcio, basket…) solo se li cerchi: un filtro a testa.
+  // Negli sport individuali (nuoto, sci, atletica…) uomini e donne stanno insieme e non passano di qui.
+  const youth = (e: SportEvent) => isYouthEvent(e);
+  const women = (e: SportEvent) => !isYouthEvent(e) && isWomenTeamEvent(e);
+  const minor = (e: SportEvent) => youth(e) || women(e);
+  const youthCount = rest.filter(youth).length;
+  const womenEv = rest.filter(women);
+  const womenCount = womenEv.length;
+  const minorCount = youthCount + womenCount;
+  const womenLabel = womenEv.every((e) => e.sportId === "calcio") ? "Calcio femminile" : "Squadre femminili";
+  // cambiando giorno il filtro scelto può sparire: allora si torna a «Tutti»
+  const rf: RestFilter = (restFilter === "youth" && !youthCount) || (restFilter === "women" && !womenCount) ? "all" : restFilter;
   const restShown = rest.filter((e) =>
-    restFilter === "minor" ? minor(e) : !minor(e) && (restFilter === "free" ? e.tv.some((t) => t.free) : restFilter === "it" ? e.italians : true),
+    rf === "youth" ? youth(e) : rf === "women" ? women(e) : !minor(e) && (rf === "free" ? e.tv.some((t) => t.free) : rf === "it" ? e.italians : true),
   );
   const counts = (k: string) => eventsOfDay(k).filter((e) => matchReason(prefs, e)).length;
   const others = mine.filter((e) => e.id !== highlight?.id);
@@ -163,15 +172,16 @@ export function TodayView() {
                   ["all", "Tutti"],
                   ["free", "📺 In chiaro"],
                   ["it", "🇮🇹 Italiani in gara"],
-                  ...(minorCount ? [["minor", `Giovanili e femminile · ${minorCount}`]] : []),
+                  ...(womenCount ? [["women", `${womenLabel} · ${womenCount}`]] : []),
+                  ...(youthCount ? [["youth", `Giovanili · ${youthCount}`]] : []),
                 ] as [RestFilter, string][]).map(([k, label]) => (
                   <button
                     key={k}
                     type="button"
-                    aria-pressed={restFilter === k}
+                    aria-pressed={rf === k}
                     onClick={() => setRestFilter(k)}
                     className={`shrink-0 text-xs font-semibold rounded-full px-3.5 py-1.5 border transition-colors ${
-                      restFilter === k ? "bg-fg text-bg border-transparent" : "border-line text-muted hover:text-fg"
+                      rf === k ? "bg-fg text-bg border-transparent" : "border-line text-muted hover:text-fg"
                     }`}
                   >
                     {label}
@@ -186,7 +196,7 @@ export function TodayView() {
             </>
           ) : (
             <p className="text-sm text-muted">
-              {rest.length - minorCount === 0 ? `${minorCount} tra giovanili e femminile` : rest.length - minorCount === 1 ? "Un altro evento" : `Altri ${rest.length - minorCount} eventi`} fuori dalle tue preferenze. Nel weekend li vedi già aperti
+              {rest.length - minorCount === 0 ? minorOnly(womenCount, womenLabel, youthCount) : rest.length - minorCount === 1 ? "Un altro evento" : `Altri ${rest.length - minorCount} eventi`} fuori dalle tue preferenze. Nel weekend li vedi già aperti
               {prefs.weekendAll ? "" : " se attivi l'opzione nelle Preferenze"}.
             </p>
           )}
@@ -196,6 +206,14 @@ export function TodayView() {
       {!all.length && !(COVERAGE.to && day > COVERAGE.to) && <NextUp from={day} today={today} prefs={prefs} />}
     </div>
   );
+}
+
+/** «2 partite di calcio femminile e 1 delle giovanili»: quando il resto della giornata è solo questo. */
+function minorOnly(women: number, womenLabel: string, youth: number): string {
+  const w = women ? `${women === 1 ? "Una partita" : `${women} partite`} di ${womenLabel === "Calcio femminile" ? "calcio femminile" : "squadre femminili"}` : "";
+  const y = youth ? `${youth === 1 ? "un evento" : `${youth} eventi`} delle giovanili` : "";
+  const out = w && y ? `${w} e ${y}` : w || y;
+  return out.charAt(0).toUpperCase() + out.slice(1);
 }
 
 /** Fino a 6 card, al massimo 2 per competizione, scelte per importanza e rimesse in ordine di orario. */

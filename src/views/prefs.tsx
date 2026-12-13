@@ -23,27 +23,44 @@ export function CalendarFeed({ prefs }: { prefs: Prefs }) {
   const https = `${window.location.origin}/api/calendario?p=${encodePrefs(prefs)}`;
   const webcal = https.replace(/^https?:/, "webcal:");
   const google = `https://calendar.google.com/calendar/r?cid=${encodeURIComponent(webcal)}`;
+  const opt = "flex items-start gap-3 rounded-2xl border border-line-strong px-4 py-3.5 text-left hover:bg-fg/5 transition-colors";
   return (
-    <div className="space-y-3">
-      <div className="flex flex-wrap gap-2">
-        <a href={webcal} className="rounded-full bg-gold text-deep font-display font-bold px-4 py-2.5 text-sm hover:bg-gold-hi">
-           Apple / iPhone / Outlook
+    <div className="space-y-4">
+      <div className="grid gap-2 sm:grid-cols-3">
+        <a href={webcal} className={opt}>
+          <span aria-hidden className="text-xl leading-none mt-0.5">📱</span>
+          <span>
+            <span className="block font-display font-bold">iPhone, iPad e Mac</span>
+            <span className="block text-xs text-muted mt-0.5 leading-snug">Si apre Calendario: conferma con «Iscriviti». Va bene anche per Outlook sul computer.</span>
+          </span>
         </a>
-        <a href={google} target="_blank" rel="noopener noreferrer" className="rounded-full border border-line-strong font-display font-bold px-4 py-2.5 text-sm hover:bg-fg/5">
-          📅 Google Calendar
+        <a href={google} target="_blank" rel="noopener noreferrer" className={opt}>
+          <span aria-hidden className="text-xl leading-none mt-0.5">📅</span>
+          <span>
+            <span className="block font-display font-bold">Google Calendar</span>
+            <span className="block text-xs text-muted mt-0.5 leading-snug">Si apre Google Calendar: conferma con «Aggiungi». Va bene per Android.</span>
+          </span>
         </a>
-        <button type="button" onClick={async () => { await navigator.clipboard.writeText(https); setCopied(true); setTimeout(() => setCopied(false), 2000); }}
-          className="rounded-full border border-line-strong font-display font-bold px-4 py-2.5 text-sm hover:bg-fg/5">
-          {copied ? "✓ Copiato" : "🔗 Copia link"}
+        <button type="button" className={opt}
+          onClick={async () => { await navigator.clipboard.writeText(https); setCopied(true); setTimeout(() => setCopied(false), 2500); }}>
+          <span aria-hidden className="text-xl leading-none mt-0.5">{copied ? "✓" : "🔗"}</span>
+          <span>
+            <span className="block font-display font-bold" role="status">{copied ? "Link copiato" : "Altro calendario"}</span>
+            <span className="block text-xs text-muted mt-0.5 leading-snug">Copia il link e incollalo dove il calendario chiede «Aggiungi da URL».</span>
+          </span>
         </button>
       </div>
-      <p className="text-xs text-muted leading-relaxed">
-        Il calendario contiene i tuoi eventi dei prossimi 30 giorni e si aggiorna da solo (ogni 6 ore circa; Google può
-        impiegare fino a 24 ore). Avviso {prefs.reminderMinutes} minuti prima sugli eventi preferiti e su quelli con la
-        campanella. Se cambi le preferenze, crea di nuovo il link: è legato alle impostazioni di adesso.
-      </p>
+      <ul className="text-sm text-muted leading-relaxed space-y-1.5 list-disc pl-5 marker:text-line-strong">
+        <li>Ci trovi i tuoi eventi dei prossimi 30 giorni, con un avviso {reminderText(prefs.reminderMinutes)} prima per i preferiti e per quelli con la campanella.</li>
+        <li>Nuovi eventi e cambi di orario arrivano da soli, in qualche ora (con Google anche un giorno).</li>
+        <li>Se cambi le preferenze, il calendario non se ne accorge: rifai questo passaggio ed elimina quello vecchio, altrimenti vedi gli eventi due volte.</li>
+      </ul>
     </div>
   );
+}
+
+function reminderText(m: number): string {
+  return m < 60 ? `${m} minuti` : m === 60 ? "un'ora" : `${m / 60} ore`;
 }
 
 function DataTools() {
@@ -135,7 +152,7 @@ export function PrefsView() {
       </nav>
 
       <div className="space-y-6 mt-4">
-        <Card id="preferiti" title="Squadre, atleti e competizioni" intro="I loro eventi compaiono sempre, qualunque sia il livello scelto per lo sport. Il calcio e il basket femminili e le giovanili non entrano mai da soli: aggiungi qui le loro squadre o competizioni (es. Fiorentina Primavera, Serie A Women).">
+        <Card id="preferiti" title="Squadre, atleti e competizioni" intro="I loro eventi compaiono sempre, qualunque sia il livello scelto per lo sport. Negli sport individuali uomini e donne ci sono sempre, alla pari. Due cose invece entrano solo se le aggiungi qui: i club femminili di calcio e basket (es. Fiorentina Femminile, Serie A Women) e le giovanili (es. Fiorentina Primavera).">
           <FavoritesPicker />
           <div className="mt-4 border-t border-line">
             <Toggle id="italy" checked={prefs.italyNational} onChange={(v) => update((p) => ({ ...p, italyNational: v }))}
@@ -181,7 +198,7 @@ export function PrefsView() {
           </div>
         </Card>
 
-        <Card id="calendario" title="Eventi nel calendario del telefono" intro="Collega matchday al calendario del telefono o di Google (è gratis): i tuoi eventi compaiono lì e gli avvisi arrivano anche ad app chiusa.">
+        <Card id="calendario" title="Eventi nel calendario del telefono" intro="Fai comparire i tuoi eventi nel calendario che usi già, accanto ai tuoi impegni, con un avviso prima dell'inizio anche ad app chiusa. È gratis: scegli il tuo calendario.">
           <CalendarFeed prefs={prefs} />
         </Card>
 

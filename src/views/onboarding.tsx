@@ -81,8 +81,8 @@ export function OnboardingView() {
         <section>
           <h1 className="text-3xl sm:text-4xl font-black leading-tight">Squadre, atleti, competizioni</h1>
           <p className="text-muted mt-2 mb-5 leading-relaxed">
-            I preferiti compaiono sempre, anche se lo sport è su «Grandi eventi». Cerca anche squadre femminili e
-            giovanili, come la Fiorentina Primavera.
+            I preferiti compaiono sempre, anche se lo sport è su «Grandi eventi». Il calcio femminile entra solo se
+            lo aggiungi (es. Fiorentina Femminile); lo stesso vale per le giovanili, come la Fiorentina Primavera.
           </p>
           <FavoritesPicker />
         </section>

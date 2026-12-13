@@ -101,6 +101,7 @@ export const ATHLETES: Athlete[] = [
   a("ganna", "Filippo Ganna", "ciclismo"),
   a("milan-jonathan", "Jonathan Milan", "ciclismo"),
   a("pogacar", "Tadej Pogačar", "ciclismo", false),
+  a("elisa-longo-borghini", "Elisa Longo Borghini", "ciclismo"),
   a("brignone", "Federica Brignone", "sci-alpino"),
   a("goggia", "Sofia Goggia", "sci-alpino"),
   a("paris", "Dominik Paris", "sci-alpino"),
@@ -110,11 +111,15 @@ export const ATHLETES: Athlete[] = [
   a("tamberi", "Gianmarco Tamberi", "atletica"),
   a("furlani", "Mattia Furlani", "atletica"),
   a("battocletti", "Nadia Battocletti", "atletica"),
+  a("larissa-iapichino", "Larissa Iapichino", "atletica"),
   a("ceccon", "Thomas Ceccon", "nuoto"),
+  a("sara-curtis", "Sara Curtis", "nuoto"),
+  a("simona-quadarella", "Simona Quadarella", "nuoto"),
   a("pilato", "Benedetta Pilato", "nuoto"),
   a("paltrinieri", "Gregorio Paltrinieri", "nuoto"),
   a("macchi", "Filippo Macchi", "scherma"),
   a("errigo", "Arianna Errigo", "scherma"),
+  a("paola-egonu", "Paola Egonu", "volley"),
 ];
 
 const teamIds = new Set(TEAMS.map((x) => x.id));
