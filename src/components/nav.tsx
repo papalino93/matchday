@@ -36,7 +36,7 @@ export function SiteHeader() {
 export function HeaderInner({ path }: { path: string }) {
   return (
     <header className="sticky top-0 z-40 backdrop-blur-xl bg-navy-950/80 border-b border-line pt-[env(safe-area-inset-top)] safe-top-band">
-      <div className="max-w-[1200px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <div className="max-w-[1200px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4 max-[359px]:px-3 max-[359px]:gap-2">
         <Link href="/" aria-label="matchday, vai a Oggi">
           <Logo />
         </Link>
@@ -54,7 +54,7 @@ export function HeaderInner({ path }: { path: string }) {
             </Link>
           ))}
         </nav>
-        <div className="flex items-center gap-2 sm:gap-3">
+        <div className="flex items-center gap-2 sm:gap-3 max-[359px]:gap-1.5">
         <ThemeSwitch />
         <Link
           href="/account"

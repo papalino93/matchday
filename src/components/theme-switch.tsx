@@ -62,7 +62,7 @@ export function ThemeSwitch({ withLabels = false, className = "" }: { withLabels
               if (!withLabels) showToast(TOAST[o.v]);
             }}
             className={`inline-flex items-center justify-center gap-1.5 rounded-full transition-colors ${
-              withLabels ? "px-3.5 py-2 text-[13px] font-display font-semibold" : "size-9 sm:size-8"
+              withLabels ? "px-3.5 py-2 text-[13px] font-display font-semibold max-[359px]:px-2 max-[359px]:gap-1 max-[359px]:text-xs" : "size-9 sm:size-8 max-[359px]:size-8"
             } ${on ? "bg-fg text-bg" : "text-muted hover:text-fg"}`}
           >
             {o.icon}
