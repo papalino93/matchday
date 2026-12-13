@@ -24,7 +24,7 @@ const CURATED: Competition[] = [
   c("conference-league", "Conference League", "calcio", 1, "Conference"),
   c("primavera-1", "Primavera 1", "calcio", 1),
   c("serie-a-femminile", "Serie A Femminile", "calcio", 1),
-  c("mondiale-calcio-femminile", "Mondiale femminile", "calcio", 3, "Mondiale F"),
+  c("mondiale-calcio-femminile", "Mondiale femminile", "calcio", 3),
   c("nazionale-calcio", "Nazionale · qualificazioni e Nations League", "calcio", 2),
   c("premier-league", "Premier League", "calcio", 1),
   c("liga", "LaLiga", "calcio", 1),
@@ -40,7 +40,7 @@ const CURATED: Competition[] = [
   // Motori
   c("f1-gp", "Formula 1 · Gran Premi", "f1", 2, "F1"),
   c("motogp-gp", "MotoGP · Gran Premi", "motogp", 2, "MotoGP"),
-  c("wsbk", "Mondiale Superbike", "superbike", 1, "WSBK"),
+  c("wsbk", "Mondiale Superbike", "superbike", 1, "Superbike"),
 
   // Ciclismo
   c("grandi-giri", "Grandi giri · Giro, Tour, Vuelta", "ciclismo", 2),
@@ -56,7 +56,7 @@ const CURATED: Competition[] = [
 
   // Volley
   c("superlega", "Superlega", "volley", 1),
-  c("serie-a1-femminile-volley", "Serie A1 femminile", "volley", 1, "A1 F"),
+  c("serie-a1-femminile-volley", "Serie A1 femminile", "volley", 1, "A1 femminile"),
   c("champions-volley", "Champions League volley", "volley", 1),
   c("vnl", "Volleyball Nations League", "volley", 2, "VNL"),
 
@@ -73,7 +73,7 @@ const CURATED: Competition[] = [
   // Rugby
   c("sei-nazioni", "Sei Nazioni", "rugby", 2),
   c("champions-cup-rugby", "Champions Cup", "rugby", 1),
-  c("urc", "United Rugby Championship", "rugby", 1, "URC"),
+  c("urc", "United Rugby Championship", "rugby", 1, "United Rugby"),
   c("test-match", "Test match autunnali", "rugby", 1),
 
   // Atletica e nuoto

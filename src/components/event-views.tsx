@@ -2,7 +2,7 @@
 
 import { hotReason } from "@/lib/hot";
 import Link from "next/link";
-import { Fragment } from "react";
+import { Fragment, useState } from "react";
 import type { SportEvent } from "@/lib/types";
 import { competitionOf } from "@/data/competitions";
 import { sportOf } from "@/data/sports";
@@ -225,7 +225,7 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
               <TeamDot id={marks[1]} />
             </span>
           )}
-          {inGroup ? rowTitle(e.title, competitionOf(e.competitionId).name) : e.title}
+          {(inGroup ? rowTitle(e.title, competitionOf(e.competitionId).name) : e.title).replace(" – ", "\u00a0– ")}
         </Link>
         {hot && st !== "finished" && <small className="block text-xs font-semibold text-rose-soft mt-0.5 truncate">🔥 {hot}</small>}
         <small className="block text-xs text-muted mt-0.5 truncate">
@@ -267,13 +267,25 @@ function compLabel(e: SportEvent): string | null {
 
 /** Tutti gli eventi in fila per orario, con sport e competizione su ogni riga. */
 export function TimeList({ events, prefs, now }: { events: SportEvent[]; prefs: Prefs; now: number }) {
-  const sorted = [...events].sort((a, b) => Number(!!a.timeTbd) - Number(!!b.timeTbd) || a.start.localeCompare(b.start) || a.title.localeCompare(b.title));
+  const [showDone, setShowDone] = useState(false);
+  const all = [...events].sort((a, b) => Number(!!a.timeTbd) - Number(!!b.timeTbd) || a.start.localeCompare(b.start) || a.title.localeCompare(b.title));
+  // Quelli già finiti si raccolgono in cima in una riga sola, se sono tanti e c'è ancora altro da vedere.
+  const done = all.filter((e) => statusOf(e, now) === "finished");
+  const fold = done.length >= 3 && done.length < all.length;
+  const sorted = fold && !showDone ? all.filter((e) => statusOf(e, now) !== "finished") : all;
   // Linea «Adesso» tra ciò che è già iniziato e ciò che deve ancora iniziare (solo se ci sono entrambi).
   const nowIso = new Date(now).toISOString();
   const cut = sorted.findIndex((e) => !e.timeTbd && e.start > nowIso);
   const showNow = cut > 0 && sorted.slice(0, cut).some((e) => !e.timeTbd);
   return (
     <section className="rounded-2xl border border-line overflow-hidden">
+      {fold && (
+        <button type="button" onClick={() => setShowDone((v) => !v)} aria-expanded={showDone}
+          className="w-full flex items-center justify-between gap-3 px-3.5 sm:px-4 py-2.5 bg-navy-950 text-xs font-semibold text-muted hover:text-fg">
+          <span>✓ {done.length} già conclusi</span>
+          <span className="font-display text-gold-tx">{showDone ? "Nascondi" : "Mostra"}</span>
+        </button>
+      )}
       {sorted.map((e, i) => (
         <Fragment key={e.id}>
           {showNow && i === cut && (
