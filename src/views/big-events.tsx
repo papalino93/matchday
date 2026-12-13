@@ -13,6 +13,7 @@ import { competitionOf } from "@/data/competitions";
 import { EventRow } from "@/components/event-views";
 import { Chip, EmptyState, SectionTitle, SportIcon, TierBadge, TvIcon, tvShort } from "@/components/ui";
 import type { Tier } from "@/lib/types";
+import { hotReason } from "@/lib/hot";
 
 const LA28 = Date.UTC(2028, 6, 15, 2, 0);
 
@@ -43,9 +44,21 @@ function heroBg(sportId: string) {
   return "hero-claret";
 }
 
+/** Il momento caldo di un grande evento (es. «Italia U17 in finale»), se c'è e non è ancora passato. */
+function bigHot(b: BigEvent): string | null {
+  const now = Date.now();
+  for (const e of b.events) {
+    if (new Date(e.start).getTime() + 3 * 3600e3 < now) continue;
+    const h = hotReason(e);
+    if (h) return h;
+  }
+  return null;
+}
+
 function BigCard({ b, today, followed }: { b: BigEvent; today: string; followed: boolean }) {
   const st = statusLabel(b, today);
   const comp = competitionOf(b.competitionId);
+  const hot = bigHot(b);
   return (
     <Link
       href={`/grandi-eventi/${b.slug}`}
@@ -66,6 +79,7 @@ function BigCard({ b, today, followed }: { b: BigEvent; today: string; followed:
         {range(b)}
         {b.venue && <> · {b.venue}</>}
       </p>
+      {hot && <p className="text-sm font-semibold text-rose-soft">🔥 {hot}</p>}
       <div className="flex flex-wrap items-center gap-1.5 mt-auto pt-1">
         <Chip tone={st.live ? "live" : "default"}>{st.live && <span className="live-dot mr-1" />}{st.text}</Chip>
         {b.italians && <Chip tone="it">🇮🇹 Italiani</Chip>}
@@ -227,6 +241,7 @@ export function BigEventView() {
           <Chip tone={st.live ? "live" : "default"}>{st.live && <span className="live-dot mr-1" />}{st.text}</Chip>
           {b.italians && <Chip tone="it">🇮🇹 Italiani in gara</Chip>}
           {b.tv.some((t) => t.free) && <Chip tone="gold">📺 Anche in chiaro</Chip>}
+          {bigHot(b) && <Chip tone="fav">🔥 {bigHot(b)}</Chip>}
         </div>
         {today < b.from && (
           <div className="relative mt-6 flex gap-3" aria-label={`Mancano ${cd[0]} giorni, ${cd[1]} ore e ${cd[2]} minuti`}>
