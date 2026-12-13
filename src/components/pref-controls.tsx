@@ -9,6 +9,7 @@ import { allPeople, loadPeople, peopleReady } from "@/lib/people";
 import { defaultSportPref, isOptInCompetition, sportPref, type Level, type Prefs, type SportPref } from "@/lib/prefs";
 import { toggleIn, usePrefs } from "@/lib/store";
 import { tierIcon, tierLabel } from "./ui";
+import { hasMark, TeamDot } from "./event-views";
 
 /* ---------- Interruttore ---------- */
 export function Toggle({ checked, onChange, label, hint, id }: { checked: boolean; onChange: (v: boolean) => void; label: string; hint?: string; id: string }) {
@@ -309,6 +310,12 @@ function personItems(): FavItem[] {
   });
 }
 
+/** Bandiera o colori sociali per le squadre, emoji dello sport per il resto. */
+function ItemIcon({ it, big = false }: { it: FavItem; big?: boolean }) {
+  if (it.kind === "team" && hasMark(it.id)) return <span aria-hidden className="inline-flex items-center"><TeamDot id={it.id} className={big ? "size-5" : "size-4"} /></span>;
+  return <span aria-hidden className={big ? "text-lg" : ""}>{it.emoji}</span>;
+}
+
 /** Prima chi inizia con quello che hai scritto, poi chi lo contiene. */
 function rank(it: FavItem, nq: string): number {
   const n = norm(it.name);
@@ -383,7 +390,7 @@ export function FavoritesPicker() {
             <button key={`${it.kind}-${it.id}`} type="button" onClick={() => update((p) => toggleFav(p, it))}
               className="inline-flex items-center gap-1.5 rounded-full bg-claret-hi/20 text-rose-soft border border-claret-hi/40 pl-3 pr-2 py-1.5 text-sm font-semibold hover:bg-claret-hi/30"
               aria-label={`Rimuovi ${it.name} dai preferiti`}>
-              <span aria-hidden>{it.emoji}</span> {it.name} <span aria-hidden className="text-fg/60 ml-0.5">✕</span>
+              <ItemIcon it={it} /> {it.name} <span aria-hidden className="text-fg/60 ml-0.5">✕</span>
             </button>
           ))}
         </div>
@@ -411,7 +418,7 @@ export function FavoritesPicker() {
                 <li key={`${it.kind}-${it.id}`}>
                   <button type="button" aria-pressed={on} onClick={() => update((p) => toggleFav(p, it))}
                     className={`inline-flex items-center gap-1.5 rounded-full border pl-2.5 pr-3 py-2 text-[13px] font-semibold transition-colors ${on ? "border-claret-hi/50 bg-claret-hi/15 text-rose-soft" : "border-line bg-navy-900 hover:border-line-strong"}`}>
-                    <span aria-hidden>{it.emoji}</span>
+                    <ItemIcon it={it} />
                     {it.name}
                     <span aria-hidden className={on ? "text-rose-soft" : "text-muted"}>{on ? "♥" : "+"}</span>
                   </button>
@@ -429,7 +436,7 @@ export function FavoritesPicker() {
             <li key={`${it.kind}-${it.id}`}>
               <button type="button" aria-pressed={on} onClick={() => update((p) => toggleFav(p, it))}
                 className={`w-full flex items-center gap-3 rounded-xl border px-3 py-2.5 text-left transition-colors ${on ? "border-claret-hi/50 bg-claret-hi/15" : "border-line bg-navy-900 hover:border-line-strong"}`}>
-                <span className="text-lg" aria-hidden>{it.emoji}</span>
+                <ItemIcon it={it} big />
                 <span className="flex-1 min-w-0">
                   <span className="block font-semibold truncate">{it.name}</span>
                   <span className="block text-xs text-muted truncate">{it.sub}</span>

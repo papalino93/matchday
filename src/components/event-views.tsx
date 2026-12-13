@@ -60,16 +60,16 @@ export function Crest({ id }: { id?: string }) {
   );
 }
 
-function hasMark(id: string) {
+export function hasMark(id: string) {
   return !!(flagOf(id) || kitOf(id));
 }
 
 /** Bandiera o colori sociali in piccolo, davanti al titolo della partita. */
-function TeamDot({ id }: { id: string }) {
+export function TeamDot({ id, className = "size-4" }: { id: string; className?: string }) {
   const flag = flagOf(id);
-  if (flag) return <Flag code={flag} />;
+  if (flag) return <Flag code={flag} className={className} />;
   const kit = kitOf(id)!;
-  return <span className="inline-block size-4 shrink-0 rounded-full ring-1 ring-fg/20" style={{ background: kitBackground(kit) }} />;
+  return <span className={`inline-block shrink-0 rounded-full ring-1 ring-fg/20 ${className}`} style={{ background: kitBackground(kit) }} />;
 }
 
 function isLight(hex: string) {
