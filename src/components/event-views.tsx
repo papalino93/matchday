@@ -250,7 +250,8 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
                 inGroup ? rowTitle(e.phase, competitionOf(e.competitionId).name) : e.phase
               : // senza fase da mostrare, una gara singola dice almeno dove si corre («Częstochowa»)
                 !(e.homeId && e.awayId) && placeOf(e),
-            e.italians && (italiansCount ? `🇮🇹 ${italiansCount === 1 ? athletesOf(e).find((a) => a.italian)!.name : `${italiansCount} italiani`}` : "🇮🇹"),
+            // nelle partite le squadre si vedono già (stemmi, bandiere): la 🇮🇹 da sola non aggiunge nulla
+            e.italians && (italiansCount ? `🇮🇹 ${italiansCount === 1 ? athletesOf(e).find((a) => a.italian)!.name : `${italiansCount} italiani`}` : !(e.homeId && e.awayId) && "🇮🇹"),
             e.laQual && "🎟️ LA 2028",
             eventTier(e) !== groupTier && eventTier(e) >= 2 && (showComp ? tierIcon(eventTier(e)) : `${tierIcon(eventTier(e))} ${tierLabel(eventTier(e), competitionOf(e.competitionId).name)}`),
           ]
