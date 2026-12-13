@@ -1,6 +1,6 @@
 {
  "generatedAt": "2026-12-13",
- "notes": "Ciclismo: rose 2026 da Wikipedia (en: List of 2026 UCI WorldTeams and riders; it: pagine squadra, sezione Organico 2026 per ProTeam e WorldTeam femminili).\nBasket: squadra attuale dall'infobox delle voci Wikipedia (en) dei giocatori, consultate a dicembre 2026 (es. Antetokounmpo ai Miami Heat, LeBron James ai Philadelphia 76ers secondo Wikipedia).",
+ "notes": "Ciclismo: rose 2026 da Wikipedia (en: List of 2026 UCI WorldTeams and riders; it: pagine squadra, sezione Organico 2026 per ProTeam e WorldTeam femminili).\nBasket: squadra attuale dall'infobox delle voci Wikipedia (en) dei giocatori, consultate a dicembre 2026 (es. Antetokounmpo ai Miami Heat, LeBron James ai Philadelphia 76ers secondo Wikipedia).\nRugby: nazionale femminile dalle rose Wikipedia (en) del Sei Nazioni femminile 2026 e della Coppa del Mondo 2025; Serie A Elite 2026-27 dalle sezioni \"Rosa 2026-27\" (aggiornate al 19 ottobre 2026) delle voci it.wikipedia di Fiamme Oro, Lyons, Mogliano, Petrarca, Valorugby e dalla voce stagionale Rugby Viadana 1970 2026-2027 (solo giocatori con bandiera italiana).\nPallanuoto: Setterosa dalla rosa Wikipedia (en) degli Europei femminili 2026.\nBaseball: Italia al World Baseball Classic 2026 (rosa Wikipedia en), club in role.\nLacune: ciclismo = rose 2026 (non ancora i trasferimenti 2027); esclusi i corridori già presenti negli altri file (circa 80, che restano senza squadra nel role); Team Picnic PostNL femminile escluso perché la pagina it.wiki riporta solo l'organico 2025; non coperti i WorldTeam/ProTeam femminili non elencati sopra (es. Ceratizit, Cofidis, St Michel) e i team Continental italiani (BePink, Top Girls). Il campo competitions dei ProTeam è indicativo (grandi-giri/world-tour tramite inviti). Basket: esclusi Gallinari, Belinelli, Polonara e Veselý (senza squadra in corso su Wikipedia); Calathes e Perry hanno competitions vuote (squadre fuori Eurolega). Rugby Serie A Elite: mancano Rovigo, Biella, Vicenza e Parabiago (nessuna rosa 2026-27 su Wikipedia); i giocatori Elite non hanno competitions (non esiste un id Serie A Elite). Pallanuoto: solo 5 nuove (le altre convocate erano già presenti). Hockey su prato, softball, football americano, padel e golf non completati (nessuna convocazione o ranking aggiornato trovato in tempo; OWGR e FIP non consultabili).",
  "newCompetitions": [],
  "events": [],
  "people": [
@@ -4803,6 +4803,3707 @@
     {
      "label": "Wikipedia – 2025 Women's Rugby World Cup squads (Italia)",
      "url": "https://en.wikipedia.org/wiki/2025_Women%27s_Rugby_World_Cup_squads"
+    }
+   ],
+   "born": 1995
+  },
+  {
+   "name": "Riccardo Bartolini",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Angelo Carones",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Fabrizio Fiorentini",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Fabio Morosi",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Mattia Mazzanti",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Matteo Drudi",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Tosi",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Diego De Rossi",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Tallonatore · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Damiano Di Censi",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Tallonatore · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Vittorio Carnio",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Tallonatore · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Corvasce",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Tallonatore · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Cristian Stoian",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Seconda linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Riccardo Pisicchio",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Seconda linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Davide Fragnito",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Seconda linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Andrea Angelone",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Seconda linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Renato Giammarioli",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Luca Andreani",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Luca Bellucci",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Andrea Chianucci",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Noè Bernardini",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Gianluca Tomaselli",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Mediano di mischia · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Lorenzo Casilio",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Mediano di mischia · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Andrea Gambarelli",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Mediano di mischia · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Filippo Di Marco",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Mediano di apertura · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Alessio Guardiano",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Centro · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Alessandro Forcucci",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Centro · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Thomas Del Sureto",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Centro · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Arturo Fusari",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Centro · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "F. Fusari",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Centro · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Alessio Crea",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Ala · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Flavio Pio Vaccari",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Ala · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Cristian Lai",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Ala · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Michele Artusio",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Estremo · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Fiamme Oro"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Fiamme Oro Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Fiamme_Oro_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Mattia Montesissa",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Antonio Tripodo",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Felipe Moretti Calanchini",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Andres Lanzani",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Lorenzo Gaddi",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Matteo Salerno",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Riccardo Bona",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Leo Giuliano Scatigna",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Tallonatore · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Sebastiano Bolzoni",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Tallonatore · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Riccardo Borghi",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Tallonatore · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Antonio Broccio",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Seconda linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Angelo Basso",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Seconda linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Alberto Bottacci",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Seconda linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Francesco Isola",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Seconda linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Alessandro Moretto",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Alessandro Perazzoli",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Ruggero Rossetti",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Mattia Lacenere",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Lorenzo Barbieri",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Corrado Colombo",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Mediano di mischia · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Alessandro Via",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Mediano di mischia · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Filippo Isola",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Mediano di mischia · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Flavio Viti",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Mediano di mischia · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Matias Camero",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Mediano di apertura · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Leonardo Russo",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Mediano di apertura · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Nicholas Moore",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Centro · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Daniele Coluzzi",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Centro · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Matteo Gaetano",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Centro · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Pietro Rodina",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Centro · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Davide Oppizzi",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Centro · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Francesco Calosso",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Ala · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Lorenzo Franzoso",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Ala · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Darko Seminari",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Ala · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Eric Courage Bart Cobbah",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Ala · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Giovanni Via",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Estremo · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Tiziano Pasini",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Estremo · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Nikola Nakov",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Estremo · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Lorenzo Solari",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Estremo · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Lyons Piacenza"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Lyons, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Lyons"
+    }
+   ]
+  },
+  {
+   "name": "Francesco Gentile",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Christian Brasini",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Andrea Libero",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Riccardo Genovese",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Bruno Vallesi",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Cristiano Stefani",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Tallonatore · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Tomás Conrado Rosario",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Tallonatore · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Marco Lazzaroni",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Seconda linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Enrico Pontarini",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Seconda linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Guglielmo Carraro",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Seconda linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Marco Spreafichi",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Seconda linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Giovanni Pettinelli",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Lorenzo Brevigliero",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Liut",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Mirco Finotto",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Leonardo Semenzato",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Antony Italo Miranda",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Francesco Fabi",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Mediano di mischia · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Matteo Bellotto",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Mediano di mischia · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Nicolò Teneggi",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Mediano di apertura · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Andrea Benvenuti",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Mediano di apertura · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Roberto Dal Zilio",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Centro · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Dario Schiabel",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Centro · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Gianmarco Magni",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Centro · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Giacomo Vanzella",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Centro · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Leonardo Sarto",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Ala · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Cristian Coletto",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Ala · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Michele Peruzzo",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Ala · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Edoardo Padovani",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Estremo · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Aramis Corona",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Estremo · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Jacopo Campanati",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Estremo · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Mogliano"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Mogliano Rugby 1969, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Mogliano_Rugby_1969"
+    }
+   ]
+  },
+  {
+   "name": "Valerio Bizzotto",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Andrea Frattolillo",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Filippo Giagnoni",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Giacomo Messori",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Alessandro Monti",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Tommaso Scramoncin",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Tallonatore · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Giorgio Nabil Bavaresco",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Tallonatore · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Omar Facco",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Tallonatore · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Federico Telandro",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Seconda linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Alvise Bavaresco",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Seconda linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Filippo Martín Bertuzzi",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Seconda linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Andrea Trotta",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Nardo Casolari",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Davide Goldin",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Giulio Tognon",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Federico Mastrodomenico",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Luca Perin",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Filippo Parzani",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Morris Nnaemeka Ekoh",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Mattia Jimenez",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Mediano di mischia · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Nikolaj Varotto",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Mediano di mischia · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Jacopo Bonaldi",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Mediano di mischia · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Samuele Destro",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Mediano di apertura · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Roberto Fasti",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Mediano di apertura · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Marco Ravanelli",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Mediano di apertura · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Vittorio Trez",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Mediano di apertura · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Riccardo Ioannucci",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Centro · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Alessandro Santinello",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Centro · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Gabriele Gottardo",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Centro · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Mattia Della Silvestra",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Ala · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Matteo Noventa",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Ala · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Alessandro Mizzon",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Estremo · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Edoardo Vallerini",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Estremo · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Petrarca Padova"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Petrarca Rugby, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Petrarca_Rugby"
+    }
+   ]
+  },
+  {
+   "name": "Daniele Rimpelli",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Valorugby Emilia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Valorugby Emilia, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Valorugby_Emilia"
+    }
+   ]
+  },
+  {
+   "name": "Riccardo Brugnara",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Valorugby Emilia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Valorugby Emilia, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Valorugby_Emilia"
+    }
+   ]
+  },
+  {
+   "name": "Nicolò D'Amico",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Valorugby Emilia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Valorugby Emilia, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Valorugby_Emilia"
+    }
+   ]
+  },
+  {
+   "name": "Samuele Taddei",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Valorugby Emilia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Valorugby Emilia, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Valorugby_Emilia"
+    }
+   ]
+  },
+  {
+   "name": "Marco Manfredi",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Tallonatore · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Valorugby Emilia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Valorugby Emilia, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Valorugby_Emilia"
+    }
+   ]
+  },
+  {
+   "name": "Marco Silva",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Tallonatore · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Valorugby Emilia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Valorugby Emilia, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Valorugby_Emilia"
+    }
+   ]
+  },
+  {
+   "name": "Riccardo Schinchirimini",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Seconda linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Valorugby Emilia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Valorugby Emilia, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Valorugby_Emilia"
+    }
+   ]
+  },
+  {
+   "name": "Enrico Ghigo",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Seconda linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Valorugby Emilia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Valorugby Emilia, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Valorugby_Emilia"
+    }
+   ]
+  },
+  {
+   "name": "Marco Butturini",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Seconda linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Valorugby Emilia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Valorugby Emilia, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Valorugby_Emilia"
+    }
+   ]
+  },
+  {
+   "name": "Thomas Kurti",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Seconda linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Valorugby Emilia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Valorugby Emilia, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Valorugby_Emilia"
+    }
+   ]
+  },
+  {
+   "name": "Juan Wagenpfeil",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Valorugby Emilia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Valorugby Emilia, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Valorugby_Emilia"
+    }
+   ]
+  },
+  {
+   "name": "Giacomo Milano",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Valorugby Emilia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Valorugby Emilia, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Valorugby_Emilia"
+    }
+   ]
+  },
+  {
+   "name": "Fabio Ruaro",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Valorugby Emilia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Valorugby Emilia, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Valorugby_Emilia"
+    }
+   ]
+  },
+  {
+   "name": "Filippo Esposito",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Valorugby Emilia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Valorugby Emilia, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Valorugby_Emilia"
+    }
+   ]
+  },
+  {
+   "name": "Tommaso Mussini",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Valorugby Emilia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Valorugby Emilia, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Valorugby_Emilia"
+    }
+   ]
+  },
+  {
+   "name": "Nicolò Casilio",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Mediano di mischia · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Valorugby Emilia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Valorugby Emilia, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Valorugby_Emilia"
+    }
+   ]
+  },
+  {
+   "name": "Andrea Cuoghi",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Mediano di mischia · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Valorugby Emilia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Valorugby Emilia, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Valorugby_Emilia"
+    }
+   ]
+  },
+  {
+   "name": "Elia Gherardi",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Mediano di mischia · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Valorugby Emilia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Valorugby Emilia, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Valorugby_Emilia"
+    }
+   ]
+  },
+  {
+   "name": "Matteo Bianco",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Mediano di apertura · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Valorugby Emilia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Valorugby Emilia, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Valorugby_Emilia"
+    }
+   ]
+  },
+  {
+   "name": "Federico Cuminetti",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Centro · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Valorugby Emilia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Valorugby Emilia, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Valorugby_Emilia"
+    }
+   ]
+  },
+  {
+   "name": "Patrick De Villiers",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Centro · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Valorugby Emilia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Valorugby Emilia, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Valorugby_Emilia"
+    }
+   ]
+  },
+  {
+   "name": "Fabio Schiabel",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Centro · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Valorugby Emilia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Valorugby Emilia, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Valorugby_Emilia"
+    }
+   ]
+  },
+  {
+   "name": "Gianmarco Pietramala",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Ala · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Valorugby Emilia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Valorugby Emilia, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Valorugby_Emilia"
+    }
+   ]
+  },
+  {
+   "name": "Francesco Colombo",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Ala · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Valorugby Emilia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Valorugby Emilia, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Valorugby_Emilia"
+    }
+   ]
+  },
+  {
+   "name": "Filippo Lazzarin",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Ala · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Valorugby Emilia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Valorugby Emilia, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Valorugby_Emilia"
+    }
+   ]
+  },
+  {
+   "name": "Simone Crivaro",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Ala · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Valorugby Emilia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Valorugby Emilia, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Valorugby_Emilia"
+    }
+   ]
+  },
+  {
+   "name": "Pierre Bruno",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Estremo · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Valorugby Emilia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Valorugby Emilia, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Valorugby_Emilia"
+    }
+   ]
+  },
+  {
+   "name": "Simone Brisighella",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Estremo · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Valorugby Emilia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Valorugby Emilia, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Valorugby_Emilia"
+    }
+   ]
+  },
+  {
+   "name": "Pietro Celi",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Estremo · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Valorugby Emilia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Valorugby Emilia, rosa 2026-27",
+     "url": "https://it.wikipedia.org/wiki/Valorugby_Emilia"
+    }
+   ]
+  },
+  {
+   "name": "Michelangelo Mistretta",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Viadana"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Viadana 1970 2026-2027, rosa",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Viadana_1970_2026-2027"
+    }
+   ]
+  },
+  {
+   "name": "Manuel Brozzi",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Pilone · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Viadana"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Viadana 1970 2026-2027, rosa",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Viadana_1970_2026-2027"
+    }
+   ]
+  },
+  {
+   "name": "Sebastiano Olivari",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Tallonatore · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Viadana"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Viadana 1970 2026-2027, rosa",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Viadana_1970_2026-2027"
+    }
+   ]
+  },
+  {
+   "name": "Matteo Luccardi",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Tallonatore · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Viadana"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Viadana 1970 2026-2027, rosa",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Viadana_1970_2026-2027"
+    }
+   ]
+  },
+  {
+   "name": "Jacopo Loretoni",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Seconda linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Viadana"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Viadana 1970 2026-2027, rosa",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Viadana_1970_2026-2027"
+    }
+   ]
+  },
+  {
+   "name": "Juan Cruz Marchiori",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Seconda linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Viadana"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Viadana 1970 2026-2027, rosa",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Viadana_1970_2026-2027"
+    }
+   ]
+  },
+  {
+   "name": "Carlos Berlese",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Seconda linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Viadana"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Viadana 1970 2026-2027, rosa",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Viadana_1970_2026-2027"
+    }
+   ]
+  },
+  {
+   "name": "Matteo Salmoiraghi",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Seconda linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Viadana"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Viadana 1970 2026-2027, rosa",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Viadana_1970_2026-2027"
+    }
+   ]
+  },
+  {
+   "name": "Fabrizio Boschetti",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Viadana"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Viadana 1970 2026-2027, rosa",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Viadana_1970_2026-2027"
+    }
+   ]
+  },
+  {
+   "name": "Ettore Colledan",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Viadana"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Viadana 1970 2026-2027, rosa",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Viadana_1970_2026-2027"
+    }
+   ]
+  },
+  {
+   "name": "Giovanni Tontini",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Viadana"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Viadana 1970 2026-2027, rosa",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Viadana_1970_2026-2027"
+    }
+   ]
+  },
+  {
+   "name": "Alberto Ruotolo",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Terza linea · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Viadana"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Viadana 1970 2026-2027, rosa",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Viadana_1970_2026-2027"
+    }
+   ]
+  },
+  {
+   "name": "Ratko Jelic",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Mediano di mischia · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Viadana"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Viadana 1970 2026-2027, rosa",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Viadana_1970_2026-2027"
+    }
+   ]
+  },
+  {
+   "name": "Luca Rossi",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Mediano di mischia · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Viadana"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Viadana 1970 2026-2027, rosa",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Viadana_1970_2026-2027"
+    }
+   ]
+  },
+  {
+   "name": "Sean Maestri",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Mediano di mischia · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Viadana"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Viadana 1970 2026-2027, rosa",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Viadana_1970_2026-2027"
+    }
+   ]
+  },
+  {
+   "name": "Tommaso Curtolo",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Mediano di apertura · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Viadana"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Viadana 1970 2026-2027, rosa",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Viadana_1970_2026-2027"
+    }
+   ]
+  },
+  {
+   "name": "Tommaso Jannelli",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Centro · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Viadana"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Viadana 1970 2026-2027, rosa",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Viadana_1970_2026-2027"
+    }
+   ]
+  },
+  {
+   "name": "Sebastien Zaridze",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Centro · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Viadana"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Viadana 1970 2026-2027, rosa",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Viadana_1970_2026-2027"
+    }
+   ]
+  },
+  {
+   "name": "Ignacio Ceballos",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Centro · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Viadana"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Viadana 1970 2026-2027, rosa",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Viadana_1970_2026-2027"
+    }
+   ]
+  },
+  {
+   "name": "Giorgio Lenzi",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Centro · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Viadana"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Viadana 1970 2026-2027, rosa",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Viadana_1970_2026-2027"
+    }
+   ]
+  },
+  {
+   "name": "Alessandro Ciofani",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Ala · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Viadana"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Viadana 1970 2026-2027, rosa",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Viadana_1970_2026-2027"
+    }
+   ]
+  },
+  {
+   "name": "Thomas Bussaglia",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Ala · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Viadana"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Viadana 1970 2026-2027, rosa",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Viadana_1970_2026-2027"
+    }
+   ]
+  },
+  {
+   "name": "Albert Einstein Batista",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Ala · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Viadana"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Viadana 1970 2026-2027, rosa",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Viadana_1970_2026-2027"
+    }
+   ]
+  },
+  {
+   "name": "Andrea Cecchini",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Ala · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Viadana"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Viadana 1970 2026-2027, rosa",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Viadana_1970_2026-2027"
+    }
+   ]
+  },
+  {
+   "name": "Andrea Bronzini",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Ala · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Viadana"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Viadana 1970 2026-2027, rosa",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Viadana_1970_2026-2027"
+    }
+   ]
+  },
+  {
+   "name": "Fabrizio Ciardullo Oro",
+   "sportId": "rugby",
+   "italian": true,
+   "role": "Estremo · Serie A Elite",
+   "competitions": [],
+   "teams": [
+    "Viadana"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (it) – Rugby Viadana 1970 2026-2027, rosa",
+     "url": "https://it.wikipedia.org/wiki/Rugby_Viadana_1970_2026-2027"
+    }
+   ]
+  },
+  {
+   "name": "Veronica Gant",
+   "sportId": "pallanuoto",
+   "italian": true,
+   "role": "Centroboa · Setterosa",
+   "competitions": [
+    "europei-pallanuoto",
+    "mondiali-pallanuoto"
+   ],
+   "teams": [
+    "Italia femminile"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 Women's European Water Polo Championship squads (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_Women%27s_European_Water_Polo_Championship_squads"
+    }
+   ],
+   "born": 2002
+  },
+  {
+   "name": "Lucrezia Cergol",
+   "sportId": "pallanuoto",
+   "italian": true,
+   "role": "Attaccante · Setterosa",
+   "competitions": [
+    "europei-pallanuoto",
+    "mondiali-pallanuoto"
+   ],
+   "teams": [
+    "Italia femminile"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 Women's European Water Polo Championship squads (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_Women%27s_European_Water_Polo_Championship_squads"
+    }
+   ],
+   "born": 2001
+  },
+  {
+   "name": "Sofia Giustini",
+   "sportId": "pallanuoto",
+   "italian": true,
+   "role": "Attaccante · Setterosa",
+   "competitions": [
+    "europei-pallanuoto",
+    "mondiali-pallanuoto"
+   ],
+   "teams": [
+    "Italia femminile"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 Women's European Water Polo Championship squads (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_Women%27s_European_Water_Polo_Championship_squads"
+    }
+   ],
+   "born": 2003
+  },
+  {
+   "name": "Claudia Roberta Marletta",
+   "sportId": "pallanuoto",
+   "italian": true,
+   "role": "Attaccante · Setterosa",
+   "competitions": [
+    "europei-pallanuoto",
+    "mondiali-pallanuoto"
+   ],
+   "teams": [
+    "Italia femminile"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 Women's European Water Polo Championship squads (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_Women%27s_European_Water_Polo_Championship_squads"
+    }
+   ],
+   "born": 1995
+  },
+  {
+   "name": "Helga Santapaola",
+   "sportId": "pallanuoto",
+   "italian": true,
+   "role": "Portiere · Setterosa",
+   "competitions": [
+    "europei-pallanuoto",
+    "mondiali-pallanuoto"
+   ],
+   "teams": [
+    "Italia femminile"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 Women's European Water Polo Championship squads (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_Women%27s_European_Water_Polo_Championship_squads"
+    }
+   ],
+   "born": 2004
+  },
+  {
+   "name": "Samuel Aldegheri",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Lanciatore · Los Angeles Angels",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 2001
+  },
+  {
+   "name": "Dan Altavilla",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Lanciatore · Minnesota Twins (minors)",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 1992
+  },
+  {
+   "name": "Andrés Annunziata",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Ricevitore · Nettuno 1945",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 2005
+  },
+  {
+   "name": "Sam Antonacci",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Interno · Chicago White Sox (minors)",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 2003
+  },
+  {
+   "name": "Jon Berti",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Interno · Free agent",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 1990
+  },
+  {
+   "name": "Jac Caglianone",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Esterno / prima base · Kansas City Royals",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 2003
+  },
+  {
+   "name": "Dominic Canzone",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Esterno · Seattle Mariners",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 1997
+  },
+  {
+   "name": "Dylan DeLucia",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Lanciatore · Cleveland Guardians (minors)",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 2000
+  },
+  {
+   "name": "Zach Dezenzo",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Interno · Houston Astros",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 2000
+  },
+  {
+   "name": "J.J. D'Orazio",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Ricevitore · Los Angeles Angels (minors)",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 2001
+  },
+  {
+   "name": "Andrew Fischer",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Interno · Milwaukee Brewers (minors)",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 2004
+  },
+  {
+   "name": "Matt Festa",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Lanciatore · Cleveland Guardians",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 1993
+  },
+  {
+   "name": "Mickey Gasper",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Ricevitore · Boston Red Sox",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 1995
+  },
+  {
+   "name": "Gordon Graceffo",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Lanciatore · St. Louis Cardinals",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 2000
+  },
+  {
+   "name": "Alek Jacob",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Lanciatore · San Diego Padres",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 1998
+  },
+  {
+   "name": "Joe La Sorsa",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Lanciatore · Pittsburgh Pirates (minors)",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 1998
+  },
+  {
+   "name": "Michael Lorenzen",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Lanciatore · Colorado Rockies",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 1992
+  },
+  {
+   "name": "Ron Marinaccio",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Lanciatore · San Diego Padres",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 1995
+  },
+  {
+   "name": "Jakob Marsee",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Interno · Miami Marlins",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 2001
+  },
+  {
+   "name": "Renzo Martini",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Interno · San Marino Baseball Club",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 1992
+  },
+  {
+   "name": "Miles Mastrobuoni",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Utility · Seattle Mariners",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 1995
+  },
+  {
+   "name": "Nick Morabito",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Esterno · New York Mets (minors)",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 2003
+  },
+  {
+   "name": "Kyle Nicolas",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Lanciatore · Pittsburgh Pirates",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 1999
+  },
+  {
+   "name": "Aaron Nola",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Lanciatore · Philadelphia Phillies",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 1993
+  },
+  {
+   "name": "Dante Nori",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Esterno · Philadelphia Phillies (minors)",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 2004
+  },
+  {
+   "name": "Adam Ottavino",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Lanciatore · Free agent",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 1985
+  },
+  {
+   "name": "Vinnie Pasquantino",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Prima base · Kansas City Royals",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 1997
+  },
+  {
+   "name": "Brayan Rocchio",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Interno · Cleveland Guardians",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 2001
+  },
+  {
+   "name": "Thomas Saggese",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Interno · St. Louis Cardinals",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 2002
+  },
+  {
+   "name": "Claudio Scotti",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Lanciatore · Parma Baseball",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 1998
+  },
+  {
+   "name": "Kyle Teel",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Ricevitore · Chicago White Sox",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 2002
+  },
+  {
+   "name": "Gabriele Quattrini",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Lanciatore · Macerata Angels",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
+    }
+   ],
+   "born": 1996
+  },
+  {
+   "name": "Greg Weissert",
+   "sportId": "baseball",
+   "italian": true,
+   "role": "Lanciatore · Boston Red Sox",
+   "competitions": [],
+   "teams": [
+    "Italia"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia – 2026 World Baseball Classic rosters (Italia)",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Baseball_Classic_rosters"
     }
    ],
    "born": 1995
