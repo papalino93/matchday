@@ -189,13 +189,7 @@ export function TodayView() {
         </>
       )}
 
-      {!all.length && (
-        <div className="mt-8">
-          <EmptyState title="Nessun evento in questa giornata.">
-            <Link href={`/?d=${addDays(day, 1)}`} className="underline">Vai al giorno dopo →</Link>
-          </EmptyState>
-        </div>
-      )}
+      {!all.length && <NextUp from={day} today={today} prefs={prefs} />}
     </div>
   );
 }
@@ -225,4 +219,35 @@ function topCards(events: SportEvent[], prefs: Prefs): SportEvent[] {
     if (picked.length === 6) break;
   }
   return picked.sort((a, b) => a.start.localeCompare(b.start));
+}
+
+/** Giornata vuota: invece di ripeterlo, indica il prossimo giorno con qualcosa per te. */
+function NextUp({ from, today, prefs }: { from: string; today: string; prefs: Prefs }) {
+  let next: { day: string; e: SportEvent; count: number } | null = null;
+  for (let i = 1; i <= 45 && !next; i++) {
+    const k = addDays(from, i);
+    const mine = eventsOfDay(k).filter((e) => matchReason(prefs, e)).sort((a, b) => weight(prefs, b) - weight(prefs, a));
+    if (mine.length) next = { day: k, e: mine[0], count: mine.length };
+  }
+  if (!next) {
+    return (
+      <div className="mt-8">
+        <EmptyState title="Niente in vista per te nelle prossime settimane.">
+          <Link href="/preferenze" className="underline">Aggiungi sport o squadre da seguire →</Link>
+        </EmptyState>
+      </div>
+    );
+  }
+  const label = relativeLabel(next.day, today);
+  return (
+    <Link href={next.day === today ? "/" : `/?d=${next.day}`}
+      className="mt-8 flex items-center justify-between gap-4 rounded-[var(--radius-card)] border border-line bg-navy-900 p-5 hover:border-line-strong transition-colors">
+      <span className="min-w-0">
+        <span className="tag text-gold-tx block">Il prossimo per te · {label === longDate(next.day) ? longDate(next.day) : `${label}, ${longDate(next.day)}`}</span>
+        <b className="font-display text-lg block mt-1 truncate">{next.e.title}</b>
+        <span className="text-sm text-muted">{next.count === 1 ? "1 evento per te" : `${next.count} eventi per te`}</span>
+      </span>
+      <span aria-hidden className="font-display text-gold-tx text-xl">→</span>
+    </Link>
+  );
 }
