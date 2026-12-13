@@ -53,9 +53,22 @@ export function AgendaView() {
     if (quick === "free") return e.tv.some((t) => t.free);
     return true;
   });
-  const sportsInScope = [...new Set(scoped.map((e) => e.sportId))].sort((a, b) =>
-    (SPORT_BY_ID[a]?.name ?? a).localeCompare(SPORT_BY_ID[b]?.name ?? b),
-  );
+  // nel menu ci sono tutti gli sport del periodo: prima quelli dei tuoi eventi, poi gli altri (che aprono «Tutti»)
+  const byName = (a: string, b: string) => (SPORT_BY_ID[a]?.name ?? a).localeCompare(SPORT_BY_ID[b]?.name ?? b, "it");
+  const countBy = (list: typeof base) => list.reduce<Record<string, number>>((m, e) => ((m[e.sportId] = (m[e.sportId] ?? 0) + 1), m), {});
+  const mineCount = countBy(base.filter((e) => matchReason(prefs, e)));
+  const allCount = countBy(base);
+  const mineSports = Object.keys(mineCount).sort(byName);
+  const otherSports = Object.keys(allCount).filter((k) => !mineCount[k]).sort(byName);
+  const label = (k: string, n: number) => `${SPORT_BY_ID[k]?.emoji ?? ""} ${SPORT_BY_ID[k]?.name ?? k} · ${n}`;
+  const chooseScope = (k: Scope) => {
+    setScope(k);
+    if (k === "mine" && sport && !mineCount[sport]) setSport("");
+  };
+  const chooseSport = (k: string) => {
+    setSport(k);
+    if (k && scope === "mine" && !mineCount[k]) setScope("all");
+  };
   const days = Array.from({ length: range }, (_, i) => addDays(today, i))
     .map((k) => [k, filtered.filter((e) => dayKey(new Date(e.start)) === k)] as const)
     .filter(([, list]) => list.length);
@@ -76,7 +89,7 @@ export function AgendaView() {
         <div className="flex gap-2">
           <div className="flex rounded-full border border-line bg-fg/[0.04] p-1" role="group" aria-label="Quali eventi">
             {([["mine", "Per te"], ["all", "Tutti"]] as [Scope, string][]).map(([k, l]) => (
-              <button key={k} type="button" aria-pressed={scope === k} onClick={() => setScope(k)}
+              <button key={k} type="button" aria-pressed={scope === k} onClick={() => chooseScope(k)}
                 className={`px-4 py-1.5 rounded-full text-[13px] font-display font-semibold ${scope === k ? "bg-fg text-bg" : "text-muted hover:text-fg"}`}>
                 {l}
               </button>
@@ -105,21 +118,33 @@ export function AgendaView() {
               </button>
             ))}
           </div>
-          {sportsInScope.length > 1 && (
+          {Object.keys(allCount).length > 1 && (
             <div className="mt-3 lg:mt-5">
-              <label htmlFor="sport" className="tag text-muted block mb-2">{scope === "mine" ? "Sport dei tuoi eventi" : "Sport"}</label>
-              <select id="sport" value={sport} onChange={(e) => setSport(e.target.value)}
+              <label htmlFor="sport" className="tag text-muted block mb-2">Sport</label>
+              <select id="sport" value={sport} onChange={(e) => chooseSport(e.target.value)}
                 className="w-full rounded-xl border border-line bg-navy-900 px-3 py-2 text-[13px]">
                 <option value="">Tutti gli sport</option>
-                {sportsInScope.map((s) => (
-                  <option key={s} value={s}>{SPORT_BY_ID[s]?.emoji} {SPORT_BY_ID[s]?.name ?? s}</option>
-                ))}
+                {scope === "mine" ? (
+                  <>
+                    {mineSports.length > 0 && (
+                      <optgroup label="Nei tuoi eventi">
+                        {mineSports.map((k) => <option key={k} value={k}>{label(k, mineCount[k])}</option>)}
+                      </optgroup>
+                    )}
+                    {otherSports.length > 0 && (
+                      <optgroup label="Altri sport (mostra tutti gli eventi)">
+                        {otherSports.map((k) => <option key={k} value={k}>{label(k, allCount[k])}</option>)}
+                      </optgroup>
+                    )}
+                  </>
+                ) : (
+                  Object.keys(allCount).sort(byName).map((k) => <option key={k} value={k}>{label(k, allCount[k])}</option>)
+                )}
               </select>
-              {scope === "mine" && (
+              {scope === "mine" && otherSports.length > 0 && (
                 <p className="text-xs text-muted mt-2 leading-snug">
-                  Qui ci sono solo gli sport dei tuoi eventi. Per gli altri tocca{" "}
-                  <button type="button" className="underline hover:text-fg" onClick={() => setScope("all")}>Tutti</button>{" "}
-                  o <Link href="/preferenze#sport" className="underline hover:text-fg">scegli cosa seguire</Link>.
+                  In alto gli sport dei tuoi eventi; scegliendo uno degli altri vedi tutti i suoi eventi.{" "}
+                  <Link href="/preferenze#sport" className="underline hover:text-fg">Scegli cosa seguire</Link>.
                 </p>
               )}
             </div>

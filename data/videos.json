@@ -1,1 +1,589 @@
-{ "_note": "Video ufficiali per «Rivedi», per id evento. Controllo: node scripts/check-videos.mjs --write", "events": {} }
+{
+ "_note": "Video ufficiali per «Rivedi», per id evento. Controllo: node scripts/check-videos.mjs --write",
+ "events": {
+  "2026-12-13--serie-a-inter-torino": [
+   {
+    "id": "7RyJydBkliQ",
+    "label": "Ultimo precedente · Torino – Inter 2-2, aprile 2026",
+    "title": "Crazy Comeback in Turin | TORINO-INTER | HIGHLIGHTS | Serie A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2026-12-13--serie-a-lazio-roma": [
+   {
+    "id": "uQqinBNtQYM",
+    "label": "Ultimo precedente · Roma – Lazio 2-0, maggio 2026",
+    "title": "Mancini at the Double! | ROMA-LAZIO | HIGHLIGHTS | Serie A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2026-12-13--serie-a-napoli-milan": [
+   {
+    "id": "-7gs-X57b-8",
+    "label": "Ultimo precedente · Napoli – Milan 1-0, aprile 2026",
+    "title": "Politano Super Sub! | NAPOLI-MILAN | HIGHLIGHTS | Serie A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2026-12-13--serie-a-parma-fiorentina": [
+   {
+    "id": "lObIRqcsu18",
+    "label": "Ultimo precedente · Fiorentina – Parma 0-0, marzo 2026",
+    "title": "FIORENTINA-PARMA | HIGHLIGHTS | Points Shared in Florence | Serie A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2026-12-14--serie-a-atalanta-genoa": [
+   {
+    "id": "XhLDhOL4Bts",
+    "label": "Ultimo precedente · Atalanta – Genoa 0-0, maggio 2026",
+    "title": "La Dea Held By Genoa | ATALANTA-GENOA | HIGHLIGHTS | Serie A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2026-12-14--serie-a-juventus-monza": [
+   {
+    "id": "002wMoCpeQo",
+    "label": "Ultimo precedente · Juventus – Monza 2-0, aprile 2025",
+    "title": "JUVENTUS-MONZA 2-0 | HIGHLIGHTS | Juve Maintain Top 4 Fight  With Home Win | Serie A 2024/25",
+    "channel": "Serie A"
+   }
+  ],
+  "2026-12-15--coppa-italia-bologna-palermo": [
+   {
+    "id": "ePAkm_A6HVE",
+    "label": "Ultimo precedente in A · Palermo – Bologna 0-0, aprile 2017",
+    "title": "Palermo - Bologna 0-0 - Highlights - Giornata 32 - Serie A TIM 2016/17",
+    "channel": "Serie A"
+   }
+  ],
+  "2026-12-16--coppa-italia-napoli-fiorentina": [
+   {
+    "id": "fa0DH-3sg8U",
+    "label": "Ultimo precedente · Fiorentina – Napoli 1-1, settembre 2026",
+    "title": "Jimenez and Gilmour On Target! | FIORENTINA-NAPOLI | HIGHLIGHTS | Serie A 2026/27",
+    "channel": "Serie A"
+   }
+  ],
+  "2026-12-18--serie-a-frosinone-lazio": [
+   {
+    "id": "O896LEY0Qy8",
+    "label": "Ultimo precedente in A · Frosinone – Lazio 2-3, marzo 2024",
+    "title": "FROSINONE-LAZIO 2-3 | HIGHLIGHTS | Castellanos shines in 5-goal thriller | Serie A 2023/24",
+    "channel": "Serie A"
+   }
+  ],
+  "2026-12-18--serie-a-lecce-inter": [
+   {
+    "id": "fYr0zTRKY-4",
+    "label": "Ultimo precedente · Lecce – Inter 0-2, febbraio 2026",
+    "title": "LECCE-INTER 0-2 | HIGHLIGHTS | Inter Strengthen Lead At The Top | Serie A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2026-12-19--serie-a-milan-como": [
+   {
+    "id": "V9dmkpbJiYo",
+    "label": "Ultimo precedente · Milan – Como 1-1, febbraio 2026",
+    "title": "MILAN-COMO | HIGHLIGHTS | Paz and Leao Shine in Milan | SERIE A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2026-12-19--serie-a-roma-juventus": [
+   {
+    "id": "WTOJdfV_1Nc",
+    "label": "Ultimo precedente · Roma – Juventus 3-3, marzo 2026",
+    "title": "ROMA-JUVENTUS | HIGHLIGHTS | Six-Goal Thriller at the Olimpico! | SERIE A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2026-12-19--serie-a-sassuolo-parma": [
+   {
+    "id": "9QfL04gfmF4",
+    "label": "Ultimo precedente · Parma – Sassuolo 1-0, maggio 2026",
+    "title": "Pellegrino Ends Parma Season On A High | PARMA-SASSUOLO | HIGHLIGHTS | Serie A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2026-12-20--serie-a-atalanta-napoli": [
+   {
+    "id": "l6aBD0AhC0Q",
+    "label": "Ultimo precedente · Atalanta – Napoli 2-1, febbraio 2026",
+    "title": "ATALANTA-NAPOLI | HIGHLIGHTS | Thrilling Comeback In Bergamo | Serie A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2026-12-20--serie-a-fiorentina-bologna": [
+   {
+    "id": "_yE5J2eo9sM",
+    "label": "Ultimo precedente · Bologna – Fiorentina 1-2, gennaio 2026",
+    "title": "BOLOGNA-FIORENTINA 1-2 | HIGHLIGHTS | La Viola Out Of The Relegation Zone! | Serie A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2026-12-20--serie-a-genoa-udinese": [
+   {
+    "id": "qm8TekaosyE",
+    "label": "Ultimo precedente · Genoa – Udinese 0-2, marzo 2026",
+    "title": "Udinese Victorious in Tight Clash | GENOA-UDINESE | HIGHLIGHTS | Serie A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2026-12-20--serie-a-torino-cagliari": [
+   {
+    "id": "J_S0bfEs6cQ",
+    "label": "Ultimo precedente · Cagliari – Torino 2-1, maggio 2026",
+    "title": "Home Celebrations for Cagliari | CAGLIARI-TORINO | HIGHLIGHTS | Serie A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2026-12-20--serie-a-venezia-monza": [
+   {
+    "id": "XpGb2J3-YS0",
+    "label": "Ultimo precedente (B) · Monza – Venezia 1-1, marzo 2026",
+    "title": "Monza-Venezia 1-1 | SUPER HIGHLIGHTS",
+    "channel": "Lega B"
+   }
+  ],
+  "2026-12-22--supercoppa-italiana-inter-lazio": [
+   {
+    "id": "FXFABiWletc",
+    "label": "Ultimo precedente · Lazio – Inter 0-2, maggio 2026",
+    "title": "Inter Lift Their 10th Coppa Italia | LAZIO-INTER | HIGHLIGHTS | Coppa Italia Frecciarossa 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-02--serie-a-cagliari-genoa": [
+   {
+    "id": "TxcwzZVtewo",
+    "label": "Ultimo precedente · Genoa – Cagliari 3-0, gennaio 2026",
+    "title": "GENOA-CAGLIARI 3-0 | HIGHLIGHTS | Genoa Take Second Home Win with Three | SERIE A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-02--serie-a-fiorentina-lazio": [
+   {
+    "id": "WgU91BZtMNU",
+    "label": "Ultimo precedente · Fiorentina – Lazio 1-0, aprile 2026",
+    "title": "Gosens The Hero For Fiorentina | FIORENTINA-LAZIO | HIGHLIGHTS | Serie A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-02--serie-a-monza-milan": [
+   {
+    "id": "peT1Y038xI4",
+    "label": "Ultimo precedente · Milan – Monza 2-0, maggio 2025",
+    "title": "MILAN-MONZA 2-0 | HIGHLIGHTS | João Félix Free-Kick Sees Milan Finish Strong | Serie A 2024/25",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-02--serie-a-roma-frosinone": [
+   {
+    "id": "_ruhmRb5jLg",
+    "label": "Ultimo precedente in A · Frosinone – Roma 0-3, febbraio 2024",
+    "title": "FROSINONE-ROMA 0-3 | HIGHLIGHTS | Azmun and Paredes Score in Roma Win | Serie A 2023/24",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-02--serie-a-torino-venezia": [
+   {
+    "id": "R1VIvq4PLjY",
+    "label": "Ultimo precedente · Torino – Venezia 1-1, maggio 2025",
+    "title": "TORINO-VENEZIA 1-1 | HIGHLIGHTS | All Square in Turin | Serie A 2024/25",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-03--serie-a-bologna-juventus": [
+   {
+    "id": "ARfB9Tmd7mI",
+    "label": "Ultimo precedente · Juventus – Bologna 2-0, aprile 2026",
+    "title": "JUVENTUS-BOLOGNA | HIGHLIGHTS | Bianconeri Form Continues | Serie A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-03--serie-a-como-lecce": [
+   {
+    "id": "AMYHnM7OlXQ",
+    "label": "Ultimo precedente · Como – Lecce 3-1, febbraio 2026",
+    "title": "COMO-LECCE | HIGHLIGHTS | Thrilling First Half in Como | SERIE A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-03--serie-a-inter-sassuolo": [
+   {
+    "id": "Telryez07vA",
+    "label": "Ultimo precedente · Sassuolo – Inter 0-5, febbraio 2026",
+    "title": "SASSUOLO-INTER 0-5 | HIGHLIGHTS | Luis Henrique Finds his First in Inter Haul | SERIE A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-03--serie-a-parma-napoli": [
+   {
+    "id": "txyc9gJNfUI",
+    "label": "Ultimo precedente · Parma – Napoli 1-1, aprile 2026",
+    "title": "All Shared in Parma! | PARMA-NAPOLI | HIGHLIGHTS | Serie A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-03--serie-a-udinese-atalanta": [
+   {
+    "id": "LC95Zw3EVdw",
+    "label": "Ultimo precedente · Atalanta – Udinese 2-2, marzo 2026",
+    "title": "ATALANTA-UDINESE | HIGHLIGHTS | Incredible Comeback In Bergamo! | Serie A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-05--serie-a-genoa-monza": [
+   {
+    "id": "DR4eyDeTN64",
+    "label": "Ultimo precedente · Genoa – Monza 2-0, gennaio 2025",
+    "title": "GENOA-MONZA 2-0 | HIGHLIGHTS | 22ª GIORNATA | SERIE A ENILIVE 2024/25",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-05--serie-a-milan-fiorentina": [
+   {
+    "id": "K_gYqEqxaio",
+    "label": "Ultimo precedente · Fiorentina – Milan 1-1, gennaio 2026",
+    "title": "FIORENTINA-MILAN 1-1 | HIGHLIGHTS | Nkunku Grabs a Point with Late Equaliser | SERIE A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-05--serie-a-venezia-roma": [
+   {
+    "id": "IhNU4Kf2IXA",
+    "label": "Ultimo precedente · Venezia – Roma 0-1, febbraio 2025",
+    "title": "VENEZIA-ROMA 0-1 | HIGHLIGHTS | Dybala Penalty Wins It For Roma | Serie A 2024/25",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-06--serie-a-atalanta-como": [
+   {
+    "id": "V--akVVsmbw",
+    "label": "Ultimo precedente · Como – Atalanta 0-0, febbraio 2026",
+    "title": "COMO-ATALANTA | HIGHLIGHTS | La Dea Hold Strong In Como | Serie A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-06--serie-a-frosinone-bologna": [
+   {
+    "id": "TyYBl7yOKks",
+    "label": "Ultimo precedente in A · Frosinone – Bologna 0-0, aprile 2024",
+    "title": "FROSINONE-BOLOGNA 0-0 | HIGHLIGHTS | Hosts halt Bologna’s race for Europe | Serie A 2023/24",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-06--serie-a-juventus-torino": [
+   {
+    "id": "i3URaRwfMO0",
+    "label": "Ultimo precedente · Torino – Juventus 2-2, maggio 2026",
+    "title": "Wild Derby In Turin! | TORINO-JUVENTUS 2-2 | HIGHLIGHTS | Serie A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-06--serie-a-lazio-inter": [
+   {
+    "id": "S0sP_zGFq88",
+    "label": "Ultimo precedente in A · Lazio – Inter 0-3, maggio 2026",
+    "title": "Exciting Preview of the Coppa Italia Final | LAZIO-INTER | HIGHLIGHTS | Serie A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-06--serie-a-lecce-parma": [
+   {
+    "id": "rtfGZJ5BaWQ",
+    "label": "Ultimo precedente · Lecce – Parma 1-2, gennaio 2026",
+    "title": "LECCE-PARMA 1-2 | HIGHLIGHTS | Pellegrino Takes All Three Points in Lecce | SERIE A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-07--serie-a-napoli-cagliari": [
+   {
+    "id": "7w0eK1GdwQY",
+    "label": "Ultimo precedente · Cagliari – Napoli 0-1, marzo 2026",
+    "title": "Early Thrill in Sardinia | CAGLIARI-NAPOLI | HIGHLIGHTS | Serie A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-07--serie-a-sassuolo-udinese": [
+   {
+    "id": "Gx4TkE_qQqk",
+    "label": "Ultimo precedente · Udinese – Sassuolo 1-2, febbraio 2026",
+    "title": "UDINESE-SASSUOLO | HIGHLIGHTS | A Comeback in Two Minutes | SERIE A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-09--serie-a-bologna-genoa": [
+   {
+    "id": "KQi2Ep3g9ag",
+    "label": "Ultimo precedente · Genoa – Bologna 3-2, gennaio 2026",
+    "title": "GENOA-BOLOGNA 3-2 | HIGHLIGHTS | Messias the Hero Edges Five-Goal Thriller | SERIE A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-09--serie-a-monza-frosinone": [
+   {
+    "id": "u_XHH9t1vpQ",
+    "label": "Ultimo precedente (B) · Monza – Frosinone 2-2, gennaio 2026",
+    "title": "Monza-Frosinone 2-2 | MONTERISI salva il Frosinone in extremis | HIGHLIGHTS Serie BKT",
+    "channel": "Lega B"
+   }
+  ],
+  "2027-01-09--serie-a-roma-milan": [
+   {
+    "id": "KzddloLPpg8",
+    "label": "Ultimo precedente · Roma – Milan 1-1, gennaio 2026",
+    "title": "ROMA-MILAN 1-1 | HIGHLIGHTS | Pellegrini Saves Roma From the Spot | SERIE A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-10--serie-a-como-lazio": [
+   {
+    "id": "gETvYj5A5Oo",
+    "label": "Ultimo precedente · Lazio – Como 0-3, gennaio 2026",
+    "title": "LAZIO-COMO 0-3 | HIGHLIGHTS | Paz Shines At The Olimpico | Serie A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-10--serie-a-fiorentina-lecce": [
+   {
+    "id": "LpD8qCZAk7I",
+    "label": "Ultimo precedente · Lecce – Fiorentina 1-1, aprile 2026",
+    "title": "Shared Points in Relegation Battle | LECCE-FIORENTINA | HIGHLIGHTS | Serie A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-10--serie-a-inter-juventus": [
+   {
+    "id": "n-4fDFlDwcI",
+    "label": "Ultimo precedente · Inter – Juventus 3-2, febbraio 2026",
+    "title": "INTER-JUVENTUS 3-2 | HIGHLIGHTS | Zielinski Wins the Derby d’Italia | SERIE A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-10--serie-a-parma-venezia": [
+   {
+    "id": "68pXCE2wyEQ",
+    "label": "Ultimo precedente · Parma – Venezia 1-1, gennaio 2025",
+    "title": "PARMA-VENEZIA 1-1 | HIGHLIGHTS | Points Shared in Relegation Clash | Serie A 2024/25",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-10--serie-a-torino-atalanta": [
+   {
+    "id": "jgc6QAZQyzg",
+    "label": "Ultimo precedente · Atalanta – Torino 2-0, gennaio 2026",
+    "title": "ATALANTA-TORINO 2-0 | HIGHLIGHTS |De Ketelaere and Pasalic Seal Third Win in a Row | SERIE A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-10--supercoppa-femminile-roma-femminile-juventus-women": [
+   {
+    "id": "Bu59QHYNNY0",
+    "label": "Ultimo precedente · Juventus – Roma 2-5, ottobre 2026",
+    "title": "JUVENTUS 2-5 ROMA | Serie A Women 2026-27",
+    "channel": "AS Roma"
+   }
+  ],
+  "2027-01-11--serie-a-cagliari-sassuolo": [
+   {
+    "id": "0uUFGZMKvlY",
+    "label": "Ultimo precedente · Sassuolo – Cagliari 2-1, aprile 2026",
+    "title": "Second-Half Turnaround! | SASSUOLO-CAGLIARI | HIGHLIGHTS | Serie A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-11--serie-a-udinese-napoli": [
+   {
+    "id": "S6TkMIoFliY",
+    "label": "Ultimo precedente · Napoli – Udinese 1-0, maggio 2026",
+    "title": "Hojlund Seals Second Place For Napoli | NAPOLI-UDINESE | HIGHLIGHTS | Serie A 2025/26",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-12--coppa-italia-roma-verona": [
+   {
+    "id": "YKVUFlt1TZ4",
+    "label": "Ultimo precedente · Verona – Roma 0-2, maggio 2026",
+    "title": "VERONA 0-2 ROMA | SERIE A HIGHLIGHTS 2025-26",
+    "channel": "AS Roma"
+   }
+  ],
+  "2027-01-13--coppa-italia-milan-monza": [
+   {
+    "id": "peT1Y038xI4",
+    "label": "Ultimo precedente a San Siro · Milan – Monza 2-0, maggio 2025",
+    "title": "MILAN-MONZA 2-0 | HIGHLIGHTS | João Félix Free-Kick Sees Milan Finish Strong | Serie A 2024/25",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-17--serie-a-atalanta-roma": [
+   {
+    "id": "BcGJd0fz4WY",
+    "label": "Ultimo precedente · Roma – Atalanta 2-1, settembre 2026",
+    "title": "Absurd Comeback in Four Minutes! | ROMA-ATALANTA | HIGHLIGHTS | Serie A 2026/27",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-17--serie-a-cagliari-como": [
+   {
+    "id": "jx_IzHIRrps",
+    "label": "Ultimo precedente · Como – Cagliari 2-0, novembre 2026",
+    "title": "Como Back To Winning Ways | COMO-CAGLIARI | HIGHLIGHTS | Serie A 2026/27",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-17--serie-a-juventus-genoa": [
+   {
+    "id": "Goxa4KQJup4",
+    "label": "Ultimo precedente · Genoa – Juventus 2-0, ottobre 2026",
+    "title": "First Half Goals Bring Unexpected Outcome | GENOA-JUVENTUS | HIGHLIGHTS | Serie A 2026/27",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-17--serie-a-lazio-bologna": [
+   {
+    "id": "YS-YcfQ9RVA",
+    "label": "Ultimo precedente · Bologna – Lazio 0-1, agosto 2026",
+    "title": "Frattesi Opens His Account For Lazio! | BOLOGNA-LAZIO | HIGHLIGHTS | Serie A 2026/27",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-17--serie-a-lecce-udinese": [
+   {
+    "id": "g4xQSEBW6E0",
+    "label": "Ultimo precedente · Udinese – Lecce 0-3, ottobre 2026",
+    "title": "Standout Performance Earns Lecce Three Points | UDINESE-LECCE | HIGHLIGHTS | Serie A 2026/27",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-17--serie-a-milan-torino": [
+   {
+    "id": "f3DycVgFu2U",
+    "label": "Ultimo precedente · Torino – Milan 1-2, agosto 2026",
+    "title": "Second-Half Thrill! | TORINO-MILAN | HIGHLIGHTS | Serie A 2026/27",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-17--serie-a-napoli-fiorentina": [
+   {
+    "id": "fa0DH-3sg8U",
+    "label": "Ultimo precedente in A · Fiorentina – Napoli 1-1, settembre 2026",
+    "title": "Jimenez and Gilmour On Target! | FIORENTINA-NAPOLI | HIGHLIGHTS | Serie A 2026/27",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-17--serie-a-parma-inter": [
+   {
+    "id": "jEXQ-1kGhWo",
+    "label": "Ultimo precedente · Inter – Parma 3-0, ottobre 2026",
+    "title": "The Nerazzurri Keep Going Strong | INTER-PARMA | HIGHLIGHTS | Serie A 2026/27",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-17--serie-a-sassuolo-monza": [
+   {
+    "id": "INZbYj_wNKs",
+    "label": "Ultimo precedente · Monza – Sassuolo 2-1, settembre 2026",
+    "title": "Varela at the Double! | MONZA-SASSUOLO | HIGHLIGHTS | Serie A 2026/",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-17--serie-a-venezia-frosinone": [
+   {
+    "id": "dOWvWWcFvjk",
+    "label": "Ultimo precedente · Frosinone – Venezia 3-2, settembre 2026",
+    "title": "What a Game at the Stirpe! | FROSINONE-VENEZIA | HIGHLIGHTS | Serie A 2026/27",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-24--serie-a-bologna-atalanta": [
+   {
+    "id": "LYOXkS8JqM0",
+    "label": "Ultimo precedente · Atalanta – Bologna 1-0, agosto 2026",
+    "title": "Samardzic the Last-Minute Hero! | ATALANTA-BOLOGNA | HIGHLIGHTS | Serie A 2026/27",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-24--serie-a-como-napoli": [
+   {
+    "id": "gCL4nQnqr9Y",
+    "label": "Ultimo precedente · Napoli – Como 1-2, agosto 2026",
+    "title": "Entertaining First Half Rewards Como! | NAPOLI-COMO | HIGHLIGHTS | Serie A 2026/27",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-24--serie-a-fiorentina-sassuolo": [
+   {
+    "id": "uwztsWFgOXQ",
+    "label": "Ultimo precedente · Sassuolo – Fiorentina 2-4, novembre 2026",
+    "title": "Six-Goal Thriller at the Mapei! | SASSUOLO-FIORENTINA | HIGHLIGHTS | Serie A 2026/27",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-24--serie-a-frosinone-milan": [
+   {
+    "id": "88S0aBcQ0Bc",
+    "label": "Ultimo precedente · Milan – Frosinone 5-1, novembre 2026",
+    "title": "The Rossoneri Triumph At San Siro | MILAN-FROSINONE | HIGHLIGHTS | Serie A 2026/27",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-24--serie-a-genoa-parma": [
+   {
+    "id": "eDI_q4r7bpU",
+    "label": "Ultimo precedente · Parma – Genoa 2-1, settembre 2026",
+    "title": "Almqvist The Hero For Parma! | PARMA-GENOA | HIGHLIGHTS | Serie A 2026/27",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-24--serie-a-inter-venezia": [
+   {
+    "id": "h1kj0vUm9jM",
+    "label": "Ultimo precedente · Venezia – Inter 0-2, ottobre 2026",
+    "title": "Venezia Fall with Two Own Goals | VENEZIA-INTER | HIGHLIGHTS | Serie A 2026/27",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-24--serie-a-juventus-cagliari": [
+   {
+    "id": "BIxpk9MMVCg",
+    "label": "Ultimo precedente · Cagliari – Juventus 1-1, ottobre 2026",
+    "title": "Kolo Muani to the Rescue for Juve | CAGLIARI-JUVENTUS | HIGHLIGHTS | Serie A 2026/27",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-24--serie-a-lecce-torino": [
+   {
+    "id": "-COMOZxfY7U",
+    "label": "Ultimo precedente · Torino – Lecce 1-1, novembre 2026",
+    "title": "Lecce Rescue a Point With the Subs | TORINO-LECCE | HIGHLIGHTS | Serie A 2026/27",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-24--serie-a-monza-lazio": [
+   {
+    "id": "CShAJFhPMvo",
+    "label": "Ultimo precedente · Lazio – Monza 3-1, ottobre 2026",
+    "title": "Lazio Still on Top! | LAZIO-MONZA | HIGHLIGHTS | Serie A 2026/27",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-24--serie-a-roma-udinese": [
+   {
+    "id": "DFHlEsaMURE",
+    "label": "Ultimo precedente · Udinese – Roma 2-5, ottobre 2026",
+    "title": "Ghilardi Off the Mark in Roma Haul | UDINESE-ROMA | HIGHLIGHTS | Serie A 2026/27",
+    "channel": "Serie A"
+   }
+  ],
+  "2027-01-26--coppa-italia-atalanta-udinese": [
+   {
+    "id": "LC95Zw3EVdw",
+    "label": "Ultimo precedente a Bergamo · Atalanta – Udinese 2-2, marzo 2026",
+    "title": "ATALANTA-UDINESE | HIGHLIGHTS | Incredible Comeback In Bergamo! | Serie A 2025/26",
+    "channel": "Serie A"
+   }
+  ]
+ }
+}

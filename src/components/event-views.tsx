@@ -8,7 +8,7 @@ import { competitionOf, competitionShort } from "@/data/competitions";
 import { sportOf } from "@/data/sports";
 import { TEAM_BY_ID } from "@/data/entities";
 import { eventTier, isItalyNational, matchReason, type Prefs } from "@/lib/prefs";
-import { athletesOf, statusOf, timeLabel } from "@/lib/events";
+import { athletesOf, expectedEnd, statusOf, timeLabel } from "@/lib/events";
 import { dayKey, hhmm, shortDay } from "@/lib/time";
 import { flagOf } from "@/lib/flags";
 import { useViewMode } from "@/lib/view-mode";
@@ -221,11 +221,15 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
               <span className="block text-[10px] font-bold text-muted">{dayKey(new Date(e.start)).slice(0, 4)}</span>
             )}
             {e.timeTbd ? <span className="sr-only">orario da definire</span> : hhmm(e.start)}
+            <EndHint e={e} st={st} />
           </span>
         ) : e.timeTbd ? (
           <span className="text-[11px] font-bold leading-tight text-muted">da<br />definire<span className="sr-only"> l&apos;orario</span></span>
         ) : (
-          timeLabel(e, true)
+          <span className="leading-tight">
+            {timeLabel(e, true)}
+            <EndHint e={e} st={st} />
+          </span>
         )}
       </span>
       <span className="min-w-0">
@@ -428,4 +432,15 @@ export function groupByCompetition(events: SportEvent[]): SportEvent[][] {
     map.set(k, [...(map.get(k) ?? []), e]);
   }
   return [...map.values()].sort((a, b) => a[0].start.localeCompare(b[0].start));
+}
+
+/** Sotto l'orario d'inizio, piccola: quando finisce, più o meno. */
+function EndHint({ e, st }: { e: SportEvent; st: string }) {
+  const end = st === "finished" ? null : expectedEnd(e);
+  if (!end) return null;
+  return (
+    <span className="block text-[10px] font-semibold text-muted whitespace-nowrap">
+      <span aria-hidden>→ </span><span className="sr-only">fine prevista verso le </span>{end.label}
+    </span>
+  );
 }

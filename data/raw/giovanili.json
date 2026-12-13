@@ -1,941 +1,965 @@
 {
-  "generatedAt": "2026-12-12T21:00:00+01:00",
-  "notes": "VERIFICA FINALE MONDIALE U17: l'informazione dell'utente è CORRETTA. Domenica 13/12/2026 alle 17:00 italiane (19:00 locali) allo stadio Ahmad Bin Ali di Doha si gioca la finale della FIFA U-17 World Cup Qatar 2026 Italia-Spagna, in diretta su Rai 2 (fonte FIGC; la FIGC archivia la squadra sotto 'Nazionale U18' perché la stagione federale è la 2026/27, ma il torneo è il Mondiale Under 17). Cammino dell'Italia (risultati FIGC, partite fuori periodo e quindi non inserite come eventi): 20/11 Italia-Giamaica 6-0, 23/11 Italia-Costa d'Avorio 2-1, 26/11 Italia-Uzbekistan 3-1 (1ª nel Gruppo E a 9 punti), 30/11 sedicesimi Italia-Tagikistan 3-0, 3/12 ottavi Italia-Belgio 2-0, 7/12 quarti Italia-Brasile 0-0 (3-2 dcr), 10/12 semifinale Italia-Francia 3-0 (Croci, Landi 2). Finale 3° posto Senegal-Francia 13/12 ore 13:30 (TV non indicata). Altre lacune e scelte: Under 21 qualificata direttamente all'Europeo 2027 (Albania-Serbia), canale TV non ancora comunicato; inserita la finale del 3/7 con italians=false perché le finaliste non sono note (quarti 26-27/6 e semifinali 30/6 non inseriti per accoppiamenti ignoti). Under 20: NON qualificata al Mondiale U20 2027 (eliminata ai rigori dalla Danimarca nel playoff dell'8/7/2026); nessuna gara U20 Elite League 2027 pubblicata. Under 19 e Under 17: inserite le fasi decisive di marzo 2027 (orari e stadi da definire) e i primi turni del ciclo 2027-28 (giugno e novembre 2027); l'abbinamento casa/trasferta riflette la scrittura FIGC 'ITALIA-avversaria' in campo neutro/estero. Fasi finali Europeo U19 (Cechia, 18/6-1/7/2027), Europeo U17 (Lettonia, 24/5-6/6/2027) e Mondiale U17 2027 (Qatar) non inserite perché l'Italia non è ancora qualificata. Femminili: U19 e U17 qualificate al Round 2 (primavera 2027) ma sorteggio/calendario non reperito; fasi finali 2027 in Ungheria (U19) e Finlandia (U17). Under 16: amichevoli in Portogallo il 16 e 18/12 'alle 12' senza fuso indicato (time=null). Rugby: del Sei Nazioni U20 2027 è verificata solo la 1ª giornata Scozia-Italia (ven. 5/2/2027); le altre giornate fino al 12/3 non sono state pubblicate in forma verificabile; Mondiale U20 2027 non reperito. Basket: Italia qualificata al Mondiale U19 2027 (26/6-4/7, sede non indicata sulla pagina FIBA); Europei U18/U20 2027 e Mondiale U19 femminile non reperiti. Sci: Mondiali juniores alpino (Lake Placid 2-12/3) e fondo juniores/U23 (Otepää 19-24/1) inseriti come inizio/fine con italians=true (partecipazione azzurra abituale, convocati non ancora noti). Atletica: inserite le quattro gare U20/U23 degli Europei di cross di Belgrado del 13/12 con convocati FIDAL; Europei U20/U23 2027 non reperiti. Volley (Mondiali U19/U21 2027), pallanuoto giovanile e nuoto juniores: nessun dato verificato reperito. Nota operativa: il budget di ricerche web della sessione era esaurito; i dati sono stati verificati aprendo direttamente le pagine ufficiali (FIGC, FIBA, FIS, Six Nations, FIDAL).",
-  "newCompetitions": [
+ "generatedAt": "2026-12-12T21:00:00+01:00",
+ "notes": "VERIFICA FINALE MONDIALE U17: l'informazione dell'utente è CORRETTA. Domenica 13/12/2026 alle 17:00 italiane (19:00 locali) allo stadio Ahmad Bin Ali di Doha si gioca la finale della FIFA U-17 World Cup Qatar 2026 Italia-Spagna, in diretta su Rai 2 (fonte FIGC; la FIGC archivia la squadra sotto 'Nazionale U18' perché la stagione federale è la 2026/27, ma il torneo è il Mondiale Under 17). Cammino dell'Italia (risultati FIGC, partite fuori periodo e quindi non inserite come eventi): 20/11 Italia-Giamaica 6-0, 23/11 Italia-Costa d'Avorio 2-1, 26/11 Italia-Uzbekistan 3-1 (1ª nel Gruppo E a 9 punti), 30/11 sedicesimi Italia-Tagikistan 3-0, 3/12 ottavi Italia-Belgio 2-0, 7/12 quarti Italia-Brasile 0-0 (3-2 dcr), 10/12 semifinale Italia-Francia 3-0 (Croci, Landi 2). Finale 3° posto Senegal-Francia 13/12 ore 13:30 (TV non indicata). Altre lacune e scelte: Under 21 qualificata direttamente all'Europeo 2027 (Albania-Serbia), canale TV non ancora comunicato; inserita la finale del 3/7 con italians=false perché le finaliste non sono note (quarti 26-27/6 e semifinali 30/6 non inseriti per accoppiamenti ignoti). Under 20: NON qualificata al Mondiale U20 2027 (eliminata ai rigori dalla Danimarca nel playoff dell'8/7/2026); nessuna gara U20 Elite League 2027 pubblicata. Under 19 e Under 17: inserite le fasi decisive di marzo 2027 (orari e stadi da definire) e i primi turni del ciclo 2027-28 (giugno e novembre 2027); l'abbinamento casa/trasferta riflette la scrittura FIGC 'ITALIA-avversaria' in campo neutro/estero. Fasi finali Europeo U19 (Cechia, 18/6-1/7/2027), Europeo U17 (Lettonia, 24/5-6/6/2027) e Mondiale U17 2027 (Qatar) non inserite perché l'Italia non è ancora qualificata. Femminili: U19 e U17 qualificate al Round 2 (primavera 2027) ma sorteggio/calendario non reperito; fasi finali 2027 in Ungheria (U19) e Finlandia (U17). Under 16: amichevoli in Portogallo il 16 e 18/12 'alle 12' senza fuso indicato (time=null). Rugby: del Sei Nazioni U20 2027 è verificata solo la 1ª giornata Scozia-Italia (ven. 5/2/2027); le altre giornate fino al 12/3 non sono state pubblicate in forma verificabile; Mondiale U20 2027 non reperito. Basket: Italia qualificata al Mondiale U19 2027 (26/6-4/7, sede non indicata sulla pagina FIBA); Europei U18/U20 2027 e Mondiale U19 femminile non reperiti. Sci: Mondiali juniores alpino (Lake Placid 2-12/3) e fondo juniores/U23 (Otepää 19-24/1) inseriti come inizio/fine con italians=true (partecipazione azzurra abituale, convocati non ancora noti). Atletica: inserite le quattro gare U20/U23 degli Europei di cross di Belgrado del 13/12 con convocati FIDAL; Europei U20/U23 2027 non reperiti. Volley (Mondiali U19/U21 2027), pallanuoto giovanile e nuoto juniores: nessun dato verificato reperito. Nota operativa: il budget di ricerche web della sessione era esaurito; i dati sono stati verificati aprendo direttamente le pagine ufficiali (FIGC, FIBA, FIS, Six Nations, FIDAL).",
+ "newCompetitions": [
+  {
+   "id": "mondiale-u17-calcio",
+   "name": "Mondiale Under 17 (FIFA U-17 World Cup)",
+   "sportId": "calcio",
+   "tier": 2
+  },
+  {
+   "id": "europeo-u21-calcio",
+   "name": "Europeo Under 21 · fase finale",
+   "sportId": "calcio",
+   "tier": 2
+  },
+  {
+   "id": "qualificazioni-europeo-u19-calcio",
+   "name": "Europeo Under 19 · qualificazioni",
+   "sportId": "calcio",
+   "tier": 1
+  },
+  {
+   "id": "qualificazioni-europeo-u17-calcio",
+   "name": "Europeo Under 17 · qualificazioni",
+   "sportId": "calcio",
+   "tier": 1
+  },
+  {
+   "id": "amichevoli-giovanili-calcio",
+   "name": "Nazionali giovanili · amichevoli",
+   "sportId": "calcio",
+   "tier": 1
+  },
+  {
+   "id": "sei-nazioni-u20",
+   "name": "Sei Nazioni Under 20",
+   "sportId": "rugby",
+   "tier": 1
+  },
+  {
+   "id": "mondiale-u19-basket",
+   "name": "Mondiale Under 19 di basket",
+   "sportId": "basket",
+   "tier": 2
+  },
+  {
+   "id": "mondiali-juniores-sci",
+   "name": "Mondiali juniores di sci alpino",
+   "sportId": "sci-alpino",
+   "tier": 2
+  },
+  {
+   "id": "mondiali-juniores-fondo",
+   "name": "Mondiali juniores e U23 di sci di fondo",
+   "sportId": "sci-fondo",
+   "tier": 2
+  }
+ ],
+ "events": [
+  {
+   "sportId": "atletica",
+   "competitionId": "cross-europei",
+   "date": "2026-12-13",
+   "time": "10:00",
+   "title": "Europei di cross – U20 donne",
+   "home": null,
+   "away": null,
+   "phase": "Belgrado",
+   "venue": "Parco Ušće, Belgrado (Serbia)",
+   "athletes": [
+    "Sofia Ferrari",
+    "Martina Ghisalberti",
+    "Sofia Isaurico",
+    "Yasmine Lazouzi",
+    "Mimosa Miari Fulcis",
+    "Isotta Paiotti"
+   ],
+   "italians": true,
+   "italyNational": true,
+   "tier": 2,
+   "tv": [
     {
-      "id": "mondiale-u17-calcio",
-      "name": "Mondiale Under 17 (FIFA U-17 World Cup)",
-      "sportId": "calcio",
-      "tier": 2
+     "name": "Rai Sport",
+     "free": true
     },
     {
-      "id": "europeo-u21-calcio",
-      "name": "Europeo Under 21 · fase finale",
-      "sportId": "calcio",
-      "tier": 2
-    },
-    {
-      "id": "qualificazioni-europeo-u19-calcio",
-      "name": "Europeo Under 19 · qualificazioni",
-      "sportId": "calcio",
-      "tier": 1
-    },
-    {
-      "id": "qualificazioni-europeo-u17-calcio",
-      "name": "Europeo Under 17 · qualificazioni",
-      "sportId": "calcio",
-      "tier": 1
-    },
-    {
-      "id": "amichevoli-giovanili-calcio",
-      "name": "Nazionali giovanili · amichevoli",
-      "sportId": "calcio",
-      "tier": 1
-    },
-    {
-      "id": "sei-nazioni-u20",
-      "name": "Sei Nazioni Under 20",
-      "sportId": "rugby",
-      "tier": 1
-    },
-    {
-      "id": "mondiale-u19-basket",
-      "name": "Mondiale Under 19 di basket",
-      "sportId": "basket",
-      "tier": 2
-    },
-    {
-      "id": "mondiali-juniores-sci",
-      "name": "Mondiali juniores di sci alpino",
-      "sportId": "sci-alpino",
-      "tier": 2
-    },
-    {
-      "id": "mondiali-juniores-fondo",
-      "name": "Mondiali juniores e U23 di sci di fondo",
-      "sportId": "sci-fondo",
-      "tier": 2
+     "name": "RaiPlay",
+     "free": true
     }
-  ],
-  "events": [
+   ],
+   "description": "Gara giovanile sui 5 km agli Europei di corsa campestre di Belgrado, con titolo individuale e classifica a squadre; l'Italia schiera sei atleti. Diretta streaming gratuita su Eurovision Sport (TV italiana non confermata).",
+   "sources": [
     {
-      "sportId": "atletica",
-      "competitionId": "cross-europei",
-      "date": "2026-12-13",
-      "time": "10:00",
-      "title": "Europei di cross – U20 donne",
-      "home": null,
-      "away": null,
-      "phase": "Belgrado",
-      "venue": "Parco Ušće, Belgrado (Serbia)",
-      "athletes": [
-        "Sofia Ferrari",
-        "Martina Ghisalberti",
-        "Sofia Isaurico",
-        "Yasmine Lazouzi",
-        "Mimosa Miari Fulcis",
-        "Isotta Paiotti"
-      ],
-      "italians": true,
-      "italyNational": true,
-      "tier": 2,
-      "tv": [
-        {
-          "name": "Rai Sport",
-          "free": true
-        },
-        {
-          "name": "RaiPlay",
-          "free": true
-        }
-      ],
-      "description": "Gara giovanile sui 5 km agli Europei di corsa campestre di Belgrado, con titolo individuale e classifica a squadre; l'Italia schiera sei atleti. Diretta streaming gratuita su Eurovision Sport (TV italiana non confermata).",
-      "sources": [
-        {
-          "label": "FIDAL – team guide Belgrado 2026",
-          "url": "https://www.fidal.it/upload/files/MEDIA/Italia_Belgrado2026.pdf"
-        },
-        {
-          "label": "Stadion Actu – programma Europei cross Belgrado",
-          "url": "https://stadion-actu.fr/championnats-deurope-de-cross-country-2026-ou-regarder-les-courses-en-direct-a-belgrade/"
-        },
-        {
-          "label": "OA Sport – Europei di cross 2026: orari e tv",
-          "url": "https://www.oasport.it/2026/12/calendario-europei-atletica-cross-2026-programma-orari-tv-streaming/"
-        }
-      ],
-      "result": null
+     "label": "FIDAL – team guide Belgrado 2026",
+     "url": "https://www.fidal.it/upload/files/MEDIA/Italia_Belgrado2026.pdf"
     },
     {
-      "sportId": "atletica",
-      "competitionId": "cross-europei",
-      "date": "2026-12-13",
-      "time": "10:29",
-      "title": "Europei di cross – U20 uomini",
-      "home": null,
-      "away": null,
-      "phase": "Belgrado",
-      "venue": "Parco Ušće, Belgrado (Serbia)",
-      "athletes": [
-        "Vittore Simone Borromini",
-        "Thomas Colombo",
-        "Omar Fiki",
-        "Federico Giardiello",
-        "Luca Milanesi",
-        "Nicholas Odorizzi"
-      ],
-      "italians": true,
-      "italyNational": true,
-      "tier": 2,
-      "tv": [
-        {
-          "name": "Rai Sport",
-          "free": true
-        },
-        {
-          "name": "RaiPlay",
-          "free": true
-        }
-      ],
-      "description": "Gara giovanile sui 5 km agli Europei di corsa campestre di Belgrado, con titolo individuale e classifica a squadre; l'Italia schiera sei atleti. Diretta streaming gratuita su Eurovision Sport (TV italiana non confermata).",
-      "sources": [
-        {
-          "label": "FIDAL – team guide Belgrado 2026",
-          "url": "https://www.fidal.it/upload/files/MEDIA/Italia_Belgrado2026.pdf"
-        },
-        {
-          "label": "Stadion Actu – programma Europei cross Belgrado",
-          "url": "https://stadion-actu.fr/championnats-deurope-de-cross-country-2026-ou-regarder-les-courses-en-direct-a-belgrade/"
-        },
-        {
-          "label": "OA Sport – Europei di cross 2026: orari e tv",
-          "url": "https://www.oasport.it/2026/12/calendario-europei-atletica-cross-2026-programma-orari-tv-streaming/"
-        }
-      ],
-      "result": null
+     "label": "Stadion Actu – programma Europei cross Belgrado",
+     "url": "https://stadion-actu.fr/championnats-deurope-de-cross-country-2026-ou-regarder-les-courses-en-direct-a-belgrade/"
     },
     {
-      "sportId": "atletica",
-      "competitionId": "cross-europei",
-      "date": "2026-12-13",
-      "time": "11:29",
-      "title": "Europei di cross – U23 donne",
-      "home": null,
-      "away": null,
-      "phase": "Belgrado",
-      "venue": "Parco Ušće, Belgrado (Serbia)",
-      "athletes": [
-        "Lucia Arnoldo",
-        "Carolina Fraquelli",
-        "Chiara Munaretto",
-        "Elena Ribigini",
-        "Laura Ribigini",
-        "Adele Roatta"
-      ],
-      "italians": true,
-      "italyNational": true,
-      "tier": 2,
-      "tv": [
-        {
-          "name": "Rai Sport",
-          "free": true
-        },
-        {
-          "name": "RaiPlay",
-          "free": true
-        }
-      ],
-      "description": "Gara giovanile sui 6,5 km agli Europei di corsa campestre di Belgrado, con titolo individuale e classifica a squadre; l'Italia schiera sei atleti. Diretta streaming gratuita su Eurovision Sport (TV italiana non confermata).",
-      "sources": [
-        {
-          "label": "FIDAL – team guide Belgrado 2026",
-          "url": "https://www.fidal.it/upload/files/MEDIA/Italia_Belgrado2026.pdf"
-        },
-        {
-          "label": "Stadion Actu – programma Europei cross Belgrado",
-          "url": "https://stadion-actu.fr/championnats-deurope-de-cross-country-2026-ou-regarder-les-courses-en-direct-a-belgrade/"
-        },
-        {
-          "label": "OA Sport – Europei di cross 2026: orari e tv",
-          "url": "https://www.oasport.it/2026/12/calendario-europei-atletica-cross-2026-programma-orari-tv-streaming/"
-        }
-      ],
-      "result": null
+     "label": "OA Sport – Europei di cross 2026: orari e tv",
+     "url": "https://www.oasport.it/2026/12/calendario-europei-atletica-cross-2026-programma-orari-tv-streaming/"
     },
     {
-      "sportId": "atletica",
-      "competitionId": "cross-europei",
-      "date": "2026-12-13",
-      "time": "12:04",
-      "title": "Europei di cross – U23 uomini",
-      "home": null,
-      "away": null,
-      "phase": "Belgrado",
-      "venue": "Parco Ušće, Belgrado (Serbia)",
-      "athletes": [
-        "Abrham Angino Carson Gotti Asado",
-        "Mauro Dallapiccola",
-        "Amorin Gerbeti",
-        "Francesco Mazza",
-        "Francesco Ropelato",
-        "Luigi Alessio Turrin"
-      ],
-      "italians": true,
-      "italyNational": true,
-      "tier": 2,
-      "tv": [
-        {
-          "name": "Rai Sport",
-          "free": true
-        },
-        {
-          "name": "RaiPlay",
-          "free": true
-        }
-      ],
-      "description": "Gara giovanile sui 6,5 km agli Europei di corsa campestre di Belgrado, con titolo individuale e classifica a squadre; l'Italia schiera sei atleti. Diretta streaming gratuita su Eurovision Sport (TV italiana non confermata).",
-      "sources": [
-        {
-          "label": "FIDAL – team guide Belgrado 2026",
-          "url": "https://www.fidal.it/upload/files/MEDIA/Italia_Belgrado2026.pdf"
-        },
-        {
-          "label": "Stadion Actu – programma Europei cross Belgrado",
-          "url": "https://stadion-actu.fr/championnats-deurope-de-cross-country-2026-ou-regarder-les-courses-en-direct-a-belgrade/"
-        },
-        {
-          "label": "OA Sport – Europei di cross 2026: orari e tv",
-          "url": "https://www.oasport.it/2026/12/calendario-europei-atletica-cross-2026-programma-orari-tv-streaming/"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "calcio",
-      "competitionId": "mondiale-u17-calcio",
-      "date": "2026-12-13",
-      "time": "13:30",
-      "title": "Senegal U17 – Francia U17",
-      "home": "Senegal U17",
-      "away": "Francia U17",
-      "phase": "Finale 3° posto",
-      "venue": "Campo 2, Aspire Zone, Doha (Qatar)",
-      "athletes": [],
-      "italians": false,
-      "italyNational": false,
-      "tier": 2,
-      "tv": [],
-      "description": "Finale per il terzo posto del Mondiale Under 17 tra le due semifinaliste sconfitte: la Francia battuta 3-0 dall'Italia e il Senegal eliminato ai rigori dalla Spagna.",
-      "sources": [
-        {
-          "label": "FIGC – Italia a caccia della storia contro la Spagna (presentazione finale)",
-          "url": "https://www.figc.it/it/nazionali/news/italia-a-caccia-della-storia-contro-la-spagna-franceschini-vogliamo-essere-protagonisti-kks5ecs1"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "calcio",
-      "competitionId": "mondiale-u17-calcio",
-      "date": "2026-12-13",
-      "time": "17:00",
-      "title": "Italia U17 – Spagna U17",
-      "home": "Italia U17",
-      "away": "Spagna U17",
-      "phase": "Finale",
-      "venue": "Stadio Ahmad Bin Ali, Doha (Qatar)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": true,
-      "tier": 2,
-      "tv": [
-        {
-          "name": "Rai 2",
-          "free": true
-        }
-      ],
-      "description": "Finale della FIFA U-17 World Cup Qatar 2026: per l'Italia di Daniele Franceschini, campione d'Europa in carica, è la prima finale mondiale di categoria della sua storia. Gli Azzurrini hanno vinto il Gruppo E a punteggio pieno ed eliminato Tagikistan, Belgio, Brasile (ai rigori) e Francia (3-0).",
-      "sources": [
-        {
-          "label": "FIGC – Italia a caccia della storia contro la Spagna (presentazione finale)",
-          "url": "https://www.figc.it/it/nazionali/news/italia-a-caccia-della-storia-contro-la-spagna-franceschini-vogliamo-essere-protagonisti-kks5ecs1"
-        },
-        {
-          "label": "FIGC – 3-0 alla Francia e finale mondiale",
-          "url": "https://www.figc.it/it/nazionali/news/azzurrini-epici-sotto-gli-occhi-del-ct-roberto-mancini-3-0-alla-francia-e-prima-finale-mondiale-vt7aiz2i"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "calcio",
-      "competitionId": "amichevoli-giovanili-calcio",
-      "date": "2026-12-16",
-      "time": null,
-      "title": "Portogallo U16 – Italia U16",
-      "home": "Portogallo U16",
-      "away": "Italia U16",
-      "phase": "Amichevole",
-      "venue": "Stadio Domingos Carrilho Patalino, Elvas (Portogallo)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": true,
-      "tier": null,
-      "tv": [],
-      "description": "Doppio test match in Portogallo per l'Under 16 del nuovo tecnico Giovanni Costantino. La FIGC indica il calcio d'inizio alle 12 senza specificare il fuso orario.",
-      "sources": [
-        {
-          "label": "FIGC – Doppio test con il Portogallo, i convocati U16",
-          "url": "https://www.figc.it/it/nazionali/news/doppia-test-match-con-il-portogallo-il-16-e-18-dicembre-i-convocati-di-giovanni-costantino-kp7d7ovj"
-        }
-      ],
-      "result": null,
-      "timeTbd": true
-    },
-    {
-      "sportId": "calcio",
-      "competitionId": "amichevoli-giovanili-calcio",
-      "date": "2026-12-18",
-      "time": null,
-      "title": "Portogallo U16 – Italia U16",
-      "home": "Portogallo U16",
-      "away": "Italia U16",
-      "phase": "Amichevole",
-      "venue": "Stadio Capitão César Correia, Campo Maior (Portogallo)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": true,
-      "tier": null,
-      "tv": [],
-      "description": "Doppio test match in Portogallo per l'Under 16 del nuovo tecnico Giovanni Costantino. La FIGC indica il calcio d'inizio alle 12 senza specificare il fuso orario.",
-      "sources": [
-        {
-          "label": "FIGC – Doppio test con il Portogallo, i convocati U16",
-          "url": "https://www.figc.it/it/nazionali/news/doppia-test-match-con-il-portogallo-il-16-e-18-dicembre-i-convocati-di-giovanni-costantino-kp7d7ovj"
-        }
-      ],
-      "result": null,
-      "timeTbd": true
-    },
-    {
-      "sportId": "sci-fondo",
-      "competitionId": "mondiali-juniores-fondo",
-      "date": "2027-01-19",
-      "time": null,
-      "title": "Mondiali juniores e U23 di sci di fondo – al via",
-      "home": null,
-      "away": null,
-      "phase": "Otepää (Estonia)",
-      "venue": "Otepää (Estonia)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": true,
-      "tier": 2,
-      "tv": [],
-      "description": "Al via a Otepää i Mondiali juniores e Under 23 di sci di fondo (19-24 gennaio) con sprint, individuali, mass start e gare a squadre.",
-      "sources": [
-        {
-          "label": "FIS – calendario sci di fondo 2027 (Mondiali juniores e U23)",
-          "url": "https://www.fis-ski.com/DB/cross-country/calendar-results.html?sectorcode=CC&seasoncode=2027&categorycode=WJC"
-        }
-      ],
-      "result": null,
-      "timeTbd": true
-    },
-    {
-      "sportId": "sci-fondo",
-      "competitionId": "mondiali-juniores-fondo",
-      "date": "2027-01-24",
-      "time": null,
-      "title": "Mondiali juniores e U23 di sci di fondo – ultima giornata",
-      "home": null,
-      "away": null,
-      "phase": "Otepää (Estonia)",
-      "venue": "Otepää (Estonia)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": true,
-      "tier": 2,
-      "tv": [],
-      "description": "Giornata conclusiva dei Mondiali juniores e Under 23 di sci di fondo a Otepää.",
-      "sources": [
-        {
-          "label": "FIS – calendario sci di fondo 2027 (Mondiali juniores e U23)",
-          "url": "https://www.fis-ski.com/DB/cross-country/calendar-results.html?sectorcode=CC&seasoncode=2027&categorycode=WJC"
-        }
-      ],
-      "result": null,
-      "timeTbd": true
-    },
-    {
-      "sportId": "rugby",
-      "competitionId": "sei-nazioni-u20",
-      "date": "2027-02-05",
-      "time": null,
-      "title": "Scozia U20 – Italia U20",
-      "home": "Scozia U20",
-      "away": "Italia U20",
-      "phase": "1ª giornata",
-      "venue": null,
-      "athletes": [],
-      "italians": true,
-      "italyNational": true,
-      "tier": null,
-      "tv": [],
-      "description": "Esordio dell'Italia Under 20 nel Sei Nazioni di categoria 2027, in Scozia nel venerdì sera della prima giornata; il torneo si chiude venerdì 12 marzo.",
-      "sources": [
-        {
-          "label": "Six Nations Rugby – U20 Six Nations returns in 2027",
-          "url": "https://www.sixnationsrugby.com/en/news/1209968/future-stars-set-for-spotlight-as-u20-six-nations-returns-in-2027"
-        }
-      ],
-      "result": null,
-      "timeTbd": true
-    },
-    {
-      "sportId": "sci-alpino",
-      "competitionId": "mondiali-juniores-sci",
-      "date": "2027-03-02",
-      "time": null,
-      "title": "Mondiali juniores di sci alpino – al via",
-      "home": null,
-      "away": null,
-      "phase": "Lake Placid (USA)",
-      "venue": "Whiteface Mountain, Lake Placid (USA)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": true,
-      "tier": 2,
-      "tv": [],
-      "description": "Si aprono i Mondiali juniores di sci alpino a Lake Placid (2-12 marzo): in programma discesa, superG, combinata a squadre, gigante, slalom e parallelo a squadre, maschili e femminili.",
-      "sources": [
-        {
-          "label": "FIS – calendario sci alpino 2027 (Mondiali juniores)",
-          "url": "https://www.fis-ski.com/DB/alpine-skiing/calendar-results.html?sectorcode=AL&seasoncode=2027&categorycode=WJC"
-        }
-      ],
-      "result": null,
-      "timeTbd": true
-    },
-    {
-      "sportId": "sci-alpino",
-      "competitionId": "mondiali-juniores-sci",
-      "date": "2027-03-12",
-      "time": null,
-      "title": "Mondiali juniores di sci alpino – ultima giornata",
-      "home": null,
-      "away": null,
-      "phase": "Lake Placid (USA)",
-      "venue": "Whiteface Mountain, Lake Placid (USA)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": true,
-      "tier": 2,
-      "tv": [],
-      "description": "Giornata conclusiva dei Mondiali juniores di sci alpino di Lake Placid.",
-      "sources": [
-        {
-          "label": "FIS – calendario sci alpino 2027 (Mondiali juniores)",
-          "url": "https://www.fis-ski.com/DB/alpine-skiing/calendar-results.html?sectorcode=AL&seasoncode=2027&categorycode=WJC"
-        }
-      ],
-      "result": null,
-      "timeTbd": true
-    },
-    {
-      "sportId": "calcio",
-      "competitionId": "qualificazioni-europeo-u19-calcio",
-      "date": "2027-03-24",
-      "time": null,
-      "title": "Italia U19 – Paesi Bassi U19",
-      "home": "Italia U19",
-      "away": "Paesi Bassi U19",
-      "phase": "Round 3, Gruppo A7 – 1ª giornata",
-      "venue": "Paesi Bassi (sede da definire)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": true,
-      "tier": null,
-      "tv": [],
-      "description": "Fase decisiva (Round 3, Gruppo A7) delle qualificazioni all'Europeo Under 19 2027, in programma in Cechia dal 18 giugno al 1° luglio: solo la vincitrice del girone accede alla fase finale.",
-      "sources": [
-        {
-          "label": "FIGC – Sorteggi fasi decisive U19 e U17 (10/12/2026)",
-          "url": "https://www.figc.it/it/nazionali/news/qualificazioni-europee-sorteggiati-i-gironi-delle-fasi-decisive-under-19-con-inghilterra-paesi-bassi-e-danimarca-under-17-con-svizzera-bosnia-e-polonia-gb1o0asu"
-        }
-      ],
-      "result": null,
-      "timeTbd": true
-    },
-    {
-      "sportId": "calcio",
-      "competitionId": "qualificazioni-europeo-u17-calcio",
-      "date": "2027-03-24",
-      "time": null,
-      "title": "Italia U17 – Polonia U17",
-      "home": "Italia U17",
-      "away": "Polonia U17",
-      "phase": "Round 2, Gruppo A6 – 1ª giornata",
-      "venue": "Italia (sede da definire)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": true,
-      "tier": null,
-      "tv": [],
-      "description": "Fase decisiva (Round 2, Gruppo A6) delle qualificazioni all'Europeo Under 17 2027 (Lettonia, 24 maggio-6 giugno), giocata in Italia: la prima del girone va alla fase finale; le prime e le quattro migliori seconde staccano anche il pass per il Mondiale Under 17 2027 in Qatar.",
-      "sources": [
-        {
-          "label": "FIGC – Sorteggi fasi decisive U19 e U17 (10/12/2026)",
-          "url": "https://www.figc.it/it/nazionali/news/qualificazioni-europee-sorteggiati-i-gironi-delle-fasi-decisive-under-19-con-inghilterra-paesi-bassi-e-danimarca-under-17-con-svizzera-bosnia-e-polonia-gb1o0asu"
-        }
-      ],
-      "result": null,
-      "timeTbd": true
-    },
-    {
-      "sportId": "calcio",
-      "competitionId": "qualificazioni-europeo-u19-calcio",
-      "date": "2027-03-27",
-      "time": null,
-      "title": "Italia U19 – Danimarca U19",
-      "home": "Italia U19",
-      "away": "Danimarca U19",
-      "phase": "Round 3, Gruppo A7 – 2ª giornata",
-      "venue": "Paesi Bassi (sede da definire)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": true,
-      "tier": null,
-      "tv": [],
-      "description": "Fase decisiva (Round 3, Gruppo A7) delle qualificazioni all'Europeo Under 19 2027, in programma in Cechia dal 18 giugno al 1° luglio: solo la vincitrice del girone accede alla fase finale.",
-      "sources": [
-        {
-          "label": "FIGC – Sorteggi fasi decisive U19 e U17 (10/12/2026)",
-          "url": "https://www.figc.it/it/nazionali/news/qualificazioni-europee-sorteggiati-i-gironi-delle-fasi-decisive-under-19-con-inghilterra-paesi-bassi-e-danimarca-under-17-con-svizzera-bosnia-e-polonia-gb1o0asu"
-        }
-      ],
-      "result": null,
-      "timeTbd": true
-    },
-    {
-      "sportId": "calcio",
-      "competitionId": "qualificazioni-europeo-u17-calcio",
-      "date": "2027-03-27",
-      "time": null,
-      "title": "Italia U17 – Bosnia ed Erzegovina U17",
-      "home": "Italia U17",
-      "away": "Bosnia ed Erzegovina U17",
-      "phase": "Round 2, Gruppo A6 – 2ª giornata",
-      "venue": "Italia (sede da definire)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": true,
-      "tier": null,
-      "tv": [],
-      "description": "Fase decisiva (Round 2, Gruppo A6) delle qualificazioni all'Europeo Under 17 2027 (Lettonia, 24 maggio-6 giugno), giocata in Italia: la prima del girone va alla fase finale; le prime e le quattro migliori seconde staccano anche il pass per il Mondiale Under 17 2027 in Qatar.",
-      "sources": [
-        {
-          "label": "FIGC – Sorteggi fasi decisive U19 e U17 (10/12/2026)",
-          "url": "https://www.figc.it/it/nazionali/news/qualificazioni-europee-sorteggiati-i-gironi-delle-fasi-decisive-under-19-con-inghilterra-paesi-bassi-e-danimarca-under-17-con-svizzera-bosnia-e-polonia-gb1o0asu"
-        }
-      ],
-      "result": null,
-      "timeTbd": true
-    },
-    {
-      "sportId": "calcio",
-      "competitionId": "qualificazioni-europeo-u19-calcio",
-      "date": "2027-03-30",
-      "time": null,
-      "title": "Italia U19 – Inghilterra U19",
-      "home": "Italia U19",
-      "away": "Inghilterra U19",
-      "phase": "Round 3, Gruppo A7 – 3ª giornata",
-      "venue": "Paesi Bassi (sede da definire)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": true,
-      "tier": null,
-      "tv": [],
-      "description": "Fase decisiva (Round 3, Gruppo A7) delle qualificazioni all'Europeo Under 19 2027, in programma in Cechia dal 18 giugno al 1° luglio: solo la vincitrice del girone accede alla fase finale.",
-      "sources": [
-        {
-          "label": "FIGC – Sorteggi fasi decisive U19 e U17 (10/12/2026)",
-          "url": "https://www.figc.it/it/nazionali/news/qualificazioni-europee-sorteggiati-i-gironi-delle-fasi-decisive-under-19-con-inghilterra-paesi-bassi-e-danimarca-under-17-con-svizzera-bosnia-e-polonia-gb1o0asu"
-        }
-      ],
-      "result": null,
-      "timeTbd": true
-    },
-    {
-      "sportId": "calcio",
-      "competitionId": "qualificazioni-europeo-u17-calcio",
-      "date": "2027-03-30",
-      "time": null,
-      "title": "Italia U17 – Svizzera U17",
-      "home": "Italia U17",
-      "away": "Svizzera U17",
-      "phase": "Round 2, Gruppo A6 – 3ª giornata",
-      "venue": "Italia (sede da definire)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": true,
-      "tier": null,
-      "tv": [],
-      "description": "Fase decisiva (Round 2, Gruppo A6) delle qualificazioni all'Europeo Under 17 2027 (Lettonia, 24 maggio-6 giugno), giocata in Italia: la prima del girone va alla fase finale; le prime e le quattro migliori seconde staccano anche il pass per il Mondiale Under 17 2027 in Qatar.",
-      "sources": [
-        {
-          "label": "FIGC – Sorteggi fasi decisive U19 e U17 (10/12/2026)",
-          "url": "https://www.figc.it/it/nazionali/news/qualificazioni-europee-sorteggiati-i-gironi-delle-fasi-decisive-under-19-con-inghilterra-paesi-bassi-e-danimarca-under-17-con-svizzera-bosnia-e-polonia-gb1o0asu"
-        }
-      ],
-      "result": null,
-      "timeTbd": true
-    },
-    {
-      "sportId": "calcio",
-      "competitionId": "qualificazioni-europeo-u19-calcio",
-      "date": "2027-06-09",
-      "time": null,
-      "title": "Italia U19 – Georgia U19",
-      "home": "Italia U19",
-      "away": "Georgia U19",
-      "phase": "Round 1 qualificazioni 2027-28, Gruppo A2 – 1ª giornata",
-      "venue": "Georgia (sede da definire)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": true,
-      "tier": null,
-      "tv": [],
-      "description": "Primo turno del ciclo di qualificazione 2027-28 all'Europeo Under 19, con gare in Georgia (girone con Scozia, Islanda e Georgia). Abbinamento come indicato dalla FIGC.",
-      "sources": [
-        {
-          "label": "FIGC – Sorteggi fasi decisive U19 e U17 (10/12/2026)",
-          "url": "https://www.figc.it/it/nazionali/news/qualificazioni-europee-sorteggiati-i-gironi-delle-fasi-decisive-under-19-con-inghilterra-paesi-bassi-e-danimarca-under-17-con-svizzera-bosnia-e-polonia-gb1o0asu"
-        }
-      ],
-      "result": null,
-      "timeTbd": true
-    },
-    {
-      "sportId": "calcio",
-      "competitionId": "qualificazioni-europeo-u19-calcio",
-      "date": "2027-06-12",
-      "time": null,
-      "title": "Italia U19 – Islanda U19",
-      "home": "Italia U19",
-      "away": "Islanda U19",
-      "phase": "Round 1 qualificazioni 2027-28, Gruppo A2 – 2ª giornata",
-      "venue": "Georgia (sede da definire)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": true,
-      "tier": null,
-      "tv": [],
-      "description": "Primo turno del ciclo di qualificazione 2027-28 all'Europeo Under 19, con gare in Georgia (girone con Scozia, Islanda e Georgia). Abbinamento come indicato dalla FIGC.",
-      "sources": [
-        {
-          "label": "FIGC – Sorteggi fasi decisive U19 e U17 (10/12/2026)",
-          "url": "https://www.figc.it/it/nazionali/news/qualificazioni-europee-sorteggiati-i-gironi-delle-fasi-decisive-under-19-con-inghilterra-paesi-bassi-e-danimarca-under-17-con-svizzera-bosnia-e-polonia-gb1o0asu"
-        }
-      ],
-      "result": null,
-      "timeTbd": true
-    },
-    {
-      "sportId": "calcio",
-      "competitionId": "qualificazioni-europeo-u19-calcio",
-      "date": "2027-06-15",
-      "time": null,
-      "title": "Italia U19 – Scozia U19",
-      "home": "Italia U19",
-      "away": "Scozia U19",
-      "phase": "Round 1 qualificazioni 2027-28, Gruppo A2 – 3ª giornata",
-      "venue": "Georgia (sede da definire)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": true,
-      "tier": null,
-      "tv": [],
-      "description": "Primo turno del ciclo di qualificazione 2027-28 all'Europeo Under 19, con gare in Georgia (girone con Scozia, Islanda e Georgia). Abbinamento come indicato dalla FIGC.",
-      "sources": [
-        {
-          "label": "FIGC – Sorteggi fasi decisive U19 e U17 (10/12/2026)",
-          "url": "https://www.figc.it/it/nazionali/news/qualificazioni-europee-sorteggiati-i-gironi-delle-fasi-decisive-under-19-con-inghilterra-paesi-bassi-e-danimarca-under-17-con-svizzera-bosnia-e-polonia-gb1o0asu"
-        }
-      ],
-      "result": null,
-      "timeTbd": true
-    },
-    {
-      "sportId": "calcio",
-      "competitionId": "europeo-u21-calcio",
-      "date": "2027-06-16",
-      "time": "18:00",
-      "title": "Italia U21 – Finlandia U21",
-      "home": "Italia U21",
-      "away": "Finlandia U21",
-      "phase": "Gruppo B, 1ª giornata",
-      "venue": "Elbasan Arena, Elbasan (Albania)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": true,
-      "tier": 2,
-      "tv": [],
-      "description": "Fase finale dell'Europeo Under 21 in Albania e Serbia (16 giugno-3 luglio 2027): l'Italia di Silvio Baldini, qualificata direttamente da prima del Gruppo E, è nel Gruppo B con Albania, Spagna e Finlandia; le prime due accedono ai quarti. Il torneo assegna anche tre pass europei per le Olimpiadi di Los Angeles 2028.",
-      "sources": [
-        {
-          "label": "FIGC – Europeo U21, sorteggiati i gironi della fase finale",
-          "url": "https://www.figc.it/it/nazionali/news/sorteggiati-i-gironi-della-fase-finale-italia-con-albania-spagna-e-finlandia-baldini-competitivi-per-arrivare-in-fondo-ihjofmyd"
-        },
-        {
-          "label": "FIGC – Italia-Polonia, qualificazione diretta all'Europeo U21",
-          "url": "https://www.figc.it/it/nazionali/news/italia-6-fantastica-azzurrini-irresistibili-a-pescara-sorpasso-sulla-polonia-e-qualificazione-diretta-alla-fase-finale-delleuropeo-ljl60pkc"
-        }
-      ],
-      "result": null,
-      "laQual": "Europeo U21: in palio i 3 posti europei per il torneo olimpico di LA 2028"
-    },
-    {
-      "sportId": "calcio",
-      "competitionId": "europeo-u21-calcio",
-      "date": "2027-06-19",
-      "time": "21:00",
-      "title": "Albania U21 – Italia U21",
-      "home": "Albania U21",
-      "away": "Italia U21",
-      "phase": "Gruppo B, 2ª giornata",
-      "venue": "Arena Kombëtare, Tirana (Albania)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": true,
-      "tier": 2,
-      "tv": [],
-      "description": "Seconda gara del girone contro i padroni di casa albanesi all'Arena Kombëtare di Tirana, sede anche della finale.",
-      "sources": [
-        {
-          "label": "FIGC – Europeo U21, sorteggiati i gironi della fase finale",
-          "url": "https://www.figc.it/it/nazionali/news/sorteggiati-i-gironi-della-fase-finale-italia-con-albania-spagna-e-finlandia-baldini-competitivi-per-arrivare-in-fondo-ihjofmyd"
-        }
-      ],
-      "result": null,
-      "laQual": "Europeo U21: in palio i 3 posti europei per il torneo olimpico di LA 2028"
-    },
-    {
-      "sportId": "calcio",
-      "competitionId": "europeo-u21-calcio",
-      "date": "2027-06-22",
-      "time": "21:00",
-      "title": "Spagna U21 – Italia U21",
-      "home": "Spagna U21",
-      "away": "Italia U21",
-      "phase": "Gruppo B, 3ª giornata",
-      "venue": "Arena Kombëtare, Tirana (Albania)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": true,
-      "tier": 2,
-      "tv": [],
-      "description": "Ultima giornata del Gruppo B contro la Spagna: in palio i due posti per i quarti di finale (26-27 giugno).",
-      "sources": [
-        {
-          "label": "FIGC – Europeo U21, sorteggiati i gironi della fase finale",
-          "url": "https://www.figc.it/it/nazionali/news/sorteggiati-i-gironi-della-fase-finale-italia-con-albania-spagna-e-finlandia-baldini-competitivi-per-arrivare-in-fondo-ihjofmyd"
-        }
-      ],
-      "result": null,
-      "laQual": "Europeo U21: in palio i 3 posti europei per il torneo olimpico di LA 2028"
-    },
-    {
-      "sportId": "basket",
-      "competitionId": "mondiale-u19-basket",
-      "date": "2027-06-26",
-      "time": null,
-      "title": "Mondiale U19 maschile – al via",
-      "home": null,
-      "away": null,
-      "phase": "1ª giornata",
-      "venue": null,
-      "athletes": [],
-      "italians": true,
-      "italyNational": true,
-      "tier": 2,
-      "tv": [],
-      "description": "Prima giornata della FIBA U19 Basketball World Cup 2027 (26 giugno-4 luglio): l'Italia è tra le 16 nazionali qualificate, con Stati Uniti, Francia, Spagna, Germania e Slovenia tra le altre.",
-      "sources": [
-        {
-          "label": "FIBA – U19 Basketball World Cup 2027",
-          "url": "https://www.fiba.basketball/en/events/fiba-u19-basketball-world-cup-2027"
-        }
-      ],
-      "result": null,
-      "timeTbd": true
-    },
-    {
-      "sportId": "calcio",
-      "competitionId": "europeo-u21-calcio",
-      "date": "2027-07-03",
-      "time": null,
-      "title": "Finale Europeo Under 21 2027",
-      "home": null,
-      "away": null,
-      "phase": "Finale",
-      "venue": "Arena Kombëtare, Tirana (Albania)",
-      "athletes": [],
-      "italians": false,
-      "italyNational": false,
-      "tier": 2,
-      "tv": [],
-      "description": "Finale dell'Europeo Under 21 a Tirana; le semifinali si giocano il 30 giugno a Belgrado e Tirana. Le finaliste non sono ancora note: l'Italia è tra le 16 squadre della fase finale.",
-      "sources": [
-        {
-          "label": "FIGC – Europeo U21, sorteggiati i gironi della fase finale",
-          "url": "https://www.figc.it/it/nazionali/news/sorteggiati-i-gironi-della-fase-finale-italia-con-albania-spagna-e-finlandia-baldini-competitivi-per-arrivare-in-fondo-ihjofmyd"
-        }
-      ],
-      "result": null,
-      "timeTbd": true,
-      "laQual": "Europeo U21: in palio i 3 posti europei per il torneo olimpico di LA 2028"
-    },
-    {
-      "sportId": "basket",
-      "competitionId": "mondiale-u19-basket",
-      "date": "2027-07-04",
-      "time": null,
-      "title": "Mondiale U19 maschile – finale",
-      "home": null,
-      "away": null,
-      "phase": "Finale",
-      "venue": null,
-      "athletes": [],
-      "italians": true,
-      "italyNational": true,
-      "tier": 2,
-      "tv": [],
-      "description": "Ultima giornata della FIBA U19 Basketball World Cup 2027 con la finale per il titolo; Italia tra le 16 partecipanti.",
-      "sources": [
-        {
-          "label": "FIBA – U19 Basketball World Cup 2027",
-          "url": "https://www.fiba.basketball/en/events/fiba-u19-basketball-world-cup-2027"
-        }
-      ],
-      "result": null,
-      "timeTbd": true
-    },
-    {
-      "sportId": "calcio",
-      "competitionId": "qualificazioni-europeo-u17-calcio",
-      "date": "2027-11-10",
-      "time": null,
-      "title": "Italia U17 – Malta U17",
-      "home": "Italia U17",
-      "away": "Malta U17",
-      "phase": "Round 1 qualificazioni 2027-28, Gruppo 10 – 1ª giornata",
-      "venue": "Malta (sede da definire)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": true,
-      "tier": null,
-      "tv": [],
-      "description": "Primo turno del ciclo di qualificazione 2027-28 all'Europeo Under 17, con gare a Malta (girone con Georgia, Kosovo e Malta). Abbinamento come indicato dalla FIGC.",
-      "sources": [
-        {
-          "label": "FIGC – Sorteggi fasi decisive U19 e U17 (10/12/2026)",
-          "url": "https://www.figc.it/it/nazionali/news/qualificazioni-europee-sorteggiati-i-gironi-delle-fasi-decisive-under-19-con-inghilterra-paesi-bassi-e-danimarca-under-17-con-svizzera-bosnia-e-polonia-gb1o0asu"
-        }
-      ],
-      "result": null,
-      "timeTbd": true
-    },
-    {
-      "sportId": "calcio",
-      "competitionId": "qualificazioni-europeo-u17-calcio",
-      "date": "2027-11-13",
-      "time": null,
-      "title": "Italia U17 – Kosovo U17",
-      "home": "Italia U17",
-      "away": "Kosovo U17",
-      "phase": "Round 1 qualificazioni 2027-28, Gruppo 10 – 2ª giornata",
-      "venue": "Malta (sede da definire)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": true,
-      "tier": null,
-      "tv": [],
-      "description": "Primo turno del ciclo di qualificazione 2027-28 all'Europeo Under 17, con gare a Malta (girone con Georgia, Kosovo e Malta). Abbinamento come indicato dalla FIGC.",
-      "sources": [
-        {
-          "label": "FIGC – Sorteggi fasi decisive U19 e U17 (10/12/2026)",
-          "url": "https://www.figc.it/it/nazionali/news/qualificazioni-europee-sorteggiati-i-gironi-delle-fasi-decisive-under-19-con-inghilterra-paesi-bassi-e-danimarca-under-17-con-svizzera-bosnia-e-polonia-gb1o0asu"
-        }
-      ],
-      "result": null,
-      "timeTbd": true
-    },
-    {
-      "sportId": "calcio",
-      "competitionId": "qualificazioni-europeo-u17-calcio",
-      "date": "2027-11-16",
-      "time": null,
-      "title": "Italia U17 – Georgia U17",
-      "home": "Italia U17",
-      "away": "Georgia U17",
-      "phase": "Round 1 qualificazioni 2027-28, Gruppo 10 – 3ª giornata",
-      "venue": "Malta (sede da definire)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": true,
-      "tier": null,
-      "tv": [],
-      "description": "Primo turno del ciclo di qualificazione 2027-28 all'Europeo Under 17, con gare a Malta (girone con Georgia, Kosovo e Malta). Abbinamento come indicato dalla FIGC.",
-      "sources": [
-        {
-          "label": "FIGC – Sorteggi fasi decisive U19 e U17 (10/12/2026)",
-          "url": "https://www.figc.it/it/nazionali/news/qualificazioni-europee-sorteggiati-i-gironi-delle-fasi-decisive-under-19-con-inghilterra-paesi-bassi-e-danimarca-under-17-con-svizzera-bosnia-e-polonia-gb1o0asu"
-        }
-      ],
-      "result": null,
-      "timeTbd": true
+     "label": "Europei di cross 2025 (Lagoa): risultati ufficiali con orari",
+     "url": "https://online.atletika.cz/upload/lagoa%2013.12.2025.pdf"
     }
-  ]
+   ],
+   "result": null,
+   "endTime": "10:25",
+   "endNote": "Stima: durata ufficiale delle stesse gare a Lagoa 2025, sui percorsi più lunghi di Belgrado"
+  },
+  {
+   "sportId": "atletica",
+   "competitionId": "cross-europei",
+   "date": "2026-12-13",
+   "time": "10:29",
+   "title": "Europei di cross – U20 uomini",
+   "home": null,
+   "away": null,
+   "phase": "Belgrado",
+   "venue": "Parco Ušće, Belgrado (Serbia)",
+   "athletes": [
+    "Vittore Simone Borromini",
+    "Thomas Colombo",
+    "Omar Fiki",
+    "Federico Giardiello",
+    "Luca Milanesi",
+    "Nicholas Odorizzi"
+   ],
+   "italians": true,
+   "italyNational": true,
+   "tier": 2,
+   "tv": [
+    {
+     "name": "Rai Sport",
+     "free": true
+    },
+    {
+     "name": "RaiPlay",
+     "free": true
+    }
+   ],
+   "description": "Gara giovanile sui 5 km agli Europei di corsa campestre di Belgrado, con titolo individuale e classifica a squadre; l'Italia schiera sei atleti. Diretta streaming gratuita su Eurovision Sport (TV italiana non confermata).",
+   "sources": [
+    {
+     "label": "FIDAL – team guide Belgrado 2026",
+     "url": "https://www.fidal.it/upload/files/MEDIA/Italia_Belgrado2026.pdf"
+    },
+    {
+     "label": "Stadion Actu – programma Europei cross Belgrado",
+     "url": "https://stadion-actu.fr/championnats-deurope-de-cross-country-2026-ou-regarder-les-courses-en-direct-a-belgrade/"
+    },
+    {
+     "label": "OA Sport – Europei di cross 2026: orari e tv",
+     "url": "https://www.oasport.it/2026/12/calendario-europei-atletica-cross-2026-programma-orari-tv-streaming/"
+    },
+    {
+     "label": "Europei di cross 2025 (Lagoa): risultati ufficiali con orari",
+     "url": "https://online.atletika.cz/upload/lagoa%2013.12.2025.pdf"
+    }
+   ],
+   "result": null,
+   "endTime": "10:55",
+   "endNote": "Stima: durata ufficiale delle stesse gare a Lagoa 2025, sui percorsi più lunghi di Belgrado"
+  },
+  {
+   "sportId": "atletica",
+   "competitionId": "cross-europei",
+   "date": "2026-12-13",
+   "time": "11:29",
+   "title": "Europei di cross – U23 donne",
+   "home": null,
+   "away": null,
+   "phase": "Belgrado",
+   "venue": "Parco Ušće, Belgrado (Serbia)",
+   "athletes": [
+    "Lucia Arnoldo",
+    "Carolina Fraquelli",
+    "Chiara Munaretto",
+    "Elena Ribigini",
+    "Laura Ribigini",
+    "Adele Roatta"
+   ],
+   "italians": true,
+   "italyNational": true,
+   "tier": 2,
+   "tv": [
+    {
+     "name": "Rai Sport",
+     "free": true
+    },
+    {
+     "name": "RaiPlay",
+     "free": true
+    }
+   ],
+   "description": "Gara giovanile sui 6,5 km agli Europei di corsa campestre di Belgrado, con titolo individuale e classifica a squadre; l'Italia schiera sei atleti. Diretta streaming gratuita su Eurovision Sport (TV italiana non confermata).",
+   "sources": [
+    {
+     "label": "FIDAL – team guide Belgrado 2026",
+     "url": "https://www.fidal.it/upload/files/MEDIA/Italia_Belgrado2026.pdf"
+    },
+    {
+     "label": "Stadion Actu – programma Europei cross Belgrado",
+     "url": "https://stadion-actu.fr/championnats-deurope-de-cross-country-2026-ou-regarder-les-courses-en-direct-a-belgrade/"
+    },
+    {
+     "label": "OA Sport – Europei di cross 2026: orari e tv",
+     "url": "https://www.oasport.it/2026/12/calendario-europei-atletica-cross-2026-programma-orari-tv-streaming/"
+    },
+    {
+     "label": "Europei di cross 2025 (Lagoa): risultati ufficiali con orari",
+     "url": "https://online.atletika.cz/upload/lagoa%2013.12.2025.pdf"
+    }
+   ],
+   "result": null,
+   "endTime": "11:55",
+   "endNote": "Stima: durata ufficiale delle stesse gare a Lagoa 2025, sui percorsi più lunghi di Belgrado"
+  },
+  {
+   "sportId": "atletica",
+   "competitionId": "cross-europei",
+   "date": "2026-12-13",
+   "time": "12:04",
+   "title": "Europei di cross – U23 uomini",
+   "home": null,
+   "away": null,
+   "phase": "Belgrado",
+   "venue": "Parco Ušće, Belgrado (Serbia)",
+   "athletes": [
+    "Abrham Angino Carson Gotti Asado",
+    "Mauro Dallapiccola",
+    "Amorin Gerbeti",
+    "Francesco Mazza",
+    "Francesco Ropelato",
+    "Luigi Alessio Turrin"
+   ],
+   "italians": true,
+   "italyNational": true,
+   "tier": 2,
+   "tv": [
+    {
+     "name": "Rai Sport",
+     "free": true
+    },
+    {
+     "name": "RaiPlay",
+     "free": true
+    }
+   ],
+   "description": "Gara giovanile sui 6,5 km agli Europei di corsa campestre di Belgrado, con titolo individuale e classifica a squadre; l'Italia schiera sei atleti. Diretta streaming gratuita su Eurovision Sport (TV italiana non confermata).",
+   "sources": [
+    {
+     "label": "FIDAL – team guide Belgrado 2026",
+     "url": "https://www.fidal.it/upload/files/MEDIA/Italia_Belgrado2026.pdf"
+    },
+    {
+     "label": "Stadion Actu – programma Europei cross Belgrado",
+     "url": "https://stadion-actu.fr/championnats-deurope-de-cross-country-2026-ou-regarder-les-courses-en-direct-a-belgrade/"
+    },
+    {
+     "label": "OA Sport – Europei di cross 2026: orari e tv",
+     "url": "https://www.oasport.it/2026/12/calendario-europei-atletica-cross-2026-programma-orari-tv-streaming/"
+    },
+    {
+     "label": "Europei di cross 2025 (Lagoa): risultati ufficiali con orari",
+     "url": "https://online.atletika.cz/upload/lagoa%2013.12.2025.pdf"
+    }
+   ],
+   "result": null,
+   "endTime": "12:30",
+   "endNote": "Stima: durata ufficiale delle stesse gare a Lagoa 2025, sui percorsi più lunghi di Belgrado"
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "mondiale-u17-calcio",
+   "date": "2026-12-13",
+   "time": "13:30",
+   "title": "Senegal U17 – Francia U17",
+   "home": "Senegal U17",
+   "away": "Francia U17",
+   "phase": "Finale 3° posto",
+   "venue": "Campo 2, Aspire Zone, Doha (Qatar)",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": 2,
+   "tv": [],
+   "description": "Finale per il terzo posto del Mondiale Under 17 tra le due semifinaliste sconfitte: la Francia battuta 3-0 dall'Italia e il Senegal eliminato ai rigori dalla Spagna.",
+   "sources": [
+    {
+     "label": "FIGC – Italia a caccia della storia contro la Spagna (presentazione finale)",
+     "url": "https://www.figc.it/it/nazionali/news/italia-a-caccia-della-storia-contro-la-spagna-franceschini-vogliamo-essere-protagonisti-kks5ecs1"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "mondiale-u17-calcio",
+   "date": "2026-12-13",
+   "time": "17:00",
+   "title": "Italia U17 – Spagna U17",
+   "home": "Italia U17",
+   "away": "Spagna U17",
+   "phase": "Finale",
+   "venue": "Stadio Ahmad Bin Ali, Doha (Qatar)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": 2,
+   "tv": [
+    {
+     "name": "Rai 2",
+     "free": true
+    }
+   ],
+   "description": "Finale della FIFA U-17 World Cup Qatar 2026: per l'Italia di Daniele Franceschini, campione d'Europa in carica, è la prima finale mondiale di categoria della sua storia. Gli Azzurrini hanno vinto il Gruppo E a punteggio pieno ed eliminato Tagikistan, Belgio, Brasile (ai rigori) e Francia (3-0).",
+   "sources": [
+    {
+     "label": "FIGC – Italia a caccia della storia contro la Spagna (presentazione finale)",
+     "url": "https://www.figc.it/it/nazionali/news/italia-a-caccia-della-storia-contro-la-spagna-franceschini-vogliamo-essere-protagonisti-kks5ecs1"
+    },
+    {
+     "label": "FIGC – 3-0 alla Francia e finale mondiale",
+     "url": "https://www.figc.it/it/nazionali/news/azzurrini-epici-sotto-gli-occhi-del-ct-roberto-mancini-3-0-alla-francia-e-prima-finale-mondiale-vt7aiz2i"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "amichevoli-giovanili-calcio",
+   "date": "2026-12-16",
+   "time": null,
+   "title": "Portogallo U16 – Italia U16",
+   "home": "Portogallo U16",
+   "away": "Italia U16",
+   "phase": "Amichevole",
+   "venue": "Stadio Domingos Carrilho Patalino, Elvas (Portogallo)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": null,
+   "tv": [],
+   "description": "Doppio test match in Portogallo per l'Under 16 del nuovo tecnico Giovanni Costantino. La FIGC indica il calcio d'inizio alle 12 senza specificare il fuso orario.",
+   "sources": [
+    {
+     "label": "FIGC – Doppio test con il Portogallo, i convocati U16",
+     "url": "https://www.figc.it/it/nazionali/news/doppia-test-match-con-il-portogallo-il-16-e-18-dicembre-i-convocati-di-giovanni-costantino-kp7d7ovj"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "amichevoli-giovanili-calcio",
+   "date": "2026-12-18",
+   "time": null,
+   "title": "Portogallo U16 – Italia U16",
+   "home": "Portogallo U16",
+   "away": "Italia U16",
+   "phase": "Amichevole",
+   "venue": "Stadio Capitão César Correia, Campo Maior (Portogallo)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": null,
+   "tv": [],
+   "description": "Doppio test match in Portogallo per l'Under 16 del nuovo tecnico Giovanni Costantino. La FIGC indica il calcio d'inizio alle 12 senza specificare il fuso orario.",
+   "sources": [
+    {
+     "label": "FIGC – Doppio test con il Portogallo, i convocati U16",
+     "url": "https://www.figc.it/it/nazionali/news/doppia-test-match-con-il-portogallo-il-16-e-18-dicembre-i-convocati-di-giovanni-costantino-kp7d7ovj"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "sci-fondo",
+   "competitionId": "mondiali-juniores-fondo",
+   "date": "2027-01-19",
+   "time": null,
+   "title": "Mondiali juniores e U23 di sci di fondo – al via",
+   "home": null,
+   "away": null,
+   "phase": "Otepää (Estonia)",
+   "venue": "Otepää (Estonia)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": 2,
+   "tv": [],
+   "description": "Al via a Otepää i Mondiali juniores e Under 23 di sci di fondo (19-24 gennaio) con sprint, individuali, mass start e gare a squadre.",
+   "sources": [
+    {
+     "label": "FIS – calendario sci di fondo 2027 (Mondiali juniores e U23)",
+     "url": "https://www.fis-ski.com/DB/cross-country/calendar-results.html?sectorcode=CC&seasoncode=2027&categorycode=WJC"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "sci-fondo",
+   "competitionId": "mondiali-juniores-fondo",
+   "date": "2027-01-24",
+   "time": null,
+   "title": "Mondiali juniores e U23 di sci di fondo – ultima giornata",
+   "home": null,
+   "away": null,
+   "phase": "Otepää (Estonia)",
+   "venue": "Otepää (Estonia)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": 2,
+   "tv": [],
+   "description": "Giornata conclusiva dei Mondiali juniores e Under 23 di sci di fondo a Otepää.",
+   "sources": [
+    {
+     "label": "FIS – calendario sci di fondo 2027 (Mondiali juniores e U23)",
+     "url": "https://www.fis-ski.com/DB/cross-country/calendar-results.html?sectorcode=CC&seasoncode=2027&categorycode=WJC"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "rugby",
+   "competitionId": "sei-nazioni-u20",
+   "date": "2027-02-05",
+   "time": null,
+   "title": "Scozia U20 – Italia U20",
+   "home": "Scozia U20",
+   "away": "Italia U20",
+   "phase": "1ª giornata",
+   "venue": null,
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": null,
+   "tv": [],
+   "description": "Esordio dell'Italia Under 20 nel Sei Nazioni di categoria 2027, in Scozia nel venerdì sera della prima giornata; il torneo si chiude venerdì 12 marzo.",
+   "sources": [
+    {
+     "label": "Six Nations Rugby – U20 Six Nations returns in 2027",
+     "url": "https://www.sixnationsrugby.com/en/news/1209968/future-stars-set-for-spotlight-as-u20-six-nations-returns-in-2027"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "sci-alpino",
+   "competitionId": "mondiali-juniores-sci",
+   "date": "2027-03-02",
+   "time": null,
+   "title": "Mondiali juniores di sci alpino – al via",
+   "home": null,
+   "away": null,
+   "phase": "Lake Placid (USA)",
+   "venue": "Whiteface Mountain, Lake Placid (USA)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": 2,
+   "tv": [],
+   "description": "Si aprono i Mondiali juniores di sci alpino a Lake Placid (2-12 marzo): in programma discesa, superG, combinata a squadre, gigante, slalom e parallelo a squadre, maschili e femminili.",
+   "sources": [
+    {
+     "label": "FIS – calendario sci alpino 2027 (Mondiali juniores)",
+     "url": "https://www.fis-ski.com/DB/alpine-skiing/calendar-results.html?sectorcode=AL&seasoncode=2027&categorycode=WJC"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "sci-alpino",
+   "competitionId": "mondiali-juniores-sci",
+   "date": "2027-03-12",
+   "time": null,
+   "title": "Mondiali juniores di sci alpino – ultima giornata",
+   "home": null,
+   "away": null,
+   "phase": "Lake Placid (USA)",
+   "venue": "Whiteface Mountain, Lake Placid (USA)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": 2,
+   "tv": [],
+   "description": "Giornata conclusiva dei Mondiali juniores di sci alpino di Lake Placid.",
+   "sources": [
+    {
+     "label": "FIS – calendario sci alpino 2027 (Mondiali juniores)",
+     "url": "https://www.fis-ski.com/DB/alpine-skiing/calendar-results.html?sectorcode=AL&seasoncode=2027&categorycode=WJC"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "qualificazioni-europeo-u19-calcio",
+   "date": "2027-03-24",
+   "time": null,
+   "title": "Italia U19 – Paesi Bassi U19",
+   "home": "Italia U19",
+   "away": "Paesi Bassi U19",
+   "phase": "Round 3, Gruppo A7 – 1ª giornata",
+   "venue": "Paesi Bassi (sede da definire)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": null,
+   "tv": [],
+   "description": "Fase decisiva (Round 3, Gruppo A7) delle qualificazioni all'Europeo Under 19 2027, in programma in Cechia dal 18 giugno al 1° luglio: solo la vincitrice del girone accede alla fase finale.",
+   "sources": [
+    {
+     "label": "FIGC – Sorteggi fasi decisive U19 e U17 (10/12/2026)",
+     "url": "https://www.figc.it/it/nazionali/news/qualificazioni-europee-sorteggiati-i-gironi-delle-fasi-decisive-under-19-con-inghilterra-paesi-bassi-e-danimarca-under-17-con-svizzera-bosnia-e-polonia-gb1o0asu"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "qualificazioni-europeo-u17-calcio",
+   "date": "2027-03-24",
+   "time": null,
+   "title": "Italia U17 – Polonia U17",
+   "home": "Italia U17",
+   "away": "Polonia U17",
+   "phase": "Round 2, Gruppo A6 – 1ª giornata",
+   "venue": "Italia (sede da definire)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": null,
+   "tv": [],
+   "description": "Fase decisiva (Round 2, Gruppo A6) delle qualificazioni all'Europeo Under 17 2027 (Lettonia, 24 maggio-6 giugno), giocata in Italia: la prima del girone va alla fase finale; le prime e le quattro migliori seconde staccano anche il pass per il Mondiale Under 17 2027 in Qatar.",
+   "sources": [
+    {
+     "label": "FIGC – Sorteggi fasi decisive U19 e U17 (10/12/2026)",
+     "url": "https://www.figc.it/it/nazionali/news/qualificazioni-europee-sorteggiati-i-gironi-delle-fasi-decisive-under-19-con-inghilterra-paesi-bassi-e-danimarca-under-17-con-svizzera-bosnia-e-polonia-gb1o0asu"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "qualificazioni-europeo-u19-calcio",
+   "date": "2027-03-27",
+   "time": null,
+   "title": "Italia U19 – Danimarca U19",
+   "home": "Italia U19",
+   "away": "Danimarca U19",
+   "phase": "Round 3, Gruppo A7 – 2ª giornata",
+   "venue": "Paesi Bassi (sede da definire)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": null,
+   "tv": [],
+   "description": "Fase decisiva (Round 3, Gruppo A7) delle qualificazioni all'Europeo Under 19 2027, in programma in Cechia dal 18 giugno al 1° luglio: solo la vincitrice del girone accede alla fase finale.",
+   "sources": [
+    {
+     "label": "FIGC – Sorteggi fasi decisive U19 e U17 (10/12/2026)",
+     "url": "https://www.figc.it/it/nazionali/news/qualificazioni-europee-sorteggiati-i-gironi-delle-fasi-decisive-under-19-con-inghilterra-paesi-bassi-e-danimarca-under-17-con-svizzera-bosnia-e-polonia-gb1o0asu"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "qualificazioni-europeo-u17-calcio",
+   "date": "2027-03-27",
+   "time": null,
+   "title": "Italia U17 – Bosnia ed Erzegovina U17",
+   "home": "Italia U17",
+   "away": "Bosnia ed Erzegovina U17",
+   "phase": "Round 2, Gruppo A6 – 2ª giornata",
+   "venue": "Italia (sede da definire)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": null,
+   "tv": [],
+   "description": "Fase decisiva (Round 2, Gruppo A6) delle qualificazioni all'Europeo Under 17 2027 (Lettonia, 24 maggio-6 giugno), giocata in Italia: la prima del girone va alla fase finale; le prime e le quattro migliori seconde staccano anche il pass per il Mondiale Under 17 2027 in Qatar.",
+   "sources": [
+    {
+     "label": "FIGC – Sorteggi fasi decisive U19 e U17 (10/12/2026)",
+     "url": "https://www.figc.it/it/nazionali/news/qualificazioni-europee-sorteggiati-i-gironi-delle-fasi-decisive-under-19-con-inghilterra-paesi-bassi-e-danimarca-under-17-con-svizzera-bosnia-e-polonia-gb1o0asu"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "qualificazioni-europeo-u19-calcio",
+   "date": "2027-03-30",
+   "time": null,
+   "title": "Italia U19 – Inghilterra U19",
+   "home": "Italia U19",
+   "away": "Inghilterra U19",
+   "phase": "Round 3, Gruppo A7 – 3ª giornata",
+   "venue": "Paesi Bassi (sede da definire)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": null,
+   "tv": [],
+   "description": "Fase decisiva (Round 3, Gruppo A7) delle qualificazioni all'Europeo Under 19 2027, in programma in Cechia dal 18 giugno al 1° luglio: solo la vincitrice del girone accede alla fase finale.",
+   "sources": [
+    {
+     "label": "FIGC – Sorteggi fasi decisive U19 e U17 (10/12/2026)",
+     "url": "https://www.figc.it/it/nazionali/news/qualificazioni-europee-sorteggiati-i-gironi-delle-fasi-decisive-under-19-con-inghilterra-paesi-bassi-e-danimarca-under-17-con-svizzera-bosnia-e-polonia-gb1o0asu"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "qualificazioni-europeo-u17-calcio",
+   "date": "2027-03-30",
+   "time": null,
+   "title": "Italia U17 – Svizzera U17",
+   "home": "Italia U17",
+   "away": "Svizzera U17",
+   "phase": "Round 2, Gruppo A6 – 3ª giornata",
+   "venue": "Italia (sede da definire)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": null,
+   "tv": [],
+   "description": "Fase decisiva (Round 2, Gruppo A6) delle qualificazioni all'Europeo Under 17 2027 (Lettonia, 24 maggio-6 giugno), giocata in Italia: la prima del girone va alla fase finale; le prime e le quattro migliori seconde staccano anche il pass per il Mondiale Under 17 2027 in Qatar.",
+   "sources": [
+    {
+     "label": "FIGC – Sorteggi fasi decisive U19 e U17 (10/12/2026)",
+     "url": "https://www.figc.it/it/nazionali/news/qualificazioni-europee-sorteggiati-i-gironi-delle-fasi-decisive-under-19-con-inghilterra-paesi-bassi-e-danimarca-under-17-con-svizzera-bosnia-e-polonia-gb1o0asu"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "qualificazioni-europeo-u19-calcio",
+   "date": "2027-06-09",
+   "time": null,
+   "title": "Italia U19 – Georgia U19",
+   "home": "Italia U19",
+   "away": "Georgia U19",
+   "phase": "Round 1 qualificazioni 2027-28, Gruppo A2 – 1ª giornata",
+   "venue": "Georgia (sede da definire)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": null,
+   "tv": [],
+   "description": "Primo turno del ciclo di qualificazione 2027-28 all'Europeo Under 19, con gare in Georgia (girone con Scozia, Islanda e Georgia). Abbinamento come indicato dalla FIGC.",
+   "sources": [
+    {
+     "label": "FIGC – Sorteggi fasi decisive U19 e U17 (10/12/2026)",
+     "url": "https://www.figc.it/it/nazionali/news/qualificazioni-europee-sorteggiati-i-gironi-delle-fasi-decisive-under-19-con-inghilterra-paesi-bassi-e-danimarca-under-17-con-svizzera-bosnia-e-polonia-gb1o0asu"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "qualificazioni-europeo-u19-calcio",
+   "date": "2027-06-12",
+   "time": null,
+   "title": "Italia U19 – Islanda U19",
+   "home": "Italia U19",
+   "away": "Islanda U19",
+   "phase": "Round 1 qualificazioni 2027-28, Gruppo A2 – 2ª giornata",
+   "venue": "Georgia (sede da definire)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": null,
+   "tv": [],
+   "description": "Primo turno del ciclo di qualificazione 2027-28 all'Europeo Under 19, con gare in Georgia (girone con Scozia, Islanda e Georgia). Abbinamento come indicato dalla FIGC.",
+   "sources": [
+    {
+     "label": "FIGC – Sorteggi fasi decisive U19 e U17 (10/12/2026)",
+     "url": "https://www.figc.it/it/nazionali/news/qualificazioni-europee-sorteggiati-i-gironi-delle-fasi-decisive-under-19-con-inghilterra-paesi-bassi-e-danimarca-under-17-con-svizzera-bosnia-e-polonia-gb1o0asu"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "qualificazioni-europeo-u19-calcio",
+   "date": "2027-06-15",
+   "time": null,
+   "title": "Italia U19 – Scozia U19",
+   "home": "Italia U19",
+   "away": "Scozia U19",
+   "phase": "Round 1 qualificazioni 2027-28, Gruppo A2 – 3ª giornata",
+   "venue": "Georgia (sede da definire)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": null,
+   "tv": [],
+   "description": "Primo turno del ciclo di qualificazione 2027-28 all'Europeo Under 19, con gare in Georgia (girone con Scozia, Islanda e Georgia). Abbinamento come indicato dalla FIGC.",
+   "sources": [
+    {
+     "label": "FIGC – Sorteggi fasi decisive U19 e U17 (10/12/2026)",
+     "url": "https://www.figc.it/it/nazionali/news/qualificazioni-europee-sorteggiati-i-gironi-delle-fasi-decisive-under-19-con-inghilterra-paesi-bassi-e-danimarca-under-17-con-svizzera-bosnia-e-polonia-gb1o0asu"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "europeo-u21-calcio",
+   "date": "2027-06-16",
+   "time": "18:00",
+   "title": "Italia U21 – Finlandia U21",
+   "home": "Italia U21",
+   "away": "Finlandia U21",
+   "phase": "Gruppo B, 1ª giornata",
+   "venue": "Elbasan Arena, Elbasan (Albania)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": 2,
+   "tv": [],
+   "description": "Fase finale dell'Europeo Under 21 in Albania e Serbia (16 giugno-3 luglio 2027): l'Italia di Silvio Baldini, qualificata direttamente da prima del Gruppo E, è nel Gruppo B con Albania, Spagna e Finlandia; le prime due accedono ai quarti. Il torneo assegna anche tre pass europei per le Olimpiadi di Los Angeles 2028.",
+   "sources": [
+    {
+     "label": "FIGC – Europeo U21, sorteggiati i gironi della fase finale",
+     "url": "https://www.figc.it/it/nazionali/news/sorteggiati-i-gironi-della-fase-finale-italia-con-albania-spagna-e-finlandia-baldini-competitivi-per-arrivare-in-fondo-ihjofmyd"
+    },
+    {
+     "label": "FIGC – Italia-Polonia, qualificazione diretta all'Europeo U21",
+     "url": "https://www.figc.it/it/nazionali/news/italia-6-fantastica-azzurrini-irresistibili-a-pescara-sorpasso-sulla-polonia-e-qualificazione-diretta-alla-fase-finale-delleuropeo-ljl60pkc"
+    }
+   ],
+   "result": null,
+   "laQual": "Europeo U21: in palio i 3 posti europei per il torneo olimpico di LA 2028"
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "europeo-u21-calcio",
+   "date": "2027-06-19",
+   "time": "21:00",
+   "title": "Albania U21 – Italia U21",
+   "home": "Albania U21",
+   "away": "Italia U21",
+   "phase": "Gruppo B, 2ª giornata",
+   "venue": "Arena Kombëtare, Tirana (Albania)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": 2,
+   "tv": [],
+   "description": "Seconda gara del girone contro i padroni di casa albanesi all'Arena Kombëtare di Tirana, sede anche della finale.",
+   "sources": [
+    {
+     "label": "FIGC – Europeo U21, sorteggiati i gironi della fase finale",
+     "url": "https://www.figc.it/it/nazionali/news/sorteggiati-i-gironi-della-fase-finale-italia-con-albania-spagna-e-finlandia-baldini-competitivi-per-arrivare-in-fondo-ihjofmyd"
+    }
+   ],
+   "result": null,
+   "laQual": "Europeo U21: in palio i 3 posti europei per il torneo olimpico di LA 2028"
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "europeo-u21-calcio",
+   "date": "2027-06-22",
+   "time": "21:00",
+   "title": "Spagna U21 – Italia U21",
+   "home": "Spagna U21",
+   "away": "Italia U21",
+   "phase": "Gruppo B, 3ª giornata",
+   "venue": "Arena Kombëtare, Tirana (Albania)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": 2,
+   "tv": [],
+   "description": "Ultima giornata del Gruppo B contro la Spagna: in palio i due posti per i quarti di finale (26-27 giugno).",
+   "sources": [
+    {
+     "label": "FIGC – Europeo U21, sorteggiati i gironi della fase finale",
+     "url": "https://www.figc.it/it/nazionali/news/sorteggiati-i-gironi-della-fase-finale-italia-con-albania-spagna-e-finlandia-baldini-competitivi-per-arrivare-in-fondo-ihjofmyd"
+    }
+   ],
+   "result": null,
+   "laQual": "Europeo U21: in palio i 3 posti europei per il torneo olimpico di LA 2028"
+  },
+  {
+   "sportId": "basket",
+   "competitionId": "mondiale-u19-basket",
+   "date": "2027-06-26",
+   "time": null,
+   "title": "Mondiale U19 maschile – al via",
+   "home": null,
+   "away": null,
+   "phase": "1ª giornata",
+   "venue": null,
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": 2,
+   "tv": [],
+   "description": "Prima giornata della FIBA U19 Basketball World Cup 2027 (26 giugno-4 luglio): l'Italia è tra le 16 nazionali qualificate, con Stati Uniti, Francia, Spagna, Germania e Slovenia tra le altre.",
+   "sources": [
+    {
+     "label": "FIBA – U19 Basketball World Cup 2027",
+     "url": "https://www.fiba.basketball/en/events/fiba-u19-basketball-world-cup-2027"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "europeo-u21-calcio",
+   "date": "2027-07-03",
+   "time": null,
+   "title": "Finale Europeo Under 21 2027",
+   "home": null,
+   "away": null,
+   "phase": "Finale",
+   "venue": "Arena Kombëtare, Tirana (Albania)",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": 2,
+   "tv": [],
+   "description": "Finale dell'Europeo Under 21 a Tirana; le semifinali si giocano il 30 giugno a Belgrado e Tirana. Le finaliste non sono ancora note: l'Italia è tra le 16 squadre della fase finale.",
+   "sources": [
+    {
+     "label": "FIGC – Europeo U21, sorteggiati i gironi della fase finale",
+     "url": "https://www.figc.it/it/nazionali/news/sorteggiati-i-gironi-della-fase-finale-italia-con-albania-spagna-e-finlandia-baldini-competitivi-per-arrivare-in-fondo-ihjofmyd"
+    }
+   ],
+   "result": null,
+   "timeTbd": true,
+   "laQual": "Europeo U21: in palio i 3 posti europei per il torneo olimpico di LA 2028"
+  },
+  {
+   "sportId": "basket",
+   "competitionId": "mondiale-u19-basket",
+   "date": "2027-07-04",
+   "time": null,
+   "title": "Mondiale U19 maschile – finale",
+   "home": null,
+   "away": null,
+   "phase": "Finale",
+   "venue": null,
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": 2,
+   "tv": [],
+   "description": "Ultima giornata della FIBA U19 Basketball World Cup 2027 con la finale per il titolo; Italia tra le 16 partecipanti.",
+   "sources": [
+    {
+     "label": "FIBA – U19 Basketball World Cup 2027",
+     "url": "https://www.fiba.basketball/en/events/fiba-u19-basketball-world-cup-2027"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "qualificazioni-europeo-u17-calcio",
+   "date": "2027-11-10",
+   "time": null,
+   "title": "Italia U17 – Malta U17",
+   "home": "Italia U17",
+   "away": "Malta U17",
+   "phase": "Round 1 qualificazioni 2027-28, Gruppo 10 – 1ª giornata",
+   "venue": "Malta (sede da definire)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": null,
+   "tv": [],
+   "description": "Primo turno del ciclo di qualificazione 2027-28 all'Europeo Under 17, con gare a Malta (girone con Georgia, Kosovo e Malta). Abbinamento come indicato dalla FIGC.",
+   "sources": [
+    {
+     "label": "FIGC – Sorteggi fasi decisive U19 e U17 (10/12/2026)",
+     "url": "https://www.figc.it/it/nazionali/news/qualificazioni-europee-sorteggiati-i-gironi-delle-fasi-decisive-under-19-con-inghilterra-paesi-bassi-e-danimarca-under-17-con-svizzera-bosnia-e-polonia-gb1o0asu"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "qualificazioni-europeo-u17-calcio",
+   "date": "2027-11-13",
+   "time": null,
+   "title": "Italia U17 – Kosovo U17",
+   "home": "Italia U17",
+   "away": "Kosovo U17",
+   "phase": "Round 1 qualificazioni 2027-28, Gruppo 10 – 2ª giornata",
+   "venue": "Malta (sede da definire)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": null,
+   "tv": [],
+   "description": "Primo turno del ciclo di qualificazione 2027-28 all'Europeo Under 17, con gare a Malta (girone con Georgia, Kosovo e Malta). Abbinamento come indicato dalla FIGC.",
+   "sources": [
+    {
+     "label": "FIGC – Sorteggi fasi decisive U19 e U17 (10/12/2026)",
+     "url": "https://www.figc.it/it/nazionali/news/qualificazioni-europee-sorteggiati-i-gironi-delle-fasi-decisive-under-19-con-inghilterra-paesi-bassi-e-danimarca-under-17-con-svizzera-bosnia-e-polonia-gb1o0asu"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "qualificazioni-europeo-u17-calcio",
+   "date": "2027-11-16",
+   "time": null,
+   "title": "Italia U17 – Georgia U17",
+   "home": "Italia U17",
+   "away": "Georgia U17",
+   "phase": "Round 1 qualificazioni 2027-28, Gruppo 10 – 3ª giornata",
+   "venue": "Malta (sede da definire)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": null,
+   "tv": [],
+   "description": "Primo turno del ciclo di qualificazione 2027-28 all'Europeo Under 17, con gare a Malta (girone con Georgia, Kosovo e Malta). Abbinamento come indicato dalla FIGC.",
+   "sources": [
+    {
+     "label": "FIGC – Sorteggi fasi decisive U19 e U17 (10/12/2026)",
+     "url": "https://www.figc.it/it/nazionali/news/qualificazioni-europee-sorteggiati-i-gironi-delle-fasi-decisive-under-19-con-inghilterra-paesi-bassi-e-danimarca-under-17-con-svizzera-bosnia-e-polonia-gb1o0asu"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  }
+ ]
 }
