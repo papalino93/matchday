@@ -338,6 +338,34 @@
    },
    "from": "2026-12-13",
    "to": "2027-05-31"
+  },
+  "primavera-1": {
+   "tv": [
+    {
+     "name": "Sportitalia / Primavera TV",
+     "free": true
+    }
+   ],
+   "source": {
+    "label": "Calcio e Finanza (03/07/2024) – diritti Primavera 1 2024-2027: tutte le 380 gare a Sportitalia",
+    "url": "https://www.calcioefinanza.it/2024/07/03/diritti-tv-primavera-2024-2027/"
+   },
+   "from": "2026-12-13",
+   "to": "2027-06-30"
+  },
+  "serie-a-femminile": {
+   "tv": [
+    {
+     "name": "DAZN (freemium, registrazione gratuita)",
+     "free": true
+    }
+   ],
+   "source": {
+    "label": "OA Sport (09/2026) – Serie A femminile 2026/27: tutte le partite su DAZN gratis, una per turno su Rai Sport",
+    "url": "https://www.oasport.it/2026/09/dove-vedere-in-tv-la-serie-a-di-calcio-femminile-2026-2027-la-guida-ai-canali/"
+   },
+   "from": "2026-12-13",
+   "to": "2027-06-30"
   }
  },
  "byEvent": {
