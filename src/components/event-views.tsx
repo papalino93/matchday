@@ -124,7 +124,7 @@ export function FeatureCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; no
             <span className="text-3xl" aria-hidden>{sportOf(e.sportId).emoji}</span>
             <span className="font-display font-black text-4xl tabular-nums">{e.timeTbd ? <TbdTime /> : timeLabel(e, true)}</span>
           </div>
-          <h3 className="text-2xl sm:text-[28px] font-black leading-tight">{rowTitle(e.title, comp.name)}</h3>
+          <h3 className="text-2xl sm:text-[28px] font-black leading-tight">{rowTitle(e.title, comp.name, undefined, [sportOf(e.sportId).name, comp.short ?? ""])}</h3>
           {athletesOf(e).length > 0 && (
             <p className="text-sm text-white/80 mt-1">{athletesOf(e).map((a) => a.name).join(", ")}</p>
           )}
@@ -171,7 +171,7 @@ export function EventCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; now:
             </span>
           )}
           {/* la competizione è già scritta sopra: "Staffetta mista", non "Europei di cross – staffetta mista" */}
-          {(e.homeId && e.awayId ? e.title : rowTitle(e.title, comp.name)).replace(" – ", "\u00a0– ").replace(/ (U\d\d|Primavera|Women)\b/g, "\u00a0$1")}
+          {(e.homeId && e.awayId ? e.title : rowTitle(e.title, comp.name, undefined, [sportOf(e.sportId).name, comp.short ?? ""])).replace(" – ", "\u00a0– ").replace(/ (U\d\d|Primavera|Women)\b/g, "\u00a0$1")}
         </Link>
       </h3>
       {e.description && !(st === "finished" && prefs.noSpoiler && !prefs.revealed.includes(e.id)) && <p className="text-sm text-ink-soft leading-relaxed line-clamp-3">{e.description}</p>}
@@ -238,7 +238,7 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
               <TeamDot id={marks[1]} />
             </span>
           )}
-          {(inGroup && !(e.homeId && e.awayId) ? rowTitle(e.title, competitionOf(e.competitionId).name, groupName) : e.title).replace(" – ", "\u00a0– ").replace(/ (U\d\d|Primavera|Women)\b/g, "\u00a0$1")}
+          {(inGroup && !(e.homeId && e.awayId) ? rowTitle(e.title, competitionOf(e.competitionId).name, groupName, [sportOf(e.sportId).name, competitionOf(e.competitionId).short ?? ""]) : e.title).replace(" – ", "\u00a0– ").replace(/ (U\d\d|Primavera|Women)\b/g, "\u00a0$1")}
         </Link>
         {hot && st !== "finished" && <small className="block text-xs font-semibold text-rose-soft mt-0.5 truncate">🔥 {hot}</small>}
         <small className="block text-xs text-muted mt-0.5 truncate">
@@ -279,7 +279,7 @@ const norm = (x: string) => x.toLowerCase().normalize("NFD").replace(/[\u0300-\u
 function compLabel(e: SportEvent): string | null {
   const c = competitionOf(e.competitionId);
   const name = c.short ?? c.name;
-  if (e.title.toLowerCase().startsWith(c.name.toLowerCase())) return null;
+  if (e.title.toLowerCase().startsWith(c.name.toLowerCase()) || e.title.toLowerCase().startsWith(`${name.toLowerCase()} · `)) return null;
   // in fila per orario manca l'intestazione del gruppo: «Doppio femminile · CdM» non dice di che sport è
   const sport = sportOf(e.sportId).name;
   if (isSportInitials(name, sport)) return sport;
@@ -369,7 +369,10 @@ function placeOf(e: SportEvent): string | undefined {
   return parts[0].length <= 28 ? parts[0] : undefined;
 }
 
-export function rowTitle(title: string, comp: string, group?: string): string {
+export function rowTitle(title: string, comp: string, group?: string, prefixes: string[] = []): string {
+  // sotto l'intestazione «MotoGP» la riga «MotoGP · Gran Premio del Qatar · Sprint» è «Gran Premio del Qatar · Sprint»
+  const pre = prefixes.find((x) => x && title.toLowerCase().startsWith(`${x.toLowerCase()} · `));
+  if (pre) return title.slice(pre.length + 3);
   // nella pagina «Giro d'Italia» la riga «Giro d'Italia, 1ª tappa: Trieste – Trieste» è «1ª tappa: Trieste – Trieste»
   if (group && title.toLowerCase().startsWith(group.toLowerCase())) {
     const rest = title.slice(group.length).replace(/^\s*(?:[,:·]|[–-](?=\s))\s*/, "");
@@ -387,12 +390,12 @@ export function rowTitle(title: string, comp: string, group?: string): string {
   return m[2].charAt(0).toUpperCase() + m[2].slice(1);
 }
 
-/** "Sci alpino · Coppa del Mondo di sci alpino" → "Coppa del Mondo di sci alpino". */
 /** «F1» per «Formula 1»: la sigla della competizione non è che lo sport abbreviato. */
 function isSportInitials(comp: string, sport: string): boolean {
   return comp.toLowerCase() === sport.split(/\s+/).map((w) => w[0]).join("").toLowerCase();
 }
 
+/** "Sci alpino · Coppa del Mondo di sci alpino" → "Coppa del Mondo di sci alpino". */
 export function groupTitle(sport: string, comp: string): string {
   if (isSportInitials(comp, sport)) return sport;
   return comp.toLowerCase().includes(sport.toLowerCase()) ? comp : `${sport} · ${comp}`;
