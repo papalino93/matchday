@@ -383,9 +383,14 @@
         {
           "label": "OA Sport – calendario sport invernali 7-13 dicembre",
           "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        },
+        {
+          "label": "FIS – tempi ufficiali slalom Val d'Isère",
+          "url": "https://live.fis-ski.com/lv-al0013.htm"
         }
       ],
-      "result": null
+      "result": "1. Lucas Pinheiro Braathen (BRA) 1:35.95, 2. Antoine Azzolin (FRA) +0.80, 3. Victor Muffat-Jeandet (FRA) +0.97. Azzurri: 15° Kastlunger, 17° Vinatzer, 19° Saccardi.",
+      "recap": "Doppietta a Val d'Isère per Lucas Pinheiro Braathen: dopo il gigante il brasiliano vince anche lo slalom, secondo dopo la prima manche e miglior tempo nella seconda. Rimonta enorme di Antoine Azzolin, dal 29° al 2° posto con la manche più veloce, e terzo Victor Muffat-Jeandet (dal 18°): doppio podio francese in casa. Esce nella seconda manche Loïc Meillard, che era al comando. Tra gli azzurri sale Tobias Kastlunger, dal 30° al 15° con il terzo tempo di manche; 17° Alex Vinatzer, 19° Tommaso Saccardi."
     },
     {
       "sportId": "snowboard",

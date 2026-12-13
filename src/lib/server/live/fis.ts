@@ -59,15 +59,25 @@ function originalBytes(text: string): Uint8Array {
 
 const obj = (v: PhpValue | undefined): { [k: string]: PhpValue } => (v && typeof v === "object" ? v : {});
 const arr = (v: PhpValue | undefined): PhpValue[] => Object.values(obj(v));
-/** «PINHEIRO BRAATHEN» → «Pinheiro Braathen». */
-export const titleCase = (s: string) => s.toLowerCase().replace(/(^|[\s'-])(\p{L})/gu, (_, a: string, b: string) => a + b.toUpperCase());
+/** «PINHEIRO BRAATHEN» → «Pinheiro Braathen», «MCGRATH» → «McGrath». */
+export const titleCase = (s: string) =>
+  s.toLowerCase().replace(/(^|[\s'-])(\p{L})/gu, (_, a: string, b: string) => a + b.toUpperCase()).replace(/(^|[\s'-])Mc(\p{L})/gu, (_, a: string, b: string) => `${a}Mc${b.toUpperCase()}`);
 const TERMINAL = /^(finish|dnf|dns|dsq|dq|nps|dnq)/i;
 
 /** Legge lo stato di una gara dal live timing. */
 export async function fisRace(codex: string): Promise<FisRace | null> {
   const res = await fetch(`https://live.fis-ski.com/al${codex}/main.xml`, { headers: UA, cache: "no-store", signal: AbortSignal.timeout(15000) });
   if (!res.ok) return null;
-  const text = (await res.text()).replace(/^\s*<lt>/, "").replace(/<\/lt>\s*$/, "");
+  return parseFisRace(codex, await res.text());
+}
+
+/**
+ * Interpreta il file del live timing. Le manche stanno al terzo livello:
+ * startlist[gara]["0"][manche], result[gara][manche], racedef[gara][manche], runinfo[gara][manche]
+ * (accanto alla gara c'è «D», il sorteggio, che non ci serve).
+ */
+export function parseFisRace(codex: string, raw: string): FisRace | null {
+  const text = raw.replace(/^\s*<lt>/, "").replace(/<\/lt>\s*$/, "");
   let o: { [k: string]: PhpValue };
   try {
     o = obj(unserialize(originalBytes(text)));
@@ -79,26 +89,47 @@ export async function fisRace(codex: string): Promise<FisRace | null> {
   const disc = FIS_DISC.find(([r]) => r.test(name))?.[1];
   if (!disc) return null;
   const racers = new Map<number, PhpValue[]>(arr(o.racers).map((r) => [Number(arr(r)[0]), arr(r)]));
+  const k = Object.keys(obj(o.startlist)).find((x) => /^\d+$/.test(x));
   const runs: FisRun[] = [];
-  for (const k of Object.keys(obj(o.startlist)).filter((x) => /^\d+$/.test(x)).sort((a, b) => Number(a) - Number(b))) {
-    const list = arr(obj(obj(obj(o.startlist)[k])["0"])["0"]);
-    const results = obj(obj(obj(o.result)[k])["0"]);
-    const def = obj(obj(obj(o.racedef)[k])["0"]);
+  const firstSplit: Map<number, number>[] = [];
+  const lists = k === undefined ? {} : obj(obj(obj(o.startlist)[k])["0"]);
+  // anche le manche annunciate (orario in runinfo) ma senza ancora l'ordine di partenza
+  const keys = new Set([...Object.keys(lists), ...(k === undefined ? [] : Object.keys(obj(obj(o.runinfo)[k])))]);
+  for (const m of [...keys].filter((x) => /^\d+$/.test(x)).sort((a, b) => Number(a) - Number(b))) {
+    const list = arr(lists[m]);
+    const results = obj(obj(obj(o.result)[k!])[m]);
+    const def = obj(obj(obj(o.racedef)[k!])[m]);
     const finKey = Object.keys(def).find((d) => arr(def[d])[0] === "finish");
+    const splits = new Map<number, number>();
     const entries: FisEntry[] = list.map((x, i) => {
       const a = arr(x);
       const id = Number(a[0]);
       const r = racers.get(id) ?? [];
       const time = finKey !== undefined ? Number(obj(results[String(i)])[finKey]) : NaN;
+      const split = Number(arr(results[String(i)])[0]);
+      if (split > 0) splits.set(id, split);
       const last = String(r[1] ?? "");
       const first = String(r[2] ?? "");
       return { id, bib: Number(a[1]), status: String(a[2] ?? ""), name: `${first} ${titleCase(last)}`.trim(), first, last, nat: String(r[3] ?? ""), ...(Number.isFinite(time) && time > 0 ? { time } : {}) };
     });
-    const ri = arr(obj(obj(o.runinfo)[k])["0"]);
+    const ri = arr(obj(obj(o.runinfo)[k!])[m]);
     const startAt = ri.length > 6 && Number(ri[5]) >= 0 ? `${String(ri[5]).padStart(2, "0")}:${String(ri[6]).padStart(2, "0")}` : undefined;
     const started = entries.some((x) => x.status && x.status !== "nextstart");
     const done = entries.length > 0 && entries.every((x) => TERMINAL.test(x.status)) && entries.some((x) => x.time);
     runs.push({ entries, started, done, ...(startAt ? { startAt } : {}) });
+    firstSplit.push(splits);
+  }
+  // dalla 2ª manche la FIS dà i tempi già sommati alle manche precedenti: li riportiamo al tempo della sola manche.
+  // Si riconosce dal primo intermedio, che da solo dura pochi secondi e sommato supera il totale fin lì.
+  for (let m = 1; m < runs.length; m++) {
+    const before = (id: number) => runs.slice(0, m).reduce((t, r) => (t >= 0 && r.entries.find((x) => x.id === id)?.time ? t + r.entries.find((x) => x.id === id)!.time! : -1), 0);
+    const votes = [...firstSplit[m]].map(([id, split]) => [before(id), split]).filter(([b]) => b > 0);
+    if (!votes.length || votes.filter(([b, split]) => split > b).length * 2 <= votes.length) continue;
+    for (const x of runs[m].entries) {
+      const b = before(x.id);
+      if (x.time && b > 0 && x.time > b) x.time -= b;
+      else delete x.time;
+    }
   }
   return {
     codex, disc, place: String(info.place ?? ""), gender: info.gender === "W" || info.gender === "L" ? "W" : "M",
