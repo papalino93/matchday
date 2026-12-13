@@ -14,7 +14,9 @@ export async function generateMetadata({ params }: PageProps<"/evento/[id]">): P
   const e = eventById(decodeURIComponent(id));
   if (!e) return { title: "Evento non trovato", robots: { index: false } };
   const c = competitionOf(e.competitionId);
-  const when = `${longDate(dayKey(new Date(e.start)))}${e.timeTbd ? "" : `, ore ${timeLabel(e)}`}`;
+  const k = dayKey(new Date(e.start));
+  // anno sempre: l'anteprima del link può essere letta mesi dopo
+  const when = `${longDate(k)} ${k.slice(0, 4)}${e.timeTbd ? "" : `, ore ${timeLabel(e)}`}`;
   const tv = e.tv.length ? ` In TV: ${e.tv.map((t) => t.name).join(", ")}.` : "";
   const description = `${sportOf(e.sportId).emoji} ${c.name}${e.phase ? ` · ${e.phase}` : ""} · ${when}.${tv}`;
   // condiviso su WhatsApp "Slalom maschile" da solo non dice nulla: "Sci alpino · Slalom maschile"

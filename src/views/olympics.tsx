@@ -5,7 +5,7 @@ import { use, useEffect, useRef, useState } from "react";
 import { browser } from "react-dom";
 import { usePrefs } from "@/lib/store";
 import { useNow } from "@/lib/clock";
-import { dayKey, daysBetween, longDate } from "@/lib/time";
+import { dayKey, daysBetween, longDateY } from "@/lib/time";
 import { SPORTS } from "@/data/sports";
 import { eventsInRange } from "@/data/events";
 import { eventTier, sportPref } from "@/lib/prefs";
@@ -161,7 +161,7 @@ export function OlympicsView() {
               {qualsShown.map((e) => (
                 <div key={e.id}>
                   <p className="px-4 pt-3 text-xs bg-navy-900">
-                    <span className="text-muted">{longDate(dayKey(new Date(e.start)))} · {daysBetween(today, dayKey(new Date(e.start))) === 0 ? "oggi" : `tra ${daysBetween(today, dayKey(new Date(e.start)))} giorni`}</span>
+                    <span className="text-muted">{longDateY(dayKey(new Date(e.start)), today)} · {daysBetween(today, dayKey(new Date(e.start))) === 0 ? "oggi" : `tra ${daysBetween(today, dayKey(new Date(e.start)))} giorni`}</span>
                     <span className="block text-gold-tx mt-0.5">🎟️ {e.laQual}</span>
                   </p>
                   <EventRow e={e} prefs={prefs} now={now} showSport />
@@ -185,7 +185,7 @@ export function OlympicsView() {
         <div className="rounded-2xl border border-line overflow-hidden">
           {road.map((e) => (
             <div key={e.id}>
-              <p className="px-4 pt-3 text-xs text-muted bg-navy-900">{longDate(dayKey(new Date(e.start)))} · tra {daysBetween(today, dayKey(new Date(e.start)))} giorni</p>
+              <p className="px-4 pt-3 text-xs text-muted bg-navy-900">{longDateY(dayKey(new Date(e.start)), today)} · tra {daysBetween(today, dayKey(new Date(e.start)))} giorni</p>
               <EventRow e={e} prefs={prefs} now={now} showSport />
             </div>
           ))}
