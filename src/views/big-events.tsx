@@ -87,7 +87,8 @@ function BigCard({ b, today, followed }: { b: BigEvent; today: string; followed:
       </div>
       <div>
         <h3 className="text-xl font-black leading-tight text-balance group-hover:text-gold-tx transition-colors">{b.name}</h3>
-        {!sameName(comp.name, b.name, sportOf(b.sportId).name) && <p className="text-sm text-muted mt-0.5">{comp.name}</p>}
+        {/* «Grandi giri · Giro, Tour, Vuelta» sotto «Giro d'Italia»: basta «Grandi giri» */}
+        {!sameName(comp.name, b.name, sportOf(b.sportId).name) && <p className="text-sm text-muted mt-0.5">{comp.name.split(" · ")[0]}</p>}
       </div>
       <p className="text-sm text-ink-soft">
         {range(b)}
