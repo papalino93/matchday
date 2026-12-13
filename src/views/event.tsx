@@ -126,7 +126,7 @@ export function EventView() {
             <Crest id={e.awayId} />
           </div>
         )}
-        <h1 className="text-3xl sm:text-[40px] font-black leading-tight mt-6 text-balance">{e.title.replace(" – ", "\u00a0– ")}</h1>
+        <h1 className="text-3xl sm:text-[40px] font-black leading-tight mt-6 text-balance">{e.title.replace(" – ", "\u00a0– ").replace(/ (U\d\d|Primavera|Women)\b/g, "\u00a0$1")}</h1>
         <div className="flex flex-wrap items-center gap-x-5 gap-y-2 mt-4">
           <span className="font-display font-extrabold text-2xl tabular-nums">{timeLabel(e)}</span>
           <span className="text-ink-soft">{longDate(k)}</span>
