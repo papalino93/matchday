@@ -170,7 +170,7 @@ export function PrefsView() {
             <Toggle id="weekend" checked={prefs.weekendAll} onChange={(v) => update((p) => ({ ...p, weekendAll: v }))}
               label="Nel weekend mostra tutti gli sport" hint="Sabato e domenica la sezione «tutto il resto» è già aperta; i tuoi eventi restano in evidenza." />
             <Toggle id="spoiler" checked={prefs.noSpoiler} onChange={(v) => update((p) => ({ ...p, noSpoiler: v }))}
-              label="Modalità no-spoiler" hint="I risultati restano nascosti finché non tocchi «Mostra risultato»." />
+              label="Modalità no-spoiler" hint="Risultati e racconto delle gare finite restano coperti finché non tocchi «👁 Risultato»: comodo se guardi in differita." />
             <div className="flex flex-wrap items-center justify-between gap-3 py-3">
               <label htmlFor="rem-min" className="font-semibold">Promemoria: quanto prima?</label>
               <select id="rem-min" value={prefs.reminderMinutes} onChange={(e) => update((p) => ({ ...p, reminderMinutes: Number(e.target.value) }))}
