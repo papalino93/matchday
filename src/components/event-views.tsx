@@ -232,7 +232,7 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
               <TeamDot id={marks[1]} />
             </span>
           )}
-          {(inGroup ? rowTitle(e.title, competitionOf(e.competitionId).name) : e.title).replace(" – ", "\u00a0– ").replace(/ (U\d\d|Primavera|Women)\b/g, "\u00a0$1")}
+          {(inGroup && !(e.homeId && e.awayId) ? rowTitle(e.title, competitionOf(e.competitionId).name) : e.title).replace(" – ", "\u00a0– ").replace(/ (U\d\d|Primavera|Women)\b/g, "\u00a0$1")}
         </Link>
         {hot && st !== "finished" && <small className="block text-xs font-semibold text-rose-soft mt-0.5 truncate">🔥 {hot}</small>}
         <small className="block text-xs text-muted mt-0.5 truncate">
@@ -346,8 +346,13 @@ function TbdTime() {
 export function rowTitle(title: string, comp: string): string {
   const m = title.match(/^(.+?)(?:\s[–-]\s|:\s)(.+)$/);
   // "Coppa del Mondo ciclocross" e "Coppa del Mondo di ciclocross" sono la stessa cosa
-  const key = (t: string) => t.toLowerCase().split(/[^a-zà-ú0-9]+/).filter((w) => w.length > 2).join(" ");
-  if (!m || key(m[1]) !== key(comp)) return title;
+  // e "Coppa del Mondo – 3ª giornata" nel gruppo "Coppa del Mondo di pattinaggio di velocità" è "3ª giornata"
+  const words = (t: string) => t.toLowerCase().split(/[^a-zà-ú0-9]+/).filter((w) => w.length > 2);
+  if (!m) return title;
+  const head = words(m[1]);
+  const inComp = new Set(words(comp));
+  // "America's Cup e Louis Vuitton Cup": qui il nome serve a capire quale delle due
+  if (head.length < 2 || !head.every((w) => inComp.has(w)) || (/ e /.test(comp) && words(m[1]).join(" ") !== words(comp).join(" "))) return title;
   return m[2].charAt(0).toUpperCase() + m[2].slice(1);
 }
 
