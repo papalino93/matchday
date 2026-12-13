@@ -289,7 +289,7 @@ if (existsSync(videosPath)) {
   }
   // senza un video suo, l'evento prende quello della competizione e, in mancanza, quello dello sport
   // (data/videos-general.json: { competitions: {id: [...]}, sports: {id: [...]} })
-  const genPath = join(ROOT, "data/videos-general.json");
+  const genPath = process.env.VIDEOS_GENERAL || join(ROOT, "data/videos-general.json");
   const gen = existsSync(genPath) ? JSON.parse(readFileSync(genPath, "utf8")) : {};
   vids.competitions = { ...(vids.competitions ?? {}), ...(gen.competitions ?? {}) };
   vids.sports = { ...(vids.sports ?? {}), ...(gen.sports ?? {}) };
