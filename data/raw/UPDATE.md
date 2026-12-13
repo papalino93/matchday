@@ -14,7 +14,9 @@ Il formato dei file è descritto in `BRIEF.md` e `BRIEF-12M.md` (stessa cartella
 ## Giro giornaliero (domenica–venerdì): "leggero"
 Obiettivo: i prossimi 3 giorni perfetti, più i risultati degli ultimi 2 giorni.
 1. Leggi `data/events.json` (è generato: non modificarlo a mano; le fonti degli eventi sono indici `src` nella tabella `sources`) e individua gli eventi da ieri l'altro a dopodomani (ora italiana).
-2. Per gli eventi **già giocati**: aggiungi `result` (es. "2-1", "1° Brignone", "Italia campione") nel file raw di provenienza, solo se verificato.
+2. Per gli eventi **già giocati** (sempre, a ogni giro, per tutti quelli degli ultimi 2 giorni):
+   - `result` (es. "2-1", "1° Brignone", "Italia campione") nel file raw di provenienza, solo se verificato;
+   - `recap`: **resoconto di 2–4 frasi** (max ~600 caratteri) su com'è andata: chi ha vinto e come, il momento chiave (gol, rimonta, distacchi), gli **italiani in primo piano** (piazzamento, tempo/distacco, cosa significa per classifica o qualificazione). Tono giornalistico, fattuale, in italiano; solo fatti verificati su almeno una fonte affidabile (aggiungila in `sources`), niente frasi di colore inventate. Se non trovi fonti affidabili, niente `recap`.
 3. Per gli eventi dei **prossimi 3 giorni**: controlla e correggi orari (togli `timeTbd` quando l'orario è ufficiale), canali TV (in chiaro sì/no), sedi, rinvii, italiani convocati.
 4. Aggiungi eventi nuovi dei prossimi 3 giorni che mancano (es. turni di coppa appena sorteggiati, finali giovanili con l'Italia).
 4b. **Momenti caldi (fondamentale: è ciò che rende matchday diverso)**. Per i prossimi 3 giorni chiediti, sport per sport: dove un italiano si gioca qualcosa di grosso?

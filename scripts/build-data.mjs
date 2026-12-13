@@ -177,6 +177,7 @@ for (const f of files) {
       ...(r.description ? { description: r.description } : {}),
       ...(r.sources?.length ? { sources: r.sources.filter((s) => s?.url).map((s) => ({ label: s.label || new URL(s.url).hostname, url: s.url })) } : {}),
       ...(r.result ? { result: String(r.result) } : {}),
+      ...(r.recap ? { recap: String(r.recap).trim().slice(0, 900) } : {}),
       ...(r.laQual ? { laQual: String(r.laQual).trim().slice(0, 140) } : {}),
       ...(r.hot ? { hot: String(r.hot).trim().slice(0, 70) } : {}),
       // fine prevista da un programma ufficiale o da una fonte precisa, con la sua spiegazione

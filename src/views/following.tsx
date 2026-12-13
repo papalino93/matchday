@@ -253,6 +253,11 @@ function FollowedCard({ f, next, last, prefs, now, today }: { f: Followed; next:
           <Link href={`/evento/${encodeURIComponent(last.id)}`} className="hover:underline">{headTitle(last)}</Link>
           <span className="text-muted">· {relativeLabel(dayKey(new Date(last.start)), today).toLowerCase()}</span>
           <Result e={last} now={now} className="text-sm" />
+          {last.recap && (
+            <Link href={`/evento/${encodeURIComponent(last.id)}`} className="font-semibold text-gold-tx hover:underline">
+              Com&apos;è andata →
+            </Link>
+          )}
         </p>
       )}
 

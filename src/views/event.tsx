@@ -241,6 +241,20 @@ export function EventView() {
         </Link>
       )}
 
+      {st === "finished" && e.recap && (
+        <section className="mt-6 rounded-2xl border border-line bg-navy-900 p-5">
+          <h2 className="tag text-gold-tx mb-2">Com&apos;è andata</h2>
+          {prefs.noSpoiler && !prefs.revealed.includes(e.id) ? (
+            <button type="button" onClick={() => update((p) => ({ ...p, revealed: [...p.revealed.slice(-200), e.id] }))}
+              className="text-sm text-muted rounded-xl border border-dashed border-line-strong px-4 py-3 text-left hover:text-fg">
+              👁 Nascosto per la modalità no-spoiler: tocca per leggere il resoconto.
+            </button>
+          ) : (
+            <p className="text-[17px] leading-relaxed text-ink-soft whitespace-pre-line">{e.recap}</p>
+          )}
+        </section>
+      )}
+
       {e.description && (
         <section className="mt-6">
           <h2 className="tag text-gold-tx mb-2">Il contesto</h2>

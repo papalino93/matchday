@@ -89,6 +89,8 @@ export interface SportEvent {
   description?: string;
   sources?: { label: string; url: string }[];
   result?: string;
+  /** Resoconto a gara finita: poche righe su com'è andata (italiani in primo piano). */
+  recap?: string;
   /** Gara che assegna posti per Los Angeles 2028: cosa c'è in palio. */
   laQual?: string;
   /** Momento caldo deciso dall'aggiornamento dei dati (es. "Ciccone in maglia rossa"). */

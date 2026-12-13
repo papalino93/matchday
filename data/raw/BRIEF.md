@@ -13,7 +13,8 @@ Oggi è sabato 12 dicembre 2026, ore ~21 italiane.
 - Testi in italiano. "description": 1-2 frasi giornalistiche e fattuali (perché conta,
   cosa c'è in palio), niente frasi inventate su formazioni o statistiche non verificate.
 - "sources": 1-2 link alle pagine dove hai verificato il dato.
-- Per eventi già conclusi (es. oggi 12 dicembre se già giocati) metti "result" solo se verificato.
+- Per eventi già conclusi (es. oggi 12 dicembre se già giocati) metti "result" solo se verificato,
+  e "recap": resoconto di 2–4 frasi su com'è andata (vincitore, momento chiave, italiani), solo fatti verificati.
 - "italians": true se in gara ci sono atleti o squadre italiane (squadre di club italiane incluse).
 - "tv": canali italiani; "free": true se in chiaro (Rai, TV8, Italia 1, Canale 5, Sportitalia, SuperTennis, Nove).
 - Usa "competitionId" dalla lista qui sotto; se nessuno è adatto usa la stringa
