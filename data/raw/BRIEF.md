@@ -17,6 +17,7 @@ Oggi è sabato 12 dicembre 2026, ore ~21 italiane.
   e "recap": resoconto di 2–4 frasi su com'è andata (vincitore, momento chiave, italiani), solo fatti verificati.
 - "italians": true se in gara ci sono atleti o squadre italiane (squadre di club italiane incluse).
 - "tv": canali italiani; "free": true se in chiaro (Rai, TV8, Italia 1, Canale 5, Sportitalia, SuperTennis, Nove).
+  DAZN non è MAI in chiaro ("free": false, nome semplicemente "DAZN"), anche quando un evento è gratis con registrazione: se è così, scrivilo nella "description".
 - Usa "competitionId" dalla lista qui sotto; se nessuno è adatto usa la stringa
   "mondiali-<sport>" / "europei-<sport>" se pertinente, altrimenti proponi un id nuovo
   in kebab-case e aggiungilo in "newCompetitions".

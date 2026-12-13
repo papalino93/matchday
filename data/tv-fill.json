@@ -356,8 +356,8 @@
   "serie-a-femminile": {
    "tv": [
     {
-     "name": "DAZN (freemium, registrazione gratuita)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "source": {

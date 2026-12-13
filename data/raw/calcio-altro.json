@@ -98,8 +98,8 @@
       "tier": null,
       "tv": [
         {
-          "name": "DAZN (freemium, registrazione gratuita)",
-          "free": true
+          "name": "DAZN",
+          "free": false
         }
       ],
       "description": "Scontro diretto per la zona Europa all'esordio di Bruzzano sulla panchina del Milan: le rossonere hanno vinto 2-0 (Grimshaw, Kanutte Fornes), la Fiorentina resta a 16 punti.",
@@ -238,8 +238,8 @@
       "tier": null,
       "tv": [
         {
-          "name": "DAZN (freemium, registrazione gratuita)",
-          "free": true
+          "name": "DAZN",
+          "free": false
         }
       ],
       "description": "La Juventus ha rimontato il Como Women (Bartel, Redondo) centrando la quinta vittoria di fila e salendo al terzo posto.",
@@ -304,8 +304,8 @@
       "tier": null,
       "tv": [
         {
-          "name": "DAZN (freemium, registrazione gratuita)",
-          "free": true
+          "name": "DAZN",
+          "free": false
         }
       ],
       "description": "Scontro salvezza tra le ultime due della classifica, entrambe ferme a 3 punti e ancora senza vittorie.",
@@ -403,8 +403,8 @@
       "tier": null,
       "tv": [
         {
-          "name": "DAZN (freemium, registrazione gratuita)",
-          "free": true
+          "name": "DAZN",
+          "free": false
         }
       ],
       "description": "Ultima partita del 2026 per la Serie A Women, prima della sosta natalizia: il campionato riprende il 16-17 gennaio.",
@@ -436,8 +436,8 @@
       "tier": null,
       "tv": [
         {
-          "name": "DAZN (freemium, registrazione gratuita)",
-          "free": true
+          "name": "DAZN",
+          "free": false
         }
       ],
       "description": "Sfida di bassa classifica che chiude la 9ª giornata, l'ultima prima della lunga sosta natalizia.",

@@ -105,6 +105,12 @@ function athleteId(name, sport) {
   return id;
 }
 
+/** DAZN non è mai «in chiaro», nemmeno quando un evento è gratis con registrazione (regola di Andrea). */
+function tvChannel(t) {
+  if (/^dazn\b/i.test(t.name)) return { name: "DAZN", free: false };
+  return { name: t.name, free: !!t.free };
+}
+
 const files = readdirSync(RAW).filter((f) => f.endsWith(".json")).sort();
 const events = new Map();
 const sameEvent = new Map();
@@ -173,7 +179,7 @@ for (const f of files) {
       ...(hasTime ? {} : { timeTbd: true }),
       ...(r.dateApprox ? { dateApprox: true } : {}),
       ...(r.venue ? { venue: r.venue } : {}),
-      tv: (r.tv ?? []).filter((t) => t && t.name).map((t) => ({ name: t.name, free: !!t.free })),
+      tv: (r.tv ?? []).filter((t) => t && t.name).map(tvChannel),
       ...(r.description ? { description: r.description } : {}),
       ...(r.sources?.length ? { sources: r.sources.filter((s) => s?.url).map((s) => ({ label: s.label || new URL(s.url).hostname, url: s.url })) } : {}),
       ...(r.result ? { result: String(r.result) } : {}),
@@ -267,7 +273,7 @@ if (existsSync(fillPath)) {
     const c = fill.byCompetition?.[ev.competitionId];
     const hit = fill.byEvent?.[ev.id] ?? (c && (!c.from || day >= c.from) && (!c.to || day <= c.to) ? c : null);
     if (!hit?.tv?.length) continue;
-    ev.tv = hit.tv.filter((t) => t?.name).map((t) => ({ name: t.name, free: !!t.free }));
+    ev.tv = hit.tv.filter((t) => t?.name).map(tvChannel);
     if (hit.source?.url) ev.sources = [...(ev.sources ?? []), { label: hit.source.label || new URL(hit.source.url).hostname, url: hit.source.url }];
     filled++;
   }

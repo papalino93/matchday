@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T10:36:13.467Z",
+ "generatedAt": "2026-12-13T10:38:05.437Z",
  "from": "2026-12-11",
  "to": "2027-12-12",
  "days": {},
@@ -2345,8 +2345,8 @@
    "venue": "Alexandra Palace (Great Hall), Londra",
    "tv": [
     {
-     "name": "DAZN (gratis con registrazione)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "Il Mondiale PDC, il torneo di freccette più importante dell'anno: 128 giocatori a eliminazione diretta all'Alexandra Palace, partite a set, un milione di sterline al vincitore. Serata inaugurale (sessione unica alle 20:00 italiane): il campione in carica Luke Littler ha aperto la difesa del titolo battendo 3-0 Christian Kist.",
@@ -2708,8 +2708,8 @@
    "venue": "Puma House of Football – Centro P. Vismara, Milano",
    "tv": [
     {
-     "name": "DAZN (freemium, registrazione gratuita)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "Scontro diretto per la zona Europa all'esordio di Bruzzano sulla panchina del Milan: le rossonere hanno vinto 2-0 (Grimshaw, Kanutte Fornes), la Fiorentina resta a 16 punti.",
@@ -2795,8 +2795,8 @@
    "venue": "Alexandra Palace (Great Hall), Londra",
    "tv": [
     {
-     "name": "DAZN (gratis con registrazione)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "Due sessioni (13:30 e 20:00 italiane). Beau Greaves è diventata la seconda donna a vincere una partita al Mondiale PDC, travolgendo l'ottava testa di serie James Wade. Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
@@ -3046,8 +3046,8 @@
    "venue": "Stadio Comunale Vittorio Pozzo – La Marmora, Biella",
    "tv": [
     {
-     "name": "DAZN (freemium, registrazione gratuita)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "La Juventus ha rimontato il Como Women (Bartel, Redondo) centrando la quinta vittoria di fila e salendo al terzo posto.",
@@ -3895,8 +3895,8 @@
    "venue": "Stadio Enzo Ricci, Sassuolo",
    "tv": [
     {
-     "name": "DAZN (freemium, registrazione gratuita)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "Scontro salvezza tra le ultime due della classifica, entrambe ferme a 3 punti e ancora senza vittorie.",
@@ -4131,8 +4131,8 @@
    "venue": "Alexandra Palace (Great Hall), Londra",
    "tv": [
     {
-     "name": "DAZN (gratis con registrazione)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "Due sessioni (13:30 e 20:00 italiane). In serata debutta il n. 2 del mondo Gian van Veen contro Fred Krueger; in campo anche Gary Anderson e Chris Dobey. Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
@@ -4290,8 +4290,8 @@
    "venue": "Campo Sportivo Lambrone, Como",
    "tv": [
     {
-     "name": "DAZN (freemium, registrazione gratuita)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "Ultima partita del 2026 per la Serie A Women, prima della sosta natalizia: il campionato riprende il 16-17 gennaio.",
@@ -4313,8 +4313,8 @@
    "venue": "Stadio Giuseppe Piccolo, Cercola",
    "tv": [
     {
-     "name": "DAZN (freemium, registrazione gratuita)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "Sfida di bassa classifica che chiude la 9ª giornata, l'ultima prima della lunga sosta natalizia.",
@@ -4885,8 +4885,8 @@
    "venue": "Alexandra Palace (Great Hall), Londra",
    "tv": [
     {
-     "name": "DAZN (gratis con registrazione)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "Sessione unica serale (20:00 italiane) con Rob Cross, Ross Smith e Michael Smith. Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
@@ -4962,8 +4962,8 @@
    "venue": "Alexandra Palace (Great Hall), Londra",
    "tv": [
     {
-     "name": "DAZN (gratis con registrazione)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "Due sessioni (13:30 e 20:00 italiane): tra gli altri Jonny Clayton, Ryan Searle e Damon Heta. Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
@@ -5208,8 +5208,8 @@
    "venue": "Alexandra Palace (Great Hall), Londra",
    "tv": [
     {
-     "name": "DAZN (gratis con registrazione)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "Due sessioni (13:30 e 20:00 italiane): in serata Luke Humphries e Raymond van Barneveld, nel pomeriggio Josh Rock. Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
@@ -5639,8 +5639,8 @@
    "venue": "Alexandra Palace (Great Hall), Londra",
    "tv": [
     {
-     "name": "DAZN (gratis con registrazione)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "Due sessioni (13:30 e 20:00 italiane): debuttano Gerwyn Price e Stephen Bunting. Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
@@ -6021,8 +6021,8 @@
    "venue": "Alexandra Palace (Great Hall), Londra",
    "tv": [
     {
-     "name": "DAZN (gratis con registrazione)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "Due sessioni (13:30 e 20:00 italiane): in serata Michael van Gerwen e la sfida Keane Barry–Fallon Sherrock, nel pomeriggio Peter Wright. Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
@@ -6513,8 +6513,8 @@
    "venue": "Alexandra Palace (Great Hall), Londra",
    "tv": [
     {
-     "name": "DAZN (gratis con registrazione)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "Ultima giornata del primo turno, due sessioni (13:30 e 20:00 italiane): tra gli altri Dave Chisnall–Lisa Ashton, Nathan Aspinall e Danny Noppert. Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
@@ -7218,8 +7218,8 @@
    "venue": "Alexandra Palace (Great Hall), Londra",
    "tv": [
     {
-     "name": "DAZN (gratis con registrazione)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "Inizia il secondo turno (al meglio dei 5 set), due sessioni alle 13:30 e alle 20:00 italiane. Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
@@ -7992,8 +7992,8 @@
    "venue": "Alexandra Palace (Great Hall), Londra",
    "tv": [
     {
-     "name": "DAZN (gratis con registrazione)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "Secondo turno, due sessioni (13:30 e 20:00 italiane). Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
@@ -8071,8 +8071,8 @@
    "venue": "Alexandra Palace (Great Hall), Londra",
    "tv": [
     {
-     "name": "DAZN (gratis con registrazione)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "Secondo turno, due sessioni (13:30 e 20:00 italiane). Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
@@ -8267,8 +8267,8 @@
    "venue": "Alexandra Palace (Great Hall), Londra",
    "tv": [
     {
-     "name": "DAZN (gratis con registrazione)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "Ultima giornata prima della pausa natalizia, due sessioni (13:30 e 20:00 italiane). Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
@@ -9064,8 +9064,8 @@
    "venue": "Alexandra Palace (Great Hall), Londra",
    "tv": [
     {
-     "name": "DAZN (gratis con registrazione)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "Si riparte dopo Natale con il terzo turno (al meglio dei 7 set), due sessioni (13:30 e 20:00 italiane). Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
@@ -9411,8 +9411,8 @@
    "venue": "Alexandra Palace (Great Hall), Londra",
    "tv": [
     {
-     "name": "DAZN (gratis con registrazione)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "Terzo turno, due sessioni (13:30 e 20:00 italiane). Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
@@ -9537,8 +9537,8 @@
    "venue": "Alexandra Palace (Great Hall), Londra",
    "tv": [
     {
-     "name": "DAZN (gratis con registrazione)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "Pomeriggio (13:30) con le ultime partite del terzo turno, in serata (20:00) iniziano gli ottavi di finale (quarto turno). Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
@@ -9727,8 +9727,8 @@
    "venue": "Alexandra Palace (Great Hall), Londra",
    "tv": [
     {
-     "name": "DAZN (gratis con registrazione)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "Ottavi di finale al meglio dei 7 set, due sessioni (13:30 e 20:00 italiane). Ultima giornata gratuita su DAZN.",
@@ -16606,8 +16606,8 @@
    "venue": "Viola Park, Bagno a Ripoli",
    "tv": [
     {
-     "name": "DAZN (freemium, registrazione gratuita)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "10ª giornata della Serie A Women per la Fiorentina; giorno e orario esatti da definire.",
@@ -18843,8 +18843,8 @@
    "dateApprox": true,
    "tv": [
     {
-     "name": "DAZN (freemium, registrazione gratuita)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "11ª giornata della Serie A Women per la Fiorentina; giorno e orario esatti da definire.",
@@ -20931,8 +20931,8 @@
    "venue": "Viola Park, Bagno a Ripoli",
    "tv": [
     {
-     "name": "DAZN (freemium, registrazione gratuita)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "12ª giornata della Serie A Women per la Fiorentina; giorno e orario esatti da definire.",
@@ -22638,8 +22638,8 @@
    "dateApprox": true,
    "tv": [
     {
-     "name": "DAZN (freemium, registrazione gratuita)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "13ª giornata della Serie A Women per la Fiorentina; giorno e orario esatti da definire.",
@@ -23951,8 +23951,8 @@
    "venue": "Viola Park, Bagno a Ripoli",
    "tv": [
     {
-     "name": "DAZN (freemium, registrazione gratuita)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "14ª giornata della Serie A Women per la Fiorentina; giorno e orario esatti da definire.",
@@ -25400,8 +25400,8 @@
    "venue": "Viola Park, Bagno a Ripoli",
    "tv": [
     {
-     "name": "DAZN (freemium, registrazione gratuita)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "15ª giornata della Serie A Women per la Fiorentina; giorno e orario esatti da definire.",
@@ -30168,8 +30168,8 @@
    "dateApprox": true,
    "tv": [
     {
-     "name": "DAZN (freemium, registrazione gratuita)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "16ª giornata della Serie A Women per la Fiorentina; giorno e orario esatti da definire.",
@@ -31825,8 +31825,8 @@
    "venue": "Viola Park, Bagno a Ripoli",
    "tv": [
     {
-     "name": "DAZN (freemium, registrazione gratuita)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "17ª giornata della Serie A Women per la Fiorentina; giorno e orario esatti da definire.",
@@ -33796,8 +33796,8 @@
    "dateApprox": true,
    "tv": [
     {
-     "name": "DAZN (freemium, registrazione gratuita)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "18ª giornata della Serie A Women per la Fiorentina; giorno e orario esatti da definire.",
@@ -34909,8 +34909,8 @@
    "dateApprox": true,
    "tv": [
     {
-     "name": "DAZN (freemium, registrazione gratuita)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "19ª giornata della Serie A Women per la Fiorentina; giorno e orario esatti da definire.",
@@ -37528,8 +37528,8 @@
    "venue": "Viola Park, Bagno a Ripoli",
    "tv": [
     {
-     "name": "DAZN (freemium, registrazione gratuita)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "20ª giornata della Serie A Women per la Fiorentina; giorno e orario esatti da definire.",
@@ -38403,8 +38403,8 @@
    "dateApprox": true,
    "tv": [
     {
-     "name": "DAZN (freemium, registrazione gratuita)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "21ª giornata della Serie A Women per la Fiorentina; giorno e orario esatti da definire.",
@@ -39284,8 +39284,8 @@
    "venue": "Viola Park, Bagno a Ripoli",
    "tv": [
     {
-     "name": "DAZN (freemium, registrazione gratuita)",
-     "free": true
+     "name": "DAZN",
+     "free": false
     }
    ],
    "description": "22ª giornata della Serie A Women per la Fiorentina; giorno e orario esatti da definire. Ultima giornata del campionato: la prima è campione d'Italia, le prime tre vanno in Women's Champions League.",
