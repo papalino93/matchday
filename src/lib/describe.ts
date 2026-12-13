@@ -49,7 +49,7 @@ function list(items: string[]): string {
   return `${items.slice(0, -1).join(", ")} e ${items[items.length - 1]}`;
 }
 
-/** «sci alpino (CdM)», ma «formula 1» e non «formula 1 (F1)». */
+/** «sci alpino (Coppa del Mondo)», ma «formula 1» e non «formula 1 (F1)». */
 const sportPhrase = (e: SportEvent) => {
   const name = sportOf(e.sportId).name;
   const c = competitionOf(e.competitionId);

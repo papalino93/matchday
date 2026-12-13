@@ -10,7 +10,7 @@ export default function Page() {
       <div className="mt-6 space-y-4 text-ink-soft leading-relaxed">
         <p><b className="text-fg">Senza accesso</b> le preferenze restano solo nel tuo browser (localStorage). Non usiamo cookie di profilazione né pubblicità.</p>
         <p><b className="text-fg">Con l&apos;accesso</b> salviamo: l&apos;email o l&apos;identificativo Telegram che usi per entrare, le tue preferenze, i promemoria e, se le attivi, le iscrizioni alle notifiche. Servono solo a far funzionare matchday.</p>
-        <p>Le email partono tramite Brevo; i dati sono su un database Postgres (Neon) in Europa e il sito è ospitato su Vercel. Il codice di accesso via email scade dopo 15 minuti, vale una volta sola e solo sul dispositivo che l&apos;ha chiesto.</p>
+        <p>Le email partono tramite Brevo; i dati sono su un database Postgres (Neon) in Europa e il sito è ospitato su Vercel. I promemoria su Telegram passano dai server di Telegram, le notifiche dell&apos;app dal servizio push del tuo browser (Apple, Google o Mozilla). Il codice di accesso via email scade dopo 15 minuti, vale una volta sola e solo sul dispositivo che l&apos;ha chiesto.</p>
         <p>Puoi esportare le preferenze o cancellare l&apos;account in qualsiasi momento dalla pagina Account: la cancellazione elimina tutti i dati collegati.</p>
       </div>
     </div>
