@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T09:02:59.199Z",
+ "generatedAt": "2026-12-13T10:20:55.367Z",
  "from": "2026-12-12",
  "to": "2027-12-12",
  "days": {},
@@ -3520,6 +3520,13 @@
    "description": "Staffetta mista sui 6500 metri agli Europei di corsa campestre di Belgrado.",
    "end": "2026-12-13T10:15:00.000Z",
    "endNote": "Stima: durata ufficiale delle stesse gare a Lagoa 2025, sui percorsi più lunghi di Belgrado",
+   "videos": [
+    {
+     "id": "q-0WijoNT4I",
+     "label": "Edizione 2025 · Staffetta mista a Lagoa",
+     "channel": "European Athletics"
+    }
+   ],
    "src": [
     42,
     41,
@@ -3645,6 +3652,18 @@
     }
    ],
    "description": "Giornata conclusiva delle Finals di Premier Padel, riservate alle migliori coppie maschili e femminili della Race stagionale.",
+   "videos": [
+    {
+     "id": "Oj2n43JiSkA",
+     "label": "Finals 2026 a Barcellona · Highlights semifinali maschili",
+     "channel": "beIN SPORTS Asia"
+    },
+    {
+     "id": "8DQzTYRzrxA",
+     "label": "Finals 2026 a Barcellona · Highlights semifinali femminili",
+     "channel": "beIN SPORTS Asia"
+    }
+   ],
    "src": [
     47,
     48,
@@ -3967,6 +3986,13 @@
    "description": "Gara regina maschile sugli 8 km: lo spagnolo Thierry Ndikumwenayo difende il titolo; l'Italia schiera tra gli altri Chiappinelli.",
    "end": "2026-12-13T13:00:00.000Z",
    "endNote": "Stima: durata ufficiale delle stesse gare a Lagoa 2025, sui percorsi più lunghi di Belgrado",
+   "videos": [
+    {
+     "id": "UhKSB946GA8",
+     "label": "Edizione 2025 · Gara senior uomini a Lagoa",
+     "channel": "European Athletics"
+    }
+   ],
    "src": [
     42,
     41,
@@ -3988,6 +4014,18 @@
    "venue": "Campo 2, Aspire Zone, Doha (Qatar)",
    "tv": [],
    "description": "Finale per il terzo posto del Mondiale Under 17 tra le due semifinaliste sconfitte: la Francia battuta 3-0 dall'Italia e il Senegal eliminato ai rigori dalla Spagna.",
+   "videos": [
+    {
+     "id": "4Q4eWpzt8Vo",
+     "label": "Mondiale U17 2026 · semifinale Spagna – Senegal",
+     "channel": "FIFA"
+    },
+    {
+     "id": "fOXq2RAmKK4",
+     "label": "Mondiale U17 2026 · semifinale Francia – Italia",
+     "channel": "FIFA"
+    }
+   ],
    "src": [
     54
    ]
@@ -4011,6 +4049,18 @@
    "description": "Prima tappa di Coppa del Mondo in Scozia (élite donne 13:40, uomini 15:10). Sara Casasola arriva da favorita dopo la vittoria di Tábor.",
    "end": "2026-12-13T15:10:00.000Z",
    "endNote": "Élite uomini alle 15:10 + 60' da regolamento UCI (in Coppa 2025-26 sono durate tra 56' e 63')",
+   "videos": [
+    {
+     "id": "UBSLyaq5dQE",
+     "label": "Coppa del Mondo 2026/27 · élite uomini a Tábor",
+     "channel": "UCI"
+    },
+    {
+     "id": "kAzzkBZouVc",
+     "label": "Coppa del Mondo 2026/27 · élite donne a Tábor",
+     "channel": "UCI"
+    }
+   ],
    "src": [
     55,
     56,
@@ -6625,6 +6675,13 @@
     }
    ],
    "description": "Gigante femminile a St. Moritz: 1ª manche alle 9:30, 2ª manche alle 12:30.",
+   "videos": [
+    {
+     "id": "HBoHFks5mUE",
+     "label": "Coppa del Mondo 2026/27 · Gigante femminile a Killington",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     94
    ]
@@ -7750,6 +7807,13 @@
     }
    ],
    "description": "Slalom femminile in notturna a Courchevel: 1ª manche alle 17:45, 2ª manche alle 20:45.",
+   "videos": [
+    {
+     "id": "o55NvaRIxfU",
+     "label": "Coppa del Mondo 2026/27 · Slalom femminile a Levi",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     138
    ]
@@ -8945,6 +9009,13 @@
     }
    ],
    "description": "Gigante femminile a Gosau (Dachstein West): 1ª manche alle 10:00, 2ª manche alle 13:00.",
+   "videos": [
+    {
+     "id": "qdgM0QyR7XU",
+     "label": "Coppa del Mondo 2025/26 · Gigante femminile a Semmering",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     172
    ]
@@ -9004,6 +9075,13 @@
     }
    ],
    "description": "Storica prima edizione del Torneo dei 4 trampolini femminile, con gare nei giorni di qualificazione maschile; qualificazione alle 13:30.",
+   "videos": [
+    {
+     "id": "dauUtu6s85k",
+     "label": "Coppa del Mondo 2026/27 · Gara femminile a Titisee-Neustadt",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     174,
     175,
@@ -9036,6 +9114,13 @@
     }
    ],
    "description": "Slalom femminile a Gosau: 1ª manche alle 10:00, 2ª manche alle 13:00. Ultima gara femminile dell'anno solare.",
+   "videos": [
+    {
+     "id": "QYQUtV-er7M",
+     "label": "Coppa del Mondo 2026/27 · Slalom femminile a Gurgl",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     172
    ]
@@ -9898,6 +9983,13 @@
     }
    ],
    "description": "Terza tappa della Tournée femminile sul Bergisel; qualificazione alle 13:30.",
+   "videos": [
+    {
+     "id": "H7kN5j0j0p8",
+     "label": "Coppa del Mondo 2025/26 · Gara femminile a Sapporo",
+     "channel": "FIS Ski Jumping"
+    }
+   ],
    "src": [
     187,
     175,
@@ -10424,6 +10516,13 @@
     }
    ],
    "description": "Inseguimento in tecnica libera che chiude il trittico francese del Tour.",
+   "videos": [
+    {
+     "id": "VnU1WT7-Vrg",
+     "label": "Coppa del Mondo 2026/27 · 20 km TL femminile a Ruka",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     180,
     181,
@@ -10632,6 +10731,13 @@
     }
    ],
    "description": "Inseguimento maschile in tecnica libera, ultima tappa francese prima del giorno di riposo.",
+   "videos": [
+    {
+     "id": "wqO90xmqMFY",
+     "label": "Coppa del Mondo 2026/27 · 20 km TL maschile a Ruka",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     180,
     181,
@@ -10973,6 +11079,13 @@
     }
    ],
    "description": "Gigante femminile in notturna a Flachau: 1ª manche alle 17:45, 2ª manche alle 20:45.",
+   "videos": [
+    {
+     "id": "VH2zKrDhCQQ",
+     "label": "Coppa del Mondo 2025/26 · Gigante femminile a Tremblant",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     202
    ]
@@ -11010,6 +11123,13 @@
     }
    ],
    "description": "Il Tour torna a Oberstdorf per la prima volta dal 2022/23 con la mass start in classico.",
+   "videos": [
+    {
+     "id": "0ot8JJXRglk",
+     "label": "Coppa del Mondo 2026/27 · 10 km classico maschile a Trondheim",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     203,
     181,
@@ -11055,6 +11175,13 @@
     }
    ],
    "description": "Gara conclusiva che assegna il primo Torneo dei 4 trampolini femminile; qualificazione alle 12:15.",
+   "videos": [
+    {
+     "id": "Yfqh0Ejo-mY",
+     "label": "Coppa del Mondo 2025/26 · Seconda gara femminile a Sapporo",
+     "channel": "FIS Ski Jumping"
+    }
+   ],
    "src": [
     204,
     175,
@@ -11094,6 +11221,13 @@
     }
    ],
    "description": "Mass start femminile in tecnica classica, quarta tappa del Tour de Ski.",
+   "videos": [
+    {
+     "id": "BUylMAd5pWk",
+     "label": "Coppa del Mondo 2026/27 · 10 km classico femminile a Trondheim",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     203,
     181,
@@ -11148,6 +11282,13 @@
     }
    ],
    "description": "Il tradizionale slalom notturno di Flachau: 1ª manche alle 18:00, 2ª manche alle 21:00.",
+   "videos": [
+    {
+     "id": "kI3X8gJoaGo",
+     "label": "Coppa del Mondo 2026/27 · Slalom femminile a Killington",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     202
    ]
@@ -12330,6 +12471,13 @@
     }
    ],
    "description": "Il Tour sbarca in Italia per le ultime tre tappe, aperte dallo skiathlon.",
+   "videos": [
+    {
+     "id": "Cjx1UgipeLo",
+     "label": "Coppa del Mondo 2026/27 · Skiathlon femminile a Trondheim",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     220,
     181,
@@ -12405,6 +12553,13 @@
     }
    ],
    "description": "Skiathlon maschile in Val di Fiemme, prima delle tre tappe italiane del Tour.",
+   "videos": [
+    {
+     "id": "2qod2qLqTos",
+     "label": "Coppa del Mondo 2026/27 · Skiathlon maschile a Trondheim",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     220,
     181,
@@ -12795,6 +12950,13 @@
     }
    ],
    "description": "Sprint TL in Val di Fiemme: qualificazioni alle 12:30, finali dalle 15:00.",
+   "videos": [
+    {
+     "id": "zs1Rpvt0NOg",
+     "label": "Coppa del Mondo 2026/27 · Sprint a tecnica libera a Davos",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     220,
     181,
@@ -14811,6 +14973,13 @@
     }
    ],
    "description": "Discesa libera femminile sull'Olympia delle Tofane, la grande classica italiana della velocità femminile. Partenza alle 11:00 (ora italiana).",
+   "videos": [
+    {
+     "id": "N1MOYwFwN7E",
+     "label": "Coppa del Mondo 2026/27 · Discesa femminile a Beaver Creek",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     269
    ]
@@ -15199,6 +15368,13 @@
     }
    ],
    "description": "Discesa libera femminile sull'Olympia delle Tofane, la grande classica italiana della velocità femminile. Partenza alle 11:00 (ora italiana).",
+   "videos": [
+    {
+     "id": "T53NGjO073A",
+     "label": "Coppa del Mondo 2026/27 · Seconda discesa femminile a Beaver Creek",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     269
    ]
@@ -15566,6 +15742,13 @@
     }
    ],
    "description": "Supergigante femminile sull'Olympia delle Tofane, la grande classica italiana della velocità femminile. Partenza alle 11:15 (ora italiana).",
+   "videos": [
+    {
+     "id": "0rPUWtGh_sk",
+     "label": "Finali 2026 · Supergigante femminile a Lillehammer",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     269
    ]
@@ -16700,6 +16883,13 @@
     }
    ],
    "description": "Slalom gigante femminile sulla pista Erta di Plan de Corones, tappa italiana del gigante. 1ª manche alle 10:30, 2ª manche alle 13:30 (ora italiana).",
+   "videos": [
+    {
+     "id": "A8exdCz55pQ",
+     "label": "Coppa del Mondo 2025/26 · Gigante femminile a Copper Mountain",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     304
    ]
@@ -16718,6 +16908,13 @@
    "venue": "Otepää (Estonia)",
    "tv": [],
    "description": "Al via a Otepää i Mondiali juniores e Under 23 di sci di fondo (19-24 gennaio) con sprint, individuali, mass start e gare a squadre.",
+   "videos": [
+    {
+     "id": "mgdzYZTrMb0",
+     "label": "Mondiali juniores 2026 · 10 km maschile a Lillehammer (gara intera)",
+     "channel": "FIS Cross Country"
+    }
+   ],
    "src": [
     305
    ]
@@ -17636,6 +17833,18 @@
    "description": "Prova di Coppa del Mondo di ciclocross, gare élite maschili e femminili.",
    "end": "2027-01-23T15:10:00.000Z",
    "endNote": "Élite uomini alle 15:10 + 60' da regolamento UCI (in Coppa 2025-26 sono durate tra 56' e 63')",
+   "videos": [
+    {
+     "id": "V_QC9QOiHA8",
+     "label": "Coppa del Mondo 2026/27 · élite uomini a Ostrava",
+     "channel": "UCI"
+    },
+    {
+     "id": "BmRs3DaZ2mc",
+     "label": "Coppa del Mondo 2026/27 · élite donne a Ostrava",
+     "channel": "UCI"
+    }
+   ],
    "src": [
     302,
     323,
@@ -17795,6 +18004,13 @@
    "venue": "Otepää (Estonia)",
    "tv": [],
    "description": "Giornata conclusiva dei Mondiali juniores e Under 23 di sci di fondo a Otepää.",
+   "videos": [
+    {
+     "id": "sl_YDilAkck",
+     "label": "Mondiali juniores 2026 · 20 km femminile a Lillehammer (gara intera)",
+     "channel": "FIS Cross Country"
+    }
+   ],
    "src": [
     305
    ]
@@ -19316,6 +19532,13 @@
     }
    ],
    "description": "Slalom gigante femminile di Coppa del Mondo di sci alpino a Kranjska Gora. 1ª manche alle 10:00, 2ª manche alle 13:00 (ora italiana).",
+   "videos": [
+    {
+     "id": "w390dETMpmk",
+     "label": "Coppa del Mondo 2025/26 · Gigante femminile, marzo 2026",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     329
    ]
@@ -19572,6 +19795,13 @@
     }
    ],
    "description": "Slalom maschile di Coppa del Mondo di sci alpino a Chamonix. 1ª manche alle 09:30, 2ª manche alle 12:30 (ora italiana).",
+   "videos": [
+    {
+     "id": "ILKVrKZLRA8",
+     "label": "Coppa del Mondo 2026/27 · Slalom maschile a Gurgl",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     336
    ]
@@ -19602,6 +19832,13 @@
     }
    ],
    "description": "Slalom femminile di Coppa del Mondo di sci alpino a Kranjska Gora. 1ª manche alle 10:30, 2ª manche alle 13:30 (ora italiana).",
+   "videos": [
+    {
+     "id": "DYtLJDqvwZw",
+     "label": "Finali 2026 · Slalom femminile a Lillehammer",
+     "channel": "Ski & Snowboard World Cup"
+    }
+   ],
    "src": [
     329
    ]
@@ -19640,6 +19877,13 @@
    "tv": [],
    "end": "2027-01-30T10:45:00.000Z",
    "endNote": "40' da regolamento UCI (Hulst 2026: 44')",
+   "videos": [
+    {
+     "id": "W5hxGykEIjs",
+     "label": "Mondiali 2026 · Juniores donne a Hulst",
+     "channel": "UCI"
+    }
+   ],
    "src": [
     333,
     58
@@ -19779,6 +20023,13 @@
    "tv": [],
    "end": "2027-01-30T13:00:00.000Z",
    "endNote": "50' da regolamento UCI (Hulst 2026: 53')",
+   "videos": [
+    {
+     "id": "kYEUzTZV96I",
+     "label": "Mondiali 2026 · Under 23 uomini a Hulst",
+     "channel": "UCI"
+    }
+   ],
    "src": [
     333,
     58
@@ -19893,6 +20144,13 @@
    "tv": [],
    "end": "2027-01-31T10:45:00.000Z",
    "endNote": "40' da regolamento UCI (Hulst 2026: 40')",
+   "videos": [
+    {
+     "id": "u-bMEfplwX4",
+     "label": "Mondiali 2026 · Juniores uomini a Hulst",
+     "channel": "UCI"
+    }
+   ],
    "src": [
     333,
     58
@@ -20827,6 +21085,13 @@
    "tv": [],
    "end": "2027-01-31T12:55:00.000Z",
    "endNote": "45' da regolamento UCI (Hulst 2026: 43')",
+   "videos": [
+    {
+     "id": "q82pVI-M3vs",
+     "label": "Mondiali 2026 · Under 23 donne a Hulst",
+     "channel": "UCI"
+    }
+   ],
    "src": [
     333,
     58
@@ -20846,6 +21111,13 @@
    "description": "Gara conclusiva dei Mondiali: maglia iridata élite uomini. In giornata anche juniores uomini (11:05) e U23 donne (13:10).",
    "end": "2027-01-31T15:10:00.000Z",
    "endNote": "60' da regolamento UCI (Van der Poel ai Mondiali 2025 e 2026 in 1h02' e 1h00')",
+   "videos": [
+    {
+     "id": "ielIVuqoBdc",
+     "label": "Mondiali 2026 · Élite uomini a Hulst",
+     "channel": "UCI"
+    }
+   ],
    "src": [
     333,
     58
@@ -46960,6 +47232,13 @@
    "venue": "Bellahouston Park, Glasgow (Regno Unito)",
    "tv": [],
    "description": "I campionati europei di corsa campestre tornano in Scozia a Bellahouston Park.",
+   "videos": [
+    {
+     "id": "pWUJL_tL7XI",
+     "label": "Europei di cross 2025 · Highlights di Lagoa",
+     "channel": "European Athletics"
+    }
+   ],
    "src": [
     570
    ]

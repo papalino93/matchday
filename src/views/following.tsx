@@ -15,6 +15,7 @@ import { personOf, peopleReady, usualEventFor } from "@/lib/people";
 import { headTitle, statusOf } from "@/lib/events";
 import { competitionOf, competitionShort } from "@/data/competitions";
 import { EventRow, TeamDot, hasMark } from "@/components/event-views";
+import { VideoButton } from "@/components/videos";
 import { BellButton, EmptyState, LiveBadge, Result, TvLabel } from "@/components/ui";
 import type { Prefs } from "@/lib/prefs";
 import type { SportEvent } from "@/lib/types";
@@ -233,7 +234,7 @@ function FollowedCard({ f, next, last, prefs, now, today }: { f: Followed; next:
           </p>
           <div className="flex items-center justify-between gap-3 mt-2">
             <TvLabel e={first} className="text-sm" />
-            <span className="relative z-10"><BellButton e={first} now={now} compact /></span>
+            <span className="relative z-10 flex items-center gap-2"><VideoButton e={first} compact /><BellButton e={first} now={now} compact /></span>
           </div>
           {!sureFirst && (
             <p className="text-xs text-muted mt-2">È una gara della sua disciplina: di solito c&apos;è, ma l&apos;iscrizione non è ancora ufficiale. Lo segniamo appena esce la lista.</p>

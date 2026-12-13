@@ -286,7 +286,23 @@ if (existsSync(videosPath)) {
     ev.videos = ok.map((v) => ({ id: v.id, label: String(v.label || v.title).trim().slice(0, 80), channel: v.channel }));
     withVideo++;
   }
-  console.log(`Eventi con video: ${withVideo}`);
+  // senza un video suo, l'evento prende quello della competizione e, in mancanza, quello dello sport
+  // (data/videos-general.json: { competitions: {id: [...]}, sports: {id: [...]} })
+  const genPath = join(ROOT, "data/videos-general.json");
+  const gen = existsSync(genPath) ? JSON.parse(readFileSync(genPath, "utf8")) : {};
+  vids.competitions = { ...(vids.competitions ?? {}), ...(gen.competitions ?? {}) };
+  vids.sports = { ...(vids.sports ?? {}), ...(gen.sports ?? {}) };
+  const pick = (vl) => (vl ?? []).filter((v) => /^[\w-]{11}$/.test(v?.id ?? "") && v.channel).slice(0, 1)
+    .map((v) => ({ id: v.id, label: String(v.label || v.title).trim().slice(0, 80), channel: v.channel }));
+  let byComp = 0, bySport = 0;
+  for (const ev of events.values()) {
+    if (ev.videos?.length) continue;
+    const c = pick(vids.competitions?.[ev.competitionId]);
+    if (c.length) { ev.videos = c; byComp++; continue; }
+    const sp = pick(vids.sports?.[ev.sportId]);
+    if (sp.length) { ev.videos = sp; bySport++; }
+  }
+  console.log(`Eventi con video: ${withVideo} propri, ${byComp} della competizione, ${bySport} dello sport (su ${events.size})`);
 }
 
 const list = [...events.values()].sort((a, b) => a.start.localeCompare(b.start));

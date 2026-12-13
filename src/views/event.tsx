@@ -169,6 +169,12 @@ export function EventView() {
       </header>
 
       <div className="flex flex-wrap gap-2 mt-5">
+        {e.videos?.length ? (
+          <a href="#rivedi" className="inline-flex items-center gap-2 rounded-full border border-line px-4 py-2 text-sm font-semibold hover:bg-fg/5">
+            <svg viewBox="0 0 28 20" aria-hidden className="w-5"><rect width="28" height="20" rx="5.5" fill="#ff0033" /><path d="M11.2 6v8l7-4z" fill="#fff" /></svg>
+            {e.videos.length > 1 ? `${e.videos.length} video` : "Video"}
+          </a>
+        ) : null}
         {st !== "finished" && (
           <div className="flex items-center gap-2 rounded-full border border-line pl-4 pr-1 py-1">
             <span className="text-sm font-semibold">{prefs.reminders.includes(e.id) ? "Promemoria attivo" : "Promemoria"}</span>

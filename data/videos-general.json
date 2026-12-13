@@ -1,0 +1,5 @@
+{
+ "_note": "Video di ripiego: per competizione (tutte le sue gare senza un video proprio) e per sport («per capire cos'è»). Controllo: node scripts/check-videos.mjs --general --write",
+ "competitions": {},
+ "sports": {}
+}

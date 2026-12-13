@@ -17,11 +17,41 @@
     "channel": "Ski & Snowboard World Cup"
    }
   ],
+  "2026-12-13--ciclocross-coppa-del-mondo-ciclocross-glasgow": [
+   {
+    "id": "UBSLyaq5dQE",
+    "label": "Coppa del Mondo 2026/27 · élite uomini a Tábor",
+    "title": "Tábor - Men Elite Highlights | 2026-2027 UCI Cyclo-cross World Cup",
+    "channel": "UCI"
+   },
+   {
+    "id": "kAzzkBZouVc",
+    "label": "Coppa del Mondo 2026/27 · élite donne a Tábor",
+    "title": "Tábor - Women Elite Highlights | 2026-2027 UCI Cyclo-cross World Cup",
+    "channel": "UCI"
+   }
+  ],
   "2026-12-13--cross-europei-europei-di-cross-senior-donne": [
    {
     "id": "5JJZ_ukM6HY",
     "label": "Edizione 2025 · Gara senior donne a Lagoa",
     "title": "Battocletti 🇮🇹 bids for HISTORY | RACE REPLAY | 2025 SPAR European Cross Country Championships",
+    "channel": "European Athletics"
+   }
+  ],
+  "2026-12-13--cross-europei-europei-di-cross-senior-uomini": [
+   {
+    "id": "UhKSB946GA8",
+    "label": "Edizione 2025 · Gara senior uomini a Lagoa",
+    "title": "AMAZING FINISH⚡| Senior Men's race REPLAY | SPAR European Cross Country Championships 2025",
+    "channel": "European Athletics"
+   }
+  ],
+  "2026-12-13--cross-europei-europei-di-cross-staffetta-mista": [
+   {
+    "id": "q-0WijoNT4I",
+    "label": "Edizione 2025 · Staffetta mista a Lagoa",
+    "title": "Italy Bid To Defend Title 🇮🇹 Mixed Relay Race REPLAY | SPAR European Cross Country Championship 2025",
     "channel": "European Athletics"
    }
   ],
@@ -63,6 +93,34 @@
     "label": "Europeo U17 2026 · Italia – Spagna 1-1, 5-3 ai rigori",
     "title": "Highlights: Italia-Spagna 1-1 (5-3 d.c.r.) | Semifinale | Under 17 EURO 2026",
     "channel": "FIGC Azzurri e Azzurre"
+   }
+  ],
+  "2026-12-13--mondiale-u17-calcio-senegal-u17-francia-u17": [
+   {
+    "id": "4Q4eWpzt8Vo",
+    "label": "Mondiale U17 2026 · semifinale Spagna – Senegal",
+    "title": "Spain v Senegal | Semi-Final | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+    "channel": "FIFA"
+   },
+   {
+    "id": "fOXq2RAmKK4",
+    "label": "Mondiale U17 2026 · semifinale Francia – Italia",
+    "title": "France v Italy | Semi-Final | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+    "channel": "FIFA"
+   }
+  ],
+  "2026-12-13--premier-padel-premier-padel-finals-finali": [
+   {
+    "id": "Oj2n43JiSkA",
+    "label": "Finals 2026 a Barcellona · Highlights semifinali maschili",
+    "title": "Men’s Semi-Finals Match Highlights | Premier Padel | Barcelona Finals",
+    "channel": "beIN SPORTS Asia"
+   },
+   {
+    "id": "8DQzTYRzrxA",
+    "label": "Finals 2026 a Barcellona · Highlights semifinali femminili",
+    "title": "Women’s Semi-Finals Match Highlights | Premier Padel | Barcelona Finals",
+    "channel": "beIN SPORTS Asia"
    }
   ],
   "2026-12-13--serie-a-inter-torino": [
@@ -237,6 +295,14 @@
     "channel": "Serie A"
    }
   ],
+  "2026-12-20--cdm-sci-slalom-gigante-femminile": [
+   {
+    "id": "HBoHFks5mUE",
+    "label": "Coppa del Mondo 2026/27 · Gigante femminile a Killington",
+    "title": "Weather Tests Everyone In Killington | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
   "2026-12-20--cdm-sci-slalom-gigante-maschile": [
    {
     "id": "sfXgzcrv0ZM",
@@ -323,6 +389,14 @@
     "channel": "Ski & Snowboard World Cup"
    }
   ],
+  "2026-12-22--cdm-sci-slalom-femminile-notturno": [
+   {
+    "id": "o55NvaRIxfU",
+    "label": "Coppa del Mondo 2026/27 · Slalom femminile a Levi",
+    "title": "Twists And Turns Until The Very End In Levi | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
   "2026-12-22--supercoppa-italiana-inter-lazio": [
    {
     "id": "FXFABiWletc",
@@ -367,11 +441,27 @@
     "channel": "UCI"
    }
   ],
+  "2026-12-28--cdm-salto-torneo-dei-4-trampolini-femminile-oberstdorf": [
+   {
+    "id": "dauUtu6s85k",
+    "label": "Coppa del Mondo 2026/27 · Gara femminile a Titisee-Neustadt",
+    "title": "Dynamic performances from women in Titisee-Neustadt! | Highlights | FIS Ski Jumping",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
   "2026-12-28--cdm-sci-discesa-libera-maschile": [
    {
     "id": "kke0g3zBONA",
     "label": "Edizione 2024 · Discesa della Stelvio",
     "title": "Alexis Monney stuns field to clinch his maiden World Cup win | FIS Alpine World Cup 24-25",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2026-12-28--cdm-sci-slalom-gigante-femminile": [
+   {
+    "id": "qdgM0QyR7XU",
+    "label": "Coppa del Mondo 2025/26 · Gigante femminile a Semmering",
+    "title": "Scheib Shines on Home Snow | Highlights | FIS Alpine",
     "channel": "Ski & Snowboard World Cup"
    }
   ],
@@ -381,6 +471,14 @@
     "label": "Edizione 2025 · Oberstdorf, apertura della Tournée",
     "title": "Oberstdorf ignites the start of the Four Hills Tournament! | Highlights | FIS Ski Jumping",
     "channel": "FIS Ski Jumping"
+   }
+  ],
+  "2026-12-29--cdm-sci-slalom-femminile": [
+   {
+    "id": "QYQUtV-er7M",
+    "label": "Coppa del Mondo 2026/27 · Slalom femminile a Gurgl",
+    "title": "Gurgl Keeps Everyone Guessing! | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
    }
   ],
   "2026-12-29--cdm-sci-supergigante-maschile": [
@@ -427,6 +525,14 @@
     "label": "Tour de Ski 2025/26 · Sprint d'apertura a Dobbiaco",
     "title": "Sprint King Strikes First in Tour de Ski Opener | Highlights | FIS Cross Country",
     "channel": "FIS Cross Country"
+   }
+  ],
+  "2027-01-02--cdm-salto-torneo-dei-4-trampolini-femminile-innsbruck": [
+   {
+    "id": "H7kN5j0j0p8",
+    "label": "Coppa del Mondo 2025/26 · Gara femminile a Sapporo",
+    "title": "Abigail Strate and Anna Odine earn podium - day one Sapporo! | Highlights | FIS Ski Jumping",
+    "channel": "FIS Ski Jumping"
    }
   ],
   "2027-01-02--cdm-sci-slalom-gigante-maschile": [
@@ -563,6 +669,46 @@
     "channel": "Serie A"
    }
   ],
+  "2027-01-03--tour-de-ski-15-km-inseguimento-tl-femminile-tappa-3": [
+   {
+    "id": "VnU1WT7-Vrg",
+    "label": "Coppa del Mondo 2026/27 · 20 km TL femminile a Ruka",
+    "title": "Women's 20km Mass Start Freestyle, Ruka (FIN) | Highlights | FIS Cross-Country",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2027-01-03--tour-de-ski-15-km-inseguimento-tl-maschile-tappa-3": [
+   {
+    "id": "wqO90xmqMFY",
+    "label": "Coppa del Mondo 2026/27 · 20 km TL maschile a Ruka",
+    "title": "Men's 20km Mass Start Freestyle, Ruka (FIN) | Highlights | FIS Cross-Country",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2027-01-04--cdm-sci-slalom-gigante-femminile-notturno": [
+   {
+    "id": "VH2zKrDhCQQ",
+    "label": "Coppa del Mondo 2025/26 · Gigante femminile a Tremblant",
+    "title": "Scheib Does It, Triumphing at Tremblant | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2027-01-05--cdm-salto-torneo-dei-4-trampolini-femminile-bischofshofen": [
+   {
+    "id": "Yfqh0Ejo-mY",
+    "label": "Coppa del Mondo 2025/26 · Seconda gara femminile a Sapporo",
+    "title": "Her 13th individual win this season, world cup win is within the reach!| Highlights |FIS Ski Jumping",
+    "channel": "FIS Ski Jumping"
+   }
+  ],
+  "2027-01-05--cdm-sci-slalom-femminile-notturno": [
+   {
+    "id": "kI3X8gJoaGo",
+    "label": "Coppa del Mondo 2026/27 · Slalom femminile a Killington",
+    "title": "Precision Under Pressure In Killington | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
   "2027-01-05--serie-a-genoa-monza": [
    {
     "id": "DR4eyDeTN64",
@@ -585,6 +731,22 @@
     "label": "Ultimo precedente · Venezia – Roma 0-1, febbraio 2025",
     "title": "VENEZIA-ROMA 0-1 | HIGHLIGHTS | Dybala Penalty Wins It For Roma | Serie A 2024/25",
     "channel": "Serie A"
+   }
+  ],
+  "2027-01-05--tour-de-ski-15-km-mass-start-classica-femminile-tappa-4": [
+   {
+    "id": "BUylMAd5pWk",
+    "label": "Coppa del Mondo 2026/27 · 10 km classico femminile a Trondheim",
+    "title": "Women's 10km Interval Start Classic, Trondheim (NOR) | Highlights | FIS Cross-Country",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2027-01-05--tour-de-ski-15-km-mass-start-classica-maschile-tappa-4": [
+   {
+    "id": "0ot8JJXRglk",
+    "label": "Coppa del Mondo 2026/27 · 10 km classico maschile a Trondheim",
+    "title": "Men's 10km Interval Start Classic, Trondheim (NOR) | Highlights | FIS Cross-Country",
+    "channel": "Ski & Snowboard World Cup"
    }
   ],
   "2027-01-06--cdm-salto-torneo-dei-4-trampolini-maschile-bischofshofen": [
@@ -667,6 +829,22 @@
     "channel": "Serie A"
    }
   ],
+  "2027-01-08--tour-de-ski-15-km-skiathlon-femminile-tappa-6": [
+   {
+    "id": "Cjx1UgipeLo",
+    "label": "Coppa del Mondo 2026/27 · Skiathlon femminile a Trondheim",
+    "title": "Women’s 20km Skiathlon, Trondheim (NOR) | Highlights | FIS Cross-Country",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2027-01-08--tour-de-ski-15-km-skiathlon-maschile-tappa-6": [
+   {
+    "id": "2qod2qLqTos",
+    "label": "Coppa del Mondo 2026/27 · Skiathlon maschile a Trondheim",
+    "title": "Men's 20km Skiathlon, Trondheim (NOR) | Highlights | FIS Cross-Country",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
   "2027-01-09--cdm-sci-discesa-libera-femminile": [
    {
     "id": "BhKWJUc4IrY",
@@ -713,6 +891,14 @@
     "label": "Ultimo precedente · Roma – Milan 1-1, gennaio 2026",
     "title": "ROMA-MILAN 1-1 | HIGHLIGHTS | Pellegrini Saves Roma From the Spot | SERIE A 2025/26",
     "channel": "Serie A"
+   }
+  ],
+  "2027-01-09--tour-de-ski-sprint-a-tecnica-libera-tappa-7": [
+   {
+    "id": "zs1Rpvt0NOg",
+    "label": "Coppa del Mondo 2026/27 · Sprint a tecnica libera a Davos",
+    "title": "Men's & Women's Sprint Freestyle, Davos (SUI) | Highlights | FIS Cross-Country",
+    "channel": "Ski & Snowboard World Cup"
    }
   ],
   "2027-01-10--cdm-sci-slalom-maschile": [
@@ -841,11 +1027,27 @@
     "channel": "Serie A"
    }
   ],
+  "2027-01-15--cdm-sci-discesa-libera-femminile": [
+   {
+    "id": "N1MOYwFwN7E",
+    "label": "Coppa del Mondo 2026/27 · Discesa femminile a Beaver Creek",
+    "title": "Back And Forth At The Top In Beaver Creek! | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
   "2027-01-15--cdm-sci-supergigante-maschile": [
    {
     "id": "5bZ78llppwM",
     "label": "Edizione 2026 · Supergigante del Lauberhorn",
     "title": "Franzoni’s Surprise Win in Wengen from Bib 1 | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2027-01-16--cdm-sci-discesa-libera-femminile": [
+   {
+    "id": "T53NGjO073A",
+    "label": "Coppa del Mondo 2026/27 · Seconda discesa femminile a Beaver Creek",
+    "title": "Birds Of Prey, Round Two! | Highlights | FIS Alpine",
     "channel": "Ski & Snowboard World Cup"
    }
   ],
@@ -862,6 +1064,14 @@
     "id": "oSSl05UJuBo",
     "label": "Edizione 2026 · Slalom di Wengen",
     "title": "McGrath On Top, Kristoffersen Writes History | Highlights| FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2027-01-17--cdm-sci-supergigante-femminile": [
+   {
+    "id": "0rPUWtGh_sk",
+    "label": "Finali 2026 · Supergigante femminile a Lillehammer",
+    "title": "Goggia Reigns Over Super-G| Highlights | FIS Alpine",
     "channel": "Ski & Snowboard World Cup"
    }
   ],
@@ -959,6 +1169,22 @@
     "channel": "Serie A"
    }
   ],
+  "2027-01-19--cdm-sci-slalom-gigante-femminile": [
+   {
+    "id": "A8exdCz55pQ",
+    "label": "Coppa del Mondo 2025/26 · Gigante femminile a Copper Mountain",
+    "title": "Robinson enchants Copper Mountain: she wins the giant slalom | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2027-01-19--mondiali-juniores-fondo-mondiali-juniores-e-u23-di-sci-di-fondo-al-via": [
+   {
+    "id": "mgdzYZTrMb0",
+    "label": "Mondiali juniores 2026 · 10 km maschile a Lillehammer (gara intera)",
+    "title": "LIVE | Lillehammer (NOR) - M - 10km Interval Start - FIS Nordic Junior Ski World Championships",
+    "channel": "FIS Cross Country"
+   }
+  ],
   "2027-01-22--cdm-sci-supergigante-maschile": [
    {
     "id": "T5xYvsKSGUA",
@@ -981,6 +1207,20 @@
     "label": "Edizione 2024 · Gigante di Jasná",
     "title": "Sara Hector back to winning ways in Jasna | Audi FIS Alpine World Cup 23-24",
     "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2027-01-23--ciclocross-coppa-del-mondo-di-ciclocross-hamme": [
+   {
+    "id": "V_QC9QOiHA8",
+    "label": "Coppa del Mondo 2026/27 · élite uomini a Ostrava",
+    "title": "Ostrava - Men Elite Highlights | 2026-2027 UCI Cyclo-cross World Cup",
+    "channel": "UCI"
+   },
+   {
+    "id": "BmRs3DaZ2mc",
+    "label": "Coppa del Mondo 2026/27 · élite donne a Ostrava",
+    "title": "Ostrava - Women Elite Highlights | 2026-2027 UCI Cyclo-cross World Cup",
+    "channel": "UCI"
    }
   ],
   "2027-01-23--dakar-dakar-2027-arrivo": [
@@ -1019,6 +1259,14 @@
     "label": "Edizione 2026 · Hoogerheide, élite donne",
     "title": "Hoogerheide - Women Elite Highlights | 2025/26 Cyclo-cross World Cup",
     "channel": "UCI"
+   }
+  ],
+  "2027-01-24--mondiali-juniores-fondo-mondiali-juniores-e-u23-di-sci-di-fondo-ultima-giornata": [
+   {
+    "id": "sl_YDilAkck",
+    "label": "Mondiali juniores 2026 · 20 km femminile a Lillehammer (gara intera)",
+    "title": "LIVE | Lillehammer (NOR) - W - 20km Mass Start - FIS Nordic Junior Ski World Championships",
+    "channel": "FIS Cross Country"
    }
   ],
   "2027-01-24--serie-a-bologna-atalanta": [
@@ -1125,12 +1373,36 @@
     "channel": "Ski & Snowboard World Cup"
    }
   ],
+  "2027-01-29--cdm-sci-slalom-gigante-femminile": [
+   {
+    "id": "w390dETMpmk",
+    "label": "Coppa del Mondo 2025/26 · Gigante femminile, marzo 2026",
+    "title": "Scheib Brings Giant Slalom Crystal Globe Back to Austria after 10 Years | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
   "2027-01-29--mondiali-ciclocross-mondiali-di-ciclocross-staffetta-a-squadre": [
    {
     "id": "dV6fPnhDulY",
     "label": "Mondiali 2026 · Staffetta mista a Hulst",
     "title": "Mixed Team Relay Highlights | 2026 Rabobank UCI Cyclo-cross World Championships",
     "channel": "UCI"
+   }
+  ],
+  "2027-01-30--cdm-sci-slalom-femminile": [
+   {
+    "id": "DYtLJDqvwZw",
+    "label": "Finali 2026 · Slalom femminile a Lillehammer",
+    "title": "The Season No One Will Forget, Signed Mikaela Shiffrin | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
+   }
+  ],
+  "2027-01-30--cdm-sci-slalom-maschile": [
+   {
+    "id": "ILKVrKZLRA8",
+    "label": "Coppa del Mondo 2026/27 · Slalom maschile a Gurgl",
+    "title": "Chaos on the Kirchenkar Slope! | Highlights | FIS Alpine",
+    "channel": "Ski & Snowboard World Cup"
    }
   ],
   "2027-01-30--mondiali-ciclocross-mondiali-di-ciclocross-elite-femminile": [
@@ -1141,12 +1413,60 @@
     "channel": "UCI"
    }
   ],
+  "2027-01-30--mondiali-ciclocross-mondiali-di-ciclocross-juniores-femminile": [
+   {
+    "id": "W5hxGykEIjs",
+    "label": "Mondiali 2026 · Juniores donne a Hulst",
+    "title": "Women Junior Highlights | 2026 Rabobank UCI Cyclo-cross World Championships",
+    "channel": "UCI"
+   }
+  ],
+  "2027-01-30--mondiali-ciclocross-mondiali-di-ciclocross-under-23-maschile": [
+   {
+    "id": "kYEUzTZV96I",
+    "label": "Mondiali 2026 · Under 23 uomini a Hulst",
+    "title": "Men U23 Highlights | 2026 Rabobank UCI Cyclo-cross World Championships",
+    "channel": "UCI"
+   }
+  ],
   "2027-01-30--slam-australian-open-finale-singolare-femminile": [
    {
     "id": "7CeEeluu9Q4",
     "label": "Edizione 2026 · Finale Sabalenka – Rybakina",
     "title": "Aryna Sabalenka v Elena Rybakina Highlights | Australian Open 2026 Final",
     "channel": "Australian Open"
+   }
+  ],
+  "2027-01-31--mondiali-ciclocross-mondiali-di-ciclocross-elite-maschile": [
+   {
+    "id": "ielIVuqoBdc",
+    "label": "Mondiali 2026 · Élite uomini a Hulst",
+    "title": "Men Elite Highlights | 2026 Rabobank UCI Cyclo-cross World Championships",
+    "channel": "UCI"
+   }
+  ],
+  "2027-01-31--mondiali-ciclocross-mondiali-di-ciclocross-juniores-maschile": [
+   {
+    "id": "u-bMEfplwX4",
+    "label": "Mondiali 2026 · Juniores uomini a Hulst",
+    "title": "Men Junior Highlights | 2026 Rabobank UCI Cyclo-cross World Championships",
+    "channel": "UCI"
+   }
+  ],
+  "2027-01-31--mondiali-ciclocross-mondiali-di-ciclocross-under-23-femminile": [
+   {
+    "id": "q82pVI-M3vs",
+    "label": "Mondiali 2026 · Under 23 donne a Hulst",
+    "title": "Women U23 Highlights | 2026 Rabobank UCI Cyclo-cross World Championships",
+    "channel": "UCI"
+   }
+  ],
+  "2027-12-12--cross-europei-europei-di-cross-2027": [
+   {
+    "id": "pWUJL_tL7XI",
+    "label": "Europei di cross 2025 · Highlights di Lagoa",
+    "title": "Highlights - Lagoa 2025 | COMEBACKS and LATE DRAMA 😮 | European Cross Country Championships",
+    "channel": "European Athletics"
    }
   ]
  }

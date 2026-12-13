@@ -13,6 +13,7 @@ import { dayKey, hhmm, shortDay } from "@/lib/time";
 import { flagOf } from "@/lib/flags";
 import { useViewMode } from "@/lib/view-mode";
 import { kitBackground, kitOf } from "@/data/kits";
+import { VideoButton } from "./videos";
 import { BellButton, Chip, Flag, isLongResult, LiveBadge, Result, SportIcon, TierBadge, tierIcon, tierLabel, TvChips, TvIcon, TvLabel } from "./ui";
 
 const href = (e: SportEvent) => `/evento/${encodeURIComponent(e.id)}`;
@@ -187,6 +188,7 @@ export function EventCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; now:
         </span>
         <span className="relative z-10 flex items-center gap-2">
           {!isLongResult(e) && <Result e={e} now={now} />}
+          <VideoButton e={e} />
           <BellButton e={e} now={now} />
         </span>
       </div>
@@ -270,6 +272,7 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
       </span>
       <span className="relative z-10 flex items-center gap-2 justify-end">
         {!isLongResult(e) && <Result e={e} now={now} className="text-sm" />}
+        <VideoButton e={e} compact />
         <BellButton e={e} now={now} compact />
       </span>
     </div>
