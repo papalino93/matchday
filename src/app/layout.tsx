@@ -43,6 +43,8 @@ export const metadata: Metadata = {
   },
   twitter: { card: "summary_large_image" },
   appleWebApp: { capable: true, title: "matchday", statusBarStyle: "black-translucent" },
+  // Google Search Console (codice pubblico di verifica della proprietà, non è un segreto)
+  verification: { google: "-GcJ-F5YyG13DA38Kb4TEMwSqp33f6xCVyYZkv104Lk" },
 };
 
 export const viewport: Viewport = {
