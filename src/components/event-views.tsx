@@ -209,7 +209,9 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
   const hot = prefs.hotMoments !== false ? hotReason(e) : null;
   const marks = e.homeId && e.awayId && hasMark(e.homeId) && hasMark(e.awayId) ? [e.homeId, e.awayId] : null;
   return (
-    <div className="relative grid grid-cols-[56px_1fr_auto] sm:grid-cols-[64px_1fr_auto_auto] items-center gap-3 sm:gap-4 px-3.5 sm:px-4 py-3 border-t border-line first:border-t-0 bg-navy-900 hover:bg-navy-800 transition-colors">
+    // la riga si adatta allo spazio che ha (colonna stretta del calendario su PC compresa), non alla larghezza dello schermo
+    <div className="@container border-t border-line first:border-t-0">
+    <div className="relative grid grid-cols-[56px_1fr_auto] @[34rem]:grid-cols-[64px_1fr_auto_auto] items-center gap-3 @[34rem]:gap-4 px-3.5 sm:px-4 py-3 bg-navy-900 hover:bg-navy-800 transition-colors">
       <span className={`font-display font-extrabold text-sm tabular-nums flex items-center gap-1.5 ${st === "live" ? "text-rose-soft" : st === "finished" ? "text-muted" : ""}`}>
         {st === "live" && <span className="live-dot" />}
         {withDate ? (
@@ -252,16 +254,17 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
             .filter(Boolean)
             .join(" · ")}
         </small>
-        {st !== "finished" && <span className="sm:hidden block text-xs text-muted mt-0.5">{e.tv.length ? <TvLabel e={e} className="max-w-full" /> : <TvTbd />}</span>}
+        {st !== "finished" && <span className="@[34rem]:hidden block text-xs text-muted mt-0.5">{e.tv.length ? <TvLabel e={e} className="max-w-full" /> : <TvTbd />}</span>}
         {isLongResult(e) && <Result e={e} now={now} className="relative z-10 mt-1.5 line-clamp-3" />}
       </span>
-      <span className="hidden sm:flex justify-end text-[11px] text-muted max-w-[170px]">
+      <span className="hidden @[34rem]:flex justify-end text-[11px] text-muted max-w-[170px]">
         {e.tv.length ? <TvLabel e={e} /> : st !== "finished" ? <TvTbd /> : null}
       </span>
       <span className="relative z-10 flex items-center gap-2 justify-end">
         {!isLongResult(e) && <Result e={e} now={now} className="text-sm" />}
         <BellButton e={e} now={now} compact />
       </span>
+    </div>
     </div>
   );
 }
