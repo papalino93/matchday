@@ -136,7 +136,7 @@ export function PrefsView() {
           <span className="text-muted">Squadre, atleti e competizioni preferiti: i loro eventi li vedi sempre.</span>
         </li>
         <li className="rounded-2xl border border-line bg-fg/[0.03] p-3.5">
-          <b className="block font-display text-fg mb-0.5">🎚️ Quanto di ogni sport</b>
+          <b className="block font-display text-fg mb-0.5">📶 Quanto di ogni sport</b>
           <span className="text-muted"><b className="text-fg">Sempre</b> tutto, solo i <b className="text-fg">Grandi eventi</b>, oppure <b className="text-fg">Mai</b> per non vederlo.</span>
         </li>
         <li className="rounded-2xl border border-line bg-fg/[0.03] p-3.5">
