@@ -13,6 +13,7 @@ const SPECIAL = new Set([
 ]);
 /** Stagioni intere, non "eventi": niente pagina speciale. */
 const EXCLUDE = new Set(["olimpiadi-la-2028", "olimpiadi-invernali-2030"]);
+const ALL_DAYS = 3650;
 const GAP_DAYS = 25; // la Vuelta dura 23 giorni
 
 export type BigEvent = {
@@ -75,7 +76,10 @@ const daysApart = (a: string, b: string) => Math.round((Date.parse(b) - Date.par
 /** Tutti i grandi eventi (gruppi di gare della stessa competizione) dei prossimi 12 mesi. */
 export function bigEvents(fromKey = dayKey(new Date()), days = 380): BigEvent[] {
   const byComp = new Map<string, SportEvent[]>();
-  for (const e of eventsInRange(addDays(fromKey, -14), days + 14)) {
+  // i gruppi si formano su tutto il calendario, non sulla finestra richiesta: così lo slug di un evento
+  // (con o senza data) è lo stesso nella lista, nella pagina e nella sitemap, qualunque sia il giorno
+  const until = addDays(fromKey, days);
+  for (const e of eventsInRange(addDays(COVERAGE.from ?? fromKey, -30), ALL_DAYS)) {
     if (EXCLUDE.has(e.competitionId)) continue;
     const big = competitionOf(e.competitionId).tier === 3 || SPECIAL.has(e.competitionId);
     if (!big) continue;
@@ -111,7 +115,7 @@ export function bigEvents(fromKey = dayKey(new Date()), days = 380): BigEvent[] 
     for (const g of groups) {
       const from = dayKey(new Date(g[0].start));
       const to = dayKey(new Date(g[g.length - 1].start));
-      if (to < fromKey) continue; // già concluso
+      if (to < fromKey || from > until) continue; // già concluso o troppo lontano
       const tv = new Map<string, TvChannel>();
       for (const e of g) for (const t of e.tv) tv.set(t.name, t);
       out.push({
@@ -141,10 +145,12 @@ export function bigEventBySlug(slug: string, fromKey?: string): BigEvent | undef
 
 /** Tutti gli slug possibili (anche eventi appena conclusi), per generare le pagine. */
 export function allBigEventSlugs(): string[] {
-  return bigEvents(addDays(COVERAGE.from ?? "2026-12-01", -30)).map((b) => b.slug);
+  return bigEvents(addDays(COVERAGE.from ?? "2026-12-01", -30), ALL_DAYS).map((b) => b.slug);
 }
 
 /** Ricerca senza dipendere dall'ora corrente (per metadati e pagine statiche). */
 export function findBigEvent(slug: string): BigEvent | undefined {
-  return bigEvents(addDays(COVERAGE.from ?? "2026-12-01", -30)).find((b) => b.slug === slug);
+  const all = bigEvents(addDays(COVERAGE.from ?? "2026-12-01", -30), ALL_DAYS);
+  // un vecchio link senza data ("cross-europei") porta alla prima edizione in calendario
+  return all.find((b) => b.slug === slug) ?? all.find((b) => b.competitionId === slug);
 }
