@@ -137,7 +137,7 @@ export function BellButton({ e, now, compact = false }: { e: SportEvent; now: nu
         else showToast("🔔 Promemoria salvato. Per riceverlo accedi oppure collega il calendario del telefono (Preferenze).", { href: "/account", cta: "Attiva gli avvisi" });
       }}
       aria-pressed={on}
-      aria-label={on ? "Rimuovi promemoria" : "Aggiungi promemoria"}
+      aria-label={`Promemoria: ${e.title}`}
       title={on ? "Promemoria attivo" : "Aggiungi promemoria"}
       className={`${compact ? "size-8" : "size-9"} shrink-0 rounded-full grid place-items-center border transition-all active:scale-90 ${
         on ? "bg-gold text-deep border-transparent" : "border-line text-muted hover:text-fg hover:border-line-strong"

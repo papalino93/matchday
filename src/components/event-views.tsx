@@ -238,7 +238,8 @@ export function EventRow({ e, prefs, now, showSport = false, inGroup = false, gr
         <small className="block text-xs text-muted mt-0.5 truncate">
           {[
             showComp && compLabel(e),
-            e.phase,
+            // "Semifinali" sotto "Europei di pallamano: semifinali" non aggiunge nulla
+            e.phase && !e.title.toLowerCase().includes(e.phase.toLowerCase()) && e.phase,
             e.italians && (italiansCount ? `🇮🇹 ${italiansCount === 1 ? athletesOf(e).find((a) => a.italian)!.name : `${italiansCount} italiani`}` : "🇮🇹"),
             e.laQual && "🎟️ LA 2028",
             eventTier(e) !== groupTier && eventTier(e) >= 2 && (showComp ? tierIcon(eventTier(e)) : `${tierIcon(eventTier(e))} ${tierLabel(eventTier(e), competitionOf(e.competitionId).name)}`),
