@@ -9,6 +9,7 @@ import { useNow } from "@/lib/clock";
 import { dayKey, isValidDayKey, isWeekend, longDate, relativeLabel, addDays } from "@/lib/time";
 import { isWomenTeamEvent, isYouthEvent, matchReason, type Prefs } from "@/lib/prefs";
 import type { SportEvent } from "@/lib/types";
+import { statusOf } from "@/lib/events";
 import { describeDay, pickHighlight, weight } from "@/lib/describe";
 import { dayNote, eventsOfDay, type DayNote } from "@/data/events";
 import { DayStrip } from "@/components/day-strip";
@@ -164,7 +165,7 @@ export function TodayView() {
               </div>
               {restShown.length ? (
                 <div className="grid gap-3 lg:grid-cols-2 items-start">
-                  {groupByCompetition(restShown).map((g) => (
+                  {restGroups(restShown, prefs, now).map((g) => (
                     <CompetitionGroup key={g[0].id} events={g} prefs={prefs} now={now} />
                   ))}
                 </div>
@@ -193,6 +194,18 @@ export function TodayView() {
 }
 
 /** Fino a 6 card, al massimo 2 per competizione, scelte per importanza e rimesse in ordine di orario. */
+/** «Tutto il resto»: prima ciò che conta (sci, calcio, tennis, italiani, in chiaro), le cose già finite in fondo. */
+const SECOND_TIER_SPORTS = new Set(["basket", "volley", "rugby", "atletica", "nuoto", "biathlon", "sci-fondo", "motogp"]);
+function restGroups(events: SportEvent[], prefs: Prefs, now: number): SportEvent[][] {
+  const score = (g: SportEvent[]) =>
+    Math.max(...g.map((e) => weight(prefs, e) + (SECOND_TIER_SPORTS.has(e.sportId) ? 6 : 0) + (e.tv.some((t) => t.free) ? 4 : 0))) -
+    (g.every((e) => statusOf(e, now) === "finished") ? 200 : 0);
+  return groupByCompetition(events)
+    .map((g) => [g, score(g)] as const)
+    .sort((a, b) => b[1] - a[1] || a[0][0].start.localeCompare(b[0][0].start))
+    .map(([g]) => g);
+}
+
 function topCards(events: SportEvent[], prefs: Prefs): SportEvent[] {
   if (events.length <= 6) return events;
   const perComp = new Map<string, number>();
