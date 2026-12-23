@@ -131,9 +131,13 @@ export function parseFisRace(codex: string, raw: string): FisRace | null {
       else delete x.time;
     }
   }
+  // gara chiusa in anticipo (meteo, interruzione): chi non è partito resta senza stato, ma la FIS scrive «Race completed»
+  const message = String(o.message ?? "");
+  const lastRun = [...runs].reverse().find((r) => r.entries.some((x) => x.time));
+  if (lastRun && /^race completed/i.test(message)) lastRun.done = true;
   return {
     codex, disc, place: String(info.place ?? ""), gender: info.gender === "W" || info.gender === "L" ? "W" : "M",
-    category: String(info.category ?? ""), message: String(o.message ?? ""), runs,
+    category: String(info.category ?? ""), message, runs,
     liveUrl: `https://live.fis-ski.com/lv-al${codex}.htm`,
   };
 }
