@@ -157,9 +157,14 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Tuttosport – cronaca Lazio-Roma",
+          "url": "https://www.tuttosport.com/live/partita/lazio-roma-2638267"
         }
       ],
-      "result": null
+      "result": "2-1",
+      "recap": "La Lazio vince il derby della Capitale e resta imbattuta dopo 15 giornate. Noslin sblocca al 4' su assist di Isaksen, Malen pareggia di testa al 31' su cross di Cristante; al 73' Zaccagni trasforma il rigore concesso per il fallo di Svilar su Rovella. Alla Roma viene annullato dal VAR un gol di Soulé, Gasperini è espulso per proteste. I biancocelesti salgono a 39 punti, +6 sui giallorossi."
     },
     {
       "sportId": "calcio",
@@ -190,9 +195,18 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Corriere dello Sport – Inter-Torino 3-3",
+          "url": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/13-153257050/linter_si_ferma_con_il_torino_3-3_grazie_a_lautaro_lazio_a_5"
+        },
+        {
+          "label": "Sky Sport – Inter-Torino 3-3",
+          "url": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-15/inter-torino/risultato-gol"
         }
       ],
-      "result": null
+      "result": "3-3",
+      "recap": "Pareggio spettacolare a San Siro: il Torino passa tre volte in vantaggio con Adams (8'), Mandragora (29') e Simeone (60', di testa da calcio d'angolo appena entrato), l'Inter risponde con Barella (14') e con la doppietta di Lautaro Martínez (50' e 89'). Granata in dieci dall'84' per il doppio giallo a Comuzzo. I nerazzurri scivolano a -5 dalla capolista Lazio."
     },
     {
       "sportId": "calcio",
@@ -227,9 +241,14 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Sky Sport – Parma-Fiorentina 1-0",
+          "url": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-15/parma-fiorentina/risultato-gol"
         }
       ],
-      "result": null
+      "result": "1-0",
+      "recap": "Il Parma batte di misura la Fiorentina al Tardini: decide il gol di Elphege al 38', su assist di Valeri. La Viola ha l'occasione per pareggiare al 77', ma il rigore conquistato da Mastantuono viene parato."
     },
     {
       "sportId": "calcio",
@@ -260,9 +279,14 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Sky Sport – Napoli-Milan 1-1",
+          "url": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-15/napoli-milan/risultato-gol"
         }
       ],
-      "result": null
+      "result": "1-1",
+      "recap": "Al Maradona finisce in parità. Il Milan passa a inizio ripresa con il sinistro al volo di Pulisic (46'), il Napoli risponde al 52' con McTominay al termine di un'azione rapida avviata da De Bruyne. Un palo per parte (Højlund e Musah) e un parapiglia tra le panchine nel recupero. Il Milan aggancia l'Inter al secondo posto, a -5 dalla Lazio; il Napoli non vince da tre giornate."
     },
     {
       "sportId": "calcio",
@@ -293,9 +317,14 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Sky Sport – Atalanta-Genoa 3-0",
+          "url": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-15/atalanta-genoa/risultato-gol"
         }
       ],
-      "result": null
+      "result": "3-0",
+      "recap": "L'Atalanta supera nettamente il Genoa nel posticipo del lunedì: Elmas sblocca al 28', Krstović raddoppia al 56' e Scamacca chiude il conto nel recupero (90'+1') su assist di Rowe."
     },
     {
       "sportId": "calcio",
@@ -330,9 +359,14 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Sky Sport – Juventus-Monza 1-2",
+          "url": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-15/juventus-monza/risultato-gol"
         }
       ],
-      "result": null
+      "result": "1-2",
+      "recap": "Colpo del Monza all'Allianz Stadium. La Juventus passa poco prima dell'intervallo con Woltemade (35'), ma nella ripresa arriva la rimonta brianzola: Idrissa Touré pareggia al 77' con una conclusione al volo da calcio d'angolo e all'87' Gatti devia nella propria porta un cross di Cutrone. I bianconeri restano a 24 punti, a nove lunghezze dalla zona Champions."
     },
     {
       "sportId": "calcio",
@@ -363,9 +397,18 @@
         {
           "label": "Fantamaster – date e orari ottavi Coppa Italia",
           "url": "https://www.fantamaster.it/coppa-italia-2026-2027-date-orari-ottavi-tabellone-completo-finale/"
+        },
+        {
+          "label": "Corriere dello Sport – Bologna-Palermo ai rigori",
+          "url": "https://www.corrieredellosport.it/news/calcio/coppa-italia/2026/12/15-153332273/skorupski_para_tutto_il_bologna_piega_il_palermo_ai_rigori_e_vola_ai_quarti_trover_linter"
+        },
+        {
+          "label": "ANSA – Skorupski para quattro rigori",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/15/coppa-italia-il-bologna-batte-il-palermo-ai-rigori-e-vai-ai-quarti_872c1161-9503-4c48-aa60-12558a4aba19.html"
         }
       ],
-      "result": null
+      "result": "1-1, Bologna ai rigori (2-1)",
+      "recap": "Il Bologna elimina il Palermo ai calci di rigore e vola ai quarti di Coppa Italia, dove troverà l'Inter. Al Dall'Ara Mbangula segna al 35', Gabrielloni pareggia al 62'. Dal dischetto è lo show di Skorupski, che para quattro rigori (Pohjanpalo, Ranocchia, Augello e Vavassori): ai rossoblù bastano le reti di Mbangula e Heggem."
     },
     {
       "sportId": "calcio",
@@ -396,9 +439,18 @@
         {
           "label": "Fantamaster – date e orari ottavi Coppa Italia",
           "url": "https://www.fantamaster.it/coppa-italia-2026-2027-date-orari-ottavi-tabellone-completo-finale/"
+        },
+        {
+          "label": "Tuttosport – cronaca Napoli-Fiorentina",
+          "url": "https://www.tuttosport.com/live/partita/napoli-fiorentina-2683283"
+        },
+        {
+          "label": "Sky Sport – Napoli-Fiorentina",
+          "url": "https://sport.sky.it/calcio/coppa-italia/partite/2026/ottavi/napoli-fiorentina/risultato-gol"
         }
       ],
-      "result": null
+      "result": "1-1, Fiorentina ai rigori (5-4)",
+      "recap": "La Fiorentina sbanca il Maradona ai rigori ed elimina il Napoli dalla Coppa Italia. Njie porta avanti i viola al 24', Favasuli pareggia al 72'; nel recupero vengono espulsi McTominay e Viery. Dal dischetto De Gea para i tiri di Politano e Alisson Santos e Brescianini segna il rigore decisivo. Ai quarti la Fiorentina affronterà la vincente di Atalanta-Udinese."
     },
     {
       "sportId": "calcio",
@@ -433,9 +485,14 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Sky Sport – Frosinone-Lazio 2-6",
+          "url": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-16/frosinone-lazio/risultato-gol"
         }
       ],
-      "result": null
+      "result": "2-6",
+      "recap": "La capolista dilaga allo Stirpe. Dopo le parate di Mandas nella fase iniziale, la Lazio va al riposo sul 2-0 con Dele-Bashiru (29') e Isaksen (44'); in avvio di ripresa Rovella firma una doppietta (46' e 55'), poi Zaccagni (63') e Frattesi (64') completano la goleada. Nel finale il Frosinone rende meno pesante il passivo con il rigore di Raimondo (82') e il gol di Schmid (86'). La Lazio sale a 42 punti."
     },
     {
       "sportId": "calcio",
@@ -466,9 +523,14 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Sky Sport – Lecce-Inter 1-5",
+          "url": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-16/lecce-inter/risultato-gol"
         }
       ],
-      "result": null
+      "result": "1-5",
+      "recap": "L'Inter travolge il Lecce al Via del Mare: Pio Esposito apre al 15', Barella segna due volte (17' e 43') per il 3-0 dell'intervallo. Geubbels accorcia in avvio di ripresa, poi Thuram (64') e Bonny (83', gol convalidato dal VAR dopo una prima segnalazione di fuorigioco) fissano il punteggio. I nerazzurri restano a -5 dalla Lazio."
     },
     {
       "sportId": "calcio",
@@ -499,9 +561,14 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Sky Sport – Sassuolo-Parma 4-1",
+          "url": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-16/sassuolo-parma/risultato-gol"
         }
       ],
-      "result": null
+      "result": "4-1",
+      "recap": "Rimonta nel finale del Sassuolo. Il Parma passa al 40' con Valeri, il Sassuolo pareggia al 68' con il rigore di Esposito concesso dopo revisione VAR. Negli ultimi minuti il crollo dei ducali: Thorstvedt firma il sorpasso all'89', poi un'autorete di Valeri (90'+1') e il gol di Domínguez (90'+6') fissano il 4-1."
     },
     {
       "sportId": "calcio",
@@ -532,9 +599,14 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Sky Sport – Milan-Como 1-1",
+          "url": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-16/milan-como/risultato-gol"
         }
       ],
-      "result": null
+      "result": "1-1",
+      "recap": "Pari a San Siro: Pulisic porta avanti il Milan al 40' su cross di Tomori, Nico Paz pareggia al 62' sulla sponda di Douvikas. Al 79' l'arbitro revoca dopo revisione VAR un rigore per i rossoneri (tocco di petto di Chalobah). Serata amara anche per il grave infortunio al ginocchio sinistro di Gila; il Milan scivola a -7 dalla Lazio."
     },
     {
       "sportId": "calcio",
@@ -569,9 +641,14 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Sky Sport – Roma-Juventus 0-3",
+          "url": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-16/roma-juventus/risultato-gol"
         }
       ],
-      "result": null
+      "result": "0-3",
+      "recap": "La Juventus passa all'Olimpico e affonda la Roma: Kolo Muani sblocca al 18' su lancio di Lucumí, Woltemade raddoppia su rigore al 42' (fallo di Svilar su Cambiaso) e Conceição chiude il conto nella ripresa su assist dello stesso Woltemade. Terza sconfitta di fila in campionato per i giallorossi, con Gasperini squalificato in tribuna, ora a -9 dalla Lazio; i bianconeri si riportano a -6 dal quarto posto."
     },
     {
       "sportId": "calcio",
@@ -602,9 +679,14 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Sky Sport – Fiorentina-Bologna 1-3",
+          "url": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-16/fiorentina-bologna/risultato-gol"
         }
       ],
-      "result": null
+      "result": "1-3",
+      "recap": "Il Bologna rimonta e vince al Franchi. Pellegrino porta avanti la Fiorentina al 12', ma nella ripresa i rossoblù ribaltano la gara: Darmian pareggia al 51', poco dopo i viola restano in dieci per il doppio giallo a Oulaï (54'), Piccoli firma il sorpasso su rigore al 66' e Odgaard chiude all'87' su assist di Mbangula."
     },
     {
       "sportId": "calcio",
@@ -635,9 +717,14 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Sky Sport – Torino-Cagliari 1-0",
+          "url": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-16/torino-cagliari/risultato-gol"
         }
       ],
-      "result": null
+      "result": "1-0",
+      "recap": "Basta un rigore al Torino per battere il Cagliari: al 31' Mandragora trasforma il penalty concesso per il fallo di Mina su Adams. Nella ripresa ai granata viene annullato un gol dal VAR, ma il vantaggio regge fino al fischio finale."
     },
     {
       "sportId": "calcio",
@@ -668,9 +755,14 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Sky Sport – Venezia-Monza 1-2",
+          "url": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-16/venezia-monza/risultato-gol"
         }
       ],
-      "result": null
+      "result": "1-2",
+      "recap": "Il Monza rimonta e vince al Penzo. Il Venezia passa al 21' con Adams su assist di Busio, Akinsanmiro pareggia sette minuti dopo su servizio di Pessina e al 63' Gustavo Varela firma il gol vittoria. Per i brianzoli è il secondo successo di fila in trasferta dopo il colpo all'Allianz Stadium."
     },
     {
       "sportId": "calcio",
@@ -705,9 +797,14 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Sky Sport – Genoa-Udinese 0-2",
+          "url": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-16/genoa-udinese/risultato-gol"
         }
       ],
-      "result": null
+      "result": "0-2",
+      "recap": "L'Udinese espugna Marassi grazie a due gol arrivati dalla panchina: Zarraga, entrato al 61', segna al 68' su assist di Ekkelenkamp, e Gueye, in campo dal 76', chiude il conto un minuto dopo l'ingresso su servizio di Kamara. Per il Genoa è la seconda sconfitta consecutiva in campionato senza segnare dopo lo 0-3 di Bergamo."
     },
     {
       "sportId": "calcio",
@@ -738,9 +835,14 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Sky Sport – Atalanta-Napoli 2-2",
+          "url": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-16/atalanta-napoli/risultato-gol"
         }
       ],
-      "result": null
+      "result": "2-2",
+      "recap": "Pari spettacolare a Bergamo. Højlund porta avanti il Napoli al 15', Kessié pareggia su rigore al 40' (fallo di Marín su Pasalić) e McTominay riporta avanti gli azzurri nel recupero del primo tempo. Nella ripresa a McTominay viene annullato un gol per fuorigioco e poi colpisce un palo; al 65' Krstović firma il 2-2, convalidato dopo revisione VAR."
     },
     {
       "sportId": "calcio",
@@ -771,9 +873,18 @@
         {
           "label": "Calcio e Finanza – Supercoppa 2026 finale unica, niente Arabia",
           "url": "https://www.calcioefinanza.it/?p=212971"
+        },
+        {
+          "label": "Sky Sport – Inter-Lazio 1-2, Supercoppa alla Lazio",
+          "url": "https://sport.sky.it/calcio/serie-a/2026/12/22/inter-lazio-supercoppa-risultato-gol"
+        },
+        {
+          "label": "ANSA – la Lazio vince la Supercoppa",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/22/battuta-linter-2-1-la-lazio-vince-la-supercoppa_965ed1ad-9d99-4b8f-8b10-06996bbdd477.html"
         }
       ],
-      "result": null
+      "result": "1-2",
+      "recap": "La Lazio conquista la Supercoppa italiana battendo 2-1 l'Inter a San Siro nella finale unica. Decide la doppietta di Isaksen (29' e 56'), terzo laziale a segnare due gol in una Supercoppa; Spence accorcia al 76' ma i nerazzurri non trovano il pari. È la sesta Supercoppa nella storia biancoceleste, la prima dal 2019, e la prima per Gennaro Gattuso da allenatore."
     },
     {
       "sportId": "calcio",

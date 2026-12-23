@@ -602,8 +602,8 @@
     {
       "sportId": "slittino",
       "competitionId": "cdm-slittino",
-      "date": "2026-12-13",
-      "time": "06:50",
+      "date": "2026-12-12",
+      "time": "06:30",
       "title": "Doppio femminile",
       "home": null,
       "away": null,
@@ -619,7 +619,7 @@
           "free": false
         }
       ],
-      "description": "Doppio femminile: prima manche alle 06:50, seconda alle 07:45.",
+      "description": "Doppio femminile: prima manche alle 06:30, seconda alle 07:49. Gara disputata sabato 12, e non domenica come indicato nel programma tv FIL iniziale.",
       "sources": [
         {
           "label": "FIL – programma tv PyeongChang (orari CET)",
@@ -632,6 +632,10 @@
         {
           "label": "Sportface – doppio femminile PyeongChang",
           "url": "https://news.sportface.it/sport-invernali/slittino/slittino-coppa-del-mondo-pyeongchang-doppio-podio-votter-oberhofer-falkensteiner-huber/2833975"
+        },
+        {
+          "label": "FIL – risultati doppio femminile PyeongChang (12/12, PDF)",
+          "url": "https://www.fil-luge.org/cdn/uploads/results-wc-women-s-doubles-pyeongchang-2nd-run-2026-12-12-1.pdf"
         }
       ],
       "result": "1° Forgan/Kirkby (USA) · 2° Vötter/Oberhofer · 3° Falkensteiner/Huber",
@@ -666,9 +670,14 @@
         {
           "label": "OA Sport – calendario sport invernali 7-13 dicembre",
           "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        },
+        {
+          "label": "FIL – risultati singolo maschile PyeongChang (PDF)",
+          "url": "https://www.fil-luge.org/cdn/uploads/results-wc-men-s-singles-pyeongchang-2nd-run-2026-12-13.pdf"
         }
       ],
-      "result": null
+      "result": "1° Langenhan (GER) · 2° Fischnaller",
+      "recap": "Il tedesco Max Langenhan, in testa dopo la prima manche, vince il singolo di PyeongChang in 1:36.451. Secondo Dominik Fischnaller a 0.141: quarto a metà gara, l'altoatesino risale con il miglior tempo della seconda manche sulla pista di cui detiene il record dal 2018. Terzo Felix Loch a 0.266; più indietro Lukas Peccei, 11° a 0.889, e Leon Felderer, 14° a 1.170."
     },
     {
       "sportId": "bob",
@@ -703,16 +712,21 @@
         {
           "label": "OA Sport – calendario sport invernali 7-13 dicembre",
           "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        },
+        {
+          "label": "OA Sport – bob a 2 femminile Igls",
+          "url": "https://www.oasport.it/2026/12/bob-a-2-femminile-nolte-e-kluwig-dominano-anche-a-innsbruck-e-allungano-in-classifica/"
         }
       ],
-      "result": null
+      "result": "1ª Nolte/Kluwig (GER)",
+      "recap": "Le tedesche Laura Nolte/Leonie Kluwig dominano anche a Igls e vincono il bob a due in 1:47.47, davanti alle statunitensi Kristen Bujnowski/Leonie Fiebig (+0.32) e alle connazionali Charlotte Candrix/Talea Prepens (+0.55). Nolte/Kluwig allungano in testa alla Coppa del Mondo con 675 punti, davanti a Buckwitz/Schwobel (604) e Beierl/Pichler (584)."
     },
     {
       "sportId": "combinata-nordica",
       "competitionId": "cdm-combinata-nordica",
       "date": "2026-12-13",
       "time": "09:15",
-      "title": "Gara a squadre maschile HS / 4x5 km",
+      "title": "Gara a squadre mista",
       "home": null,
       "away": null,
       "phase": "Val di Fiemme",
@@ -740,9 +754,14 @@
         {
           "label": "OA Sport – calendario sport invernali 7-13 dicembre",
           "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        },
+        {
+          "label": "OA Sport – gara a squadre Val di Fiemme",
+          "url": "https://www.oasport.it/2026/12/combinata-nordica-la-norvegia-si-impone-in-rimonta-nella-prova-a-squadre-in-val-di-fiemme/"
         }
       ],
-      "result": null
+      "result": "1ª Norvegia · 9ª Italia",
+      "recap": "La Norvegia dei fratelli Oftebro e delle sorelle Hagen vince in rimonta la gara a squadre mista di Val di Fiemme: staccata di oltre due minuti dall'Austria dopo il salto, chiude il fondo in 40:04.5, con 11.5 sulla Germania e 13.0 sull'Austria dei fratelli Rettenegger, Claudia Purker e Katharina Gruber. Italia nona e ultima a 5:19.5 con Senoner, Dejori, Delugan e Consolati."
     },
     {
       "sportId": "sci-fondo",
@@ -781,9 +800,18 @@
         {
           "label": "OA Sport – Davos 2026 programma e tv",
           "url": "https://www.oasport.it/2026/12/coppa-del-mondo-sci-di-fondo-davos-2026-programma-orari-tv-streaming/"
+        },
+        {
+          "label": "OA Sport – heat mass start maschile Davos",
+          "url": "https://www.oasport.it/2026/12/davide-graz-ancora-sul-podio-in-coppa-del-mondo-jolly-nellassurdo-format-della-5-km-heat-mass-start-a-davos/"
+        },
+        {
+          "label": "OA Sport – classifica Coppa del Mondo maschile",
+          "url": "https://www.oasport.it/2026/12/classifica-coppa-del-mondo-sci-di-fondo-maschile-2026-2027-sestetto-norvegese-al-vertice-graz-e-barp-vicini-alla-top10/"
         }
       ],
-      "result": null
+      "result": "1° Cyr (CAN) · 3° Graz",
+      "recap": "Il canadese Antoine Cyr vince la 5 km heat mass start a skating di Davos in 11'12\"1, davanti al norvegese Andreas Fjorden Ree (+0\"4) e a Davide Graz, terzo a 0\"8 e di nuovo sul podio in Coppa del Mondo. Tra gli altri azzurri 17° Martino Carollo, 36° Elia Barp. Graz chiude il 2026 al terzo posto della classifica generale con 486 punti, dietro a Klæbo e Heggen."
     },
     {
       "sportId": "slittino",
@@ -814,9 +842,18 @@
         {
           "label": "OA Sport – calendario sport invernali 7-13 dicembre",
           "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        },
+        {
+          "label": "FIL – risultati doppio misto PyeongChang (PDF)",
+          "url": "https://www.fil-luge.org/cdn/uploads/results-mixed-doubles-pyeongchang-run-2026-12-13.pdf"
+        },
+        {
+          "label": "FIL – risultati singolo misto PyeongChang (PDF)",
+          "url": "https://www.fil-luge.org/cdn/uploads/results-mixed-singles-pyeongchang-run-2026-12-13.pdf"
         }
       ],
-      "result": null
+      "result": "Doppio misto: 1° USA, 2° Italia · Singolo misto: 1° Germania, 4° Italia",
+      "recap": "Nel doppio misto vincono gli Stati Uniti di Mueller/Haugsjaa e Forgan/Kirkby in 1:37.748, record della pista; seconda l'Italia con Rieder/Kainzwaldner e Vötter/Oberhofer a 0.570, terza la Germania a 0.678, mentre la seconda squadra azzurra (Nagler/Malleier e Falkensteiner/Huber) non arriva al traguardo. Nel singolo misto la Germania di Langenhan e Taubitz batte l'Austria per 4 millesimi; Italia 1 (Fischnaller/Hofer) quarta a 0.082, a 6 millesimi dal podio."
     },
     {
       "sportId": "biathlon",
@@ -849,9 +886,14 @@
         {
           "label": "OA Sport – calendario sport invernali 7-13 dicembre",
           "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        },
+        {
+          "label": "OA Sport – mass start femminile Le Grand-Bornand",
+          "url": "https://www.oasport.it/2026/12/lisa-vittozzi-manca-lultimo-bersaglio-ed-e-quinta-della-mass-start-di-le-grand-bornand-risorge-jeanmonnot/"
         }
       ],
-      "result": null
+      "result": "1ª Jeanmonnot (FRA) · 5ª Vittozzi",
+      "recap": "La francese Lou Jeanmonnot vince la mass start di Le Grand-Bornand senza errori al tiro in 32'15\"3, davanti alla norvegese Maren Kirkeeide (+10\"7) e alla svizzera Amy Baserga (+18\"8). Lisa Vittozzi, unica italiana al via, è quinta a 31\"7 con un solo errore, all'ultimo bersaglio. In Coppa del Mondo l'azzurra resta seconda con 389 punti, a 42 da Elvira Öberg."
     },
     {
       "sportId": "salto",
@@ -882,9 +924,14 @@
         {
           "label": "OA Sport – calendario sport invernali 7-13 dicembre",
           "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        },
+        {
+          "label": "OA Sport – gara-2 femminile Titisee-Neustadt",
+          "url": "https://www.oasport.it/2026/12/nika-prevc-torna-a-volare-di-nuovo-sua-titisee-neustadt-in-una-giornata-caotica/"
         }
       ],
-      "result": null
+      "result": "1ª Prevc (SLO) · 17ª Malsiner",
+      "recap": "Nika Prevc concede il bis a Titisee-Neustadt: decisivo il primo salto a 135,5 metri, la slovena vince con 262 punti davanti alla giapponese Yuki Ito (250), risalita dal quinto posto con il miglior salto della seconda serie, e alla canadese Abigail Strate (247,1). In una gara condizionata dal cambio delle condizioni, Jessica Malsiner risale fino al 17° posto con 198,9 punti; Martina Zanitzer esclusa dalla seconda serie per un soffio."
     },
     {
       "sportId": "bob",
@@ -919,9 +966,14 @@
         {
           "label": "OA Sport – calendario sport invernali 7-13 dicembre",
           "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        },
+        {
+          "label": "OA Sport – bob a 4 gara 2 Igls",
+          "url": "https://www.oasport.it/2026/12/bob-a-4-friedrich-vince-anche-gara-2-a-innsbruck-baumgartner-chiude-in-top-10/"
         }
       ],
-      "result": null
+      "result": "1° Friedrich (GER) · 9° Baumgartner",
+      "recap": "Francesco Friedrich concede il bis a Igls e vince anche la seconda gara di bob a quattro in 1:43.26, davanti ad Adam Ammour (+0.16) e allo svizzero Michael Vogt (+0.28). Patrick Baumgartner, quinto il giorno prima, chiude nono a 0.84. In Coppa del Mondo Friedrich comanda con 885 punti davanti ad Ammour (845) e Illmann (794); Baumgartner è sesto con 680."
     },
     {
       "sportId": "sci-fondo",
@@ -960,9 +1012,14 @@
         {
           "label": "OA Sport – Davos 2026 programma e tv",
           "url": "https://www.oasport.it/2026/12/coppa-del-mondo-sci-di-fondo-davos-2026-programma-orari-tv-streaming/"
+        },
+        {
+          "label": "OA Sport – heat mass start femminile Davos",
+          "url": "https://www.oasport.it/2026/12/sci-di-fondo-caterina-ganz-centra-la-top-ten-nella-5-km-heat-mass-start-di-davos-trionfo-di-victoria-carl/"
         }
       ],
-      "result": null
+      "result": "1ª Carl (GER) · 10ª Ganz",
+      "recap": "La tedesca Victoria Carl vince la 5 km heat mass start a skating di Davos in 12'35\"5, con 8\"2 sulla leader di Coppa Linn Svahn e 8\"4 sulla statunitense Julia Kern. Caterina Ganz è decima a 14\"3; buone anche Beatrice Laurent, 16ª, e Iris De Martin Pinter, 19ª."
     },
     {
       "sportId": "pattinaggio-velocita",
@@ -988,9 +1045,14 @@
         {
           "label": "ISU – calendario speed skating 2026/27",
           "url": "https://isu-skating.com/speed-skating/news/isu-speed-skating-event-calendar-202627/"
+        },
+        {
+          "label": "OA Sport – speed skating Stavanger, ultima giornata",
+          "url": "https://www.oasport.it/2026/12/speed-skating-brillano-i-podi-di-pergher-e-lorello-a-stavanger-top-5-per-rosanelli-bene-anche-di-stefano/"
         }
       ],
-      "result": null
+      "result": "500 m: 2ª Pergher · Mass start: 3° Lorello",
+      "recap": "Doppio podio azzurro nella giornata conclusiva di Stavanger: nei 500 metri Serena Pergher è seconda in 37\"86 dietro all'olandese Femke Kok (37\"43), mentre Riccardo Lorello, dopo il secondo posto nei 5000, è terzo nella mass start vinta dall'olandese Jorian Ten Cate davanti al ceco Metoděj Jílek. Nei 500 maschili vince Jordan Stolz in 34\"53 e Jeffrey Rosanelli è quinto; sesto Daniele Di Stefano nella mass start."
     },
     {
       "sportId": "biathlon",
@@ -1023,9 +1085,14 @@
         {
           "label": "OA Sport – calendario sport invernali 7-13 dicembre",
           "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        },
+        {
+          "label": "OA Sport – mass start maschile Le Grand-Bornand",
+          "url": "https://www.oasport.it/2026/12/biathlon-tommaso-giacomel-falloso-al-tiro-nella-mass-start-di-le-grand-bornand-vince-martin-uldal/"
         }
       ],
-      "result": null
+      "result": "1° Uldal (NOR) · 16° Giacomel",
+      "recap": "Il norvegese Martin Uldal vince la mass start di Le Grand-Bornand in 34'46\"1 con un errore, beffando il connazionale Johan-Olav Smørdal Botn (+2\"5); terzo il francese Emilien Claude (+12\"5). Giornata difficile al poligono per Tommaso Giacomel, 16° a 55\"9 con quattro errori; 30° Nicola Romanin. Campbell Wright guida la Coppa con 451 punti, Giacomel è il migliore degli italiani, 12° con 194."
     },
     {
       "sportId": "salto",
@@ -1056,9 +1123,14 @@
         {
           "label": "OA Sport – calendario sport invernali 7-13 dicembre",
           "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        },
+        {
+          "label": "OA Sport – gara-2 maschile Titisee-Neustadt",
+          "url": "https://www.oasport.it/2026/12/ryoyu-kobayashi-torna-concorde-a-titisee-neustadt-nella-gara-delle-cadute/"
         }
       ],
-      "result": null
+      "result": "1° Kobayashi (JPN)",
+      "recap": "Il giapponese Ryoyu Kobayashi vince la seconda gara di Titisee-Neustadt con 294 punti, davanti agli austriaci Maximilian Ortner (287,7) e Raffael Zimmermann (276). Gara segnata dalle cadute: Naoki Nakamura, atterrato a 147 metri toccando la neve, scivola dal settimo al tredicesimo posto, e Danil Vassilyev, quarto dopo la prima serie, chiude 19°. Alex Insam, unico azzurro, è eliminato nella prima serie."
     },
     {
       "sportId": "combinata-nordica",
@@ -1084,9 +1156,14 @@
         {
           "label": "FIS – combinata nordica Ramsau",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63016&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – mass start femminile Ramsau",
+          "url": "https://www.oasport.it/2026/12/combinata-nordica-alexa-brabec-interrompe-il-filotto-di-hagen-e-vince-la-mass-start-a-ramsau/"
         }
       ],
-      "result": null
+      "result": "1ª Brabec (USA) · 18ª Dejori",
+      "recap": "La statunitense Alexa Brabec interrompe la serie di Ida Marie Hagen e vince la mass start di Ramsau: quarta a 29\" dopo i 5 km di fondo, la ribalta con il salto e precede la connazionale Tara Geraghty-Moats (a 2,4 punti) e la stessa Hagen, che resta leader di Coppa. Daniela Dejori, nona dopo il fondo, perde terreno dal trampolino e chiude 18ª; 29ª Giada Delugan."
     },
     {
       "sportId": "combinata-nordica",
@@ -1112,9 +1189,14 @@
         {
           "label": "FIS – combinata nordica Ramsau",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63016&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – mass start maschile Ramsau",
+          "url": "https://www.oasport.it/2026/12/combinata-nordica-stefan-rettenegger-domina-la-mass-start-di-ramsau-in-casa-italia-cresce-senoner/"
         }
       ],
-      "result": null
+      "result": "1° S. Rettenegger (AUT) · 27° Senoner",
+      "recap": "L'austriaco Stefan Rettenegger domina la mass start di Ramsau e consolida il primato in Coppa del Mondo, con 10,5 punti sul finlandese Ilkka Herola e 12,4 sul norvegese Einar Luraas Oftebro. Manuel Senoner, ventesimo nel fondo e penalizzato dal vento in coda nel salto, chiude 27°; 38° Aaron Kostner."
     },
     {
       "sportId": "bob",
@@ -1142,9 +1224,18 @@
         {
           "label": "Eurosport – calendario bob",
           "url": "https://www.eurosport.it/bob/calendario-risultati.shtml"
+        },
+        {
+          "label": "OA Sport – bob a 2 maschile Cortina",
+          "url": "https://www.oasport.it/2026/12/litalia-e-sul-podio-finalmente-anche-nel-bob-magia-di-patrick-baumgartner-a-cortina-con-robert-mircea/"
+        },
+        {
+          "label": "OA Sport – bob a 4 Cortina",
+          "url": "https://www.oasport.it/2026/12/ci-ha-preso-gusto-patrick-baumgartner-si-conferma-sul-podio-a-cortina-anche-nel-bob-a-4/"
         }
       ],
-      "result": null
+      "result": "Bob a 2: 3° Baumgartner/Mircea · Bob a 4: 3° Baumgartner",
+      "recap": "Fine settimana storico per il bob azzurro sulla pista olimpica: Patrick Baumgartner è terzo con Robert Mircea nel bob a due vinto dai tedeschi Ammour/Becker (+0.74) e si ripete nel bob a quattro, terzo a 0.51 da Adam Ammour e alle spalle di Francesco Friedrich; in Coppa è quarto con 880 punti. Tra le donne Katrin Beierl vince il monobob e Laura Nolte il bob a due; Simona De Silvestro ultima in entrambe le gare."
     },
     {
       "sportId": "skeleton",
@@ -1166,9 +1257,18 @@
         {
           "label": "Panorama – Coppa del Mondo a Cortina",
           "url": "https://www.panorama.it/attualita/sport/bob-e-skeleton-mondiale-a-cortina-la-nuova-vita-della-pista-eugenio-monti"
+        },
+        {
+          "label": "OA Sport – skeleton maschile Cortina",
+          "url": "https://www.oasport.it/2026/12/amedeo-bagnis-ad-un-centesimo-dalla-vittoria-a-cortina-e-nuovo-leader-di-coppa-del-mondo/"
+        },
+        {
+          "label": "OA Sport – skeleton femminile Cortina",
+          "url": "https://www.oasport.it/2026/12/skeleton-dan-zhao-vince-a-cortina-davanti-a-flock-e-kreher-che-mantiene-la-vetta-della-generale/"
         }
       ],
-      "result": null
+      "result": "Uomini: 2° Bagnis · Donne: 8ª Fumagalli · Misto: 4ª Italia",
+      "recap": "Amedeo Bagnis sfiora la vittoria a Cortina: secondo a un centesimo dal coreano Jung Seung-gi, davanti a Felix Keisinger, e nuovo leader della Coppa del Mondo con 836 punti, uno più del tedesco. Tra le donne vince la cinese Zhao Dan davanti a Janine Flock e Susanne Kreher; Alessandra Fumagalli è ottava a 0.86, Valentina Margaglio undicesima. Nella gara a coppie Italia ai piedi del podio: quarti Fumagalli/Bagnis a 0.39 dalla Germania, quinti Margaglio/Drovanti."
     },
     {
       "sportId": "slittino",
@@ -1194,9 +1294,18 @@
         {
           "label": "FIL – information letter Yanqing",
           "url": "https://www.fil-luge.org/cdn/uploads/3rd-fil-wc-yanqing-information-letter.pdf"
+        },
+        {
+          "label": "FIL – Ten Moments from Yanqing",
+          "url": "https://www.fil-luge.org/en/news/eberspaecher-luge-world-cup-ten-moments-from-yanqing"
+        },
+        {
+          "label": "FIL – risultati Yanqing",
+          "url": "https://www.fil-luge.org/en/media/eberspaecher-world-cup-53"
         }
       ],
-      "result": null
+      "result": "Doppio F: 1ª Vötter/Oberhofer, 3ª Falkensteiner/Huber · Doppio M: 2° Nagler/Malleier",
+      "recap": "Andrea Vötter/Marion Oberhofer vincono il doppio di Yanqing con il miglior tempo in entrambe le manche e 1.955 di vantaggio sulle tedesche Storch/Patz, il margine più ampio nella storia della specialità; terze Falkensteiner/Huber. È la 200ª vittoria italiana in Coppa del Mondo; squalificate dopo il controllo della slitta le leader Forgan/Kirkby. Tra gli uomini Steu/Kindl battono Nagler/Malleier per 3 millesimi; quarti Rieder/Kainzwaldner a 0.176."
     },
     {
       "sportId": "combinata-nordica",
@@ -1222,9 +1331,18 @@
         {
           "label": "FIS – combinata nordica Ramsau",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63016&seasoncode=2027"
+        },
+        {
+          "label": "Fondo Italia – Gundersen di Ramsau",
+          "url": "https://www.fondoitalia.it/2026/12/19/combinata-nordica-coppa-del-mondo-stefan-rettenegger-e-nathalie-armbruster-vincono-linvidual-gundersen-di-ramsau/"
+        },
+        {
+          "label": "OA Sport – Gundersen femminile Ramsau",
+          "url": "https://www.oasport.it/2026/12/combinata-nordica-nathalie-armbruster-batte-in-volata-geraghty-moats-nella-gundersen-di-ramsau/"
         }
       ],
-      "result": null
+      "result": "1ª Armbruster (GER) · 20ª Dejori",
+      "recap": "La tedesca Nathalie Armbruster vince la Gundersen di Ramsau in 13'27\"3, battendo al fotofinish la statunitense Tara Geraghty-Moats dopo averla ripresa nel finale: è il suo primo successo stagionale. Terza a 25\"6 Ida Marie Hagen, che rimonta dopo una caduta e allunga in Coppa del Mondo a +135 su Alexa Brabec. Daniela Dejori è 20ª a 2'43\"4, Giada Delugan 26ª."
     },
     {
       "sportId": "slittino",
@@ -1250,9 +1368,18 @@
         {
           "label": "FIL – information letter Yanqing",
           "url": "https://www.fil-luge.org/cdn/uploads/3rd-fil-wc-yanqing-information-letter.pdf"
+        },
+        {
+          "label": "FIL – risultati singolo femminile Yanqing (PDF)",
+          "url": "https://www.fil-luge.org/cdn/uploads/results-wc-women-s-singles-yanqing-2nd-run-2026-12-19.pdf"
+        },
+        {
+          "label": "FIL – Home for the Holidays in Yellow",
+          "url": "https://www.fil-luge.org/en/news/home-for-the-holidays-in-yellow"
         }
       ],
-      "result": null
+      "result": "1ª Fräbel (GER) · 11ª Hofer",
+      "recap": "La tedesca Merle Fräbel, seconda a 2 millesimi dall'austriaca Lisa Schulte dopo la prima manche, vince il singolo di Yanqing in 1:58.342, con 0.175 sulla statunitense Ashley Farquharson e 0.369 sulla lettone Kendija Aparjode; con il secondo posto Farquharson passa in testa alla Coppa del Mondo. Azzurre lontane dal podio: Verena Hofer 11ª a 1.581, Nina Zöggeler 12ª a 1.616."
     },
     {
       "sportId": "combinata-nordica",
@@ -1278,9 +1405,18 @@
         {
           "label": "FIS – combinata nordica Ramsau",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63016&seasoncode=2027"
+        },
+        {
+          "label": "Fondo Italia – Gundersen di Ramsau",
+          "url": "https://www.fondoitalia.it/2026/12/19/combinata-nordica-coppa-del-mondo-stefan-rettenegger-e-nathalie-armbruster-vincono-linvidual-gundersen-di-ramsau/"
+        },
+        {
+          "label": "OA Sport – Gundersen maschile Ramsau",
+          "url": "https://www.oasport.it/2026/12/combinata-nordica-stefan-rettenegger-vince-anche-la-gundersen-e-fa-doppietta-a-ramsau/"
         }
       ],
-      "result": null
+      "result": "1° S. Rettenegger (AUT) · 32° Senoner",
+      "recap": "Doppietta a Ramsau per Stefan Rettenegger, che vince anche la Gundersen in 22'46\"4 con 32\"3 su Jens Luraas Oftebro e 46\"0 sul fratello Thomas. È il quinto successo individuale in nove gare per l'austriaco, che porta a 108 punti il vantaggio su Oftebro in Coppa del Mondo. Azzurri lontani: Manuel Senoner 32° a 3'28\", Aaron Kostner 33° a 3'36\"2."
     },
     {
       "sportId": "salto",
@@ -1302,9 +1438,18 @@
         {
           "label": "FIS – Engelberg",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63028&seasoncode=2027"
+        },
+        {
+          "label": "Fondo Italia – Engelberg, gara 1",
+          "url": "https://www.fondoitalia.it/2026/12/19/salto-con-gli-sci-coppa-del-mondo-nozomi-maruyama-e-marius-lindvik-vincono-lindividual-large-hill-di-engelberg/"
+        },
+        {
+          "label": "OA Sport – gara-1 femminile Engelberg",
+          "url": "https://www.oasport.it/2026/12/salto-con-gli-sci-nozomi-maruyama-si-prende-tutto-a-engelberg-jessica-malsiner-nelle-30/"
         }
       ],
-      "result": null
+      "result": "1ª Maruyama (JPN) · 24ª Malsiner",
+      "recap": "La giapponese Nozomi Maruyama domina la prima gara di Engelberg con 284,7 punti, oltre 15 in più della tedesca Agnes Reisch (269,5); terza la leader di Coppa Nika Prevc (269,2), quarta Yuki Ito. Jessica Malsiner, unica azzurra in seconda serie, è 24ª con 217,8 punti; Martina Zanitzer 36ª."
     },
     {
       "sportId": "salto",
@@ -1317,7 +1462,7 @@
       "phase": "Engelberg",
       "venue": "Gross-Titlis-Schanze, Engelberg (Svizzera)",
       "athletes": [],
-      "italians": true,
+      "italians": false,
       "italyNational": false,
       "tier": null,
       "tv": [],
@@ -1326,9 +1471,18 @@
         {
           "label": "FIS – Engelberg",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63028&seasoncode=2027"
+        },
+        {
+          "label": "Fondo Italia – Engelberg, gara 1",
+          "url": "https://www.fondoitalia.it/2026/12/19/salto-con-gli-sci-coppa-del-mondo-nozomi-maruyama-e-marius-lindvik-vincono-lindividual-large-hill-di-engelberg/"
+        },
+        {
+          "label": "OA Sport – gara-1 maschile Engelberg",
+          "url": "https://www.oasport.it/2026/12/salto-con-gli-sci-marius-lindvik-domina-gara-1-a-engelberg-e-si-lancia-allinseguimento-di-embacher-in-coppa-del-mondo/"
         }
       ],
-      "result": null
+      "result": "1° Lindvik (NOR)",
+      "recap": "Il norvegese Marius Lindvik, già primo in qualificazione, domina la prima gara di Engelberg con 329,5 punti, davanti al giapponese Ren Nikaido (320) e al polacco Kacper Tomasiak (311,7). Il leader di Coppa Stephan Embacher è solo ottavo ma conserva 163 punti di vantaggio su Lindvik. Nessun italiano in gara."
     },
     {
       "sportId": "slittino",
@@ -1354,9 +1508,18 @@
         {
           "label": "FIL – information letter Yanqing",
           "url": "https://www.fil-luge.org/cdn/uploads/3rd-fil-wc-yanqing-information-letter.pdf"
+        },
+        {
+          "label": "FIL – risultati singolo maschile Yanqing (PDF)",
+          "url": "https://www.fil-luge.org/cdn/uploads/results-wc-men-s-singles-yanqing-2nd-run-2026-12-20.pdf"
+        },
+        {
+          "label": "FIL – Home for the Holidays in Yellow",
+          "url": "https://www.fil-luge.org/en/news/home-for-the-holidays-in-yellow"
         }
       ],
-      "result": null
+      "result": "1° Langenhan (GER) · 5° Fischnaller",
+      "recap": "Max Langenhan vince anche a Yanqing per un solo millesimo su Nico Gleirscher (1:55.184 contro 1:55.185), primo arrivo deciso da un millesimo nella storia della Coppa del Mondo maschile; terzo l'altro austriaco David Gleirscher a 0.013, quarto Felix Loch a 0.037. Dominik Fischnaller è quinto a 0.455, Leon Felderer 12°, Lukas Peccei 15°. Langenhan comanda la Coppa con 270 punti."
     },
     {
       "sportId": "slittino",
@@ -1382,9 +1545,18 @@
         {
           "label": "FIL – information letter Yanqing",
           "url": "https://www.fil-luge.org/cdn/uploads/3rd-fil-wc-yanqing-information-letter.pdf"
+        },
+        {
+          "label": "FIL – risultati Mixed World Cup Yanqing",
+          "url": "https://www.fil-luge.org/en/media/eberspaecher-mixed-world-cup-presented-by-skechers-8"
+        },
+        {
+          "label": "FIL – Home for the Holidays in Yellow",
+          "url": "https://www.fil-luge.org/en/news/home-for-the-holidays-in-yellow"
         }
       ],
-      "result": null
+      "result": "Doppio misto: 1° USA, 3° Italia · Singolo misto: 1° Germania, 6° Italia",
+      "recap": "Gli Stati Uniti (Mueller/Haugsjaa e Forgan/Kirkby) bissano il successo di PyeongChang nel doppio misto, con 0.404 sulla Germania e 0.459 sull'Italia di Nagler/Malleier e Vötter/Oberhofer; quinta Italia 2 con Rieder/Kainzwaldner e Falkensteiner/Huber. Nel singolo misto vince la Germania di Langenhan e Fräbel davanti ad Austria e Stati Uniti; Italia 1 (Fischnaller/Hofer) sesta, Italia 2 ottava. Nel doppio misto l'Italia è seconda in Coppa a pari punti con la Germania."
     },
     {
       "sportId": "salto",
@@ -1406,9 +1578,14 @@
         {
           "label": "FIS – Engelberg",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63028&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – gara-2 femminile Engelberg",
+          "url": "https://www.oasport.it/2026/12/salto-con-gli-sci-yuki-ito-vince-gara-2-a-engelberg-prevc-allunga-in-coppa-del-mondo-malsiner-nelle-30/"
         }
       ],
-      "result": null
+      "result": "1ª Ito (JPN) · 23ª Malsiner",
+      "recap": "La giapponese Yuki Ito vince la seconda gara di Engelberg con 280,3 punti, davanti a Nika Prevc (269,3) e alla vincitrice del sabato Nozomi Maruyama (267). Con il secondo posto Prevc porta a 238 punti il vantaggio in Coppa del Mondo sulla norvegese Ingvild Synnøve Midtskogen. Jessica Malsiner, 19ª dopo la prima serie, chiude 23ª con 216,6 punti; Martina Zanitzer 34ª."
     },
     {
       "sportId": "salto",
@@ -1430,9 +1607,14 @@
         {
           "label": "FIS – Engelberg",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63028&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – gara-2 maschile Engelberg",
+          "url": "https://www.oasport.it/2026/12/salto-con-gli-sci-marius-lindvik-fa-bottino-pieno-a-engelberg-ma-embacher-limita-i-danni-in-gara-2/"
         }
       ],
-      "result": null
+      "result": "1° Lindvik (NOR) · 2° Embacher",
+      "recap": "Marius Lindvik fa doppietta a Engelberg e vince anche la seconda gara, con 2,7 punti sull'austriaco Stephan Embacher e 7,4 sul giapponese Ren Nikaido. Con il secondo posto Embacher limita i danni e resta leader della Coppa del Mondo con 143 punti di vantaggio su Lindvik, in vista della Tournée dei quattro trampolini."
     },
     {
       "sportId": "pattinaggio-figura",

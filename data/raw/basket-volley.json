@@ -229,9 +229,22 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25443"
+        },
+        {
+          "label": "Lega Basket Serie A – tabellino",
+          "url": "https://www.legabasket.it/game/25443/armani-olimpia-milano-una-hotels-reggio-emilia"
+        },
+        {
+          "label": "Sky Sport – Milano-Reggio Emilia 79-64",
+          "url": "https://sport.sky.it/basket/serie-a/2026/12/13/olimpia-milano-reggio-emilia-risultato-highlights"
+        },
+        {
+          "label": "Sky Sport – Virtus Bologna-Udine 90-78",
+          "url": "https://sport.sky.it/basket/serie-a/2026/12/13/virtus-bologna-udine-risultato-highlights"
         }
       ],
-      "result": null
+      "result": "79-64",
+      "recap": "L'Olimpia Milano batte Reggio Emilia 79-64 all'Unipol Forum. Dopo un primo quarto chiuso avanti dagli emiliani (15-17), Milano gira all'intervallo sul 42-38 e allunga nell'ultimo periodo (17-8), quando le triple di Garrison Mathews (13 punti) chiudono i conti. Miglior marcatore Moses Wright con 17 punti; per Reggio 15 di Caupain. Milano sale a 16 punti, a -4 dalla capolista Virtus."
     },
     {
       "sportId": "basket",
@@ -258,9 +271,22 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25447"
+        },
+        {
+          "label": "Lega Basket Serie A – tabellino",
+          "url": "https://www.legabasket.it/game/25447/openjobmetis-varese-maxima-roma"
+        },
+        {
+          "label": "Sky Sport – Varese-Maxima Roma 114-82",
+          "url": "https://sport.sky.it/basket/serie-a/2026/12/13/varese-maxima-roma-highlights-serie-a-basket"
+        },
+        {
+          "label": "Sky Sport – Virtus Bologna-Udine 90-78 (classifica)",
+          "url": "https://sport.sky.it/basket/serie-a/2026/12/13/virtus-bologna-udine-risultato-highlights"
         }
       ],
-      "result": null
+      "result": "114-82",
+      "recap": "Varese travolge la Maxima Roma 114-82 a Masnago, vincendo tutti e quattro i quarti (57-46 all'intervallo, 31-17 nell'ultimo periodo). Hunter Hale firma 28 punti, David Duke 24 con 8 assist e l'azzurro Matteo Librizzi 23; a Roma non bastano i 21 di Miro Bilan. Varese sale a 16 punti, appaiata a Milano alle spalle di Virtus e Napoli."
     },
     {
       "sportId": "volley",
@@ -287,9 +313,14 @@
         {
           "label": "Lega Volley Femminile – match center",
           "url": "https://www.legavolleyfemminile.it/match-center/748077/"
+        },
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748077/news/"
         }
       ],
-      "result": null
+      "result": "0-3",
+      "recap": "Bergamo vince 3-0 al Fontescodella (20-25, 23-25, 18-25). Macerata resta in partita nei primi due set, decisi nel finale dalle lombarde con Carletti e Pietrini, poi nel terzo il turno al servizio di Kipp scava il break decisivo. Top scorer Pietrini con 16 punti, MVP la libero Gelin (85% in ricezione); Bergamo chiude con 9 muri contro 4."
     },
     {
       "sportId": "volley",
@@ -320,9 +351,18 @@
         {
           "label": "Lega Pallavolo Serie A – calendario SuperLega",
           "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=1&IdSquadra=0"
+        },
+        {
+          "label": "Tuttosport – 10ª giornata SuperLega",
+          "url": "https://www.tuttosport.com/news/pallavolo/superlega/2026/12/13-153287469/vincono_trento_piacenza_cisterna_verona_e_modena"
+        },
+        {
+          "label": "Lega Pallavolo Serie A – dettaglio partita",
+          "url": "https://www.legavolley.it/dettaglio-partita/?gara=40340"
         }
       ],
-      "result": null
+      "result": "3-1",
+      "recap": "Verona batte Padova 3-1 (25-15, 22-25, 28-26, 25-23) al Pala Magis. Dopo il primo set dominato, gli scaligeri cedono il secondo, poi vincono ai vantaggi un terzo parziale combattuto e chiudono nel quarto. MVP Lukas Glatz con 23 punti, 20 di Keita; per Padova 22 di Golzadeh. Verona sale a 11 punti."
     },
     {
       "sportId": "volley",
@@ -349,9 +389,14 @@
         {
           "label": "Lega Volley Femminile – match center",
           "url": "https://www.legavolleyfemminile.it/match-center/748074/"
+        },
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748074/news/"
         }
       ],
-      "result": null
+      "result": "0-3",
+      "recap": "La Vero Volley Milano passa 3-0 a Firenze (22-25, 19-25, 21-25), ma Il Bisonte lotta punto a punto nel primo e nel terzo set. Decisiva Paola Egonu con 22 punti, MVP la palleggiatrice Francesca Bosio; per Firenze 20 punti di Cugno, ma pesano 13 errori al servizio."
     },
     {
       "sportId": "volley",
@@ -378,9 +423,18 @@
         {
           "label": "Lega Pallavolo Serie A – calendario SuperLega",
           "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=1&IdSquadra=0"
+        },
+        {
+          "label": "Tuttosport – 10ª giornata SuperLega",
+          "url": "https://www.tuttosport.com/news/pallavolo/superlega/2026/12/13-153287469/vincono_trento_piacenza_cisterna_verona_e_modena"
+        },
+        {
+          "label": "Lega Pallavolo Serie A – dettaglio partita",
+          "url": "https://www.legavolley.it/dettaglio-partita/?gara=40342"
         }
       ],
-      "result": null
+      "result": "3-0",
+      "recap": "Modena batte Prata di Pordenone 3-0 (25-23, 25-22, 25-13) al PalaPanini. Prata parte meglio nel primo set ma Modena rimonta e lo vince, poi domina il terzo. Mujanovic chiude con 13 punti, Porro con 12; per Prata 16 di Klets. Modena sale a 18 punti, quinta."
     },
     {
       "sportId": "volley",
@@ -407,9 +461,14 @@
         {
           "label": "Lega Volley Femminile – match center",
           "url": "https://www.legavolleyfemminile.it/match-center/748076/"
+        },
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748076/news/"
         }
       ],
-      "result": null
+      "result": "3-0",
+      "recap": "Novara batte Busto Arsizio 3-0 (25-23, 25-22, 25-21) e allunga a sei la striscia di vittorie consecutive con Lorenzo Bernardi in panchina. Decisiva nel tiratissimo primo set Lina Alsmeier (8 punti nel parziale), che rompe l'equilibrio anche nel terzo; MVP Ilenia Moro per difese e coperture. Tolok chiude il match con l'ace del 25-21."
     },
     {
       "sportId": "volley",
@@ -436,9 +495,14 @@
         {
           "label": "Lega Volley Femminile – match center",
           "url": "https://www.legavolleyfemminile.it/match-center/748079/"
+        },
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748079/news/"
         }
       ],
-      "result": null
+      "result": "1-3",
+      "recap": "Brescia vince 3-1 a Latisana (25-22, 25-22, 23-25, 25-18) e infligge a Talmassons la sesta sconfitta consecutiva. Le lombarde, trascinate da Mihaljević, Nardelli e Veneva, vincono i primi due set in volata; Talmassons riapre la gara rimontando nel terzo da 14-20 con Grabić, ma nel quarto Brescia torna a comandare. Le friulane restano a 13 punti."
     },
     {
       "sportId": "basket",
@@ -465,9 +529,14 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25445"
+        },
+        {
+          "label": "Lega Basket Serie A – tabellino",
+          "url": "https://www.legabasket.it/game/25445/pallacanestro-trieste-nutribullet-treviso-basket"
         }
       ],
-      "result": null
+      "result": "104-113 dts",
+      "recap": "Treviso espugna Trieste 113-104 dopo un tempo supplementare: 92-92 al 40', poi un overtime dominato dagli ospiti (12-21). Sei giocatori in doppia cifra per Treviso, guidata da Brekkott Chapman (20 punti e 9 rimbalzi) e dall'azzurro Alessandro Cappelletti (19 punti e 11 assist), con 18 di Federico Miaschi; a Trieste non bastano i 24 punti a testa di Colbey Ross e Lajae Jones."
     },
     {
       "sportId": "volley",
@@ -502,9 +571,18 @@
         {
           "label": "Lega Pallavolo Serie A – calendario SuperLega",
           "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=1&IdSquadra=0"
+        },
+        {
+          "label": "Tuttosport – 10ª giornata SuperLega",
+          "url": "https://www.tuttosport.com/news/pallavolo/superlega/2026/12/13-153287469/vincono_trento_piacenza_cisterna_verona_e_modena"
+        },
+        {
+          "label": "Lega Pallavolo Serie A – dettaglio partita",
+          "url": "https://www.legavolley.it/dettaglio-partita/?gara=40343"
         }
       ],
-      "result": null
+      "result": "0-3",
+      "recap": "Piacenza espugna l'Allianz Cloud 3-0 (22-25, 30-32, 23-25). Milano conduce a lungo nel secondo e nel terzo set, ma li perde entrambi nel finale, il secondo ai vantaggi. MVP Alessandro Bovolenta con 19 punti, 13 di Gutierrez; a Milano non bastano i 16 di Dermaux. Piacenza sale a 23 punti, appaiata a Trento al terzo posto."
     },
     {
       "sportId": "volley",
@@ -531,9 +609,18 @@
         {
           "label": "Lega Pallavolo Serie A – calendario SuperLega",
           "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=1&IdSquadra=0"
+        },
+        {
+          "label": "Tuttosport – 10ª giornata SuperLega",
+          "url": "https://www.tuttosport.com/news/pallavolo/superlega/2026/12/13-153287469/vincono_trento_piacenza_cisterna_verona_e_modena"
+        },
+        {
+          "label": "Lega Pallavolo Serie A – dettaglio partita",
+          "url": "https://www.legavolley.it/dettaglio-partita/?gara=40344"
         }
       ],
-      "result": null
+      "result": "3-0",
+      "recap": "Cisterna batte Cuneo 3-0 (25-22, 25-21, 28-26). Nel terzo set Cuneo annulla tre match point e porta il parziale ai vantaggi, ma i pontini chiudono 28-26. MVP Alessandro Fanizza, top scorer Duflos-Rossi con 19 punti; per Cuneo 16 di Hossein Khanzadeh. Cisterna sale a 12 punti."
     },
     {
       "sportId": "volley",
@@ -560,9 +647,14 @@
         {
           "label": "Lega Volley Femminile – match center",
           "url": "https://www.legavolleyfemminile.it/match-center/748075/"
+        },
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748075/news/"
         }
       ],
-      "result": null
+      "result": "2-3",
+      "recap": "Vallefoglia vince al tie-break a Cervia (22-25, 25-14, 15-25, 25-22, 10-15). Partita dai continui cambi di ritmo: la Omag pareggia due volte il conto dei set, dominando il secondo parziale (25-14) e vincendo il quarto 25-22, ma nel quinto Vallefoglia è più lucida nei palloni decisivi. MVP Frantti; per la Omag un punto in classifica."
     },
     {
       "sportId": "basket",
@@ -597,9 +689,18 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25440"
+        },
+        {
+          "label": "Lega Basket Serie A – tabellino",
+          "url": "https://www.legabasket.it/game/25440/virtus-costa-bologna-apu-old-wild-west-udine"
+        },
+        {
+          "label": "Sky Sport – Virtus Bologna-Udine 90-78",
+          "url": "https://sport.sky.it/basket/serie-a/2026/12/13/virtus-bologna-udine-risultato-highlights"
         }
       ],
-      "result": null
+      "result": "90-78",
+      "recap": "La Virtus Bologna batte Udine 90-78 e centra la quinta vittoria di fila. Udine chiude avanti il primo quarto (17-23), poi un secondo periodo da 31-10 ribalta la gara (48-33 all'intervallo) e la Virtus tocca il +25 prima di gestire il finale. Wendell Moore segna 19 punti, Rasheed Bello 18; per Udine 27 di Raequan Battle. Bologna è sola in vetta con 20 punti (10-1), +2 su Napoli; Daniel Hackett festeggia le 400 presenze in Serie A."
     },
     {
       "sportId": "volley",
@@ -630,9 +731,18 @@
         {
           "label": "Lega Pallavolo Serie A – calendario SuperLega",
           "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=1&IdSquadra=0"
+        },
+        {
+          "label": "Tuttosport – 10ª giornata SuperLega",
+          "url": "https://www.tuttosport.com/news/pallavolo/superlega/2026/12/13-153287469/vincono_trento_piacenza_cisterna_verona_e_modena"
+        },
+        {
+          "label": "Lega Pallavolo Serie A – dettaglio partita",
+          "url": "https://www.legavolley.it/dettaglio-partita/?gara=40341"
         }
       ],
-      "result": null
+      "result": "3-2",
+      "recap": "Trento batte Monza al tie-break (25-19, 25-18, 26-28, 21-25, 15-9). Avanti 2-0 e 16-13 nel terzo set, l'Itas si fa rimontare, poi domina il quinto parziale. MVP il palleggiatore Riccardo Sbertoli, 22 punti per Faure e 14 per Daniele Lavia; per Monza 18 di Mapelli e 17 di Larsen. Trento sale a 23 punti, terza."
     },
     {
       "sportId": "basket",
@@ -667,9 +777,14 @@
         {
           "label": "Sky Sport – EuroCup 2026-27, le squadre",
           "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        },
+        {
+          "label": "EuroCup – game center",
+          "url": "https://www.euroleaguebasketball.com/en/games/2026-27/balkan-botevgrad-roma-basketball/u2026/160"
         }
       ],
-      "result": null
+      "result": "57-79",
+      "recap": "La BC Roma vince 79-57 sul campo del Balkan Botevgrad, avanti al termine di ogni quarto (21-23, 36-45, 48-59). Erik Stevenson chiude con 21 punti e 9 rimbalzi, Marko Simonovic con 17 e 9 rimbalzi; per i bulgari 19 di Javante McCoy. Roma sale a 4-6 nel gruppo D."
     },
     {
       "sportId": "basket",
@@ -704,9 +819,14 @@
         {
           "label": "Sky Sport – EuroCup 2026-27, le squadre",
           "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        },
+        {
+          "label": "EuroCup – game center",
+          "url": "https://www.euroleaguebasketball.com/en/games/2026-27/baglietto-derthona-tortona-aris-thessaloniki/u2026/148"
         }
       ],
-      "result": null
+      "result": "86-104",
+      "recap": "Tortona cede in casa all'Aris Salonicco, 86-104. I greci prendono il largo nel secondo quarto (43-56 all'intervallo) e toccano il +25 a fine terzo periodo (56-81). Jeremiah Robinson-Earl domina con 30 punti e 13 rimbalzi; per Tortona 17 punti dell'azzurro Amar Alibegovic. La Bertram scende a 4-6 nel gruppo A."
     },
     {
       "sportId": "basket",
@@ -741,9 +861,14 @@
         {
           "label": "Sky Sport – EuroCup 2026-27, le squadre",
           "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        },
+        {
+          "label": "EuroCup – game center",
+          "url": "https://www.euroleaguebasketball.com/en/games/2026-27/napoli-basketball-slask-wroclaw/u2026/153"
         }
       ],
-      "result": null
+      "result": "77-75",
+      "recap": "Napoli batte lo Slask Wroclaw 77-75 e conferma il primo posto nel gruppo C con 9 vittorie e una sola sconfitta. Avanti 40-31 all'intervallo, i partenopei vedono lo Slask riavvicinarsi (54-51 al 30') ma vincono di misura. Jahmi'us Ramsey segna 18 punti, Jeffrey Dowtin 14; per lo Slask 23 punti e 9 assist di Anthony Hickey."
     },
     {
       "sportId": "basket",
@@ -778,9 +903,14 @@
         {
           "label": "EuroLeague – dati ufficiali partite 2026-27",
           "url": "https://api-live.euroleague.net/v2/competitions/E/seasons/E2026/games"
+        },
+        {
+          "label": "EuroLeague – game center",
+          "url": "https://www.euroleaguebasketball.com/en/games/2026-27/virtus-bologna-ldlc-asvel-villeurbanne/e2026/163"
         }
       ],
-      "result": null
+      "result": "96-83",
+      "recap": "La Virtus Bologna batte l'ASVEL 96-83 alla Unipol Arena, avanti al termine di ogni quarto (25-20, 46-38, 73-63). Wendell Moore è il miglior marcatore con 24 punti, Marcus Carr ne aggiunge 16, Daniel Hackett 10. La Virtus sale a 8-9 in Eurolega."
     },
     {
       "sportId": "volley",
@@ -815,9 +945,14 @@
         {
           "label": "Napoli Magazine – Mondiale per club 2026 su VBTV",
           "url": "https://www.napolimagazine.com/altri-sport/articolo/pallavolo-mondiale-per-club-maschile-fivb-2026-dal-15-al-20-dicembre-tutte-le-partite-su-vbtv-11-12-2026"
+        },
+        {
+          "label": "Corriere dello Sport – Perugia asfalta il Sada Cruzeiro",
+          "url": "https://www.corrieredellosport.it/news/volley/coppe-volley/2026/12/15-153334192/mondiale_per_club_perugia_asfalta_il_sada_cruzeiro"
         }
       ],
-      "result": null
+      "result": "3-0",
+      "recap": "Perugia apre il Mondiale per club battendo il Sada Cruzeiro 3-0 (25-16, 25-18, 25-19) a Katowice. Dominio umbro con il 69% in attacco, 8 ace e 6 muri; Kamil Semeniuk top scorer con 14 punti, 11 a testa per Reggers e Plotnytskyi, 9 per Sanguinetti."
     },
     {
       "sportId": "basket",
@@ -852,9 +987,14 @@
         {
           "label": "Sky Sport – EuroCup 2026-27, le squadre",
           "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        },
+        {
+          "label": "EuroCup – game center",
+          "url": "https://www.euroleaguebasketball.com/en/games/2026-27/turk-telekom-ankara-umana-reyer-venice/u2026/150"
         }
       ],
-      "result": null
+      "result": "97-100",
+      "recap": "La Reyer Venezia vince 100-97 ad Ankara contro il Türk Telekom. Gli orogranata, avanti 81-70 a fine terzo quarto, resistono alla rimonta turca nell'ultimo periodo (27-19). Doppia doppia per l'azzurro Amedeo Tessitori (20 punti e 13 rimbalzi), con Kyle Wiltjer a 19 e Glynn Watson a 15. Venezia sale a 6-4 nel gruppo B."
     },
     {
       "sportId": "basket",
@@ -889,9 +1029,14 @@
         {
           "label": "EuroLeague – dati ufficiali partite 2026-27",
           "url": "https://api-live.euroleague.net/v2/competitions/E/seasons/E2026/games"
+        },
+        {
+          "label": "EuroLeague – game center",
+          "url": "https://www.euroleaguebasketball.com/en/games/2026-27/besiktas-fuzul-istanbul-armani-olimpia-milan/e2026/167"
         }
       ],
-      "result": null
+      "result": "77-84",
+      "recap": "L'Olimpia Milano espugna Istanbul battendo il Besiktas 84-77. L'Armani parte forte (13-23 dopo 10') ed è avanti al termine di ogni quarto (44-36 all'intervallo, 65-59 al 30'). Moses Wright è il migliore con 22 punti e 7 rimbalzi, poi Devon Hall 15, Darius Thompson 14 e Leandro Bolmaro 13; ai turchi non bastano i 20 di Scottie Wilbekin. Milano sale a 7-10."
     },
     {
       "sportId": "volley",
@@ -913,9 +1058,14 @@
         {
           "label": "CEV – match centre",
           "url": "https://cev.eu/match-centres/2027-european-cups-7/cev-champions-league-volley-2027-women/clvw-29-ks-developres-rzeszow-v-a-carraro-prosecco-doc-conegliano/"
+        },
+        {
+          "label": "OA Sport – Developres-Conegliano 0-3",
+          "url": "https://www.oasport.it/2026/12/live-developres-resovia-conegliano-champions-league-volley-femminile-in-diretta-trasferta-insidiosa-in-polonia/"
         }
       ],
-      "result": null
+      "result": "0-3",
+      "recap": "Conegliano vince 3-0 a Rzeszów (16-25, 18-25, 16-25) senza mai andare in difficoltà, con 5 ace e 4 muri. Isabelle Haak top scorer con 17 punti, 16 per Zhu Ting e 11 per Gabi; MVP Anastasia Cekulaev. Per le Pantere seconda vittoria in tre gare nel girone B."
     },
     {
       "sportId": "basket",
@@ -950,9 +1100,14 @@
         {
           "label": "Sky Sport – EuroCup 2026-27, le squadre",
           "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        },
+        {
+          "label": "EuroCup – game center",
+          "url": "https://www.euroleaguebasketball.com/en/games/2026-27/niners-chemnitz-dolomiti-energia-trento/u2026/156"
         }
       ],
-      "result": null
+      "result": "123-129 3ts",
+      "recap": "Trento vince a Chemnitz 129-123 dopo tre tempi supplementari. Sotto 37-51 all'intervallo, i tedeschi rimontano fino all'88-88 del 40'; seguono due overtime in parità (102-102 e 114-114) prima che Trento decida il terzo (9-15). Charlie Brown firma 38 punti, 10 rimbalzi e 7 assist, Isaiah Bigelow 28; per il Chemnitz 26 di Cobe Williams. Trento sale a 5-5 nel gruppo C."
     },
     {
       "sportId": "basket",
@@ -987,9 +1142,14 @@
         {
           "label": "Sky Sport – EuroCup 2026-27, le squadre",
           "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        },
+        {
+          "label": "EuroCup – game center",
+          "url": "https://www.euroleaguebasketball.com/en/games/2026-27/maxima-roma-la-laguna-tenerife/u2026/149"
         }
       ],
-      "result": null
+      "result": "80-85",
+      "recap": "La Maxima Roma si fa rimontare in casa dal Tenerife e perde 80-85. Avanti 45-35 all'intervallo e 66-57 a fine terzo quarto, i romani subiscono un ultimo periodo da 14-28. Daron Russell segna 24 punti; per gli spagnoli 17 di Wesley Van Beck. Roma scende a 5-5 nel gruppo B, il Tenerife sale a 9-1."
     },
     {
       "sportId": "volley",
@@ -1011,9 +1171,14 @@
         {
           "label": "CEV – match centre",
           "url": "https://cev.eu/match-centres/2027-european-cups-7/cev-champions-league-volley-2027-women/clvw-30-igor-gorgonzola-novara-v-dresdner-sc/"
+        },
+        {
+          "label": "Corriere dello Sport – Novara fa tre su tre",
+          "url": "https://www.corrieredellosport.it/news/volley/coppe-volley/2026/12/16-153353804/champions_league_novara_fa_tre_su_tre_e_resta_in_vetta_alla_pool_b"
         }
       ],
-      "result": null
+      "result": "3-0",
+      "recap": "Novara travolge il Dresdner SC 3-0 (25-17, 25-18, 25-17) in 68 minuti al Pala Igor. Il break di 6-0 al servizio di Cambi indirizza il primo set; top scorer Kaja Grobelna con 15 punti, 11 per Herbots. Terza vittoria su tre in Champions e settima di fila dall'arrivo di Lorenzo Bernardi: Novara resta in vetta al girone B."
     },
     {
       "sportId": "volley",
@@ -1048,9 +1213,14 @@
         {
           "label": "Napoli Magazine – Mondiale per club 2026 su VBTV",
           "url": "https://www.napolimagazine.com/altri-sport/articolo/pallavolo-mondiale-per-club-maschile-fivb-2026-dal-15-al-20-dicembre-tutte-le-partite-su-vbtv-11-12-2026"
+        },
+        {
+          "label": "Lega Pallavolo Serie A – Perugia-Al Ahly",
+          "url": "https://www.legavolley.it/2026/mondiale-per-club-perugia-batte-anche-lal-ahly-semifinali-certe/"
         }
       ],
-      "result": null
+      "result": "3-0",
+      "recap": "Perugia batte anche l'Al Ahly 3-0 (25-23, 25-22, 25-19) e si assicura con una giornata d'anticipo la semifinale del Mondiale per club. Set più combattuti rispetto all'esordio, ma gli umbri restano in controllo: 13 punti per Plotnytskyi, 12 per Reggers e per Sanguinetti (con 3 ace), 11 per Hennò e 10 per Solé."
     },
     {
       "sportId": "volley",
@@ -1072,9 +1242,14 @@
         {
           "label": "CEV – match centre",
           "url": "https://cev.eu/match-centres/2027-european-cups-7/cev-champions-league-volley-2027-women/clvw-53-eczacibasi-peron-istanbul-v-savino-del-bene-scandicci/"
+        },
+        {
+          "label": "CEV Champions League – report 3ª giornata",
+          "url": "https://championsleague.cev.eu/en/articles/cev-champions-league-volley-2027/milano-vakifbank-and-eczacibasi-end-2026-on-a-winning-note/"
         }
       ],
-      "result": null
+      "result": "3-1",
+      "recap": "Scandicci cede 3-1 a Istanbul contro l'Eczacıbaşı (25-21, 21-25, 25-20, 25-22). Dopo aver pareggiato il conto dei set, le toscane subiscono il ritorno delle turche, che chiudono con 12 muri. Per Scandicci 19 punti di Van Ryk e 15 di Bergmann; per l'Eczacıbaşı 19 di Antropova e 18 di Karakurt, MVP. Le turche salgono a 9 punti in testa al girone D."
     },
     {
       "sportId": "volley",
@@ -1109,9 +1284,14 @@
         {
           "label": "Napoli Magazine – Mondiale per club 2026 su VBTV",
           "url": "https://www.napolimagazine.com/altri-sport/articolo/pallavolo-mondiale-per-club-maschile-fivb-2026-dal-15-al-20-dicembre-tutte-le-partite-su-vbtv-11-12-2026"
+        },
+        {
+          "label": "Corriere dello Sport – Perugia passa da prima",
+          "url": "https://www.corrieredellosport.it/news/volley/coppe-volley/2026/12/18-153369780/mondiale_per_club_perugia_batte_l_ahl_-_jakarta_e_passa_da_prima"
         }
       ],
-      "result": null
+      "result": "3-0",
+      "recap": "Perugia chiude il girone B a punteggio pieno e senza perdere set: Jakarta Bhayangkara battuto 3-0 (25-23, 25-14, 25-20). Dopo un primo set in equilibrio fino al 20-20, deciso dagli ace di Hosseini, gli umbri dilagano nel secondo. Semeniuk top scorer con 18 punti, 12 per Kollator; Perugia trova in semifinale l'iraniano Foolad Sirjan."
     },
     {
       "sportId": "volley",
@@ -1133,9 +1313,14 @@
         {
           "label": "CEV – match centre",
           "url": "https://cev.eu/match-centres/2027-european-cups-7/cev-champions-league-volley-2027-women/clvw-41-numia-vero-volley-milano-v-fenerbahce-medicana-istanbul/"
+        },
+        {
+          "label": "CEV Champions League – report 3ª giornata",
+          "url": "https://championsleague.cev.eu/en/articles/cev-champions-league-volley-2027/milano-vakifbank-and-eczacibasi-end-2026-on-a-winning-note/"
         }
       ],
-      "result": null
+      "result": "3-0",
+      "recap": "La Vero Volley Milano batte il Fenerbahçe 3-0 (25-23, 25-21, 25-22) e resta sola in testa al girone C. Paola Egonu trascina le milanesi con 28 punti (11 nel primo set); nel secondo parziale due muri consecutivi di Kurtagić valgono il 23-20 decisivo, e nel terzo il muro di Milano chiude ogni varco."
     },
     {
       "sportId": "basket",
@@ -1170,9 +1355,14 @@
         {
           "label": "EuroLeague – dati ufficiali partite 2026-27",
           "url": "https://api-live.euroleague.net/v2/competitions/E/seasons/E2026/games"
+        },
+        {
+          "label": "EuroLeague – game center",
+          "url": "https://www.euroleaguebasketball.com/en/games/2026-27/anadolu-efes-istanbul-armani-olimpia-milan/e2026/176"
         }
       ],
-      "result": null
+      "result": "72-77",
+      "recap": "Seconda vittoria di fila a Istanbul per l'Olimpia Milano, che batte l'Anadolu Efes 77-72. L'Armani è avanti a ogni pausa (25-20 al 10', 45-38 all'intervallo) e tocca il +15 a fine terzo quarto (51-66), poi resiste al ritorno dell'Efes nell'ultimo periodo (21-11). Moses Wright chiude con 14 punti e 8 rimbalzi, RJ Cole 13, Leandro Bolmaro 12. Milano sale a 8-10."
     },
     {
       "sportId": "basket",
@@ -1207,9 +1397,14 @@
         {
           "label": "EuroLeague – dati ufficiali partite 2026-27",
           "url": "https://api-live.euroleague.net/v2/competitions/E/seasons/E2026/games"
+        },
+        {
+          "label": "EuroLeague – game center",
+          "url": "https://www.euroleaguebasketball.com/en/games/2026-27/fc-barcelona-virtus-bologna/e2026/178"
         }
       ],
-      "result": null
+      "result": "97-106",
+      "recap": "Colpo della Virtus Bologna al Palau: Barcellona battuta 106-97. La Virtus è avanti dopo ogni quarto (20-26, 46-52, 76-82) e nel finale respinge i blaugrana. Marcus Carr firma 21 punti e 9 assist, Aliou Diarra 17, Rasheed Bello 11; per il Barça 21 di Umoja Gibson e 20 di Olek Balcerowski. La Virtus torna in parità, 9-9."
     },
     {
       "sportId": "basket",
@@ -1236,9 +1431,22 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25451"
+        },
+        {
+          "label": "Lega Basket Serie A – tabellino",
+          "url": "https://www.legabasket.it/game/25451/napoli-basketball-openjobmetis-varese"
+        },
+        {
+          "label": "OA Sport – anticipi 12ª giornata LBA",
+          "url": "https://www.oasport.it/2026/12/basket-varese-batte-napoli-nel-big-match-cantu-arriva-la-prima-vittoria/"
+        },
+        {
+          "label": "OA Sport – 12ª giornata LBA",
+          "url": "https://www.oasport.it/2026/12/basket-bologna-tenta-la-mini-fuga-venezia-supera-milano-un-super-cappelletti-trascina-treviso/"
         }
       ],
-      "result": null
+      "result": "84-89",
+      "recap": "Varese vince il big match di Napoli 89-84. Gli ospiti partono forte (19-31 nel primo quarto, +13 il massimo vantaggio), Napoli rimonta con Dowtin e Seljaas fino al 69-65 a 10' dalla fine, ma Hunter Hale (28 punti) riporta avanti Varese a 1'34\" dal termine e chiude i conti con David Duke (20). Per Napoli 19 di Seljaas e 18 di Marco Spissu. Varese aggancia Napoli a 18 punti, al secondo posto."
     },
     {
       "sportId": "basket",
@@ -1265,9 +1473,18 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25448"
+        },
+        {
+          "label": "Lega Basket Serie A – tabellino",
+          "url": "https://www.legabasket.it/game/25448/bertram-derthona-tortona-longobardi-scafati-basket"
+        },
+        {
+          "label": "OA Sport – anticipi 12ª giornata LBA",
+          "url": "https://www.oasport.it/2026/12/basket-varese-batte-napoli-nel-big-match-cantu-arriva-la-prima-vittoria/"
         }
       ],
-      "result": null
+      "result": "93-91 dts",
+      "recap": "Tortona supera Scafati 93-91 dopo un tempo supplementare. Avanti 45-39 all'intervallo, la Bertram subisce la rimonta campana: Moore firma l'80-80 che vale l'overtime, dove decide la tripla di Christian Vital (26 punti) a 12 secondi dalla fine. Per Tortona anche 20 punti e 10 assist di Prentiss Hubb; a Scafati non bastano i 24 di Moore e i 21 di Ngouama."
     },
     {
       "sportId": "basket",
@@ -1294,9 +1511,18 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25455"
+        },
+        {
+          "label": "Lega Basket Serie A – tabellino",
+          "url": "https://www.legabasket.it/game/25455/apu-old-wild-west-udine-bc-roma"
+        },
+        {
+          "label": "OA Sport – anticipi 12ª giornata LBA",
+          "url": "https://www.oasport.it/2026/12/basket-varese-batte-napoli-nel-big-match-cantu-arriva-la-prima-vittoria/"
         }
       ],
-      "result": null
+      "result": "84-70",
+      "recap": "Udine batte la BC Roma 84-70 grazie a un parziale di 18-1 nell'ultimo quarto. Roma, avanti 17-14 dopo 10', era tornata sul 54-55 a fine terzo periodo, ma nel finale l'APU ha preso il largo con Minchev e l'azzurro Andrea Calzavara (20 punti). Per Roma 18 punti di Myles Cale, 13 di Olynyk e 12 di Niccolò Mannion."
     },
     {
       "sportId": "basket",
@@ -1323,9 +1549,18 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25454"
+        },
+        {
+          "label": "Lega Basket Serie A – tabellino",
+          "url": "https://www.legabasket.it/game/25454/acqua-s-bernardo-cantu-dolomiti-energia-trentino"
+        },
+        {
+          "label": "OA Sport – anticipi 12ª giornata LBA",
+          "url": "https://www.oasport.it/2026/12/basket-varese-batte-napoli-nel-big-match-cantu-arriva-la-prima-vittoria/"
         }
       ],
-      "result": null
+      "result": "91-90",
+      "recap": "Prima vittoria in questa Serie A per Cantù, che batte Trento 91-90 al PalaDesio. Trento, avanti 20-26 dopo il primo quarto, era salita a +10 nell'ultimo periodo, ma i brianzoli hanno rimontato in poco più di tre minuti con Udom, Green e Olisevicius; proprio la tripla di Olisevicius (26 punti) a 4 secondi dalla fine ha deciso la gara. A Trento non sono bastati i 24 punti di Charlie Brown."
     },
     {
       "sportId": "volley",
@@ -1356,9 +1591,14 @@
         {
           "label": "Lega Volley Femminile – match center",
           "url": "https://www.legavolleyfemminile.it/match-center/748080/"
+        },
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748080/news/"
         }
       ],
-      "result": null
+      "result": "1-3",
+      "recap": "Chieri vince 3-1 a Montichiari (19-25, 25-18, 13-25, 17-25). Brescia pareggia il conto dei set con le giocate di Nardelli nel secondo parziale, ma Chieri riprende il controllo nel terzo e nel quarto rimonta da 11-7 grazie al doppio muro e agli attacchi di Anett Németh, premiata MVP. Per Brescia esordio in A1 della neoarrivata Gun Hindgren."
     },
     {
       "sportId": "volley",
@@ -1393,9 +1633,14 @@
         {
           "label": "Napoli Magazine – Mondiale per club 2026 su VBTV",
           "url": "https://www.napolimagazine.com/altri-sport/articolo/pallavolo-mondiale-per-club-maschile-fivb-2026-dal-15-al-20-dicembre-tutte-le-partite-su-vbtv-11-12-2026"
+        },
+        {
+          "label": "Lega Pallavolo Serie A – Perugia in finale",
+          "url": "https://www.legavolley.it/2026/mondiale-per-club-perugia-e-in-finale-domani-sfidera-lo-zawiercie/"
         }
       ],
-      "result": null
+      "result": "Perugia–Foolad Sirjan 3-0",
+      "recap": "Perugia vola in finale battendo l'iraniano Foolad Sirjan 3-0 (25-19, 25-19, 25-18): Ferre Reggers top scorer con 18 punti, 13 per Semeniuk e 4 ace di Plotnytskyi. Nell'altra semifinale lo Zawiercie travolge l'Al Ahly 3-0 (25-12, 25-14, 25-13): la finale è Perugia-Zawiercie."
     },
     {
       "sportId": "basket",
@@ -1422,9 +1667,18 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25452"
+        },
+        {
+          "label": "Lega Basket Serie A – tabellino",
+          "url": "https://www.legabasket.it/game/25452/maxima-roma-pallacanestro-trieste"
+        },
+        {
+          "label": "OA Sport – 12ª giornata LBA",
+          "url": "https://www.oasport.it/2026/12/basket-bologna-tenta-la-mini-fuga-venezia-supera-milano-un-super-cappelletti-trascina-treviso/"
         }
       ],
-      "result": null
+      "result": "107-103",
+      "recap": "La Maxima Roma batte Trieste 107-103 dopo aver rischiato di farsi rimontare tutto il vantaggio. Avanti 34-16 dopo il primo quarto e di 22 punti all'intervallo, Roma ha subito il ritorno degli ospiti (35-21 nel terzo periodo), con Trieste che negli ultimi secondi ha avuto anche la tripla del possibile pareggio. Hunter Tyson chiude con 20 punti e 9 rimbalzi; per Trieste 22 di Colbey Ross. Roma sale a 16 punti."
     },
     {
       "sportId": "volley",
@@ -1451,9 +1705,14 @@
         {
           "label": "Lega Volley Femminile – match center",
           "url": "https://www.legavolleyfemminile.it/match-center/748083/"
+        },
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748083/news/"
         }
       ],
-      "result": null
+      "result": "0-3",
+      "recap": "Conegliano vince 3-0 a Busto Arsizio (21-25, 26-28, 19-25) pur lasciando a riposo Gabi e usando poco Wołosz. La UYBA gioca alla pari a lungo e nel secondo set ha due palle set per pareggiare, annullate dalle giocate di Zhu Ting (14 punti, MVP); nel terzo le padrone di casa sono avanti 19-18, poi Manfredini trascina le Pantere al successo. Per Busto 16 punti di Leana Grozer."
     },
     {
       "sportId": "basket",
@@ -1488,9 +1747,22 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25450"
+        },
+        {
+          "label": "Lega Basket Serie A – tabellino",
+          "url": "https://www.legabasket.it/game/25450/umana-reyer-venezia-armani-olimpia-milano"
+        },
+        {
+          "label": "OA Sport – 12ª giornata LBA",
+          "url": "https://www.oasport.it/2026/12/basket-bologna-tenta-la-mini-fuga-venezia-supera-milano-un-super-cappelletti-trascina-treviso/"
+        },
+        {
+          "label": "Sky Sport – Venezia ferma Milano",
+          "url": "https://sport.sky.it/basket/serie-a/2026/12/20/venezia-olimpia-milano-risultato-highlights"
         }
       ],
-      "result": null
+      "result": "90-85",
+      "recap": "La Reyer Venezia batte l'Olimpia Milano 90-85 al Taliercio. Venezia controlla a lungo (52-40 all'intervallo), Milano rientra nella ripresa e nell'ultimo quarto passa anche avanti, ma gli orogranata riallungano e la rimonta si spegne sulla tripla sbagliata da Alec Peters. Glynn Watson segna 17 punti, Kyle Wiltjer 16 e l'azzurro Amedeo Tessitori 15; a Milano non bastano i 21 di Leandro Bolmaro. Milano resta a 16 punti, a -6 dalla Virtus."
     },
     {
       "sportId": "volley",
@@ -1517,9 +1789,14 @@
         {
           "label": "Lega Volley Femminile – match center",
           "url": "https://www.legavolleyfemminile.it/match-center/748082/"
+        },
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748082/news/"
         }
       ],
-      "result": null
+      "result": "3-1",
+      "recap": "Scandicci batte Vallefoglia 3-1 (25-22, 25-21, 19-25, 25-19) e centra il terzo successo di fila in campionato, vendicando la sconfitta dell'andata. Decisivo il muro: 18 block vincenti per le toscane, 9 nel solo quarto set. Kiera Van Ryk top scorer con 21 punti, MVP Maja Aleksić (13); per Vallefoglia 24 punti di Frantti. Le due squadre si ritrovano il 23 dicembre nei quarti di Coppa Italia."
     },
     {
       "sportId": "volley",
@@ -1550,9 +1827,18 @@
         {
           "label": "Lega Pallavolo Serie A – calendario SuperLega",
           "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=1&IdSquadra=0"
+        },
+        {
+          "label": "Lega Pallavolo Serie A – risultati 11° turno",
+          "url": "https://www.legavolley.it/2026/giro-di-boa-in-superlega-i-risultati-dell11-turno/"
+        },
+        {
+          "label": "Lega Pallavolo Serie A – dettaglio partita",
+          "url": "https://www.legavolley.it/dettaglio-partita/?gara=40347"
         }
       ],
-      "result": null
+      "result": "3-0",
+      "recap": "Trento batte Cuneo 3-0 (26-24, 27-25, 25-18) al termine di un match sofferto per oltre un'ora, con i primi due set vinti ai vantaggi. Alessandro Michieletto top scorer con 15 punti, 14 di Faure; per Cuneo 23 di Feral. L'Itas chiude il girone d'andata al terzo posto con 26 punti, Cuneo scivola al nono."
     },
     {
       "sportId": "volley",
@@ -1579,9 +1865,14 @@
         {
           "label": "Lega Volley Femminile – match center",
           "url": "https://www.legavolleyfemminile.it/match-center/748081/"
+        },
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748081/news/"
         }
       ],
-      "result": null
+      "result": "3-1",
+      "recap": "La Vero Volley Milano supera Macerata 3-1 (25-18, 25-23, 26-28, 25-19) all'Allianz Cloud, terza vittoria in sette giorni dopo quella in Champions sul Fenerbahçe. Paola Egonu top scorer con 31 punti, MVP la palleggiatrice Francesca Bosio; in doppia cifra anche Sato, Lanier (13) e Danesi (11, con 4 muri). Milano sale a 42 punti, appaiata in vetta a Conegliano, che ha una partita in meno."
     },
     {
       "sportId": "volley",
@@ -1608,9 +1899,14 @@
         {
           "label": "Lega Volley Femminile – match center",
           "url": "https://www.legavolleyfemminile.it/match-center/748085/"
+        },
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748085/news/"
         }
       ],
-      "result": null
+      "result": "3-0",
+      "recap": "Cuneo batte Talmassons 3-0 (25-21, 25-23, 25-23) in uno scontro diretto per la salvezza. Le Gatte controllano il primo set e nel secondo e nel terzo rimontano dopo essere state sotto 14-16, chiudendo entrambi 25-23. MVP la palleggiatrice Noemi Signorile. Per Talmassons un'altra sconfitta in un momento difficile."
     },
     {
       "sportId": "volley",
@@ -1637,9 +1933,14 @@
         {
           "label": "Lega Volley Femminile – match center",
           "url": "https://www.legavolleyfemminile.it/match-center/748086/"
+        },
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748086/news/"
         }
       ],
-      "result": null
+      "result": "3-1",
+      "recap": "La Omag Consolini batte Il Bisonte Firenze 3-1 a Cervia (28-26, 25-20, 17-25, 25-21) e si prende la rivincita della gara d'andata, persa con le toscane. Dopo un primo set vinto ai vantaggi e il secondo, le Zie cedono il terzo ma chiudono nel quarto conquistando tre punti."
     },
     {
       "sportId": "basket",
@@ -1666,9 +1967,22 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25449"
+        },
+        {
+          "label": "Lega Basket Serie A – tabellino",
+          "url": "https://www.legabasket.it/game/25449/nutribullet-treviso-basket-tezenis-verona"
+        },
+        {
+          "label": "OA Sport – 12ª giornata LBA",
+          "url": "https://www.oasport.it/2026/12/basket-bologna-tenta-la-mini-fuga-venezia-supera-milano-un-super-cappelletti-trascina-treviso/"
+        },
+        {
+          "label": "OA Sport – migliori italiani 12ª giornata",
+          "url": "https://www.oasport.it/2026/12/basket-i-migliori-italiani-della-12a-giornata-di-serie-a-alessandro-cappelletti-il-lampo-che-accende-treviso/"
         }
       ],
-      "result": null
+      "result": "101-94",
+      "recap": "Treviso batte Verona 101-94 trascinata da Alessandro Cappelletti: 24 punti, 11 assist e 40 di valutazione per il play azzurro. La Nutribullet gestisce per tre quarti (77-61 al 30'), poi resiste al ritorno di Verona nell'ultimo periodo (24-33) guidato da Jermaine Samuels (23 punti). Treviso sale a 16 punti."
     },
     {
       "sportId": "volley",
@@ -1695,9 +2009,14 @@
         {
           "label": "Lega Volley Femminile – match center",
           "url": "https://www.legavolleyfemminile.it/match-center/748084/"
+        },
+        {
+          "label": "Lega Volley Femminile – match center",
+          "url": "https://www.legavolleyfemminile.it/match-center/748084/news/"
         }
       ],
-      "result": null
+      "result": "2-3",
+      "recap": "Novara vince al tie-break a Bergamo (25-21, 23-25, 26-24, 17-25, 13-15) dopo oltre due ore di gioco. Bergamo si porta due volte avanti, vincendo il primo set e il terzo ai vantaggi, ma Novara impone la sua continuità nel quarto e chiude 15-13 il quinto. MVP Tatiana Tolok."
     },
     {
       "sportId": "volley",
@@ -1728,9 +2047,18 @@
         {
           "label": "Lega Pallavolo Serie A – calendario SuperLega",
           "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=1&IdSquadra=0"
+        },
+        {
+          "label": "Lega Pallavolo Serie A – risultati 11° turno",
+          "url": "https://www.legavolley.it/2026/giro-di-boa-in-superlega-i-risultati-dell11-turno/"
+        },
+        {
+          "label": "Lega Pallavolo Serie A – dettaglio partita",
+          "url": "https://www.legavolley.it/dettaglio-partita/?gara=40348"
         }
       ],
-      "result": null
+      "result": "3-1",
+      "recap": "Modena batte l'Allianz Milano 3-1 (25-19, 22-25, 25-23, 25-23) al PalaPanini, concedendo un solo set. Mujanovic segna 19 punti, Porro 16; per Milano 16 di Sani e 15 di Otsuka. Modena chiude l'andata al quinto posto con 21 punti, Milano è decima con 9."
     },
     {
       "sportId": "volley",
@@ -1765,9 +2093,18 @@
         {
           "label": "Napoli Magazine – Mondiale per club 2026 su VBTV",
           "url": "https://www.napolimagazine.com/altri-sport/articolo/pallavolo-mondiale-per-club-maschile-fivb-2026-dal-15-al-20-dicembre-tutte-le-partite-su-vbtv-11-12-2026"
+        },
+        {
+          "label": "Sky Sport – Perugia ancora campione del mondo",
+          "url": "https://sport.sky.it/volley/2026/12/20/perugia-zawiercie-finale-mondiale-volley-risultato"
+        },
+        {
+          "label": "ANSA – Perugia vince il suo quarto Mondiale per club",
+          "url": "https://www.ansa.it/sito/notizie/sport/pallavolo/2026/12/20/pallavolo-perugia-vince-il-suo-quarto-mondiale-per-club_6762bcc5-0328-4bdd-b3dd-19adb5f30ca5.html"
         }
       ],
-      "result": null
+      "result": "Perugia–Zawiercie 3-0",
+      "recap": "Perugia è di nuovo campione del mondo per club: Zawiercie battuto 3-0 (26-24, 25-21, 25-22) a Częstochowa. Secondo titolo consecutivo e quarto della storia per la squadra di Lorenzetti, che chiude il torneo senza perdere un set. Ferre Reggers miglior marcatore con 18 punti e il 72% in attacco, 11 per Plotnytskyi e 10 per Semeniuk; Giannelli, Semeniuk e Reggers nel sestetto ideale."
     },
     {
       "sportId": "volley",
@@ -1794,9 +2131,18 @@
         {
           "label": "Lega Pallavolo Serie A – calendario SuperLega",
           "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=1&IdSquadra=0"
+        },
+        {
+          "label": "Lega Pallavolo Serie A – risultati 11° turno",
+          "url": "https://www.legavolley.it/2026/giro-di-boa-in-superlega-i-risultati-dell11-turno/"
+        },
+        {
+          "label": "Lega Pallavolo Serie A – dettaglio partita",
+          "url": "https://www.legavolley.it/dettaglio-partita/?gara=40349"
         }
       ],
-      "result": null
+      "result": "3-0",
+      "recap": "Piacenza batte Prata di Pordenone 3-0 (25-19, 25-23, 25-21), la vittoria più netta del turno. Gutierrez top scorer con 14 punti, Bovolenta 12; per Prata 18 di Klets. Piacenza chiude il girone d'andata a quota 26, quarta a pari punti con Trento."
     },
     {
       "sportId": "volley",
@@ -1823,9 +2169,18 @@
         {
           "label": "Lega Pallavolo Serie A – calendario SuperLega",
           "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=1&IdSquadra=0"
+        },
+        {
+          "label": "Lega Pallavolo Serie A – risultati 11° turno",
+          "url": "https://www.legavolley.it/2026/giro-di-boa-in-superlega-i-risultati-dell11-turno/"
+        },
+        {
+          "label": "Lega Pallavolo Serie A – dettaglio partita",
+          "url": "https://www.legavolley.it/dettaglio-partita/?gara=40346"
         }
       ],
-      "result": null
+      "result": "3-0",
+      "recap": "Verona vince 3-0 (25-19, 25-18, 25-21) lo scontro diretto con Cisterna per il sesto posto. Keita segna 18 punti, Buchegger 17, Glatz 13; per Cisterna 11 di Barotto. Verona chiude l'andata sesta con 14 punti, Cisterna scende al settimo posto."
     },
     {
       "sportId": "volley",
@@ -1856,9 +2211,18 @@
         {
           "label": "Lega Pallavolo Serie A – calendario SuperLega",
           "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=1&IdSquadra=0"
+        },
+        {
+          "label": "Lega Pallavolo Serie A – risultati 11° turno",
+          "url": "https://www.legavolley.it/2026/giro-di-boa-in-superlega-i-risultati-dell11-turno/"
+        },
+        {
+          "label": "Lega Pallavolo Serie A – dettaglio partita",
+          "url": "https://www.legavolley.it/dettaglio-partita/?gara=40350"
         }
       ],
-      "result": null
+      "result": "2-3",
+      "recap": "Civitanova vince al tie-break a Monza (25-22, 22-25, 19-25, 27-25, 20-22) dopo una battaglia chiusa 22-20 al quinto. Record personale in SuperLega per Alex Nikolov (36 punti) e per Frascio (34), con 20 di Loeppky per la Lube e 21 di Velichkov per Monza. La Lube chiude l'andata seconda con 28 punti, a -2 da Perugia; Monza, ottava, prende l'ultimo posto utile per la Coppa Italia."
     },
     {
       "sportId": "basket",
@@ -1889,9 +2253,22 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25453"
+        },
+        {
+          "label": "Lega Basket Serie A – tabellino",
+          "url": "https://www.legabasket.it/game/25453/una-hotels-reggio-emilia-virtus-costa-bologna"
+        },
+        {
+          "label": "OA Sport – 12ª giornata LBA",
+          "url": "https://www.oasport.it/2026/12/basket-bologna-tenta-la-mini-fuga-venezia-supera-milano-un-super-cappelletti-trascina-treviso/"
+        },
+        {
+          "label": "Sky Sport – La Virtus passa a Reggio Emilia",
+          "url": "https://sport.sky.it/basket/serie-a/2026/12/20/reggio-emilia-virtus-bologna-risultato-highlights"
         }
       ],
-      "result": null
+      "result": "78-107",
+      "recap": "La Virtus Bologna domina a Reggio Emilia, 107-78. Dopo un primo quarto chiuso sotto (28-23), la capolista prende il controllo (50-45 all'intervallo) e dilaga nella ripresa con un terzo periodo da 35-20. Trent Frazier segna 26 punti con 8/13 al tiro; nel finale Reggio perde Riccardo Visconti per infortunio. La Virtus sale a 22 punti e allunga a +4 su Varese e Napoli."
     },
     {
       "sportId": "basket",
@@ -1926,9 +2303,14 @@
         {
           "label": "Sky Sport – EuroCup 2026-27, le squadre",
           "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        },
+        {
+          "label": "EuroCup – game center",
+          "url": "https://www.euroleaguebasketball.com/en/games/2026-27/dolomiti-energia-trento-cosea-jl-bourg-en-bresse/u2026/170"
         }
       ],
-      "result": null
+      "result": "100-87",
+      "recap": "Trento batte il Bourg-en-Bresse 100-87, avanti al termine di ogni quarto, dal 25-20 dei primi 10' al +15 di fine terzo periodo (76-61). Quincy Olivari chiude con 21 punti e 8 assist, Charlie Brown con 20, Jordan Bayehe con 17; 12 punti per l'azzurro Alessandro Bertini. Trento sale a 6-5 nel gruppo C."
     },
     {
       "sportId": "basket",
@@ -1963,9 +2345,14 @@
         {
           "label": "Sky Sport – EuroCup 2026-27, le squadre",
           "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        },
+        {
+          "label": "EuroCup – game center",
+          "url": "https://www.euroleaguebasketball.com/en/games/2026-27/recoletas-salud-san-pablo-burgos-baglietto-derthona-tortona/u2026/161"
         }
       ],
-      "result": null
+      "result": "81-79",
+      "recap": "Tortona perde 81-79 a Burgos contro il fanalino di coda del gruppo A. Sotto 40-31 all'intervallo, la Bertram rientra nel terzo quarto (57-61) ma non completa la rimonta. Christian Vital segna 20 punti, Prentiss Hubb 16, Dante Maddox 15 e l'azzurro Giordano Bortolani 12; per Burgos 17 punti e 11 assist di Shannon Evans. Tortona scende a 4-7."
     },
     {
       "sportId": "basket",
@@ -2000,9 +2387,14 @@
         {
           "label": "EuroLeague – dati ufficiali partite 2026-27",
           "url": "https://api-live.euroleague.net/v2/competitions/E/seasons/E2026/games"
+        },
+        {
+          "label": "EuroLeague – game center",
+          "url": "https://www.euroleaguebasketball.com/en/games/2026-27/virtus-bologna-real-madrid/e2026/185"
         }
       ],
-      "result": null
+      "result": "113-105",
+      "recap": "La Virtus Bologna batte il Real Madrid 113-105 in una partita ad alto punteggio. Dopo un primo tempo in perfetto equilibrio (55-55), un terzo quarto da 35-28 dà alla Virtus il margine decisivo. Trent Frazier segna 19 punti, Marcus Carr 16 con 8 assist; nel Real l'azzurro Gabriele Procida è il miglior marcatore della gara con 23 punti. Terza vittoria di fila per la Virtus, che sale a 10-9 e al 10º posto."
     },
     {
       "sportId": "basket",
@@ -2037,9 +2429,14 @@
         {
           "label": "Sky Sport – EuroCup 2026-27, le squadre",
           "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        },
+        {
+          "label": "EuroCup – game center",
+          "url": "https://www.euroleaguebasketball.com/en/games/2026-27/roma-basketball-kidsus-manresa/u2026/174"
         }
       ],
-      "result": null
+      "result": "85-68",
+      "recap": "La BC Roma batte il Manresa 85-68 con un secondo quarto da 33-20 che vale il 52-35 dell'intervallo. Kelly Olynyk domina con 26 punti e 13 rimbalzi, Corey Davis smazza 11 assist, Erik Stevenson ne segna 14. Seconda vittoria di fila in EuroCup per Roma, che sale a 5-6 nel gruppo D."
     },
     {
       "sportId": "basket",
@@ -2057,7 +2454,11 @@
       "tier": null,
       "tv": [
         {
-          "name": "Sky Sport",
+          "name": "Sky Sport Uno",
+          "free": false
+        },
+        {
+          "name": "Sky Sport Basket",
           "free": false
         },
         {
@@ -2074,6 +2475,10 @@
         {
           "label": "Sky Sport – EuroCup 2026-27, le squadre",
           "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        },
+        {
+          "label": "Sky Sport – il basket di Natale su Sky",
+          "url": "https://sport.sky.it/basket/eurolega/2026/12/21/basket-nba-eurolega-eurocup-serie-a-natale-su-sky"
         }
       ],
       "result": null
@@ -2094,7 +2499,7 @@
       "tier": null,
       "tv": [
         {
-          "name": "Sky Sport",
+          "name": "Sky Sport Arena",
           "free": false
         },
         {
@@ -2111,6 +2516,10 @@
         {
           "label": "Sky Sport – EuroCup 2026-27, le squadre",
           "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+        },
+        {
+          "label": "Sky Sport – il basket di Natale su Sky",
+          "url": "https://sport.sky.it/basket/eurolega/2026/12/21/basket-nba-eurolega-eurocup-serie-a-natale-su-sky"
         }
       ],
       "result": null
@@ -2189,7 +2598,11 @@
       "tier": null,
       "tv": [
         {
-          "name": "Sky Sport",
+          "name": "Sky Sport Uno",
+          "free": false
+        },
+        {
+          "name": "Sky Sport Basket",
           "free": false
         },
         {
@@ -2206,6 +2619,10 @@
         {
           "label": "EuroLeague – dati ufficiali partite 2026-27",
           "url": "https://api-live.euroleague.net/v2/competitions/E/seasons/E2026/games"
+        },
+        {
+          "label": "Sky Sport – il basket di Natale su Sky",
+          "url": "https://sport.sky.it/basket/eurolega/2026/12/21/basket-nba-eurolega-eurocup-serie-a-natale-su-sky"
         }
       ],
       "result": null
@@ -2282,7 +2699,20 @@
       "italians": false,
       "italyNational": false,
       "tier": null,
-      "tv": [],
+      "tv": [
+        {
+          "name": "Sky Sport Uno",
+          "free": false
+        },
+        {
+          "name": "Sky Sport Basket",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
       "description": "Rivincita delle Finali NBA 2026 al Madison Square Garden: apre il programma del Christmas Day.",
       "sources": [
         {
@@ -2292,6 +2722,10 @@
         {
           "label": "NBC New York – NBA Christmas schedule 2026",
           "url": "https://www.nbcnewyork.com/nba/nba-christmas-schedule-2026-games-matchups-times/"
+        },
+        {
+          "label": "Sky Sport – il basket di Natale su Sky",
+          "url": "https://sport.sky.it/basket/eurolega/2026/12/21/basket-nba-eurolega-eurocup-serie-a-natale-su-sky"
         }
       ],
       "result": null
@@ -2312,7 +2746,20 @@
       "italians": true,
       "italyNational": false,
       "tier": null,
-      "tv": [],
+      "tv": [
+        {
+          "name": "Sky Sport Uno",
+          "free": false
+        },
+        {
+          "name": "Sky Sport Basket",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
       "description": "Classica rivalità della Eastern Conference nel giorno di Natale; nei Miami Heat gioca l'azzurro Simone Fontecchio.",
       "sources": [
         {
@@ -2322,6 +2769,10 @@
         {
           "label": "NBC New York – NBA Christmas schedule 2026",
           "url": "https://www.nbcnewyork.com/nba/nba-christmas-schedule-2026-games-matchups-times/"
+        },
+        {
+          "label": "Sky Sport – il basket di Natale su Sky",
+          "url": "https://sport.sky.it/basket/eurolega/2026/12/21/basket-nba-eurolega-eurocup-serie-a-natale-su-sky"
         }
       ],
       "result": null
@@ -2340,7 +2791,20 @@
       "italians": false,
       "italyNational": false,
       "tier": null,
-      "tv": [],
+      "tv": [
+        {
+          "name": "Sky Sport Uno",
+          "free": false
+        },
+        {
+          "name": "Sky Sport Basket",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
       "description": "LeBron James torna a Los Angeles da avversario con i Philadelphia 76ers nel giorno di Natale.",
       "sources": [
         {
@@ -2350,6 +2814,10 @@
         {
           "label": "NBC New York – NBA Christmas schedule 2026",
           "url": "https://www.nbcnewyork.com/nba/nba-christmas-schedule-2026-games-matchups-times/"
+        },
+        {
+          "label": "Sky Sport – il basket di Natale su Sky",
+          "url": "https://sport.sky.it/basket/eurolega/2026/12/21/basket-nba-eurolega-eurocup-serie-a-natale-su-sky"
         }
       ],
       "result": null
@@ -2368,7 +2836,20 @@
       "italians": false,
       "italyNational": false,
       "tier": null,
-      "tv": [],
+      "tv": [
+        {
+          "name": "Sky Sport Uno",
+          "free": false
+        },
+        {
+          "name": "Sky Sport Basket",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
       "description": "Quarta partita del Christmas Day (le 20 ET del 25 dicembre): prima gara natalizia in casa nella storia dei Timberwolves.",
       "sources": [
         {
@@ -2378,6 +2859,10 @@
         {
           "label": "NBC New York – NBA Christmas schedule 2026",
           "url": "https://www.nbcnewyork.com/nba/nba-christmas-schedule-2026-games-matchups-times/"
+        },
+        {
+          "label": "Sky Sport – il basket di Natale su Sky",
+          "url": "https://sport.sky.it/basket/eurolega/2026/12/21/basket-nba-eurolega-eurocup-serie-a-natale-su-sky"
         }
       ],
       "result": null
@@ -2396,7 +2881,20 @@
       "italians": false,
       "italyNational": false,
       "tier": null,
-      "tv": [],
+      "tv": [
+        {
+          "name": "Sky Sport Uno",
+          "free": false
+        },
+        {
+          "name": "Sky Sport Basket",
+          "free": false
+        },
+        {
+          "name": "NOW",
+          "free": false
+        }
+      ],
       "description": "Chiude il Christmas Day NBA (le 22:30 ET del 25 dicembre) la sfida tra i Warriors di Stephen Curry e i Nuggets di Nikola Jokić.",
       "sources": [
         {
@@ -2406,6 +2904,10 @@
         {
           "label": "NBC New York – NBA Christmas schedule 2026",
           "url": "https://www.nbcnewyork.com/nba/nba-christmas-schedule-2026-games-matchups-times/"
+        },
+        {
+          "label": "Sky Sport – il basket di Natale su Sky",
+          "url": "https://sport.sky.it/basket/eurolega/2026/12/21/basket-nba-eurolega-eurocup-serie-a-natale-su-sky"
         }
       ],
       "result": null

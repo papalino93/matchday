@@ -311,9 +311,14 @@
         {
           "label": "Lega Serie A – C.U. n.44 Primavera 1 (date, orari e TV 12ª-19ª giornata)",
           "url": "https://tccdb-storage.tcccdn.com/storage/documenti/44/44b274b5c4dde9ba8e6c19c4bdfc5e82.pdf"
+        },
+        {
+          "label": "TMW – Primavera 1, la Roma scappa: Inter fermata in casa",
+          "url": "https://www.tuttomercatoweb.com/serie-a/primavera-1-roma-scappa-inter-fermata-casa-risale-fiorentina-croci-2303775"
         }
       ],
-      "result": null
+      "result": "1-1",
+      "recap": "L'Inter si fa raggiungere nel finale: D'Agostino porta avanti i nerazzurri al 69', Cavazza pareggia al 90'. Frenata per l'Inter, che sale a 26 punti e scivola a -3 dalla capolista Roma."
     },
     {
       "sportId": "calcio",
@@ -344,9 +349,14 @@
         {
           "label": "Calcio Femminile Italiano – Presentazione 9ª giornata",
           "url": "https://www.calciofemminileitaliano.it/calcio-femminile/serie-a/serie-a-women-torna-il-campionato-la-9a-giornata-e-lultima-del-2026/"
+        },
+        {
+          "label": "FIGC – Tre pareggi chiudono il 2026",
+          "url": "https://www.figc.it/it/serie-a-women/news/tre-pareggi-chiudono-il-2026-0-0-tra-sassuolo-e-lazio-2-2-tra-ternana-e-napoli-1-1-tra-como-1907-parma-ckn51rr7"
         }
       ],
-      "result": null
+      "result": "0-0",
+      "recap": "Nessun gol tra Sassuolo e Lazio, al primo pareggio tra le due squadre in campionato. Il Sassuolo colpisce due legni ma non sblocca il risultato. Entrambe restano a 4 punti, uniche squadre ancora senza vittorie dopo nove giornate."
     },
     {
       "sportId": "calcio",
@@ -377,9 +387,14 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "TMW – Primavera 1, risultati del weekend",
+          "url": "https://www.tuttomercatoweb.com/serie-a/primavera-1-roma-scappa-inter-fermata-casa-risale-fiorentina-croci-2303775"
         }
       ],
-      "result": null
+      "result": "0-0",
+      "recap": "Pareggio senza reti tra Como e Cesena. Un punto a testa: il Como sale a 18, il Cesena a 13, in zona bassa."
     },
     {
       "sportId": "calcio",
@@ -410,9 +425,14 @@
         {
           "label": "ACF Fiorentina – Calendario Primavera",
           "url": "https://www.acffiorentina.com/it/calendar/youth"
+        },
+        {
+          "label": "TMW – Primavera 1, risale la Fiorentina anche senza Croci",
+          "url": "https://www.tuttomercatoweb.com/serie-a/primavera-1-roma-scappa-inter-fermata-casa-risale-fiorentina-croci-2303775"
         }
       ],
-      "result": null
+      "result": "1-2",
+      "recap": "La Fiorentina vince in casa della Lazio e risale in classifica anche senza Croci. Partita decisa nella prima mezz'ora, con tre gol tra il 2' e il 28' (tra cui un'autorete di Trifelli). I viola salgono a 22 punti, Lazio ferma a 20."
     },
     {
       "sportId": "calcio",
@@ -443,9 +463,14 @@
         {
           "label": "Calcio Femminile Italiano – Presentazione 9ª giornata",
           "url": "https://www.calciofemminileitaliano.it/calcio-femminile/serie-a/serie-a-women-torna-il-campionato-la-9a-giornata-e-lultima-del-2026/"
+        },
+        {
+          "label": "FIGC – Tre pareggi chiudono il 2026",
+          "url": "https://www.figc.it/it/serie-a-women/news/tre-pareggi-chiudono-il-2026-0-0-tra-sassuolo-e-lazio-2-2-tra-ternana-e-napoli-1-1-tra-como-1907-parma-ckn51rr7"
         }
       ],
-      "result": null
+      "result": "1-1",
+      "recap": "Wullaert porta avanti il Como al 49', Distefano pareggia per il Parma sei minuti più tardi. Il Parma chiude in dieci per l'espulsione di Bou al 77'. Il Como 1907 sale a 15 punti ed è quinto: nessuna esordiente ne aveva fatti tanti nelle prime nove giornate dal Milan 2018/19."
     },
     {
       "sportId": "calcio",
@@ -476,9 +501,14 @@
         {
           "label": "Calcio Femminile Italiano – Presentazione 9ª giornata",
           "url": "https://www.calciofemminileitaliano.it/calcio-femminile/serie-a/serie-a-women-torna-il-campionato-la-9a-giornata-e-lultima-del-2026/"
+        },
+        {
+          "label": "FIGC – Tre pareggi chiudono il 2026",
+          "url": "https://www.figc.it/it/serie-a-women/news/tre-pareggi-chiudono-il-2026-0-0-tra-sassuolo-e-lazio-2-2-tra-ternana-e-napoli-1-1-tra-como-1907-parma-ckn51rr7"
         }
       ],
-      "result": null
+      "result": "2-2",
+      "recap": "Il Napoli rimonta due gol alla Ternana. Le umbre vanno avanti con Regazzoli all'8' e Strode al 48', poi Kozak firma la doppietta del pareggio (56' e 82'). Ultima giornata prima della sosta: la Serie A Women riprende il 16-17 gennaio."
     },
     {
       "sportId": "calcio",
@@ -509,9 +539,18 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "TMW – Primavera 1, show Genoa 6-0 al Cagliari",
+          "url": "https://www.tuttomercatoweb.com/serie-a/primavera-1-show-genoa-6-0-cagliari-vetta-invariato-roma-2304902"
+        },
+        {
+          "label": "Football Scouting – Primavera 1, gli anticipi della 15ª",
+          "url": "https://www.footballscouting.it/campionato-primavera-1/campionato-primavera-1-15-giornata-risultati-anticipi/"
         }
       ],
-      "result": null
+      "result": "6-0",
+      "recap": "Goleada del Genoa, che dopo il 2-0 di Bologna travolge il Cagliari con sei marcatori diversi: Lafont (31'), Klisys (40'), Damiano (64'), Bellone (68'), Fabbri (73') e Spicuglia (80'). Il Genoa sale a 25 punti, il Cagliari resta a 18."
     },
     {
       "sportId": "calcio",
@@ -542,9 +581,18 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Football Scouting – Primavera 1, gli anticipi della 15ª",
+          "url": "https://www.footballscouting.it/campionato-primavera-1/campionato-primavera-1-15-giornata-risultati-anticipi/"
+        },
+        {
+          "label": "TMW – Primavera 1, risultati della 15ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/primavera-1-show-genoa-6-0-cagliari-vetta-invariato-roma-2304902"
         }
       ],
-      "result": null
+      "result": "3-2",
+      "recap": "Il Monza rimonta l'Empoli e interrompe una serie di tre sconfitte. Martone apre al 15', l'Empoli ribalta con Orlandi (17') e Pisani (35'); nella ripresa l'autorete di Vettore (66') e il gol di Abou Elezz (68') danno la vittoria ai brianzoli, che restano penultimi a 9 punti."
     },
     {
       "sportId": "calcio",
@@ -575,9 +623,18 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "TMW – Primavera 1, risultati della 15ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/primavera-1-show-genoa-6-0-cagliari-vetta-invariato-roma-2304902"
+        },
+        {
+          "label": "MondoPrimavera – risultati della 15ª giornata",
+          "url": "https://www.mondoprimavera.com/primavera-1/quindicesima-giornata-risultati-cronache-marcatori"
         }
       ],
-      "result": null
+      "result": "1-1",
+      "recap": "Il Lecce viene fermato sull'1-1 dal Como e manca la quarta vittoria consecutiva: gol di Papaccioli al 12' e autorete di De Paoli al 76'. I giallorossi salgono a 26 punti, quarti."
     },
     {
       "sportId": "calcio",
@@ -608,9 +665,18 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "TMW – Primavera 1, risultati della 15ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/primavera-1-show-genoa-6-0-cagliari-vetta-invariato-roma-2304902"
+        },
+        {
+          "label": "MondoPrimavera – risultati della 15ª giornata",
+          "url": "https://www.mondoprimavera.com/primavera-1/quindicesima-giornata-risultati-cronache-marcatori"
         }
       ],
-      "result": null
+      "result": "0-2",
+      "recap": "L'Inter torna alla vittoria dopo un solo punto nelle due gare precedenti: a Cesena decidono Virtuani al 19' e D'Agostino al 62'. I nerazzurri salgono a 29 punti, a -3 dalla Roma capolista."
     },
     {
       "sportId": "calcio",
@@ -641,9 +707,18 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "TMW – Primavera 1, risultati della 15ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/primavera-1-show-genoa-6-0-cagliari-vetta-invariato-roma-2304902"
+        },
+        {
+          "label": "MondoPrimavera – risultati della 15ª giornata",
+          "url": "https://www.mondoprimavera.com/primavera-1/quindicesima-giornata-risultati-cronache-marcatori"
         }
       ],
-      "result": null
+      "result": "1-1",
+      "recap": "Pareggio tra Atalanta e Juventus, entrambe reduci da una sconfitta: Durmisi segna al 56', il pari arriva nel recupero con Bono (90'+2)."
     },
     {
       "sportId": "calcio",
@@ -674,9 +749,18 @@
         {
           "label": "ACF Fiorentina – Calendario Primavera",
           "url": "https://www.acffiorentina.com/it/calendar/youth"
+        },
+        {
+          "label": "TMW – Primavera 1, risultati della 15ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/primavera-1-show-genoa-6-0-cagliari-vetta-invariato-roma-2304902"
+        },
+        {
+          "label": "MondoPrimavera – risultati della 15ª giornata",
+          "url": "https://www.mondoprimavera.com/primavera-1/quindicesima-giornata-risultati-cronache-marcatori"
         }
       ],
-      "result": null
+      "result": "1-1",
+      "recap": "Egharevba porta avanti la Fiorentina al 55', Lo Monaco pareggia per il Bologna al 67'. Il rossoblù sale in testa alla classifica marcatori con 11 reti; il Bologna interrompe una serie di due sconfitte."
     },
     {
       "sportId": "calcio",
@@ -707,9 +791,18 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "TMW – Primavera 1, risultati della 15ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/primavera-1-show-genoa-6-0-cagliari-vetta-invariato-roma-2304902"
+        },
+        {
+          "label": "MondoPrimavera – risultati della 15ª giornata",
+          "url": "https://www.mondoprimavera.com/primavera-1/quindicesima-giornata-risultati-cronache-marcatori"
         }
       ],
-      "result": null
+      "result": "0-2",
+      "recap": "Il Parma si riscatta dopo il ko con il Lecce e passa in casa del Milan con i gol di Balduzzi (43') e Semedo (78'). I ducali salgono a 28 punti, terzi alle spalle di Roma e Inter."
     },
     {
       "sportId": "calcio",
@@ -740,9 +833,18 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "TMW – Primavera 1, vetta invariata per la Roma",
+          "url": "https://www.tuttomercatoweb.com/serie-a/primavera-1-show-genoa-6-0-cagliari-vetta-invariato-roma-2304902"
+        },
+        {
+          "label": "MondoPrimavera – risultati della 15ª giornata",
+          "url": "https://www.mondoprimavera.com/primavera-1/quindicesima-giornata-risultati-cronache-marcatori"
         }
       ],
-      "result": null
+      "result": "5-2",
+      "recap": "La capolista Roma batte 5-2 l'AlbinoLeffe, ultimo in classifica. I giallorossi salgono a 32 punti, tre in più dell'Inter, mentre i lombardi restano fermi a 8."
     },
     {
       "sportId": "calcio",
@@ -773,9 +875,22 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "TMW – Primavera 1, risultati della 15ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/primavera-1-show-genoa-6-0-cagliari-vetta-invariato-roma-2304902"
+        },
+        {
+          "label": "MondoPrimavera – risultati della 15ª giornata",
+          "url": "https://www.mondoprimavera.com/primavera-1/quindicesima-giornata-risultati-cronache-marcatori"
+        },
+        {
+          "label": "Lalaziosiamonoi – Torino-Lazio 2-2, i biancocelesti la riprendono nel finale",
+          "url": "https://www.lalaziosiamonoi.it/in-evidenza/diretta-primavera-torino-lazio-breve-fischio-inizio-match-257450"
         }
       ],
-      "result": null
+      "result": "2-2",
+      "recap": "La Lazio rimonta il Torino nel finale e lo ferma sul 2-2: decisivo il gol di Eone all'88'. Si interrompe la serie di vittorie dei granata, che arrivavano da due successi con sette gol fatti e nessuno subito."
     },
     {
       "sportId": "calcio",
@@ -806,9 +921,14 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "TMW – Primavera 1, risultati della 15ª giornata",
+          "url": "https://www.tuttomercatoweb.com/serie-a/primavera-1-show-genoa-6-0-cagliari-vetta-invariato-roma-2304902"
         }
       ],
-      "result": null
+      "result": "0-0",
+      "recap": "Nessun gol tra Hellas Verona e Sassuolo. Un punto a testa per due squadre della parte bassa della classifica."
     },
     {
       "sportId": "calcio",
@@ -843,9 +963,18 @@
         {
           "label": "Calcio e Finanza – dove vedere le partite 2026/27",
           "url": "https://www.calcioefinanza.it/2026/06/20/partite-in-tv-2026-2027-dove-vederle/"
+        },
+        {
+          "label": "UEFA – riepilogo della sesta giornata di Conference League",
+          "url": "https://it.uefa.com/uefaconferenceleague/news/02ac-2254d400dda8-5a1841731f92-1000--riepilogo-e-highlights-sesta-giornata-di-uefa-conference-l/"
+        },
+        {
+          "label": "Corriere dello Sport – tutti i verdetti della Conference",
+          "url": "https://www.corrieredellosport.it/news/calcio/conference-league/2026/12/17-153365656/atalanta_agli_ottavi_di_conference_league_monaco_primo_ajax_agli_spareggi_tutti_i_verdetti"
         }
       ],
-      "result": null
+      "result": "1-2",
+      "recap": "Il Getafe rimonta nel finale ad Amsterdam. L'Ajax, in dieci dal 5' per un'espulsione, passa nel primo tempo con il diciannovenne Bouwman, ma Alberto Risco pareggia all'83' e poco dopo Zaid Romero firma di testa il sorpasso. Entrambe le squadre vanno agli spareggi di febbraio."
     },
     {
       "sportId": "calcio",
@@ -880,9 +1009,18 @@
         {
           "label": "Sky – Dove vedere Atalanta-Mjällby",
           "url": "https://programmi.sky.it/sport/coppe-europee/uefa-conference-league/dove-vedere-atalanta-mjallby"
+        },
+        {
+          "label": "Atalanta.it – Poker al Mjällby, Atalanta agli ottavi",
+          "url": "https://www.atalanta.it/news/poker-al-mjallby-atalanta-agli-ottavi-di-uefa-conference-league"
+        },
+        {
+          "label": "ANSA – l'Atalanta batte 4-0 il Mjällby",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/17/conference-league-latalanta-batte-4-0-il-mjallby-e-passa-agli-ottavi_7e527700-5e44-40a6-85db-b52972cc3b31.html"
         }
       ],
-      "result": null
+      "result": "4-0",
+      "recap": "L'Atalanta chiude la fase campionato con un poker e vola direttamente agli ottavi di Conference League. Scamacca sblocca al 7', Samardžić raddoppia al 24' ed Éderson segna su rigore al 43'; all'87' ancora Scamacca chiude il conto. I nerazzurri finiscono terzi con 13 punti, dietro Monaco e Friburgo, ed evitano gli spareggi: ottavi a marzo."
     },
     {
       "sportId": "calcio",
@@ -917,9 +1055,18 @@
         {
           "label": "Calcio e Finanza – dove vedere le partite 2026/27",
           "url": "https://www.calcioefinanza.it/2026/06/20/partite-in-tv-2026-2027-dove-vederle/"
+        },
+        {
+          "label": "UEFA – riepilogo della sesta giornata di Conference League",
+          "url": "https://it.uefa.com/uefaconferenceleague/news/02ac-2254d400dda8-5a1841731f92-1000--riepilogo-e-highlights-sesta-giornata-di-uefa-conference-l/"
+        },
+        {
+          "label": "Corriere dello Sport – tutti i verdetti della Conference",
+          "url": "https://www.corrieredellosport.it/news/calcio/conference-league/2026/12/17-153365656/atalanta_agli_ottavi_di_conference_league_monaco_primo_ajax_agli_spareggi_tutti_i_verdetti"
         }
       ],
-      "result": null
+      "result": "1-1",
+      "recap": "Pareggio ad Atene: Kostoulas porta avanti il Brighton nel primo tempo su assist di Pascal Gross, Pellistri pareggia per il Panathinaikos nella ripresa. Il Brighton chiude imbattuto la fase campionato ed entra direttamente agli ottavi, il Panathinaikos va agli spareggi."
     },
     {
       "sportId": "calcio",
@@ -954,9 +1101,18 @@
         {
           "label": "Calcio e Finanza – dove vedere le partite 2026/27",
           "url": "https://www.calcioefinanza.it/2026/06/20/partite-in-tv-2026-2027-dove-vederle/"
+        },
+        {
+          "label": "UEFA – riepilogo della sesta giornata di Conference League",
+          "url": "https://it.uefa.com/uefaconferenceleague/news/02ac-2254d400dda8-5a1841731f92-1000--riepilogo-e-highlights-sesta-giornata-di-uefa-conference-l/"
+        },
+        {
+          "label": "Corriere dello Sport – tutti i verdetti della Conference",
+          "url": "https://www.corrieredellosport.it/news/calcio/conference-league/2026/12/17-153365656/atalanta_agli_ottavi_di_conference_league_monaco_primo_ajax_agli_spareggi_tutti_i_verdetti"
         }
       ],
-      "result": null
+      "result": "2-1",
+      "recap": "La Stella Rossa rimonta il Trabzonspor: Jabol-Folcarelli porta avanti i turchi poco prima dell'intervallo, Bamba Dieng pareggia a metà ripresa e Händel firma il sorpasso. I serbi vanno agli spareggi da teste di serie, il Trabzonspor è comunque tra le prime otto e accede direttamente agli ottavi."
     },
     {
       "sportId": "calcio",
@@ -987,9 +1143,18 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Football Scouting – 16ª giornata, risultati di sabato e domenica",
+          "url": "https://www.footballscouting.it/campionato-primavera-1/primavera-1-16-giornata-risultati-sabato-domenica/"
+        },
+        {
+          "label": "MondoPrimavera – risultati della 16ª giornata",
+          "url": "https://www.mondoprimavera.com/primavera-1/risultati-cronache-marcatori-sedicesima-giornata"
         }
       ],
-      "result": null
+      "result": "2-3",
+      "recap": "Il Genoa rimonta due gol all'Empoli e centra la terza vittoria di fila. I toscani vanno avanti con Babalola (5') e Mureddu (45'), poi Bellone firma una doppietta (68' e 73') e Gibertini completa la rimonta all'86'. Il Genoa sale a 28 punti, quarto."
     },
     {
       "sportId": "calcio",
@@ -1020,9 +1185,18 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "AC Milan – Primavera, pari nel derby di fine anno",
+          "url": "https://www.acmilan.com/it/news/articoli/settore-giovanile/2026-12-19/primavera-pari-nel-derby-di-fine-anno"
+        },
+        {
+          "label": "Football Scouting – 16ª giornata, classifica",
+          "url": "https://www.footballscouting.it/campionato-primavera-1/primavera-1-16a-giornata-posticipi-lunedi/"
         }
       ],
-      "result": null
+      "result": "0-0",
+      "recap": "Il derby Primavera di fine anno finisce a reti inviolate: partita dura e con poche occasioni, con il Milan più pericoloso nella ripresa. L'Inter sale a 30 punti, il Milan a 24."
     },
     {
       "sportId": "calcio",
@@ -1053,9 +1227,18 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Football Scouting – 16ª giornata, risultati di sabato e domenica",
+          "url": "https://www.footballscouting.it/campionato-primavera-1/primavera-1-16-giornata-risultati-sabato-domenica/"
+        },
+        {
+          "label": "MondoPrimavera – risultati della 16ª giornata",
+          "url": "https://www.mondoprimavera.com/primavera-1/risultati-cronache-marcatori-sedicesima-giornata"
         }
       ],
-      "result": null
+      "result": "4-2",
+      "recap": "Il Bologna torna alla vittoria dopo tre gare a secco di successi. Doppietta di Toroc (10' e 25'), poi Piro (34') e Zanella (59'); per il Cesena segnano Ridolfi (18') e Poletti (64')."
     },
     {
       "sportId": "calcio",
@@ -1086,9 +1269,18 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Football Scouting – 16ª giornata, risultati di sabato e domenica",
+          "url": "https://www.footballscouting.it/campionato-primavera-1/primavera-1-16-giornata-risultati-sabato-domenica/"
+        },
+        {
+          "label": "MondoPrimavera – risultati della 16ª giornata",
+          "url": "https://www.mondoprimavera.com/primavera-1/risultati-cronache-marcatori-sedicesima-giornata"
         }
       ],
-      "result": null
+      "result": "1-1",
+      "recap": "Il Lecce passa al 56' con Di Pasquale, ma il Cagliari pareggia in pieno recupero con Costa (90'+2). I giallorossi salgono a 27 punti."
     },
     {
       "sportId": "calcio",
@@ -1119,9 +1311,18 @@
         {
           "label": "ACF Fiorentina – Calendario Primavera",
           "url": "https://www.acffiorentina.com/it/calendar/youth"
+        },
+        {
+          "label": "Football Scouting – 16ª giornata, risultati di sabato e domenica",
+          "url": "https://www.footballscouting.it/campionato-primavera-1/primavera-1-16-giornata-risultati-sabato-domenica/"
+        },
+        {
+          "label": "MondoPrimavera – risultati della 16ª giornata",
+          "url": "https://www.mondoprimavera.com/primavera-1/risultati-cronache-marcatori-sedicesima-giornata"
         }
       ],
-      "result": null
+      "result": "2-2",
+      "recap": "Pareggio nel finale tra Juventus e Fiorentina. Corduneanu porta avanti i viola al 36', la Juventus ribalta con Bracco (65') e Reynaud (69'), ma al 90' Boskovic firma il 2-2. Secondo pareggio di fila per i bianconeri dopo quello con l'Atalanta."
     },
     {
       "sportId": "calcio",
@@ -1147,9 +1348,18 @@
         {
           "label": "FC Inter 1908 – Programma 2° turno Coppa Italia Women",
           "url": "https://www.fcinter1908.it/inter-femminile/news-inter-femminile/coppa-italia-women-tabellone/"
+        },
+        {
+          "label": "Juventus.com – Frosinone-Juventus, la partita",
+          "url": "https://www.juventus.com/it/news/articoli/coppa-italia-women-frosinone-juventus-la-partita"
+        },
+        {
+          "label": "FIGC – tabellone Coppa Italia Women 2026-27",
+          "url": "https://www.figc.it/it/serie-a-women/competizioni/coppa-italia-women/il-tabellone/il-tabellone-della-coppa-italia-2026-27"
         }
       ],
-      "result": null
+      "result": "2-4",
+      "recap": "La Juventus rimonta allo Stirpe e vola ai quarti di Coppa Italia. Chiba porta avanti le bianconere al 21', Barker pareggia nel primo tempo e Ferrato firma il 2-1 del Frosinone a inizio ripresa; poi la Juventus segna tre gol in una decina di minuti e ribalta la partita. Ai quarti sfiderà il Milan (andata 19-21 gennaio, ritorno 16-18 febbraio)."
     },
     {
       "sportId": "calcio",
@@ -1175,9 +1385,18 @@
         {
           "label": "FC Inter 1908 – Programma 2° turno Coppa Italia Women",
           "url": "https://www.fcinter1908.it/inter-femminile/news-inter-femminile/coppa-italia-women-tabellone/"
+        },
+        {
+          "label": "FIGC – tabellone Coppa Italia Women 2026-27",
+          "url": "https://www.figc.it/it/serie-a-women/competizioni/coppa-italia-women/il-tabellone/il-tabellone-della-coppa-italia-2026-27"
+        },
+        {
+          "label": "L Football – le qualificate ai quarti",
+          "url": "https://www.lfootball.it/2026/12/coppa-italia-women-qualificate-quarti-finale-2026-27"
         }
       ],
-      "result": null
+      "result": "2-1",
+      "recap": "La Ternana elimina il Napoli e si qualifica per i quarti. Le umbre chiudono la pratica in avvio con Hornemann (10') e Quazzico (13'), Kozak accorcia solo all'83'. Ai quarti la Ternana affronterà l'Inter."
     },
     {
       "sportId": "calcio",
@@ -1208,9 +1427,18 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Football Scouting – 16ª giornata, risultati di sabato e domenica",
+          "url": "https://www.footballscouting.it/campionato-primavera-1/primavera-1-16-giornata-risultati-sabato-domenica/"
+        },
+        {
+          "label": "MondoPrimavera – risultati della 16ª giornata",
+          "url": "https://www.mondoprimavera.com/primavera-1/risultati-cronache-marcatori-sedicesima-giornata"
         }
       ],
-      "result": null
+      "result": "3-2",
+      "recap": "Il Parma batte l'Atalanta e sale al secondo posto con 31 punti, a -2 dalla Roma. Burcar sblocca al 4', Cakolli pareggia al 66', poi De Martis firma una doppietta in tre minuti (82' e 85'); nel recupero Ciapini accorcia per la Dea."
     },
     {
       "sportId": "calcio",
@@ -1236,9 +1464,18 @@
         {
           "label": "Wikipedia – Coppa Italia 2026-2027 (calcio femminile)",
           "url": "https://it.wikipedia.org/wiki/Coppa_Italia_2026-2027_(calcio_femminile)"
+        },
+        {
+          "label": "FIGC – tabellone Coppa Italia Women 2026-27",
+          "url": "https://www.figc.it/it/serie-a-women/competizioni/coppa-italia-women/il-tabellone/il-tabellone-della-coppa-italia-2026-27"
+        },
+        {
+          "label": "L Football – le qualificate ai quarti",
+          "url": "https://www.lfootball.it/2026/12/coppa-italia-women-qualificate-quarti-finale-2026-27"
         }
       ],
-      "result": null
+      "result": "0-1",
+      "recap": "L'Inter passa di misura a Cesena e chiude il 2026 con la qualificazione ai quarti di Coppa Italia: decide nel primo tempo il gol di Karólína Vilhjálmsdóttir, in una gara complicata dalla solidità difensiva delle romagnole. Ai quarti le nerazzurre troveranno la Ternana."
     },
     {
       "sportId": "calcio",
@@ -1264,9 +1501,18 @@
         {
           "label": "Wikipedia – Coppa Italia 2026-2027 (calcio femminile)",
           "url": "https://it.wikipedia.org/wiki/Coppa_Italia_2026-2027_(calcio_femminile)"
+        },
+        {
+          "label": "FIGC – tabellone Coppa Italia Women 2026-27",
+          "url": "https://www.figc.it/it/serie-a-women/competizioni/coppa-italia-women/il-tabellone/il-tabellone-della-coppa-italia-2026-27"
+        },
+        {
+          "label": "L Football – le qualificate ai quarti",
+          "url": "https://www.lfootball.it/2026/12/coppa-italia-women-qualificate-quarti-finale-2026-27"
         }
       ],
-      "result": null
+      "result": "0-1",
+      "recap": "La Lazio vince sul campo del Como 1907 e passa ai quarti di Coppa Italia: decide il gol di Ngueleu al 42'. Ai quarti le biancocelesti affronteranno la Fiorentina."
     },
     {
       "sportId": "calcio",
@@ -1292,9 +1538,14 @@
         {
           "label": "Wikipedia – Coppa Italia 2026-2027 (calcio femminile)",
           "url": "https://it.wikipedia.org/wiki/Coppa_Italia_2026-2027_(calcio_femminile)"
+        },
+        {
+          "label": "FIGC – tabellone Coppa Italia Women 2026-27",
+          "url": "https://www.figc.it/it/serie-a-women/competizioni/coppa-italia-women/il-tabellone/il-tabellone-della-coppa-italia-2026-27"
         }
       ],
-      "result": null
+      "result": "0-4",
+      "recap": "La Fiorentina passa senza problemi a Genova. Il vantaggio arriva al 30' con un'autorete di Di Criscio, poi nella ripresa segnano Severini, Woldvik e, nel recupero, Tryggvadottir. Ai quarti le viola sfideranno la Lazio."
     },
     {
       "sportId": "calcio",
@@ -1320,9 +1571,18 @@
         {
           "label": "FC Inter 1908 – Programma 2° turno Coppa Italia Women",
           "url": "https://www.fcinter1908.it/inter-femminile/news-inter-femminile/coppa-italia-women-tabellone/"
+        },
+        {
+          "label": "FIGC – tabellone Coppa Italia Women 2026-27",
+          "url": "https://www.figc.it/it/serie-a-women/competizioni/coppa-italia-women/il-tabellone/il-tabellone-della-coppa-italia-2026-27"
+        },
+        {
+          "label": "L Football – le qualificate ai quarti",
+          "url": "https://www.lfootball.it/2026/12/coppa-italia-women-qualificate-quarti-finale-2026-27"
         }
       ],
-      "result": null
+      "result": "1-1, Milan ai rigori (5-4)",
+      "recap": "Il Milan supera il Parma solo ai calci di rigore. Kanutte porta avanti le rossonere al 65', Georgsdóttir pareggia all'88'. Dal dischetto l'unico errore è la traversa di Jorde per il Parma, Kanutte segna l'ultimo rigore. Ai quarti il Milan affronterà la Juventus."
     },
     {
       "sportId": "calcio",
@@ -1348,9 +1608,18 @@
         {
           "label": "Wikipedia – Coppa Italia 2026-2027 (calcio femminile)",
           "url": "https://it.wikipedia.org/wiki/Coppa_Italia_2026-2027_(calcio_femminile)"
+        },
+        {
+          "label": "FIGC – tabellone Coppa Italia Women 2026-27",
+          "url": "https://www.figc.it/it/serie-a-women/competizioni/coppa-italia-women/il-tabellone/il-tabellone-della-coppa-italia-2026-27"
+        },
+        {
+          "label": "L Football – le qualificate ai quarti",
+          "url": "https://www.lfootball.it/2026/12/coppa-italia-women-qualificate-quarti-finale-2026-27"
         }
       ],
-      "result": null
+      "result": "2-1",
+      "recap": "Il Sassuolo rimonta il Como Women: Cecotti porta avanti le lariane alla fine del primo tempo, nella ripresa Azzena pareggia e Skupień firma il sorpasso all'80'. Ai quarti il Sassuolo troverà la Roma."
     },
     {
       "sportId": "calcio",
@@ -1376,9 +1645,18 @@
         {
           "label": "FC Inter 1908 – Programma 2° turno Coppa Italia Women",
           "url": "https://www.fcinter1908.it/inter-femminile/news-inter-femminile/coppa-italia-women-tabellone/"
+        },
+        {
+          "label": "FIGC – tabellone Coppa Italia Women 2026-27",
+          "url": "https://www.figc.it/it/serie-a-women/competizioni/coppa-italia-women/il-tabellone/il-tabellone-della-coppa-italia-2026-27"
+        },
+        {
+          "label": "Calcio Bologna – la Roma vince 4-1",
+          "url": "https://www.calciobologna.it/2026/12/21/il-bologna-women-saluta-la-coppa-italia-la-roma-vince-4-1/"
         }
       ],
-      "result": null
+      "result": "1-4",
+      "recap": "La Roma rimonta e passa a Bologna. Di Luzio porta avanti le rossoblù al 27', Bergamaschi pareggia al 43', poi nella ripresa segnano Pellegrino Cimò (56'), Giugliano (73') e Van Dooren nel recupero. Ai quarti le giallorosse affronteranno il Sassuolo."
     },
     {
       "sportId": "calcio",
@@ -1409,9 +1687,18 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Football Scouting – 16ª giornata, risultati di sabato e domenica",
+          "url": "https://www.footballscouting.it/campionato-primavera-1/primavera-1-16-giornata-risultati-sabato-domenica/"
+        },
+        {
+          "label": "MondoPrimavera – risultati della 16ª giornata",
+          "url": "https://www.mondoprimavera.com/primavera-1/risultati-cronache-marcatori-sedicesima-giornata"
         }
       ],
-      "result": null
+      "result": "2-1",
+      "recap": "Il Como rimonta il Monza: Drobnic porta avanti i brianzoli al 44', Arui pareggia nella ripresa e Broggian decide nel recupero (90'+4). Il Monza resta penultimo a 9 punti."
     },
     {
       "sportId": "calcio",
@@ -1442,9 +1729,14 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Football Scouting – 16ª giornata, posticipi del lunedì",
+          "url": "https://www.footballscouting.it/campionato-primavera-1/primavera-1-16a-giornata-posticipi-lunedi/"
         }
       ],
-      "result": null
+      "result": "1-1",
+      "recap": "Il Verona passa alla fine del primo tempo con il rigore di Casagrande (44'), la Lazio pareggia al 76' con Sulejmani. Biancocelesti a 22 punti, Verona a 18."
     },
     {
       "sportId": "calcio",
@@ -1475,9 +1767,18 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Football Scouting – 16ª giornata, posticipi del lunedì",
+          "url": "https://www.footballscouting.it/campionato-primavera-1/primavera-1-16a-giornata-posticipi-lunedi/"
+        },
+        {
+          "label": "MondoPrimavera – risultati della 16ª giornata",
+          "url": "https://www.mondoprimavera.com/primavera-1/risultati-cronache-marcatori-sedicesima-giornata"
         }
       ],
-      "result": null
+      "result": "1-1",
+      "recap": "La capolista Roma non va oltre l'1-1 a Sassuolo: Paratici la porta avanti al 18', Kulla pareggia al 36'. I giallorossi restano primi con 33 punti, ma il Parma si avvicina a -2."
     },
     {
       "sportId": "calcio",
@@ -1508,9 +1809,18 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Football Scouting – 16ª giornata, posticipi del lunedì",
+          "url": "https://www.footballscouting.it/campionato-primavera-1/primavera-1-16a-giornata-posticipi-lunedi/"
+        },
+        {
+          "label": "MondoPrimavera – risultati della 16ª giornata",
+          "url": "https://www.mondoprimavera.com/primavera-1/risultati-cronache-marcatori-sedicesima-giornata"
         }
       ],
-      "result": null
+      "result": "2-3",
+      "recap": "Il Torino vince in rimonta sul campo dell'AlbinoLeffe, ultimo in classifica. Delcarro porta avanti i padroni di casa al 7', i granata ribaltano con il rigore di Conzato (31') e Bonacina (42'); dopo il 2-2 su rigore di Rinaldi (63'), ancora Bonacina decide al 66'. Torino a 24 punti."
     },
     {
       "sportId": "calcio",

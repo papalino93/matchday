@@ -59,10 +59,15 @@
         {
           "label": "IOC/IHF – Qualification System LA28 pallamano (copia NOC Namibia)",
           "url": "https://olympic.org.na/uploads/documents/HBL-LA28-Qualification-System-170726-054447.pdf"
+        },
+        {
+          "label": "OA Sport – semifinali Europei femminili",
+          "url": "https://www.oasport.it/2026/12/pallamano-femminile-la-francia-batte-la-norvegia-agli-europei-e-vola-in-finale-dove-ci-sara-la-germania/"
         }
       ],
-      "result": null,
-      "laQual": "Qualificazione europea: in palio il posto continentale per LA 2028"
+      "result": "Ungheria–Germania 25-29 · Norvegia–Francia 32-33 dts",
+      "laQual": "Qualificazione europea: in palio il posto continentale per LA 2028",
+      "recap": "La Germania batte l'Ungheria 29-25 nella prima semifinale di Katowice, già avanti 16-13 all'intervallo e trascinata dalle 8 reti di Leuchter. Nella seconda la Francia elimina la Norvegia campione in carica 33-32 dopo i tempi supplementari (28-28 al 60'), nonostante i 13 gol di Henny Reistad; per le francesi 7 reti di Sarah Bouktit."
     },
     {
       "sportId": "pallamano",
@@ -89,10 +94,19 @@
         {
           "label": "IOC/IHF – Qualification System LA28 pallamano (copia NOC Namibia)",
           "url": "https://olympic.org.na/uploads/documents/HBL-LA28-Qualification-System-170726-054447.pdf"
+        },
+        {
+          "label": "OA Sport – finale Europei femminili",
+          "url": "https://www.oasport.it/2026/12/pallamano-femminile-francia-campione-deuropa-germania-dominata-ungheria-di-bronzo-norvegia-giu-dal-podio/"
+        },
+        {
+          "label": "EWN – Francia campione e qualificata a LA28",
+          "url": "https://www.ewn.co.za/2026/12/21/10-goal-win-and-an-early-la28-ticket-france-rule-europe-again"
         }
       ],
-      "result": null,
-      "laQual": "La campionessa d'Europa si qualifica per LA 2028"
+      "result": "Francia–Germania 28-18",
+      "laQual": "La campionessa d'Europa si qualifica per LA 2028",
+      "recap": "La Francia è campione d'Europa per la seconda volta dopo il 2018: nella finale di Katowice travolge 28-18 la Germania, già avanti 14-6 all'intervallo, con 6 reti di Sarah Bouktit. Il titolo vale alle francesi il pass per i Giochi di Los Angeles 2028. Bronzo all'Ungheria, che batte la Norvegia 41-38 dopo i supplementari (33-33 al 60') con 10 gol di Katrin Klujber."
     },
     {
       "sportId": "pallanuoto",

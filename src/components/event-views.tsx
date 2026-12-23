@@ -125,7 +125,8 @@ export function FeatureCard({ e, prefs, now }: { e: SportEvent; prefs: Prefs; no
             <span className="text-3xl" aria-hidden>{sportOf(e.sportId).emoji}</span>
             <span className="font-display font-black text-4xl tabular-nums">{e.timeTbd ? <TbdTime /> : timeLabel(e, true)}</span>
           </div>
-          <h3 className="text-2xl sm:text-[28px] font-black leading-tight">{rowTitle(e.title, comp.name, undefined, [sportOf(e.sportId).name, comp.short ?? ""])}</h3>
+          {/* h2: sta subito sotto il titolo della giornata (h1), prima di ogni altra sezione */}
+          <h2 className="text-2xl sm:text-[28px] font-black leading-tight">{rowTitle(e.title, comp.name, undefined, [sportOf(e.sportId).name, comp.short ?? ""])}</h2>
           {athletesOf(e).length > 0 && (
             <p className="text-sm text-white/80 mt-1">{athletesOf(e).map((a) => a.name).join(", ")}</p>
           )}

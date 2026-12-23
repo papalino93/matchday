@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T21:00:00+01:00",
-  "notes": "Date, orari e programma verificati sui calendari ufficiali FIS (event-details) al 12/12/2026; orari convertiti in ora italiana (Beaver Creek/Breckenridge/Copper -8h, Ruka -1h, Secret Garden -7h, Lac-Beauport -6h). Per le gare a due manche 'time' è la 1ª manche, la 2ª è in 'description'. TV sci alpino: per il 12-13/12 canali da OA Sport; dalle gare successive la Rai trasmette tutta la Coppa del Mondo (ripartizione Rai 2/Rai Sport decisa gara per gara, non ancora nota) ed Eurosport/discovery+ in streaming a pagamento. TV snowboard/freestyle dopo il 13/12 non ancora annunciata (tv vuota). Discesa femminile di Beaver Creek del 12/12 in corso al momento della raccolta: risultato non inserito. Slopestyle freeski Breckenridge 12/12 in corso: risultato non inserito. Val Gardena: aggiunta una discesa il 17/12 in recupero di quella annullata a Beaver Creek il 3/12. Ski cross di Arosa (14-15/12) annullato e quindi escluso. Kranjska Gora maschile: FIS indica 2-3 gennaio (Sky Sport riportava il 7). Atleti italiani attesi desunti da start list/risultati FIS di questa stagione; per i Big Air di Kreischberg presenza italiana probabile ma atleti non indicati. Gli orari dei paralleli di snowboard si riferiscono alla fase finale. Le gare di gobbe/aerials non vedono azzurri di vertice.",
+  "generatedAt": "2026-12-23T12:00:00+01:00",
+  "notes": "Date, orari e programma verificati sui calendari ufficiali FIS (event-details) al 12/12/2026; orari convertiti in ora italiana (Beaver Creek/Breckenridge/Copper -8h, Ruka -1h, Secret Garden -7h, Lac-Beauport -6h). Per le gare a due manche 'time' è la 1ª manche, la 2ª è in 'description'. TV sci alpino: per il 12-13/12 canali da OA Sport; dalle gare successive la Rai trasmette tutta la Coppa del Mondo (ripartizione Rai 2/Rai Sport decisa gara per gara, non ancora nota) ed Eurosport/discovery+ in streaming a pagamento. TV snowboard/freestyle dopo il 13/12 non ancora annunciata (tv vuota). Discesa femminile di Beaver Creek del 12/12 in corso al momento della raccolta: risultato non inserito. Slopestyle freeski Breckenridge 12/12 in corso: risultato non inserito. Val Gardena: aggiunta una discesa il 17/12 in recupero di quella annullata a Beaver Creek il 3/12. Ski cross di Arosa (14-15/12) annullato e quindi escluso. Kranjska Gora maschile: FIS indica 2-3 gennaio (Sky Sport riportava il 7). Atleti italiani attesi desunti da start list/risultati FIS di questa stagione; per i Big Air di Kreischberg presenza italiana probabile ma atleti non indicati. Gli orari dei paralleli di snowboard si riferiscono alla fase finale. Le gare di gobbe/aerials non vedono azzurri di vertice. Aggiornamento 23/12/2026: risultati 13-22 dicembre da FIS, FISI, OA Sport e altre fonti. Annullati per neve e nebbia superG (18/12) e discesa (19/12) maschili in Val Gardena, superG femminile di St. Moritz del 19/12 e gigante femminile di St. Moritz del 20/12: recuperi non ancora fissati dalla FIS. Ski cross di San Candido anticipato di un giorno (gare il 18 e 19/12). Superg di St. Moritz del 18/12 interrotto dopo il pettorale 31 ma omologato.",
   "newCompetitions": [
     {
       "id": "cdm-freestyle",
@@ -396,7 +396,7 @@
       "sportId": "snowboard",
       "competitionId": "cdm-snowboard",
       "date": "2026-12-13",
-      "time": "10:45",
+      "time": "11:15",
       "title": "Snowboard cross maschile e femminile",
       "home": null,
       "away": null,
@@ -423,7 +423,7 @@
           "free": false
         }
       ],
-      "description": "Seconda gara di snowboard cross a Cervinia nel weekend, con le qualificazioni disputate sabato pomeriggio; finali dalle 10:45.",
+      "description": "Seconda gara di snowboard cross a Cervinia nel weekend. Per il forte vento qualificazioni annullate e tabelloni composti in base al ranking; partenza rinviata (donne alle 11:15, uomini alle 12:00).",
       "sources": [
         {
           "label": "FIS – Cervinia",
@@ -432,9 +432,22 @@
         {
           "label": "OA Sport – calendario sport invernali 7-13 dicembre",
           "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        },
+        {
+          "label": "FISI – Moioli terza in gara 2 a Cervinia",
+          "url": "https://www.fisi.org/moioli-never-dies-michela-torna-sul-podio-ed-e-terza-in-gara-2-nel-vento-di-cervinia/"
+        },
+        {
+          "label": "FIS – risultati SBX femminile Cervinia 13/12",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25493"
+        },
+        {
+          "label": "FIS – risultati SBX maschile Cervinia 13/12",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=26251"
         }
       ],
-      "result": null
+      "result": "Donne: 1. Nirani-Pereira (FRA), 2. Adamczykova (CZE), 3. Moioli (ITA) · Uomini: 1. Nörl (GER), 2. Grondin (CAN), 3. Lambert (AUS); 19° Sommariva, 20° Ferrari",
+      "recap": "Michela Moioli torna sul podio nella sua Cervinia: terza nella seconda gara femminile, vinta dalla francese Julia Nirani-Pereira davanti alla ceca Eva Adamczykova, dopo l'eliminazione immediata in gara 1. Il forte vento ha fatto saltare le qualificazioni e i tabelloni sono stati composti in base al ranking. Tra gli uomini vince il tedesco Martin Nörl su Eliot Grondin e Adam Lambert; azzurri fuori presto, il migliore è Lorenzo Sommariva, 19°."
     },
     {
       "sportId": "sci-alpino",
@@ -474,9 +487,22 @@
         {
           "label": "OA Sport – calendario sport invernali 7-13 dicembre",
           "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        },
+        {
+          "label": "FISI – Goggia domina il superG di Beaver Creek",
+          "url": "https://www.fisi.org/goggia-immortale-domina-il-superg-di-beaver-creek-cinque-italiane-nelle-undici/"
+        },
+        {
+          "label": "OA Sport – Goggia precede Bassino a Beaver Creek",
+          "url": "https://www.oasport.it/2026/12/30-e-goggia-sofia-precede-marta-bassino-nella-leggendaria-doppietta-italiana-a-beaver-creek-in-superg/"
+        },
+        {
+          "label": "FIS – risultati superG Beaver Creek",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131603"
         }
       ],
-      "result": null
+      "result": "1. Goggia (ITA) 1:17.32, 2. Bassino (ITA) +0.15, 3. Rädler (AUT) +0.19 · 10ª Zenere, 12ª Melesi e Pirovano",
+      "recap": "Doppietta azzurra sulla Birds of Prey: Sofia Goggia vince il superG di Beaver Creek in 1'17\"32, 30ª vittoria in Coppa del Mondo e 11ª in superG, davanti a Marta Bassino, seconda a 15 centesimi e di nuovo sul podio dopo quasi tre anni. Terza l'austriaca Ariane Rädler a 0.19, decima Mikaela Shiffrin. Cinque italiane nelle prime dodici: 10ª Asja Zenere, 12ª a pari merito Roberta Melesi e Laura Pirovano. Goggia e Bassino salgono in testa alla classifica di superG."
     },
     {
       "sportId": "snowboard",
@@ -510,9 +536,18 @@
         {
           "label": "OA Sport – calendario sport invernali 7-13 dicembre",
           "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/"
+        },
+        {
+          "label": "FISI – Matteoli secondo a Breckenridge",
+          "url": "https://www.fisi.org/il-guizzo-di-matteoli-ian-e-secondo-nello-slopestyle-di-breckenridge-poluzzi-e-sesta/"
+        },
+        {
+          "label": "FIS – risultati slopestyle maschile Breckenridge",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25545"
         }
       ],
-      "result": null
+      "result": "Uomini: 1. Kirkhus (NOR), 2. Matteoli (ITA), 3. Hasler (SUI) · Donne: 1. Murase (JPN), 2. Fukada (JPN), 3. Burri (SUI); 6ª Poluzzi",
+      "recap": "Primo podio in carriera nello slopestyle per Ian Matteoli: il 21enne piemontese è secondo a Breckenridge con 73.76 punti, ottenuti nella seconda run, alle spalle del norvegese Øyvind Kirkhus (83.93); terzo lo svizzero Jonas Hasler. Per Matteoli è il quarto podio in Coppa del Mondo dopo i tre nel Big Air. Tra le donne vince la giapponese Kokomo Murase; Marilù Poluzzi è sesta, suo miglior risultato nella specialità."
     },
     {
       "sportId": "sci-alpino",
@@ -548,9 +583,22 @@
         {
           "label": "FIS – Val Gardena",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62941&seasoncode=2027"
+        },
+        {
+          "label": "FIS – risultati discesa Val Gardena 17/12",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=135921"
+        },
+        {
+          "label": "Open – Paris vince la discesa della Val Gardena",
+          "url": "https://www.open.online/2026/12/17/dominik-paris-vince-discesa-val-gardena-mattia-casse-terzo/"
+        },
+        {
+          "label": "OA Sport – forfait di Franzoni",
+          "url": "https://www.oasport.it/2026/12/giovanni-franzoni-da-forfait-per-la-val-gardena-un-infortunio-inatteso-lo-costringe-ai-box/"
         }
       ],
-      "result": null
+      "result": "1. Paris (ITA) 1:26.14, 2. Odermatt (SUI) +0.16, 3. Casse (ITA) +0.19 · 7° Schieder, 17° Abbruzzese, 18° Alliod",
+      "recap": "A 37 anni Dominik Paris vince la discesa di recupero sulla Saslong, accorciata per la nebbia in quota: è la 27ª vittoria in Coppa del Mondo e la 21ª in discesa, che lo porta secondo di sempre dietro Franz Klammer. Paris precede di 16 centesimi Marco Odermatt, terzo Mattia Casse a 0.19, al quinto podio in carriera. Settimo Florian Schieder, 17° Marco Abbruzzese. Assente Giovanni Franzoni, fermato da un trauma muscolare alla coscia sinistra."
     },
     {
       "sportId": "snowboard",
@@ -581,9 +629,22 @@
         {
           "label": "FIS – Carezza",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=62759&seasoncode=2027"
+        },
+        {
+          "label": "FISI – Jasmin seconda, Edwin terzo a Carezza",
+          "url": "https://www.fisi.org/a-carezza-la-favola-dei-fratelli-coratti-jasmin-e-seconda-nel-pgs-edwin-e-terzo/"
+        },
+        {
+          "label": "FIS – risultati PGS femminile Carezza",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25598"
+        },
+        {
+          "label": "FIS – risultati PGS maschile Carezza",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25599"
         }
       ],
-      "result": null
+      "result": "Donne: 1. Nadyrshina (AIN), 2. J. Coratti (ITA), 3. Wei (CAN); 6ª Caffont · Uomini: 1. Caviezel (SUI), 2. Cho (KOR), 3. E. Coratti (ITA); 8° Felicetti",
+      "recap": "Giornata da ricordare per i fratelli Coratti a Carezza: Jasmin è seconda nel gigante parallelo, battuta in finale per 8 centesimi da Sofiya Nadyrshina; Edwin è terzo dopo aver perso la semifinale con il coreano Wanhee Cho e vinto la small final su Gian Casanova. Per la prima volta salgono sul podio nello stesso giorno. La gara maschile va allo svizzero Dario Caviezel, favorito dalla caduta di Cho nella big final. Sesta Elisa Caffont, ottavo Mirko Felicetti."
     },
     {
       "sportId": "sci-alpino",
@@ -619,9 +680,22 @@
         {
           "label": "FIS – St. Moritz",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62812&seasoncode=2027"
+        },
+        {
+          "label": "FISI – Goggia terza a St. Moritz, vince Macuga",
+          "url": "https://www.fisi.org/goggia-ancora-un-podio-sofia-e-terza-nel-complicato-sg-di-st-moritz-vince-macuga-pirovano-4-a/"
+        },
+        {
+          "label": "Sky Sport – superG St. Moritz",
+          "url": "https://sport.sky.it/altri-sport/sci/2026/12/18/coppa-mondo-sci-super-g-femminile-risultato-18-dicembre"
+        },
+        {
+          "label": "FIS – risultati superG St. Moritz 18/12",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131604"
         }
       ],
-      "result": null
+      "result": "1. Macuga (USA) 1:15.52, 2. Hütter (AUT) +0.35, 3. Goggia (ITA) +0.64 · 4ª Pirovano, 7ª Bassino",
+      "recap": "SuperG condizionato da neve e nebbia e interrotto definitivamente dopo il pettorale 31: il risultato è stato omologato perché erano scese le prime 30. Vince la statunitense Lauren Macuga davanti a Cornelia Hütter (+0.35); Sofia Goggia è terza a 0.64 e resta in testa alla classifica di superG (160 punti, Bassino 116). Quarta Laura Pirovano a 10 centesimi dal podio, settima Marta Bassino. Beffata la leader di Coppa Lara Colturi, rimasta al cancelletto con il 32."
     },
     {
       "sportId": "sci-alpino",
@@ -657,15 +731,24 @@
         {
           "label": "FIS – Val Gardena",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62941&seasoncode=2027"
+        },
+        {
+          "label": "FISI – cancellato il superG della Saslong",
+          "url": "https://www.fisi.org/troppa-neve-in-val-gardena-cancellato-il-superg-sulla-saslong/"
+        },
+        {
+          "label": "OA Sport – gare cancellate e recuperi",
+          "url": "https://www.oasport.it/2026/12/calendario-ingolfato-nello-sci-alpino-cancellazioni-a-raffica-le-gare-gia-riassegnate-e-quelle-da-recuperare/"
         }
       ],
-      "result": null
+      "result": "Annullata",
+      "recap": "Il superG della Saslong è stato cancellato per neve e nebbia dopo una lunga attesa e diversi rinvii della partenza: la giuria ha provato anche a far partire la gara dalla partenza di riserva, ma non c'erano le condizioni di sicurezza per gli atleti. La gara va recuperata: la FIS non ha ancora fissato la nuova data."
     },
     {
       "sportId": "freestyle",
       "competitionId": "cdm-freestyle",
-      "date": "2026-12-19",
-      "time": "10:15",
+      "date": "2026-12-18",
+      "time": "10:30",
       "title": "Ski cross maschile e femminile",
       "home": null,
       "away": null,
@@ -681,14 +764,31 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Prima delle due gare di ski cross sulla pista di San Candido, tappa di casa per gli azzurri guidati da Simone Deromedis, vincitore a Val Thorens.",
+      "description": "Prima delle due gare di ski cross sulla pista di San Candido, tappa di casa per gli azzurri guidati da Simone Deromedis: il programma è stato anticipato di un giorno (finali dalle 10:30).",
       "sources": [
         {
           "label": "FIS – San Candido / Innichen",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62833&seasoncode=2027"
+        },
+        {
+          "label": "FISI – Tomasoni settimo, vincono Omelin e Maier",
+          "url": "https://www.fisi.org/tomasoni-settimo-nella-prima-sfida-di-san-candido-al-cospetto-delle-3-cime-vittorie-per-omelin-e-maier/"
+        },
+        {
+          "label": "Neveitalia – infortunio Howden",
+          "url": "https://www.neveitalia.it/freestyle/news/howden-shock-l-asso-pigliatutto-di-coppa-e-grande-rivale-di-deromedis-si-frattura-il-piede-sinistro-stagione-finita"
+        },
+        {
+          "label": "FIS – risultati ski cross maschile San Candido 18/12",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=FS&raceid=19541"
+        },
+        {
+          "label": "FIS – risultati ski cross femminile San Candido 18/12",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=FS&raceid=19540"
         }
       ],
-      "result": null
+      "result": "Uomini: 1. Omelin (AIN), 2. Duplessis-Kergomard (FRA), 3. Howden (CAN); 7° Tomasoni, 17° Deromedis · Donne: 1. Maier (GER), 2. Coatesworth (CAN), 3. L. Möbärg (SWE); 15ª Galli",
+      "recap": "Finale maschile caotica nella prima gara di San Candido: vince Igor Omelin, atleta neutrale, unico ad arrivare al traguardo dopo il contatto tra Youri Duplessis-Kergomard e Reece Howden, caduti a poche porte dalla fine; il canadese si è fratturato il piede sinistro e ha chiuso la stagione. Federico Tomasoni è settimo (terzo nella small final), Simone Deromedis 17°. Tra le donne vince la tedesca Daniela Maier, Jole Galli è 15ª."
     },
     {
       "sportId": "sci-alpino",
@@ -724,9 +824,18 @@
         {
           "label": "FIS – St. Moritz",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62812&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – cancellato il secondo superG di St. Moritz",
+          "url": "https://www.oasport.it/2026/12/sci-alpino-niente-da-fare-a-st-moritz-cancellato-il-secondo-superg/"
+        },
+        {
+          "label": "il Dolomiti – annullate discesa in Val Gardena e superG a St. Moritz",
+          "url": "https://www.ildolomiti.it/cronaca/2026/neve-e-nebbia-week-end-nero-per-la-coppa-del-mondo-di-sci-annullate-sia-la-discesa-libera-maschile-in-val-gardena-che-il-superg-femminile-di-st-moritz"
         }
       ],
-      "result": null
+      "result": "Annullata",
+      "recap": "Il secondo superG di St. Moritz è stato cancellato per il maltempo che ha colpito le Alpi: dopo una serie di rinvii la giuria ha rinunciato perché mancavano le condizioni di sicurezza per far scendere tutte le atlete. La gara è da recuperare, ma la FIS non ha ancora indicato data e località."
     },
     {
       "sportId": "sci-alpino",
@@ -762,9 +871,14 @@
         {
           "label": "FIS – Val Gardena",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62941&seasoncode=2027"
+        },
+        {
+          "label": "il Dolomiti – annullate discesa in Val Gardena e superG a St. Moritz",
+          "url": "https://www.ildolomiti.it/cronaca/2026/neve-e-nebbia-week-end-nero-per-la-coppa-del-mondo-di-sci-annullate-sia-la-discesa-libera-maschile-in-val-gardena-che-il-superg-femminile-di-st-moritz"
         }
       ],
-      "result": null
+      "result": "Annullata",
+      "recap": "Niente discesa classica sulla Saslong: neve e nebbia hanno costretto la giuria a cancellare la gara dopo aver spostato la partenza alle 13:30 nella speranza di un miglioramento che non è arrivato. Dopo il superG di venerdì salta così anche la seconda gara del weekend gardenese, che si chiude con la sola vittoria di Dominik Paris nella discesa di giovedì. La FIS non ha ancora indicato un recupero."
     },
     {
       "sportId": "snowboard",
@@ -795,9 +909,22 @@
         {
           "label": "FIS – Davos",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=62760&seasoncode=2027"
+        },
+        {
+          "label": "FISI – Dalmasso vince il PSL di Davos",
+          "url": "https://www.fisi.org/dalmasso-unaltra-perla-lucia-impone-la-sua-legge-nel-psl-di-davos/"
+        },
+        {
+          "label": "FIS – risultati PSL femminile Davos",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25600"
+        },
+        {
+          "label": "FIS – risultati PSL maschile Davos",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25601"
         }
       ],
-      "result": null
+      "result": "Donne: 1. Dalmasso (ITA), 2. Travinicheva (AIN), 3. Nadyrshina (AIN); 8ª J. Coratti · Uomini: 1. Gaudet (CAN), 2. Khurtin (AIN), 3. Auner (AUT); 7° March, 8° Messner",
+      "recap": "Lucia Dalmasso vince in notturna lo slalom parallelo di Davos, il primo della stagione: nella big final supera sul traguardo la russa Mariia Travinicheva, terza l'altra atleta neutrale Sofiya Nadyrshina. Per la falcadina è la seconda vittoria stagionale dopo il gigante parallelo di Snow Ruyi, l'ottava individuale in carriera e la terza in slalom. Tra gli uomini vince il canadese Arnaud Gaudet; migliori azzurri Aaron March, 7°, e Gabriel Messner, 8°."
     },
     {
       "sportId": "snowboard",
@@ -819,9 +946,18 @@
         {
           "label": "FIS – Copper Mountain",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=62868&seasoncode=2027"
+        },
+        {
+          "label": "FIS – risultati halfpipe maschile Copper Mountain",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25672"
+        },
+        {
+          "label": "FIS – risultati halfpipe femminile Copper Mountain",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=SB&raceid=25548"
         }
       ],
-      "result": null
+      "result": "Uomini: 1. Barbieri (USA), 2. Yamada (JPN), 3. Totsuka (JPN) · Donne: 1. Ono (JPN), 2. Mastro (USA), 3. Takeda (JPN)",
+      "recap": "Finali di halfpipe a Copper Mountain senza azzurri: tra gli uomini vince lo statunitense Alessandro Barbieri con 94.75 punti, davanti ai giapponesi Ryusei Yamada (90.50) e Yuto Totsuka (82.50). Tra le donne si impone la giapponese Mitsuki Ono (90.00) su Maddie Mastro (83.50) e Rua Takeda (80.50)."
     },
     {
       "sportId": "sci-alpino",
@@ -858,9 +994,14 @@
         {
           "label": "FIS – St. Moritz",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62812&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – cancellato il gigante di St. Moritz",
+          "url": "https://www.oasport.it/2026/12/niente-da-fare-a-st-moritz-cancellato-anche-il-gigante-femminile/"
         }
       ],
-      "result": null
+      "result": "Annullata",
+      "recap": "Anche il gigante di St. Moritz è stato cancellato: oltre 30 centimetri di neve caduti nella notte e il vento hanno reso impossibile disputare la gara. Delle tre prove del weekend engadinese si è corso soltanto il superG di venerdì. La FIS non ha comunicato un recupero."
     },
     {
       "sportId": "sci-alpino",
@@ -889,20 +1030,29 @@
           "free": false
         }
       ],
-      "description": "Il gigante della Gran Risa, una delle classiche della specialità: 1ª manche alle 10:30, 2ª manche alle 13:30.",
+      "description": "Il gigante della Gran Risa, una delle classiche della specialità: 1ª manche alle 10:30, 2ª manche posticipata alle 14:00.",
       "sources": [
         {
           "label": "FIS – Alta Badia",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62942&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – Pinheiro Braathen vince in Alta Badia",
+          "url": "https://www.oasport.it/2026/12/pinheiro-braathen-padrone-anche-in-alta-badia-discreti-borsotti-e-vinatzer/"
+        },
+        {
+          "label": "FIS – risultati gigante Alta Badia",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131713"
         }
       ],
-      "result": null
+      "result": "1. Pinheiro Braathen (BRA) 1:48.28, 2. Meillard (SUI) +0.17, 3. Brennsteiner (AUT) +0.29 · 14° Borsotti, 15° Vinatzer",
+      "recap": "Lucas Pinheiro Braathen vince per la prima volta sulla Gran Risa: in testa di un solo centesimo su Loïc Meillard dopo la prima manche, il brasiliano recupera nel tratto finale della seconda e chiude con 17 centesimi sullo svizzero; terzo Stefan Brennsteiner a 0.29. Ottavo Marco Odermatt, in difficoltà sulla neve resa pesante dalla pioggia. Per Pinheiro Braathen è il quarto successo stagionale in gigante: comanda la specialità e la generale (680 punti, Odermatt 524). Azzurri 14° Giovanni Borsotti e 15° Alex Vinatzer."
     },
     {
       "sportId": "freestyle",
       "competitionId": "cdm-freestyle",
-      "date": "2026-12-20",
-      "time": "11:00",
+      "date": "2026-12-19",
+      "time": "10:15",
       "title": "Ski cross maschile e femminile",
       "home": null,
       "away": null,
@@ -918,14 +1068,27 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Seconda gara di ski cross a San Candido, ultima tappa della specialità nel 2026.",
+      "description": "Seconda gara di ski cross a San Candido, ultima tappa della specialità nel 2026: anticipata di un giorno rispetto al programma iniziale (finali dalle 10:15).",
       "sources": [
         {
           "label": "FIS – San Candido / Innichen",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62833&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – Deromedis sul podio a San Candido",
+          "url": "https://www.oasport.it/2026/12/simones-deromedis-sul-podio-a-3-zinnen-dolomites-e-si-avvicina-alla-vetta-della-coppa-del-mondo/"
+        },
+        {
+          "label": "OA Sport – gara 2 femminile, vince Näslund",
+          "url": "https://www.oasport.it/2026/12/skicross-jole-galli-out-ai-quarti-anche-in-gara-2-a-3-zinnen-dolomites-naeslund-trionfa-ed-allunga/"
+        },
+        {
+          "label": "FIS – risultati ski cross maschile San Candido 19/12",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=FS&raceid=19543"
         }
       ],
-      "result": null
+      "result": "Uomini: 1. D. Möbärg (SWE), 2. Deromedis (ITA), 3. Müller (GER); 14° Piccolo · Donne: 1. Näslund (SWE), 2. Schmidt (CAN), 3. Maier (GER); 10ª Galli",
+      "recap": "Simone Deromedis torna sul podio a San Candido: secondo in gara 2 dietro lo svedese David Möbärg, dopo aver dominato i turni precedenti e perso la testa della finale per una spinta mancata al cancelletto; terzo il tedesco Tobias Müller. Con il 23° podio in carriera l'azzurro sale al secondo posto in Coppa, a 8 punti da Youri Duplessis-Kergomard (quinto). Tra le donne vince Sandra Näslund; Jole Galli esce ai quarti ed è 10ª."
     },
     {
       "sportId": "freestyle",
@@ -947,9 +1110,18 @@
         {
           "label": "FIS – Copper Mountain",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62857&seasoncode=2027"
+        },
+        {
+          "label": "FIS – risultati halfpipe freeski maschile Copper Mountain",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=FS&raceid=19565"
+        },
+        {
+          "label": "FIS – risultati halfpipe freeski femminile Copper Mountain",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=FS&raceid=19564"
         }
       ],
-      "result": null
+      "result": "Uomini: 1. Hess (USA), 2. Irving (USA), 3. LaBaugh (USA) · Donne: 1. Steen (USA), 2. Atkin (GBR), 3. Gray (USA)",
+      "recap": "Tripletta statunitense nell'halfpipe freeski maschile di Copper Mountain: vince Hunter Hess con 93.25 punti davanti a Birk Irving (85.75) e Matthew LaBaugh (80.50). Tra le donne si impone Lainey Belle Steen (97.50) sulla britannica Zoe Atkin (95.75) e su Kate Gray (91.25). Nessun azzurro in finale."
     },
     {
       "sportId": "sci-alpino",
@@ -983,9 +1155,22 @@
         {
           "label": "FIS – Alta Badia",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62942&seasoncode=2027"
+        },
+        {
+          "label": "FISI – Meillard vince lo slalom dell'Alta Badia",
+          "url": "https://www.fisi.org/meillard-torna-al-successo-suo-lo-slalom-dell-alta-badia-noel-hallberg-sul-podio-vinatzer-20o/"
+        },
+        {
+          "label": "Sky Sport – slalom Alta Badia",
+          "url": "https://sport.sky.it/altri-sport/sci/2026/12/21/coppa-mondo-sci-slalom-maschile-risultato-oggi"
+        },
+        {
+          "label": "FIS – risultati slalom Alta Badia",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131714"
         }
       ],
-      "result": null
+      "result": "1. Meillard (SUI) 1:42.65, 2. Noël (FRA) +0.48, 3. Hallberg (FIN) +0.56 · 20° Vinatzer",
+      "recap": "Loïc Meillard vince lo slalom notturno dell'Alta Badia, corso sotto la nevicata: è la sua decima vittoria in Coppa del Mondo, la terza in slalom, davanti a Clément Noël (+0.48) e al finlandese Eduard Hallberg (+0.56). Lucas Pinheiro Braathen, in lotta per il successo, sbaglia nel finale della seconda manche e chiude settimo. Unico azzurro in classifica Alex Vinatzer: 15° dopo la prima manche, perde cinque posizioni e chiude 20° a 2.33."
     },
     {
       "sportId": "sci-alpino",
@@ -1021,9 +1206,22 @@
         {
           "label": "FIS – Courchevel",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62813&seasoncode=2027"
+        },
+        {
+          "label": "FISI – slalom di Courchevel a Colturi, Della Mea 11ª",
+          "url": "https://www.fisi.org/lo-slalom-di-courchevel-e-di-colturi-della-mea-11a-e-trocker-12a-guidano-un-ottima-italia/"
+        },
+        {
+          "label": "OA Sport – pagelle slalom Courchevel",
+          "url": "https://www.oasport.it/2026/12/pagelle-slalom-femminile-courchevel-2026-colturi-fa-il-vuoto-trocker-festeggia-i-18-anni-le-azzurre-crescono/"
+        },
+        {
+          "label": "FIS – risultati slalom Courchevel",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131607"
         }
       ],
-      "result": null
+      "result": "1. Colturi (ALB) 1:36.12, 2. Rast (SUI) +1.07, 3. Truppe (AUT) +1.15 · 11ª Della Mea, 12ª Trocker, 15ª Rossetti, 18ª Pazzaglia, 19ª Mondinelli",
+      "recap": "Lara Colturi domina lo slalom notturno di Courchevel, senza Mikaela Shiffrin al via: vince con 1.07 su Camille Rast e 1.15 su Katharina Truppe e sale a 466 punti in classifica generale, 126 in più di Emma Aicher. Buona prova d'insieme dell'Italia con cinque azzurre nelle prime venti: 11ª Lara Della Mea a 1.91, 12ª Anna Trocker, che nel giorno dei 18 anni risale dal 18° posto della prima manche, poi Marta Rossetti 15ª, Alice Pazzaglia 18ª ed Emilia Mondinelli 19ª."
     },
     {
       "sportId": "sci-alpino",
@@ -1044,19 +1242,27 @@
       "tier": 2,
       "tv": [
         {
-          "name": "Rai 2 / Rai Sport",
+          "name": "Rai Sport",
           "free": true
         },
         {
           "name": "Eurosport / discovery+",
           "free": false
+        },
+        {
+          "name": "DAZN",
+          "free": false
         }
       ],
-      "description": "La classica 3Tre in notturna sul Canalone Miramonti: 1ª manche alle 17:45, 2ª manche alle 21:00. Ultima gara maschile prima di Natale.",
+      "description": "La classica 3Tre in notturna sul Canalone Miramonti: 1ª manche alle 17:45, 2ª manche alle 21:00 (orari confermati da FIS). Ultima gara maschile prima di Natale; in chiaro su Rai Sport e in streaming gratuito su RaiPlay.",
       "sources": [
         {
           "label": "FIS – Madonna di Campiglio",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62943&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – startlist, orari e tv slalom Madonna di Campiglio",
+          "url": "https://www.oasport.it/2026/12/startlist-slalom-madonna-di-campiglio-2026-orario-tv-programma-streaming-pettorali-degli-italiani/"
         }
       ],
       "result": null

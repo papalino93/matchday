@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T12:00:00+01:00",
-  "notes": "Fonti: Wikipedia (programma per sessione del Mondiale 2026/27, risultati) e Flashscore per le date dei turni; calendario 2027 da Sky Sports (articolo 'Darts 2027 schedule and dates') e PDC (25/09/2026). Mondiale 2026/27: primo turno 11–19 dicembre (non 11, 14, 15, 18), secondo turno 20–23, pausa 24–26, terzo turno 27–29, quarto turno 29–30, quarti 1/1, semifinali 2/1, finale 3/1. Sessioni alle 12:30 e 19:00 GMT = 13:30 e 20:00 italiane; per ogni giorno l'orario è quello della prima sessione. Risultati solo per l'11 e il 12 dicembre (13 dicembre in corso). Nessun italiano nel tabellone da 128 giocatori (verificato sull'elenco qualificati di Wikipedia). TV: il Mondiale è in esclusiva su DAZN in Italia (Corriere dello Sport, Tuttosport); sessioni fino al 30 dicembre gratis con registrazione, dall'1 gennaio solo abbonati. Nessuna fonte affidabile sui diritti italiani 2027 per Premier League e altri major (in passato su DAZN): tv vuoto. Orari 2027 non ancora pubblicati: time null. Premier League 2027: 10 giocatori, nomi non ancora annunciati (di solito dopo il Mondiale). Coppie della World Cup 2027 non note: italians false. Non inclusi: Mondiale 2027/28 (dicembre 2027, date non ufficiali), tornei European Tour e Players Championship, North American Premier League.",
+  "generatedAt": "2026-12-23T12:00:00+01:00",
+  "notes": "Fonti: Wikipedia (programma per sessione del Mondiale 2026/27, risultati) e Flashscore per le date dei turni; calendario 2027 da Sky Sports (articolo 'Darts 2027 schedule and dates') e PDC (25/09/2026). Mondiale 2026/27: primo turno 11–19 dicembre (non 11, 14, 15, 18), secondo turno 20–23, pausa 24–26, terzo turno 27–29, quarto turno 29–30, quarti 1/1, semifinali 2/1, finale 3/1. Sessioni alle 12:30 e 19:00 GMT = 13:30 e 20:00 italiane; per ogni giorno l'orario è quello della prima sessione. Risultati solo per l'11 e il 12 dicembre (13 dicembre in corso). Nessun italiano nel tabellone da 128 giocatori (verificato sull'elenco qualificati di Wikipedia). TV: il Mondiale è in esclusiva su DAZN in Italia (Corriere dello Sport, Tuttosport); sessioni fino al 30 dicembre gratis con registrazione, dall'1 gennaio solo abbonati. Nessuna fonte affidabile sui diritti italiani 2027 per Premier League e altri major (in passato su DAZN): tv vuoto. Orari 2027 non ancora pubblicati: time null. Premier League 2027: 10 giocatori, nomi non ancora annunciati (di solito dopo il Mondiale). Coppie della World Cup 2027 non note: italians false. Non inclusi: Mondiale 2027/28 (dicembre 2027, date non ufficiali), tornei European Tour e Players Championship, North American Premier League. Aggiornamento 23/12/2026: risultati delle sessioni 13-22 dicembre (partite principali) da PDC, Sky Sports e tabellone Wikipedia; programma del 23/12 confermato.",
   "newCompetitions": [],
   "events": [
     {
@@ -106,9 +106,18 @@
         {
           "label": "Corriere dello Sport – Mondiale di freccette su DAZN",
           "url": "https://www.corrieredellosport.it/news/tv-sport/2026/11/27-152881461/mondiale_di_freccette_dove_vederlo_in_tv"
+        },
+        {
+          "label": "PDC – Day Three: Van Veen e Anderson",
+          "url": "https://www.pdc.tv/news/2026/december/13/Van-Veen---Anderson-progress-with-ruthless-displays/"
+        },
+        {
+          "label": "Sky Sports – Van Veen e Anderson avanti",
+          "url": "https://www.skysports.com/darts/news/13623473/world-darts-championship-gian-van-veen-and-gary-anderson-breeze-through-with-statement-wins-at-alexandra-palace"
         }
       ],
-      "result": null
+      "result": "Van Veen–Krueger 3-0 · Anderson–van der Velde 3-0 · Dekker–Dobey 3-2 · Scutt–Wilson 3-1",
+      "recap": "Gian van Veen, finalista dell'ultima edizione, debutta con un 3-0 a Fred Krueger senza concedere nemmeno una leg (media 100,95); stesso cappotto per Gary Anderson contro Jurjen van der Velde. Nel pomeriggio la sorpresa: il norvegese Cor Dekker elimina al set decisivo la testa di serie n. 16 Chris Dobey, che era stato avanti 1-0 e 2-1. Connor Scutt rimonta Carl Wilson con media 100,10."
     },
     {
       "sportId": "freccette",
@@ -141,9 +150,14 @@
         {
           "label": "Corriere dello Sport – Mondiale di freccette su DAZN",
           "url": "https://www.corrieredellosport.it/news/tv-sport/2026/11/27-152881461/mondiale_di_freccette_dove_vederlo_in_tv"
+        },
+        {
+          "label": "PDC – Day Four: Smith prepara la sfida con Anderson",
+          "url": "https://www.pdc.tv/news/2026/december/14/sensational-smith-sets-anderson-showdown-world-darts-championship/"
         }
       ],
-      "result": null
+      "result": "M. Smith–Klinge 3-0 · Cross–Coulson 3-0 · Ross Smith–Rodriguez 3-1 · Muramatsu–Huybrechts 3-0",
+      "recap": "Michael Smith, campione del mondo 2023, chiude un 3-0 a Brody Klinge con una media di 105,98 e al secondo turno troverà Gary Anderson. Ross Smith si prende la rivincita su Rusty-Jake Rodriguez, che lo aveva battuto al Grand Slam, vincendo 3-1; Rob Cross supera 3-0 il 58enne debuttante Derek Coulson. Sorpresa del giapponese Haruki Muramatsu, 3-0 a Kim Huybrechts."
     },
     {
       "sportId": "freccette",
@@ -176,9 +190,18 @@
         {
           "label": "Corriere dello Sport – Mondiale di freccette su DAZN",
           "url": "https://www.corrieredellosport.it/news/tv-sport/2026/11/27-152881461/mondiale_di_freccette_dove_vederlo_in_tv"
+        },
+        {
+          "label": "PDC – Day Five: Hunt elimina Clayton",
+          "url": "https://www.pdc.tv/news/2026/december/15/Hunt-dumps-out-Clayton-as-Searle-wins-Ally-Pally-classic/"
+        },
+        {
+          "label": "Sky Sports – Clayton eliminato, debutto di Archie Self",
+          "url": "https://www.skysports.com/darts/news/13624075/world-darts-championship-jonny-clayton-crashes-out-as-teenager-archie-self-makes-stunning-alexandra-palace-debut"
         }
       ],
-      "result": null
+      "result": "Hunt–Clayton 3-2 · Searle–Sykes 3-2 · Self–Reyes 3-1 · Heta–Östlund 3-2",
+      "recap": "Cade la testa di serie n. 5 Jonny Clayton, battuto 3-2 dal debuttante Joe Hunt al set decisivo. Partita epica tra Ryan Searle e Tom Sykes: Searle vince 3-2 alla leg di spareggio dopo aver salvato sei match dart. Il 17enne debuttante Archie Self batte 3-1 Cristo Reyes; Damon Heta si salva al tie-break con Anton Östlund dopo essere stato avanti 2-0."
     },
     {
       "sportId": "freccette",
@@ -211,9 +234,18 @@
         {
           "label": "Corriere dello Sport – Mondiale di freccette su DAZN",
           "url": "https://www.corrieredellosport.it/news/tv-sport/2026/11/27-152881461/mondiale_di_freccette_dove_vederlo_in_tv"
+        },
+        {
+          "label": "PDC – Day Six: Humphries avanti",
+          "url": "https://www.pdc.tv/news/2026/december/16/Humphries-eases-through-on-Day-Six/"
+        },
+        {
+          "label": "Sky Sports – Josh Rock eliminato da Gawlas",
+          "url": "https://www.skysports.com/darts/news/13624526/world-darts-championship-josh-rock-suffers-shock-early-exit-to-adam-gawlas-at-alexandra-palace-after-kevin-doets-wins"
         }
       ],
-      "result": null
+      "result": "Humphries–Bates 3-0 · Gawlas–Rock 3-1 · Owen–Cameron 3-0 · Van Barneveld–Hayter 3-1",
+      "recap": "Luke Humphries, campione 2024, debutta con un 3-0 a Owen Bates. Esce la testa di serie n. 13 Josh Rock, battuto 3-1 dal ceco Adam Gawlas, mentre Rob Owen viaggia a 104,01 di media nel 3-0 a David Cameron. Raymond van Barneveld, alla 34ª partecipazione mondiale tra PDC e BDO, torna a vincere all'Alexandra Palace dopo tre anni superando 3-1 Gemma Hayter."
     },
     {
       "sportId": "freccette",
@@ -246,9 +278,18 @@
         {
           "label": "Corriere dello Sport – Mondiale di freccette su DAZN",
           "url": "https://www.corrieredellosport.it/news/tv-sport/2026/11/27-152881461/mondiale_di_freccette_dove_vederlo_in_tv"
+        },
+        {
+          "label": "PDC – Day Seven: Smith elimina Price",
+          "url": "https://www.pdc.tv/news/2026/december/17/nerveless-smith-stuns-price-day-seven-alexandra-palace/"
+        },
+        {
+          "label": "Sky Sports – Price eliminato da Raymond Smith",
+          "url": "https://www.skysports.com/darts/news/13624996/world-darts-championship-gerwyn-price-stunned-by-raymond-smith-in-first-round-as-stephen-bunting-defeats-motomu-sakai"
         }
       ],
-      "result": null
+      "result": "R. Smith–Price 3-2 · Bunting–Sakai 3-0 · Evans–Pilgrim 3-0 · Edhouse–Labanauskas 3-1",
+      "recap": "Clamorosa uscita della testa di serie n. 3 Gerwyn Price, campione del mondo 2021, battuto 3-2 da Raymond Smith al set decisivo. Stephen Bunting passa 3-0 contro Motomu Sakai in una partita difficile per entrambi sui doppi, Ricky Evans batte 3-0 Darryl Pilgrim e Ritchie Edhouse torna a vincere al Mondiale dopo cinque anni."
     },
     {
       "sportId": "freccette",
@@ -281,9 +322,18 @@
         {
           "label": "Corriere dello Sport – Mondiale di freccette su DAZN",
           "url": "https://www.corrieredellosport.it/news/tv-sport/2026/11/27-152881461/mondiale_di_freccette_dove_vederlo_in_tv"
+        },
+        {
+          "label": "PDC – Day Eight: Van Gerwen avanti, Coates elimina Wright",
+          "url": "https://www.pdc.tv/news/2026/december/18/Van-Gerwen-powers-through-as-Coates-knocks-out-Wright"
+        },
+        {
+          "label": "Sky Sports – Van Gerwen e Sherrock",
+          "url": "https://www.skysports.com/darts/news/13625346/world-darts-championship-michael-van-gerwen-beats-jose-marques-to-reach-second-round-as-fallon-sherrock-loses-to-keane-barry"
         }
       ],
-      "result": null
+      "result": "Van Gerwen–Marquês 3-0 · Coates–Wright 3-1 · Barry–Sherrock 3-1 · Schindler–Vandenbogaerde 3-1",
+      "recap": "Michael van Gerwen, alle prese con un'infezione a un occhio, supera 3-0 il debuttante portoghese José Marquês dopo aver vinto i primi due set alla leg decisiva. Esce il due volte campione del mondo Peter Wright, battuto 3-1 dal debuttante Henry Coates (media 99,17). Fallon Sherrock spreca l'occasione di rimonta contro Keane Barry, che vince 3-1 dopo aver mancato sei match dart."
     },
     {
       "sportId": "freccette",
@@ -316,9 +366,18 @@
         {
           "label": "Corriere dello Sport – Mondiale di freccette su DAZN",
           "url": "https://www.corrieredellosport.it/news/tv-sport/2026/11/27-152881461/mondiale_di_freccette_dove_vederlo_in_tv"
+        },
+        {
+          "label": "PDC – Day Nine: Aspinall",
+          "url": "https://www.pdc.tv/news/2026/december/19/Emotional-Aspinall-produces-stellar-display-day-nine/"
+        },
+        {
+          "label": "Sky Sports – Aspinall, Kumar e Noppert",
+          "url": "https://www.skysports.com/darts/news/13625735/world-darts-championship-nathan-aspinall-beats-jimmy-van-schie-as-nitin-kumar-and-danny-noppert-also-win"
         }
       ],
-      "result": null
+      "result": "Aspinall–van Schie 3-1 · Noppert–Hall 3-2 · Kumar–De Decker 3-2 · Chisnall–Ashton 3-0",
+      "recap": "Nathan Aspinall chiude il primo turno con un 3-1 a Jimmy van Schie e una media di 104,56, dedicando la vittoria al nonno scomparso. Danny Noppert, dopo quattro match dart falliti, si salva 3-2 contro Brayden Hall. Record per l'Asia: con le vittorie di Man Lok Leung (Hong Kong) su Richard Veenstra e dell'indiano Nitin Kumar su Mike De Decker, sono sei i giocatori asiatici al secondo turno, mai così tanti."
     },
     {
       "sportId": "freccette",
@@ -351,9 +410,18 @@
         {
           "label": "Flashscore – Mondiali PDC 2027, programma",
           "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-2027-schedule-results-and-where-to-watch/hr1VmLzo/"
+        },
+        {
+          "label": "PDC – Day Ten: Greaves elimina Clemens",
+          "url": "https://www.pdc.tv/news/2026/december/20/2026-27-paddy-power-world-darts-championship-day-ten-latest/"
+        },
+        {
+          "label": "Sky Sports – rimonta di Greaves, Littler avanti",
+          "url": "https://www.skysports.com/darts/news/13626166/world-darts-championship-beau-greaves-delivers-epic-comeback-win-as-luke-littler-breezes-through-at-alexandra-palace"
         }
       ],
-      "result": null
+      "result": "Littler–Sevada 3-0 · Greaves–Clemens 3-2 · Williams–Cullen 3-0 · Doets–Scutt 3-1",
+      "recap": "Beau Greaves fa ancora la storia: sotto 0-2 contro Gabriel Clemens vince nove leg di fila e passa 3-2, eguagliando il terzo turno raggiunto da Fallon Sherrock nel 2020. Luke Littler batte 3-0 Adam Sevada e al terzo turno troverà Scott Williams, che ha eliminato 3-0 la testa di serie n. 32 Joe Cullen. Kevin Doets firma 13 massimi contro Connor Scutt, record per un secondo turno."
     },
     {
       "sportId": "freccette",
@@ -386,9 +454,18 @@
         {
           "label": "Flashscore – Mondiali PDC 2027, programma",
           "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-2027-schedule-results-and-where-to-watch/hr1VmLzo/"
+        },
+        {
+          "label": "PDC – Self brilla, Humphries avanti",
+          "url": "https://www.pdc.tv/news/2026/december/21/Self-shines-as-Humphries-rolls-on-at-Ally-Pally/"
+        },
+        {
+          "label": "Sky Sports – Self e l'eliminazione di Aspinall",
+          "url": "https://www.skysports.com/darts/news/13626533/world-darts-championship-archie-self-sets-alexandra-palace-alight-again-as-nathan-aspinall-becomes-latest-seed-to-be-eliminated"
         }
       ],
-      "result": null
+      "result": "Rydz–Aspinall 3-1 · Self–Hunt 3-2 · Humphries–Brooks 3-0 · Edhouse–O'Connor 3-2",
+      "recap": "Cade la testa di serie n. 9 Nathan Aspinall, battuto 3-1 da Callan Rydz. Il 17enne Archie Self vince al tie-break del set decisivo la sfida tra debuttanti con Joe Hunt e vola al terzo turno. Luke Humphries supera 3-0 Bradley Brooks, Rob Cross fa altrettanto con Ricardo Pietreczko; fuori anche William O'Connor, battuto 3-2 da Ritchie Edhouse, mentre Adam Gawlas è il primo ceco di sempre al terzo turno."
     },
     {
       "sportId": "freccette",
@@ -421,9 +498,18 @@
         {
           "label": "Flashscore – Mondiali PDC 2027, programma",
           "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-2027-schedule-results-and-where-to-watch/hr1VmLzo/"
+        },
+        {
+          "label": "Sky Sports – Van Veen, Anderson e Van Barneveld al terzo turno",
+          "url": "https://www.skysports.com/darts/news/13626876/world-darts-championship-gian-van-veen-breezes-into-third-round-as-gary-anderson-raymond-van-barneveld-impress"
+        },
+        {
+          "label": "PDC – Day 12: Van Veen",
+          "url": "https://www.pdc.tv/news/2026/december/22/Van-Veen-delivers-statement-display-former-champions-progress"
         }
       ],
-      "result": null
+      "result": "Van Veen–Coates 3-0 · Anderson–M. Smith 3-0 · Van Barneveld–van Duijvenbode 3-1 · Hood–Noppert 3-1",
+      "recap": "Gian van Veen batte 3-0 Henry Coates con media 103,64 e 10 massimi, vincendo ogni set alla leg decisiva. Gary Anderson liquida 3-0 Michael Smith, fermo a un doppio su 16, e Raymond van Barneveld torna al terzo turno dopo tre anni battendo 3-1 Dirk van Duijvenbode, che sfiora il nove frecce mancando la D18. Justin Hood elimina 3-1 Danny Noppert, Ross Smith rimonta Rob Owen con media 102."
     },
     {
       "sportId": "freccette",
@@ -447,7 +533,7 @@
           "free": false
         }
       ],
-      "description": "Ultima giornata prima della pausa natalizia, due sessioni (13:30 e 20:00 italiane). Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
+      "description": "Ultima giornata del secondo turno prima della pausa natalizia, due sessioni: alle 13:30 Springer–Arihara, Joyce–Kumar, Raymond Smith–Soutar e Woodhouse–Leung; alle 20:00 Nijman–Hopp, Searle–Crabtree, Van Gerwen–Barry e Heta–Chisnall. Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
       "sources": [
         {
           "label": "Wikipedia – 2027 PDC World Darts Championship",
@@ -456,6 +542,10 @@
         {
           "label": "Flashscore – Mondiali PDC 2027, programma",
           "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-2027-schedule-results-and-where-to-watch/hr1VmLzo/"
+        },
+        {
+          "label": "Sky Sports – programma del 23 dicembre",
+          "url": "https://www.skysports.com/darts/news/13626876/world-darts-championship-gian-van-veen-breezes-into-third-round-as-gary-anderson-raymond-van-barneveld-impress"
         }
       ],
       "result": null
