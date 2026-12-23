@@ -35,7 +35,10 @@ export function expectedDuration(e: SportEvent): Expected | null {
   const x = (min: number, note: string): Expected => ({ min, note });
   switch (e.sportId) {
     case "calcio":
-      return match ? x(112, "90' + 15' di intervallo + recupero medio della Serie A (97' di gioco in totale)") : null;
+      // la media dei recuperi è quella della Serie A: per le altre competizioni lo diciamo
+      return match
+        ? x(112, e.competitionId === "serie-a" ? "90' + 15' di intervallo + recupero medio della Serie A (97' di gioco in totale)" : "90' + 15' di intervallo + recupero medio (97' di gioco in totale, dato della Serie A)")
+        : null;
     case "basket":
       return match && e.competitionId === "nba" ? x(140, "durata media NBA 2024-25: 2h15' dalla palla a due") : null;
     case "volley":

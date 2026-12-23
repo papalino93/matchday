@@ -506,6 +506,43 @@
       "sportId": "football-americano",
       "competitionId": "nfl",
       "date": "2026-12-25",
+      "time": "02:15",
+      "title": "Philadelphia Eagles – Houston Texans",
+      "home": "Philadelphia Eagles",
+      "away": "Houston Texans",
+      "phase": "Vigilia di Natale",
+      "venue": "Lincoln Financial Field, Philadelphia",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Apre il programma natalizio della NFL la sera della vigilia (20:15 a Philadelphia, le 2:15 italiane). Negli Stati Uniti è in esclusiva su Prime Video; in Italia la NFL si vede con NFL Game Pass su DAZN.",
+      "sources": [
+        {
+          "label": "NBC Sports – le partite NFL di Natale 2026",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christmas-slate-ends-with-rams-seahawks-eagles-will-host-texans-on-christmas-eve"
+        },
+        {
+          "label": "DIRECTV Insider – NFL Christmas games",
+          "url": "https://www.directv.com/insider/nfl-christmas-games/"
+        },
+        {
+          "label": "Calcio e Finanza – la NFL su DAZN con il Game Pass",
+          "url": "https://calcioefinanza.it/2026/08/18/nfl-game-pass-dazn-super-bowl/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "football-americano",
+      "competitionId": "nfl",
+      "date": "2026-12-25",
       "time": "19:00",
       "title": "Chicago Bears – Green Bay Packers",
       "home": "Chicago Bears",

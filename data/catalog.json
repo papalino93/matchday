@@ -409,6 +409,28 @@
    "color": "#0B3D91"
   },
   {
+   "id": "philadelphia-eagles-football-americano",
+   "kind": "team",
+   "name": "Philadelphia Eagles",
+   "sportId": "football-americano",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "PHI",
+   "color": "#AD9665"
+  },
+  {
+   "id": "houston-texans-football-americano",
+   "kind": "team",
+   "name": "Houston Texans",
+   "sportId": "football-americano",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "HOU",
+   "color": "#472624"
+  },
+  {
    "id": "chicago-bears-football-americano",
    "kind": "team",
    "name": "Chicago Bears",
@@ -2598,6 +2620,193 @@
    "color": "#472624"
   },
   {
+   "id": "aston-villa",
+   "kind": "team",
+   "name": "Aston Villa",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "AST",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "leeds",
+   "kind": "team",
+   "name": "Leeds",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "LEE",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "everton",
+   "kind": "team",
+   "name": "Everton",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "EVE",
+   "color": "#1A4233"
+  },
+  {
+   "id": "sunderland",
+   "kind": "team",
+   "name": "Sunderland",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "SUN",
+   "color": "#472624"
+  },
+  {
+   "id": "fulham",
+   "kind": "team",
+   "name": "Fulham",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "FUL",
+   "color": "#AD9665"
+  },
+  {
+   "id": "ipswich",
+   "kind": "team",
+   "name": "Ipswich",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "IPS",
+   "color": "#007A3D"
+  },
+  {
+   "id": "brentford",
+   "kind": "team",
+   "name": "Brentford",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "BRE",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "tottenham",
+   "kind": "team",
+   "name": "Tottenham",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "TOT",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "bournemouth",
+   "kind": "team",
+   "name": "Bournemouth",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "BOU",
+   "color": "#3A3A3A"
+  },
+  {
+   "id": "hull-city",
+   "kind": "team",
+   "name": "Hull City",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "HUL",
+   "color": "#5B2A86"
+  },
+  {
+   "id": "newcastle",
+   "kind": "team",
+   "name": "Newcastle",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "NEW",
+   "color": "#1C3F94"
+  },
+  {
+   "id": "manchester-city",
+   "kind": "team",
+   "name": "Manchester City",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "MAN",
+   "color": "#472624"
+  },
+  {
+   "id": "coventry",
+   "kind": "team",
+   "name": "Coventry",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "COV",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "chelsea",
+   "kind": "team",
+   "name": "Chelsea",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "CHE",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "manchester-united",
+   "kind": "team",
+   "name": "Manchester United",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "MAN",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "nottingham-forest",
+   "kind": "team",
+   "name": "Nottingham Forest",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "NOT",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "crystal-palace",
+   "kind": "team",
+   "name": "Crystal Palace",
+   "sportId": "calcio",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "CRY",
+   "color": "#007A3D"
+  },
+  {
    "id": "pro-victoria-monza-volley",
    "kind": "team",
    "name": "Pro Victoria Monza",
@@ -3847,6 +4056,90 @@
    "kind": "athlete",
    "name": "Enea Bastianini",
    "sportId": "motogp",
+   "italian": true
+  },
+  {
+   "id": "matteo-ruggeri",
+   "kind": "athlete",
+   "name": "Matteo Ruggeri",
+   "sportId": "calcio",
+   "italian": true
+  },
+  {
+   "id": "michael-kayode",
+   "kind": "athlete",
+   "name": "Michael Kayode",
+   "sportId": "calcio",
+   "italian": true
+  },
+  {
+   "id": "sandro-tonali",
+   "kind": "athlete",
+   "name": "Sandro Tonali",
+   "sportId": "calcio",
+   "italian": true
+  },
+  {
+   "id": "destiny-udogie",
+   "kind": "athlete",
+   "name": "Destiny Udogie",
+   "sportId": "calcio",
+   "italian": true
+  },
+  {
+   "id": "michele-di-gregorio",
+   "kind": "athlete",
+   "name": "Michele Di Gregorio",
+   "sportId": "calcio",
+   "italian": true
+  },
+  {
+   "id": "federico-chiesa",
+   "kind": "athlete",
+   "name": "Federico Chiesa",
+   "sportId": "calcio",
+   "italian": true
+  },
+  {
+   "id": "giovanni-leoni",
+   "kind": "athlete",
+   "name": "Giovanni Leoni",
+   "sportId": "calcio",
+   "italian": true
+  },
+  {
+   "id": "gianluigi-donnarumma",
+   "kind": "athlete",
+   "name": "Gianluigi Donnarumma",
+   "sportId": "calcio",
+   "italian": true
+  },
+  {
+   "id": "marco-palestra",
+   "kind": "athlete",
+   "name": "Marco Palestra",
+   "sportId": "calcio",
+   "italian": true
+  },
+  {
+   "id": "nicolo-savona",
+   "kind": "athlete",
+   "name": "Nicolò Savona",
+   "sportId": "calcio",
+   "italian": true
+  },
+  {
+   "id": "honest-ahanor",
+   "kind": "athlete",
+   "name": "Honest Ahanor",
+   "sportId": "calcio",
+   "italian": true
+  },
+  {
+   "id": "riccardo-calafiori",
+   "kind": "athlete",
+   "name": "Riccardo Calafiori",
+   "sportId": "calcio",
    "italian": true
   }
  ]
