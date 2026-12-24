@@ -1636,9 +1636,18 @@
         {
           "label": "Affaritaliani – Campionati italiani a Fiera Milano Rho",
           "url": "https://www.affaritaliani.it/milano/pattinaggio-di-figura-per-la-prima-volta-i-campionati-italiani-a-fiera-milano-rho-dal-21-al-23-dicembre.html"
+        },
+        {
+          "label": "FISG – assegnati i primi quattro titoli",
+          "url": "https://www.fisg.it/figura-assegnati-i-primi-quattro-titoli-dei-campionati-italiani-assoluti-alla-fiera-ice-arena/"
+        },
+        {
+          "label": "FISG – Gutmann e Grassl campioni italiani",
+          "url": "https://www.fisg.it/figura-campionati-italiani-assoluti-assegnati-gli-ultimi-tre-titoli-gutmann-e-grassl-vincitori-nellartistico-femminile-e-maschile/"
         }
       ],
-      "result": null
+      "result": "Singolo M: Grassl · Singolo F: Gutmann · Coppie: Caldara/Maglio · Danza: Tali/Lafornara",
+      "recap": "Daniel Grassl conquista il settimo titolo italiano con 289.33 punti, davanti a Gabriele Frangipani (252.31) e Nikolaj Memola (244.50). Tra le donne quinto titolo per Lara Naki Gutmann (225.83), già prima dopo il corto, su Sarina Joos e Marina Piredda. Primo titolo in carriera per Irma Caldara/Riccardo Maglio nelle coppie (153.38, 1.08 punti su Napolitano/Comi) e per Noemi Maria Tali/Noah Lafornara nella danza (182.11 su Paolino/Tuba). Nel sincronizzato vince il CPA Trento, nel solo dance Aurora Colaone."
     },
     {
       "sportId": "salto",

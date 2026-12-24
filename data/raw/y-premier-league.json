@@ -21,7 +21,15 @@
       "tier": null,
       "tv": [
         {
-          "name": "Sky Sport",
+          "name": "Sky Sport Uno",
+          "free": false
+        },
+        {
+          "name": "Sky Sport Calcio",
+          "free": false
+        },
+        {
+          "name": "Sky Sport 4K",
           "free": false
         },
         {
@@ -42,6 +50,10 @@
         {
           "label": "Sky Sport – gli italiani in Premier League 2026/27",
           "url": "https://sport.sky.it/calcio/premier-league/giocatori-italiani-premier-league"
+        },
+        {
+          "label": "Sky – guida TV",
+          "url": "https://programmi.sky.it/"
         }
       ],
       "result": null
@@ -62,7 +74,7 @@
       "tier": null,
       "tv": [
         {
-          "name": "Sky Sport",
+          "name": "Sky Sport 253",
           "free": false
         },
         {
@@ -79,6 +91,10 @@
         {
           "label": "Premier League – partite e orari delle feste 2026/27",
           "url": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+        },
+        {
+          "label": "Sky – guida TV",
+          "url": "https://programmi.sky.it/"
         }
       ],
       "result": null
@@ -99,7 +115,7 @@
       "tier": null,
       "tv": [
         {
-          "name": "Sky Sport",
+          "name": "Sky Sport 251",
           "free": false
         },
         {
@@ -116,6 +132,10 @@
         {
           "label": "Premier League – partite e orari delle feste 2026/27",
           "url": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
+        },
+        {
+          "label": "Sky – guida TV",
+          "url": "https://programmi.sky.it/"
         }
       ],
       "result": null
@@ -138,7 +158,7 @@
       "tier": null,
       "tv": [
         {
-          "name": "Sky Sport",
+          "name": "Sky Sport 252",
           "free": false
         },
         {
@@ -159,6 +179,10 @@
         {
           "label": "Sky Sport – gli italiani in Premier League 2026/27",
           "url": "https://sport.sky.it/calcio/premier-league/giocatori-italiani-premier-league"
+        },
+        {
+          "label": "Sky – guida TV",
+          "url": "https://programmi.sky.it/"
         }
       ],
       "result": null
@@ -183,7 +207,11 @@
       "tier": null,
       "tv": [
         {
-          "name": "Sky Sport",
+          "name": "Sky Sport Calcio",
+          "free": false
+        },
+        {
+          "name": "Sky Sport 4K",
           "free": false
         },
         {
@@ -208,6 +236,10 @@
         {
           "label": "Wikipedia – allenatori attuali della Premier League",
           "url": "https://en.wikipedia.org/wiki/List_of_current_Premier_League_and_English_Football_League_managers"
+        },
+        {
+          "label": "Sky – guida TV",
+          "url": "https://programmi.sky.it/"
         }
       ],
       "result": null
@@ -231,7 +263,11 @@
       "tier": null,
       "tv": [
         {
-          "name": "Sky Sport",
+          "name": "Sky Sport Calcio",
+          "free": false
+        },
+        {
+          "name": "Sky Sport 4K",
           "free": false
         },
         {
@@ -252,6 +288,10 @@
         {
           "label": "Sky Sport – gli italiani in Premier League 2026/27",
           "url": "https://sport.sky.it/calcio/premier-league/giocatori-italiani-premier-league"
+        },
+        {
+          "label": "Sky – guida TV",
+          "url": "https://programmi.sky.it/"
         }
       ],
       "result": null
@@ -274,7 +314,11 @@
       "tier": 2,
       "tv": [
         {
-          "name": "Sky Sport",
+          "name": "Sky Sport Calcio",
+          "free": false
+        },
+        {
+          "name": "Sky Sport 4K",
           "free": false
         },
         {
@@ -299,6 +343,10 @@
         {
           "label": "Wikipedia – allenatori attuali della Premier League",
           "url": "https://en.wikipedia.org/wiki/List_of_current_Premier_League_and_English_Football_League_managers"
+        },
+        {
+          "label": "Sky – guida TV",
+          "url": "https://programmi.sky.it/"
         }
       ],
       "result": null
@@ -321,7 +369,11 @@
       "tier": null,
       "tv": [
         {
-          "name": "Sky Sport",
+          "name": "Sky Sport Calcio",
+          "free": false
+        },
+        {
+          "name": "Sky Sport 4K",
           "free": false
         },
         {
@@ -342,6 +394,10 @@
         {
           "label": "Sky Sport – gli italiani in Premier League 2026/27",
           "url": "https://sport.sky.it/calcio/premier-league/giocatori-italiani-premier-league"
+        },
+        {
+          "label": "Sky – guida TV",
+          "url": "https://programmi.sky.it/"
         }
       ],
       "result": null
@@ -364,7 +420,11 @@
       "tier": null,
       "tv": [
         {
-          "name": "Sky Sport",
+          "name": "Sky Sport Calcio",
+          "free": false
+        },
+        {
+          "name": "Sky Sport 4K",
           "free": false
         },
         {
@@ -385,6 +445,10 @@
         {
           "label": "Sky Sport – gli italiani in Premier League 2026/27",
           "url": "https://sport.sky.it/calcio/premier-league/giocatori-italiani-premier-league"
+        },
+        {
+          "label": "Sky – guida TV",
+          "url": "https://programmi.sky.it/"
         }
       ],
       "result": null
@@ -408,7 +472,15 @@
       "tier": null,
       "tv": [
         {
-          "name": "Sky Sport",
+          "name": "Sky Sport Uno",
+          "free": false
+        },
+        {
+          "name": "Sky Sport Calcio",
+          "free": false
+        },
+        {
+          "name": "Sky Sport 4K",
           "free": false
         },
         {
@@ -433,6 +505,10 @@
         {
           "label": "Crystal Palace – Ahanor in prestito",
           "url": "https://www.cpfc.co.uk/news/announcement/palace-sign-honest-ahanor-on-loan/"
+        },
+        {
+          "label": "Sky – guida TV",
+          "url": "https://programmi.sky.it/"
         }
       ],
       "result": null

@@ -619,8 +619,13 @@
       "italians": false,
       "italyNational": false,
       "tier": null,
-      "tv": [],
-      "description": "Chiude il tripleheader di Natale (notte italiana tra 25 e 26 dicembre) il derby di division NFC West, rivincita playoff.",
+      "tv": [
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Chiude il tripleheader di Natale (notte italiana tra 25 e 26 dicembre) il derby di division NFC West, rivincita playoff. Negli Stati Uniti va su FOX; in Italia con NFL Game Pass su DAZN, che comprende tutte le partite della stagione.",
       "sources": [
         {
           "label": "NFL.com – partite di Natale 2026",
@@ -629,6 +634,10 @@
         {
           "label": "FOX Sports – partite NFL di Natale 2026",
           "url": "https://www.foxsports.com/stories/nfl/2026-nfl-christmas-games-schedule-teams-how-watch"
+        },
+        {
+          "label": "Calcio e Finanza – la NFL su DAZN con il Game Pass",
+          "url": "https://calcioefinanza.it/2026/08/18/nfl-game-pass-dazn-super-bowl/"
         }
       ],
       "result": null
@@ -688,7 +697,7 @@
       "tier": null,
       "tv": [
         {
-          "name": "Sky Sport",
+          "name": "Sky Sport Arena",
           "free": false
         },
         {
@@ -696,7 +705,7 @@
           "free": false
         }
       ],
-      "description": "Derby di ritorno a Treviso, a otto giorni dal 21-17 con cui la Benetton ha vinto a Parma: in palio punti pesanti per la classifica URC e la supremazia italiana.",
+      "description": "Derby di ritorno a Treviso, a otto giorni dal 21-17 con cui la Benetton ha vinto a Parma: la Benetton è 11ª con 17 punti, a due dall'ottavo posto, le Zebre ultime con 3.",
       "sources": [
         {
           "label": "Planet Rugby – calendario URC 2026-27",
@@ -709,6 +718,14 @@
         {
           "label": "Benetton Rugby – sito ufficiale (calendario)",
           "url": "https://www.benettonrugby.it/"
+        },
+        {
+          "label": "Rugbymeet – Benetton-Zebre, il derby natalizio",
+          "url": "https://www.rugbymeet.com/news/178980818438/benetton-rugby-zebre-a-monigo-il-derby-natalizio-dello-urc"
+        },
+        {
+          "label": "Sky – guida TV",
+          "url": "https://programmi.sky.it/"
         }
       ],
       "result": null
@@ -722,7 +739,7 @@
       "home": null,
       "away": null,
       "phase": "Riad",
-      "venue": "Riad, Arabia Saudita",
+      "venue": "The Venue, Riad (Arabia Saudita)",
       "athletes": [
         "Lorenzo Musetti"
       ],
@@ -735,7 +752,7 @@
           "free": false
         }
       ],
-      "description": "Esibizione milionaria di Riad, rinviata da ottobre a fine dicembre (27, 28 e 30) e in streaming su Netflix. Lorenzo Musetti, ripescato dopo i forfait, esordisce nei quarti contro Daniil Medvedev alle 17:30; a seguire (non prima delle 19) Zverev–Ruud. In semifinale aspettano Djokovic e Alcaraz; assente Sinner.",
+      "description": "Esibizione milionaria di Riad, rinviata da ottobre a fine dicembre (27, 28 e 30). Lorenzo Musetti, ripescato al posto di De Minaur, apre i quarti contro Daniil Medvedev alle 17:30; a seguire (non prima delle 19) Zverev–Ruud. Se vince, Musetti trova Carlos Alcaraz in semifinale lunedì 28 alle 17:30; Djokovic attende la vincente di Zverev–Ruud. Assente Sinner. In esclusiva su Netflix con il commento di Federico Ferrero e Guido Monaco.",
       "sources": [
         {
           "label": "Netflix Tudum – Six Kings Slam 2026",
@@ -748,6 +765,14 @@
         {
           "label": "OA Sport – tabellone Six Kings Slam, c'è Musetti",
           "url": "https://www.oasport.it/2026/12/six-kings-slam-si-completa-il-tabellone-selezionato-lultimo-partecipante-confermato-lorenzo-musetti/"
+        },
+        {
+          "label": "Sky Sport – tabellone e calendario Six Kings Slam 2026",
+          "url": "https://sport.sky.it/tennis/six-kings-slam-2026-tabellone-calendario-gare"
+        },
+        {
+          "label": "LaPresse – tabellone e dove vederlo",
+          "url": "https://www.lapresse.it/sport/tennis/2026/12/22/six-king-slam-2026-musetti-sfida-gli-altri-big-il-tabellone-completo-e-dove-vederlo-in-tv/"
         }
       ],
       "result": null

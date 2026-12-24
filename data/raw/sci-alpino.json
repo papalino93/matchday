@@ -1263,9 +1263,18 @@
         {
           "label": "OA Sport – startlist, orari e tv slalom Madonna di Campiglio",
           "url": "https://www.oasport.it/2026/12/startlist-slalom-madonna-di-campiglio-2026-orario-tv-programma-streaming-pettorali-degli-italiani/"
+        },
+        {
+          "label": "FIS – risultati slalom Madonna di Campiglio",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131715"
+        },
+        {
+          "label": "FISI – Rassat sorprende Bråthen, Pizio 15°, Vinatzer 19°",
+          "url": "https://www.fisi.org/rassat-sorprende-brathen-a-madonna-di-campiglio-che-bella-sorpresa-pizio-15o-vinatzer-19o/"
         }
       ],
-      "result": null
+      "result": "1. Rassat (FRA) 1:40.47, 2. Pinheiro Braathen (BRA) +0.43, 3. Nef (SUI) +1.05 · 15° Pizio, 19° Vinatzer",
+      "recap": "Paco Rassat vince la 3Tre: in testa dopo la prima manche, chiude in 1:40.47 con 43 centesimi su Lucas Pinheiro Braathen e 1.05 su Tanguy Nef; quarto il vincitore uscente Clément Noël, fuori Loïc Meillard nella seconda manche. Miglior azzurro Alessandro Pizio, 15° a 2.32 con il pettorale 50 e ai primi punti in Coppa del Mondo alla seconda presenza; Alex Vinatzer, 24° a metà gara dopo un grave errore, chiude 19°. Non qualificati Saccardi, Kastlunger, Canins e Saracco, uscito Barbera. Pinheiro Braathen guida la Coppa di slalom con 82 punti su Noël."
     },
     {
       "sportId": "sci-alpino",

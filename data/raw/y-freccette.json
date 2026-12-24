@@ -546,9 +546,18 @@
         {
           "label": "Sky Sports – programma del 23 dicembre",
           "url": "https://www.skysports.com/darts/news/13626876/world-darts-championship-gian-van-veen-breezes-into-third-round-as-gary-anderson-raymond-van-barneveld-impress"
+        },
+        {
+          "label": "Sky Sports – programma e risultati Mondiali 2027",
+          "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
+        },
+        {
+          "label": "Darts Planet TV – Day 13",
+          "url": "https://dartsplanet.tv/2027-world-darts-championship-day-13-max-hopp/"
         }
       ],
-      "result": null
+      "result": "Van Gerwen–Barry 3-1 · Hopp–Nijman 3-0 · Crabtree–Searle 3-1 · Chisnall–Heta 3-1 · Leung–Woodhouse 3-2 · Soutar–R. Smith 3-2",
+      "recap": "Michael van Gerwen supera 3-1 Keane Barry, che chiude con una media più alta (99,73 contro 97,61), e al terzo turno trova Ryan Joyce. Giornata di sorprese prima della pausa natalizia: Max Hopp travolge 3-0 la testa di serie numero 11 Wessel Nijman con media 100,64, il campione del mondo giovanile Cam Crabtree elimina 3-1 Ryan Searle e Dave Chisnall rimonta Damon Heta, che sbaglia 21 frecce al doppio. Man Lok Leung batte 3-2 Luke Woodhouse ed è il primo giocatore di Hong Kong al terzo turno."
     },
     {
       "sportId": "freccette",
@@ -572,7 +581,7 @@
           "free": false
         }
       ],
-      "description": "Si riparte dopo Natale con il terzo turno (al meglio dei 7 set), due sessioni (13:30 e 20:00 italiane). Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
+      "description": "Si riparte dopo Natale con il terzo turno (al meglio dei 7 set). Alle 13:30 Gawlas–Wattimena, Dekker–Doets e Rydz–Cross; alle 20:00 Schindler–Ratajski, Greaves–Drayton e il campione in carica Luke Littler contro Scott Williams. Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
       "sources": [
         {
           "label": "Wikipedia – 2027 PDC World Darts Championship",
@@ -581,6 +590,10 @@
         {
           "label": "Flashscore – Mondiali PDC 2027, programma",
           "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-2027-schedule-results-and-where-to-watch/hr1VmLzo/"
+        },
+        {
+          "label": "Sky Sports – ordine di gioco del 27 dicembre",
+          "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
         }
       ],
       "result": null

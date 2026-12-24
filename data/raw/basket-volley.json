@@ -2479,9 +2479,14 @@
         {
           "label": "Sky Sport – il basket di Natale su Sky",
           "url": "https://sport.sky.it/basket/eurolega/2026/12/21/basket-nba-eurolega-eurocup-serie-a-natale-su-sky"
+        },
+        {
+          "label": "EuroCup – game center",
+          "url": "https://www.euroleaguebasketball.com/en/games/2026-27/tofas-bursa-napoli-basketball/u2026/172"
         }
       ],
-      "result": null
+      "result": "92-87",
+      "recap": "Napoli perde 92-87 a Bursa dopo aver chiuso il terzo quarto avanti 75-64: il Tofas ribalta tutto con un ultimo periodo da 28-12. Per Napoli 14 punti a testa per Jeffrey Dowtin, Jack White e Guglielmo Caruso; nel Tofas 24 di Zach Nutall e 19 di Shavar Reynolds. Napoli (9-2) resta prima nel gruppo C, ora con una sola vittoria di vantaggio proprio sul Tofas (8-3)."
     },
     {
       "sportId": "basket",
@@ -2520,9 +2525,14 @@
         {
           "label": "Sky Sport – il basket di Natale su Sky",
           "url": "https://sport.sky.it/basket/eurolega/2026/12/21/basket-nba-eurolega-eurocup-serie-a-natale-su-sky"
+        },
+        {
+          "label": "EuroCup – game center",
+          "url": "https://www.euroleaguebasketball.com/en/games/2026-27/umana-reyer-venice-maxima-roma/u2026/168"
         }
       ],
-      "result": null
+      "result": "86-79",
+      "recap": "La Reyer Venezia vince il derby italiano con la Maxima Roma 86-79. Dopo un primo quarto in equilibrio (19-20), Venezia allunga nel secondo (46-40 all'intervallo) e tiene il margine fino alla sirena. Glynn Watson segna 18 punti con 4/5 da tre, 13 a testa per Giovanni De Nicolao e Kyle Wiltjer; alla Maxima non bastano i 19 di Aaron Holiday. Venezia sale a 7-4, seconda nel gruppo B dietro Tenerife; Roma scende a 5-6."
     },
     {
       "sportId": "volley",
@@ -2549,9 +2559,14 @@
         {
           "label": "Lega Volley Femminile – match center",
           "url": "https://www.legavolleyfemminile.it/match-center/748477/"
+        },
+        {
+          "label": "Lega Volley Femminile – Coppa Italia, le semifinali",
+          "url": "https://www.legavolleyfemminile.it/coppa-italia-frecciarossa-next-stop-torino-le-semifinali-saranno-milano-novara-e-conegliano-scandicci/"
         }
       ],
-      "result": null
+      "result": "1-3",
+      "recap": "Novara vince il derby piemontese 3-1 a Chieri (26-24, 21-25, 21-25, 23-25) e vola alla Final Four di Coppa Italia. Chieri si prende il primo set ai vantaggi, poi Novara cambia passo e chiude il quarto alla terza palla match. MVP Tatiana Tolok con 30 punti, 14 per Sara Bonifacio; a Chieri non bastano i 19 di Logan Eggleston. In semifinale, all'Inalpi Arena di Torino il 13-14 febbraio 2027, Novara sfiderà Milano."
     },
     {
       "sportId": "volley",
@@ -2578,9 +2593,14 @@
         {
           "label": "Lega Volley Femminile – match center",
           "url": "https://www.legavolleyfemminile.it/match-center/748476/"
+        },
+        {
+          "label": "Lega Volley Femminile – Coppa Italia, le semifinali",
+          "url": "https://www.legavolleyfemminile.it/coppa-italia-frecciarossa-next-stop-torino-le-semifinali-saranno-milano-novara-e-conegliano-scandicci/"
         }
       ],
-      "result": null
+      "result": "3-0",
+      "recap": "Milano travolge Bergamo 3-0 (25-19, 25-18, 25-11) in poco più di un'ora e torna alla Final Four di Coppa Italia. Decisivo il muro, 14 punti contro 4. Paola Egonu è la miglior marcatrice con 21 punti, MVP Hena Kurtagić con 10 (3 muri), 10 anche per Khalia Lanier. In semifinale, a Torino il 13-14 febbraio 2027, Milano affronterà Novara."
     },
     {
       "sportId": "basket",
@@ -2623,9 +2643,18 @@
         {
           "label": "Sky Sport – il basket di Natale su Sky",
           "url": "https://sport.sky.it/basket/eurolega/2026/12/21/basket-nba-eurolega-eurocup-serie-a-natale-su-sky"
+        },
+        {
+          "label": "EuroLeague – game center",
+          "url": "https://www.euroleaguebasketball.com/en/games/2026-27/armani-olimpia-milan-paris-basketball/e2026/190"
+        },
+        {
+          "label": "Sky Sport – Milano vince l'ottava in fila",
+          "url": "https://sport.sky.it/basket/eurolega/2026/12/23/olimpia-milano-paris-basketball-eurolega-risultato-highlights"
         }
       ],
-      "result": null
+      "result": "103-94",
+      "recap": "L'Olimpia Milano batte il Paris Basketball 103-94 al Forum e infila l'ottava vittoria consecutiva in Eurolega, record del club nell'era moderna. Sotto 23-27 dopo il primo quarto, Milano allunga con un terzo periodo da 27-16 (74-61). Moses Wright segna 20 punti, Garrison Mathews 19 con 5/9 da tre; 20 per Nadir Hifi. Paura per Leandro Bolmaro (13 punti), uscito in barella ma cosciente per un trauma cranico dopo una caduta. Milano sale a 9-10."
     },
     {
       "sportId": "volley",
@@ -2652,9 +2681,18 @@
         {
           "label": "Lega Volley Femminile – match center",
           "url": "https://www.legavolleyfemminile.it/match-center/748471/"
+        },
+        {
+          "label": "Lega Volley Femminile – Coppa Italia, le semifinali",
+          "url": "https://www.legavolleyfemminile.it/coppa-italia-frecciarossa-next-stop-torino-le-semifinali-saranno-milano-novara-e-conegliano-scandicci/"
+        },
+        {
+          "label": "Lega Volley Femminile – statistiche partita",
+          "url": "https://www.legavolleyfemminile.it/match-center/748471/matchstats/"
         }
       ],
-      "result": null
+      "result": "3-0",
+      "recap": "Conegliano, detentrice del trofeo, batte la Omag Consolini 3-0 (25-17, 25-22, 26-24) e si qualifica per la Final Four di Torino. Le romagnole restano agganciate nel secondo set e pareggiano 24-24 nel terzo, ma un muro di Folie e un attacco di Haak chiudono ai vantaggi. Isabelle Haak segna 24 punti, Zhu Ting 15; MVP la capitana Joanna Wolosz. In semifinale (13-14 febbraio 2027) Conegliano sfiderà Scandicci."
     },
     {
       "sportId": "volley",
@@ -2681,9 +2719,18 @@
         {
           "label": "Lega Volley Femminile – match center",
           "url": "https://www.legavolleyfemminile.it/match-center/748475/"
+        },
+        {
+          "label": "Lega Volley Femminile – match center, post gara",
+          "url": "https://www.legavolleyfemminile.it/match-center/748475/news/"
+        },
+        {
+          "label": "Lega Volley Femminile – Coppa Italia, le semifinali",
+          "url": "https://www.legavolleyfemminile.it/coppa-italia-frecciarossa-next-stop-torino-le-semifinali-saranno-milano-novara-e-conegliano-scandicci/"
         }
       ],
-      "result": null
+      "result": "2-3",
+      "recap": "Scandicci vince al tie-break a Pesaro (22-25, 24-26, 25-21, 25-21, 11-15) e conquista la Final Four di Coppa Italia. Le toscane vanno sul 2-0 rimontando nel secondo set dal 15-20, Vallefoglia rimonta fino al 2-2, ma il quinto set va a Scandicci negli ultimi palloni. MVP Kiera Van Ryk con 37 punti, 4 muri e 3 ace; per Vallefoglia 28 di Erblira Bici. In semifinale (Torino, 13-14 febbraio 2027) Scandicci sfiderà Conegliano."
     },
     {
       "sportId": "basket",
