@@ -1298,19 +1298,27 @@
       "tier": null,
       "tv": [
         {
-          "name": "Rai 2 / Rai Sport",
+          "name": "Rai Sport",
           "free": true
         },
         {
           "name": "Eurosport / discovery+",
           "free": false
+        },
+        {
+          "name": "DAZN",
+          "free": false
         }
       ],
-      "description": "Gigante femminile a Gosau (Dachstein West): 1ª manche alle 10:00, 2ª manche alle 13:00.",
+      "description": "Gigante femminile a Gosau (Dachstein West): 1ª manche alle 10:00, 2ª manche alle 13:00. In chiaro su Rai Sport (streaming su RaiPlay), in abbonamento su Eurosport/discovery+ e DAZN.",
       "sources": [
         {
           "label": "FIS – Gosau",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62814&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – sci alpino dopo Natale: orari Bormio e Gosau, TV e streaming",
+          "url": "https://www.oasport.it/2026/12/quando-ricomincia-lo-sci-alpino-dopo-le-feste-di-natale-orari-bormio-e-dachstein-west-gosau-tv-streaming/"
         }
       ],
       "result": null
@@ -1336,22 +1344,39 @@
       "tier": 2,
       "tv": [
         {
-          "name": "Rai 2 / Rai Sport",
+          "name": "Rai 2",
           "free": true
         },
         {
           "name": "Eurosport / discovery+",
           "free": false
+        },
+        {
+          "name": "DAZN",
+          "free": false
         }
       ],
-      "description": "La discesa della Stelvio, tra le più dure del calendario, tradizionale appuntamento tra Natale e Capodanno. Prove cronometrate il 26 e 27 dicembre.",
+      "description": "La discesa della Stelvio, tra le più dure del calendario, tradizionale appuntamento tra Natale e Capodanno; prove cronometrate il 26 e 27 dicembre (senza diretta TV). Dominik Paris, sette vittorie in carriera a Bormio, arriva dal successo nella discesa della Val Gardena; Giovanni Franzoni, convocato dopo l'infortunio di Beaver Creek, deciderà se correre dopo le prove. In chiaro su Rai 2 (streaming su RaiPlay).",
       "sources": [
         {
           "label": "FIS – Bormio",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62997&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – sci alpino dopo Natale: orari Bormio e Gosau, TV e streaming",
+          "url": "https://www.oasport.it/2026/12/quando-ricomincia-lo-sci-alpino-dopo-le-feste-di-natale-orari-bormio-e-dachstein-west-gosau-tv-streaming/"
+        },
+        {
+          "label": "OA Sport – Bormio 2026, programma e TV",
+          "url": "https://www.oasport.it/2026/12/coppa-del-mondo-sci-alpino-bormio-2026-programma-orari-tv-streaming-arriva-la-mitica-stelvio/"
+        },
+        {
+          "label": "Sbircia la Notizia – gli 11 azzurri per Bormio",
+          "url": "https://www.sbircialanotizia.it/articoli/2026/12/24/coppa-mondo-sci-bormio-stelvio-franzoni-k4m8x/"
         }
       ],
-      "result": null
+      "result": null,
+      "hot": "Paris cerca l'8ª vittoria sulla Stelvio"
     },
     {
       "sportId": "sci-alpino",

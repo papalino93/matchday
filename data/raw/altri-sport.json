@@ -535,9 +535,22 @@
         {
           "label": "Calcio e Finanza – la NFL su DAZN con il Game Pass",
           "url": "https://calcioefinanza.it/2026/08/18/nfl-game-pass-dazn-super-bowl/"
+        },
+        {
+          "label": "ESPN – Texans-Eagles, tabellino",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873140"
+        },
+        {
+          "label": "CBS Sports – Eagles-Texans, la diretta",
+          "url": "https://www.cbssports.com/nfl/news/eagles-vs-texans-live-updates-score-highlights/live/"
+        },
+        {
+          "label": "theScore – Eagles-Texans, sfida tra eliminate",
+          "url": "https://www.thescore.com/nfl/news/3692082/eagles-host-texans-in-christmas-eve-matchup-of-teams-eliminated-from-playoff-race"
         }
       ],
-      "result": null
+      "result": "13-17",
+      "recap": "Gli Houston Texans vincono 17-13 a Philadelphia, sotto la pioggia, nella sfida della vigilia di Natale tra due squadre già fuori dalla corsa ai playoff. Gli Eagles, con Tanner McKee titolare al posto dell'infortunato Jalen Hurts, erano passati avanti 13-10 con il field goal da 45 yard di Jake Elliott a 4'12\" dalla fine; a 46 secondi dal termine C.J. Stroud ha trovato Marvin Harrison Jr. per il touchdown da 29 yard che ha deciso la partita, il secondo passaggio vincente della sua serata."
     },
     {
       "sportId": "football-americano",
@@ -656,8 +669,25 @@
       "italians": true,
       "italyNational": false,
       "tier": null,
-      "tv": [],
-      "description": "Tradizionale tappa di Santo Stefano sul circuito di Gavere. Élite donne alle 13:40, élite uomini alle 15:10 (ora italiana).",
+      "tv": [
+        {
+          "name": "RaiPlay",
+          "free": true
+        },
+        {
+          "name": "discovery+",
+          "free": false
+        },
+        {
+          "name": "HBO Max",
+          "free": false
+        },
+        {
+          "name": "DAZN",
+          "free": false
+        }
+      ],
+      "description": "Tradizionale tappa di Santo Stefano sul circuito di Gavere. Élite donne alle 13:40, élite uomini alle 15:10 (ora italiana). In Italia niente diretta TV: streaming gratuito su RaiPlay (Rai Play Sport 1) e, in abbonamento, su discovery+, HBO Max e DAZN.",
       "sources": [
         {
           "label": "UCI – calendario Coppa del Mondo ciclocross 2026-27",
@@ -674,6 +704,10 @@
         {
           "label": "OA Sport – classifica Coppa del Mondo dopo Koksijde",
           "url": "https://www.oasport.it/2026/12/sara-casasola-allunga-in-testa-alla-coppa-del-mondo-di-ciclocross-poker-galattico-la-nuova-classifica/"
+        },
+        {
+          "label": "OA Sport – Gavere 2026, orari e dove vederla in TV",
+          "url": "https://www.oasport.it/2026/12/dove-vedere-in-tv-van-der-poel-coppa-del-mondo-ciclocross-gavere-2026-orario-esatto-programma-streaming/"
         }
       ],
       "result": null,

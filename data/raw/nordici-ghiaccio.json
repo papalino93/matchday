@@ -1664,7 +1664,7 @@
       "italyNational": false,
       "tier": 2,
       "tv": [],
-      "description": "Storica prima edizione del Torneo dei 4 trampolini femminile, con gare nei giorni di qualificazione maschile; qualificazione alle 13:30.",
+      "description": "Storica prima edizione del Torneo dei 4 trampolini femminile, con gare nei giorni di qualificazione maschile: qualificazione alle 13:30, gara alle 15:15; alle 17:45 la qualificazione maschile per la gara del 29.",
       "sources": [
         {
           "label": "Vierschanzentournee – Oberstdorf",
@@ -1673,6 +1673,10 @@
         {
           "label": "FIS – calendario salto 2026/27",
           "url": "https://www.fis-ski.com/DB/ski-jumping/calendar-results.html?sectorcode=JP&seasoncode=2027&categorycode=WC"
+        },
+        {
+          "label": "OA Sport – gli sport invernali delle feste",
+          "url": "https://www.oasport.it/2026/12/quali-sport-invernali-seguire-durante-le-festivita-natalizie-sci-alpino-protagonista-una-kermesse-di-biathlon-ma-niente-tour-de-ski/"
         }
       ],
       "result": null
