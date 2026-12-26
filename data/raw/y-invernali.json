@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T21:00:00+01:00",
-  "notes": "Raccolta al 12/12/2026 per il periodo 11/01/2027-12/12/2027, solo sport invernali. FIS (sci alpino, fondo, salto, combinata nordica, snowboard, freestyle/freeski): date e orari presi gara per gara dalle pagine ufficiali FIS event-details della stagione 2026-27, compresi i Mondiali di sci alpino di Crans-Montana (1-14 febbraio), i Mondiali di sci nordico di Falun (24 febbraio-7 marzo) e i Mondiali di snowboard/freestyle/freeski del Montafon (6-21 marzo). Gli orari sono convertiti in ora italiana dal fuso della sede indicato dalla FIS. Per le gare a due manche 'time' è la 1ª manche e la 2ª è nella descrizione; per snowboard e freestyle 'time' è l'orario di inizio gara indicato dalla FIS (di solito la fase finale). Esclusi prove cronometrate, qualificazioni e prologhi. Le gare di salto, combinata e tutte quelle di Falun non hanno ancora un orario FIS: time null, timeTbd true. Gare maschili e femminili con stesso giorno, disciplina e orario sono unite in un solo evento. La tappa di freestyle di Almaty (26-28 febbraio) risulta annullata dalla FIS ed è esclusa. Il calendario FIS 2027-28 non è ancora pubblicato (database FIS stagione 2028 vuoto), quindi mancano le gare da ottobre a dicembre 2027. TV: per la Coppa del Mondo di sci alpino è indicata la copertura Rai 2/Rai Sport più Eurosport/discovery+, come per il resto della stagione 2026-27; la ripartizione gara per gara non è nota. Per tutte le altre gare e per i Mondiali i canali non sono ancora annunciati (tv vuota). Atleti italiani: per sci alpino, snowboard e freestyle sono ricavati dalle start list di inizio stagione; per fondo, biathlon, salto e combinata non sono indicati. Biathlon: le date gara per gara (Anterselva, Nové Město, Mondiali di Otepää 10-21 febbraio, Oberhof, Östersund, Oslo) vengono dalla pagina Wikipedia della Coppa del Mondo 2026-27, confrontata con le finestre ufficiali IBU; gli orari IBU non erano consultabili (API non accessibile). Slittino, bob, skeleton, pattinaggio di velocità, short track, pattinaggio di figura, hockey e curling: date da Wikipedia (le pagine ufficiali FIL/IBSF/ISU/IIHF non erano leggibili o non avevano il calendario completo). Per queste tappe di Coppa del Mondo c'è un evento al primo giorno; per i campionati un evento di inizio e uno di chiusura quando il programma giornaliero non è pubblicato. Le sedi dei Mondiali di slittino (Innsbruck, 1-7 febbraio) e dei Mondiali di bob (Lillehammer, 15-28 febbraio) sono riportate con data indicativa (dateApprox). Hockey: Mondiali élite in Germania dal 13 al 30 maggio, senza l'Italia, che gioca la Divisione I A a Tallinn (1-7 maggio, calendario partite non pubblicato). La partecipazione della Russia, riammessa dal TAS, è contestata da diverse federazioni. Curling: inserite tutte le partite del round robin dell'Italia ai Mondiali maschili di Saint John e i playoff. Lacune: Mondiali femminili di curling 2027 ed Europei di curling 2027 (dati non trovati); tappe di short track World Tour 2027 (calendario non trovato); Europei di pattinaggio di velocità 2027 (sede e date non trovate); programmi orari dettagliati di biathlon, slittino, bob, pattinaggio; Grand Prix di pattinaggio di figura e Coppe del Mondo della stagione 2027-28. Budget di ricerca web esaurito durante la raccolta: alcune verifiche secondarie non sono state possibili.",
+  "generatedAt": "2026-12-26T09:00:00+01:00",
+  "notes": "Raccolta al 12/12/2026 per il periodo 11/01/2027-12/12/2027, solo sport invernali. FIS (sci alpino, fondo, salto, combinata nordica, snowboard, freestyle/freeski): date e orari presi gara per gara dalle pagine ufficiali FIS event-details della stagione 2026-27, compresi i Mondiali di sci alpino di Crans-Montana (1-14 febbraio), i Mondiali di sci nordico di Falun (24 febbraio-7 marzo) e i Mondiali di snowboard/freestyle/freeski del Montafon (6-21 marzo). Gli orari sono convertiti in ora italiana dal fuso della sede indicato dalla FIS. Per le gare a due manche 'time' è la 1ª manche e la 2ª è nella descrizione; per snowboard e freestyle 'time' è l'orario di inizio gara indicato dalla FIS (di solito la fase finale). Esclusi prove cronometrate, qualificazioni e prologhi. Le gare di salto, combinata e tutte quelle di Falun non hanno ancora un orario FIS: time null, timeTbd true. Gare maschili e femminili con stesso giorno, disciplina e orario sono unite in un solo evento. La tappa di freestyle di Almaty (26-28 febbraio) risulta annullata dalla FIS ed è esclusa. Il calendario FIS 2027-28 non è ancora pubblicato (database FIS stagione 2028 vuoto), quindi mancano le gare da ottobre a dicembre 2027. TV: per la Coppa del Mondo di sci alpino è indicata la copertura Rai 2/Rai Sport più Eurosport/discovery+, come per il resto della stagione 2026-27; la ripartizione gara per gara non è nota. Per tutte le altre gare e per i Mondiali i canali non sono ancora annunciati (tv vuota). Atleti italiani: per sci alpino, snowboard e freestyle sono ricavati dalle start list di inizio stagione; per fondo, biathlon, salto e combinata non sono indicati. Biathlon: le date gara per gara (Anterselva, Nové Město, Mondiali di Otepää 10-21 febbraio, Oberhof, Östersund, Oslo) vengono dalla pagina Wikipedia della Coppa del Mondo 2026-27, confrontata con le finestre ufficiali IBU; gli orari IBU non erano consultabili (API non accessibile). Slittino, bob, skeleton, pattinaggio di velocità, short track, pattinaggio di figura, hockey e curling: date da Wikipedia (le pagine ufficiali FIL/IBSF/ISU/IIHF non erano leggibili o non avevano il calendario completo). Per queste tappe di Coppa del Mondo c'è un evento al primo giorno; per i campionati un evento di inizio e uno di chiusura quando il programma giornaliero non è pubblicato. Le sedi dei Mondiali di slittino (Innsbruck, 1-7 febbraio) e dei Mondiali di bob (Lillehammer, 15-28 febbraio) sono riportate con data indicativa (dateApprox). Hockey: Mondiali élite in Germania dal 13 al 30 maggio, senza l'Italia, che gioca la Divisione I A a Tallinn (1-7 maggio, calendario partite non pubblicato). La partecipazione della Russia, riammessa dal TAS, è contestata da diverse federazioni. Curling: inserite tutte le partite del round robin dell'Italia ai Mondiali maschili di Saint John e i playoff. Lacune: Mondiali femminili di curling 2027 ed Europei di curling 2027 (dati non trovati); tappe di short track World Tour 2027 (calendario non trovato); Europei di pattinaggio di velocità 2027 (sede e date non trovate); programmi orari dettagliati di biathlon, slittino, bob, pattinaggio; Grand Prix di pattinaggio di figura e Coppe del Mondo della stagione 2027-28. Budget di ricerca web esaurito durante la raccolta: alcune verifiche secondarie non sono state possibili. Aggiornamento 26/12/2026 (finestra fino al 26/12/2027): ricontrollati tutti gli eventi FIS su event-details (nessun calendario FIS 2027-28 ancora pubblicato: database stagione 2028 vuoto). Aggiunti: secondo gigante femminile di Plan de Corones il 20/1 (recupero di Tremblant); salti di Lac-Beauport spostati dal 9-10/1 al 22-23/1; Europei di short track di Dresda (15-17/1) e tappe World Tour di Danzica (5-7/2) e Tilburg (12-14/2) dal calendario ISU; tappe di Coppa del Mondo di slittino di dicembre 2027 (Whistler, Park City, Lake Placid) dal calendario quadriennale FIL; gare di Coppa del Mondo di biathlon da fine novembre a dicembre 2027 (Östersund, Kontiolahti, Otepää) con le date del datacenter IBU, orari non ancora pubblicati. Corretti: orari di tutte le gare di biathlon gennaio-marzo 2027 (Coppa del Mondo e Mondiali di Otepää) dal datacenter IBU, dividendo le gare doppie maschili/femminili con orari diversi; combinata nordica di Otepää del 17/1 ora gara a eliminazione (4,5 km); orari dell'halfpipe di Calgary (fuso -8h). Recuperi ancora non fissati dalla FIS: superG e discesa maschili della Val Gardena, secondo superG femminile di St. Moritz. Lacune invariate: calendari FIS, IBSF e ISU (Grand Prix) 2027-28, orari di salto, combinata e Mondiali di Falun.",
   "newCompetitions": [
     {
       "id": "cdm-freestyle",
@@ -44,8 +44,8 @@
       "sportId": "biathlon",
       "competitionId": "cdm-biathlon",
       "date": "2027-01-14",
-      "time": null,
-      "timeTbd": true,
+      "time": "14:15",
+      "timeTbd": false,
       "dateApprox": false,
       "title": "Individuale 20 km maschile",
       "home": null,
@@ -57,7 +57,7 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Individuale 20 km maschile di Coppa del Mondo ad Anterselva, la tappa italiana del biathlon. Orari non ancora disponibili.",
+      "description": "Individuale 20 km maschile di Coppa del Mondo ad Anterselva, la tappa italiana del biathlon. Partenza alle 14:15 (ora italiana).",
       "sources": [
         {
           "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
@@ -66,6 +66,10 @@
         {
           "label": "IBU – calendario",
           "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
         }
       ],
       "result": null
@@ -180,6 +184,40 @@
       "result": null
     },
     {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-01-15",
+      "time": "14:15",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Individuale 15 km femminile",
+      "home": null,
+      "away": null,
+      "phase": "Anterselva",
+      "venue": "Südtirol Arena, Anterselva (BZ)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Individuale 15 km femminile di Coppa del Mondo ad Anterselva, la tappa italiana del biathlon. Partenza alle 14:15 (ora italiana).",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "salto",
       "competitionId": "cdm-salto",
       "date": "2027-01-15",
@@ -258,36 +296,6 @@
       "result": null
     },
     {
-      "sportId": "biathlon",
-      "competitionId": "cdm-biathlon",
-      "date": "2027-01-15",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Individuale 15 km femminile",
-      "home": null,
-      "away": null,
-      "phase": "Anterselva",
-      "venue": "Südtirol Arena, Anterselva (BZ)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Individuale 15 km femminile di Coppa del Mondo ad Anterselva, la tappa italiana del biathlon. Orari non ancora disponibili.",
-      "sources": [
-        {
-          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
-          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
-        },
-        {
-          "label": "IBU – calendario",
-          "url": "https://www.biathlonworld.com/calendar"
-        }
-      ],
-      "result": null
-    },
-    {
       "sportId": "bob",
       "competitionId": "cdm-bob",
       "date": "2027-01-15",
@@ -335,6 +343,32 @@
         {
           "label": "Wikipedia – Coppa del Mondo di skeleton 2026-27",
           "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Skeleton_World_Cup"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "short-track",
+      "competitionId": "europei-short-track",
+      "date": "2027-01-15",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Europei di short track – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Dresda",
+      "venue": "Dresda (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Al via a Dresda gli Europei di short track (15-17 gennaio). Programma giornaliero non ancora pubblicato.",
+      "sources": [
+        {
+          "label": "ISU – calendario short track 2026/27",
+          "url": "https://isu-skating.com/short-track/news/isu-short-track-event-calendar-202627/"
         }
       ],
       "result": null
@@ -496,6 +530,40 @@
       "result": null
     },
     {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-01-16",
+      "time": "11:45",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Single mixed relay",
+      "home": null,
+      "away": null,
+      "phase": "Anterselva",
+      "venue": "Südtirol Arena, Anterselva (BZ)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Single mixed relay di Coppa del Mondo ad Anterselva, la tappa italiana del biathlon. Partenza alle 11:45 (ora italiana).",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "snowboard",
       "competitionId": "cdm-snowboard",
       "date": "2027-01-16",
@@ -594,6 +662,40 @@
         {
           "label": "FIS – Laax",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62859&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-01-16",
+      "time": "14:30",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Staffetta mista 4x6 km",
+      "home": null,
+      "away": null,
+      "phase": "Anterselva",
+      "venue": "Südtirol Arena, Anterselva (BZ)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Staffetta mista 4x6 km di Coppa del Mondo ad Anterselva, la tappa italiana del biathlon. Partenza alle 14:30 (ora italiana).",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
         }
       ],
       "result": null
@@ -724,66 +826,6 @@
         {
           "label": "FIS – Otepää",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63018&seasoncode=2027"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "biathlon",
-      "competitionId": "cdm-biathlon",
-      "date": "2027-01-16",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Single mixed relay",
-      "home": null,
-      "away": null,
-      "phase": "Anterselva",
-      "venue": "Südtirol Arena, Anterselva (BZ)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Single mixed relay di Coppa del Mondo ad Anterselva, la tappa italiana del biathlon. Orari non ancora disponibili.",
-      "sources": [
-        {
-          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
-          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
-        },
-        {
-          "label": "IBU – calendario",
-          "url": "https://www.biathlonworld.com/calendar"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "biathlon",
-      "competitionId": "cdm-biathlon",
-      "date": "2027-01-16",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Staffetta mista 4x6 km",
-      "home": null,
-      "away": null,
-      "phase": "Anterselva",
-      "venue": "Südtirol Arena, Anterselva (BZ)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Staffetta mista 4x6 km di Coppa del Mondo ad Anterselva, la tappa italiana del biathlon. Orari non ancora disponibili.",
-      "sources": [
-        {
-          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
-          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
-        },
-        {
-          "label": "IBU – calendario",
-          "url": "https://www.biathlonworld.com/calendar"
         }
       ],
       "result": null
@@ -1043,6 +1085,40 @@
       "result": null
     },
     {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-01-17",
+      "time": "12:45",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Mass start 15 km maschile",
+      "home": null,
+      "away": null,
+      "phase": "Anterselva",
+      "venue": "Südtirol Arena, Anterselva (BZ)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mass start 15 km maschile di Coppa del Mondo ad Anterselva, la tappa italiana del biathlon. Partenza alle 12:45; la mass start femminile alle 15:00.",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "freestyle",
       "competitionId": "cdm-freestyle",
       "date": "2027-01-17",
@@ -1069,6 +1145,40 @@
         {
           "label": "FIS – Reiteralm",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62880&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-01-17",
+      "time": "15:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Mass start 12,5 km femminile",
+      "home": null,
+      "away": null,
+      "phase": "Anterselva",
+      "venue": "Südtirol Arena, Anterselva (BZ)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mass start 12,5 km femminile di Coppa del Mondo ad Anterselva, la tappa italiana del biathlon. Partenza alle 15:00; la mass start maschile alle 12:45.",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
         }
       ],
       "result": null
@@ -1106,7 +1216,7 @@
       "time": null,
       "timeTbd": true,
       "dateApprox": false,
-      "title": "Compact trampolino normale/7,5 km maschile",
+      "title": "Gara a eliminazione trampolino normale/4,5 km maschile",
       "home": null,
       "away": null,
       "phase": "Otepää",
@@ -1116,7 +1226,7 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Compact trampolino normale/7,5 km maschile di Coppa del Mondo di combinata nordica a Otepää. Orario non ancora pubblicato dalla FIS.",
+      "description": "Gara a eliminazione (elimination race: trampolino normale e 4,5 km di fondo) maschile di Coppa del Mondo di combinata nordica a Otepää, che la FIS indica ora al posto della Compact. Orario non ancora pubblicato dalla FIS.",
       "sources": [
         {
           "label": "FIS – Otepää",
@@ -1132,7 +1242,7 @@
       "time": null,
       "timeTbd": true,
       "dateApprox": false,
-      "title": "Compact trampolino normale/5 km femminile",
+      "title": "Gara a eliminazione trampolino normale/4,5 km femminile",
       "home": null,
       "away": null,
       "phase": "Otepää",
@@ -1142,7 +1252,7 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Compact trampolino normale/5 km femminile di Coppa del Mondo di combinata nordica a Otepää. Orario non ancora pubblicato dalla FIS.",
+      "description": "Gara a eliminazione (elimination race: trampolino normale e 4,5 km di fondo) femminile di Coppa del Mondo di combinata nordica a Otepää, che la FIS indica ora al posto della Compact. Orario non ancora pubblicato dalla FIS.",
       "sources": [
         {
           "label": "FIS – Otepää",
@@ -1178,31 +1288,27 @@
       "result": null
     },
     {
-      "sportId": "biathlon",
-      "competitionId": "cdm-biathlon",
+      "sportId": "short-track",
+      "competitionId": "europei-short-track",
       "date": "2027-01-17",
       "time": null,
       "timeTbd": true,
       "dateApprox": false,
-      "title": "Mass start maschile (15 km) e femminile (12,5 km)",
+      "title": "Europei di short track – ultima giornata",
       "home": null,
       "away": null,
-      "phase": "Anterselva",
-      "venue": "Südtirol Arena, Anterselva (BZ)",
+      "phase": "Dresda",
+      "venue": "Dresda (Germania)",
       "athletes": [],
       "italians": true,
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Mass start maschile (15 km) e femminile (12,5 km) di Coppa del Mondo ad Anterselva, la tappa italiana del biathlon. Orari non ancora disponibili.",
+      "description": "Ultima giornata degli Europei di short track di Dresda, con le finali sulle distanze lunghe e le staffette. Programma orario non ancora pubblicato.",
       "sources": [
         {
-          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
-          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
-        },
-        {
-          "label": "IBU – calendario",
-          "url": "https://www.biathlonworld.com/calendar"
+          "label": "ISU – calendario short track 2026/27",
+          "url": "https://isu-skating.com/short-track/news/isu-short-track-event-calendar-202627/"
         }
       ],
       "result": null
@@ -1275,6 +1381,51 @@
       "result": null
     },
     {
+      "sportId": "sci-alpino",
+      "competitionId": "cdm-sci",
+      "date": "2027-01-20",
+      "time": "10:30",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Slalom gigante femminile",
+      "home": null,
+      "away": null,
+      "phase": "Plan de Corones",
+      "venue": "Pista Erta, Plan de Corones (BZ)",
+      "athletes": [
+        "Sophie Mathiou",
+        "Lara Della Mea",
+        "Marta Bassino",
+        "Asja Zenere",
+        "Sofia Goggia"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai 2 / Rai Sport",
+          "free": true
+        },
+        {
+          "name": "Eurosport / discovery+",
+          "free": false
+        }
+      ],
+      "description": "Secondo gigante femminile sulla pista Erta di Plan de Corones, in recupero di quello annullato a Tremblant il 5 dicembre. 1ª manche alle 10:30, 2ª manche alle 13:30 (ora italiana).",
+      "sources": [
+        {
+          "label": "FIS – Plan de Corones",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62890&seasoncode=2027"
+        },
+        {
+          "label": "FIS – Tremblant (gara spostata)",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62810&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "salto",
       "competitionId": "cdm-salto",
       "date": "2027-01-20",
@@ -1301,6 +1452,40 @@
       "result": null
     },
     {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-01-21",
+      "time": "16:30",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Sprint 7,5 km femminile",
+      "home": null,
+      "away": null,
+      "phase": "Nové Město",
+      "venue": "Vysočina Arena, Nové Město na Moravě (Rep. Ceca)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Sprint 7,5 km femminile di Coppa del Mondo di biathlon a Nové Město. Partenza alle 16:30 (ora italiana).",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "snowboard",
       "competitionId": "cdm-snowboard",
       "date": "2027-01-21",
@@ -1322,36 +1507,6 @@
         {
           "label": "FIS – Tignes",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=62871&seasoncode=2027"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "biathlon",
-      "competitionId": "cdm-biathlon",
-      "date": "2027-01-21",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Sprint 7,5 km femminile",
-      "home": null,
-      "away": null,
-      "phase": "Nové Město",
-      "venue": "Vysočina Arena, Nové Město na Moravě (Rep. Ceca)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Sprint 7,5 km femminile di Coppa del Mondo di biathlon a Nové Město. Orari non ancora disponibili.",
-      "sources": [
-        {
-          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
-          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
-        },
-        {
-          "label": "IBU – calendario",
-          "url": "https://www.biathlonworld.com/calendar"
         }
       ],
       "result": null
@@ -1449,6 +1604,40 @@
         {
           "label": "FIS – Engadina",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63007&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-01-22",
+      "time": "16:30",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Sprint 10 km maschile",
+      "home": null,
+      "away": null,
+      "phase": "Nové Město",
+      "venue": "Vysočina Arena, Nové Město na Moravě (Rep. Ceca)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Sprint 10 km maschile di Coppa del Mondo di biathlon a Nové Město. Partenza alle 16:30 (ora italiana).",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
         }
       ],
       "result": null
@@ -1558,36 +1747,6 @@
       "result": null
     },
     {
-      "sportId": "biathlon",
-      "competitionId": "cdm-biathlon",
-      "date": "2027-01-22",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Sprint 10 km maschile",
-      "home": null,
-      "away": null,
-      "phase": "Nové Město",
-      "venue": "Vysočina Arena, Nové Město na Moravě (Rep. Ceca)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Sprint 10 km maschile di Coppa del Mondo di biathlon a Nové Město. Orari non ancora disponibili.",
-      "sources": [
-        {
-          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
-          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
-        },
-        {
-          "label": "IBU – calendario",
-          "url": "https://www.biathlonworld.com/calendar"
-        }
-      ],
-      "result": null
-    },
-    {
       "sportId": "bob",
       "competitionId": "cdm-bob",
       "date": "2027-01-22",
@@ -1635,6 +1794,32 @@
         {
           "label": "Wikipedia – Coppa del Mondo di skeleton 2026-27",
           "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Skeleton_World_Cup"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "freestyle",
+      "competitionId": "cdm-freestyle",
+      "date": "2027-01-22",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Salti a squadre (aerials team)",
+      "home": null,
+      "away": null,
+      "phase": "Lac-Beauport",
+      "venue": "Lac-Beauport, Québec (Canada)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Gara a squadre di salti a Lac-Beauport, spostata dalla FIS dal 9 al 22 gennaio. Orario non ancora pubblicato.",
+      "sources": [
+        {
+          "label": "FIS – Lac-Beauport",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62794&seasoncode=2027"
         }
       ],
       "result": null
@@ -1787,6 +1972,40 @@
       "result": null
     },
     {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-01-23",
+      "time": "14:45",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Mass start 12,5 km femminile",
+      "home": null,
+      "away": null,
+      "phase": "Nové Město",
+      "venue": "Vysočina Arena, Nové Město na Moravě (Rep. Ceca)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mass start 12,5 km femminile di Coppa del Mondo di biathlon a Nové Město. Partenza alle 14:45 (ora italiana).",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "sci-fondo",
       "competitionId": "cdm-fondo",
       "date": "2027-01-23",
@@ -1808,6 +2027,66 @@
         {
           "label": "FIS – Engadina",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63007&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-01-23",
+      "time": "17:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Staffetta 4x7,5 km maschile",
+      "home": null,
+      "away": null,
+      "phase": "Nové Město",
+      "venue": "Vysočina Arena, Nové Město na Moravě (Rep. Ceca)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Staffetta 4x7,5 km maschile di Coppa del Mondo di biathlon a Nové Město. Partenza alle 17:00 (ora italiana).",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "freestyle",
+      "competitionId": "cdm-freestyle",
+      "date": "2027-01-23",
+      "time": "18:45",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Salti (aerials) femminili e maschili",
+      "home": null,
+      "away": null,
+      "phase": "Lac-Beauport",
+      "venue": "Lac-Beauport, Québec (Canada)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Gare individuali di salti a Lac-Beauport, spostate dalla FIS dal 10 al 23 gennaio: femminile alle 12:45 locali (18:45 italiane), maschile alle 14:45 locali (20:45 italiane).",
+      "sources": [
+        {
+          "label": "FIS – Lac-Beauport",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62794&seasoncode=2027"
         }
       ],
       "result": null
@@ -1938,66 +2217,6 @@
         {
           "label": "FIS – Schonach",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63019&seasoncode=2027"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "biathlon",
-      "competitionId": "cdm-biathlon",
-      "date": "2027-01-23",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Staffetta 4x7,5 km maschile",
-      "home": null,
-      "away": null,
-      "phase": "Nové Město",
-      "venue": "Vysočina Arena, Nové Město na Moravě (Rep. Ceca)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Staffetta 4x7,5 km maschile di Coppa del Mondo di biathlon a Nové Město. Orari non ancora disponibili.",
-      "sources": [
-        {
-          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
-          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
-        },
-        {
-          "label": "IBU – calendario",
-          "url": "https://www.biathlonworld.com/calendar"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "biathlon",
-      "competitionId": "cdm-biathlon",
-      "date": "2027-01-23",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Mass start 12,5 km femminile",
-      "home": null,
-      "away": null,
-      "phase": "Nové Město",
-      "venue": "Vysočina Arena, Nové Město na Moravě (Rep. Ceca)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Mass start 12,5 km femminile di Coppa del Mondo di biathlon a Nové Město. Orari non ancora disponibili.",
-      "sources": [
-        {
-          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
-          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
-        },
-        {
-          "label": "IBU – calendario",
-          "url": "https://www.biathlonworld.com/calendar"
         }
       ],
       "result": null
@@ -2163,6 +2382,74 @@
       "result": null
     },
     {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-01-24",
+      "time": "14:35",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Staffetta 4x6 km femminile",
+      "home": null,
+      "away": null,
+      "phase": "Nové Město",
+      "venue": "Vysočina Arena, Nové Město na Moravě (Rep. Ceca)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Staffetta 4x6 km femminile di Coppa del Mondo di biathlon a Nové Město. Partenza alle 14:35 (ora italiana).",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-01-24",
+      "time": "17:10",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Mass start 15 km maschile",
+      "home": null,
+      "away": null,
+      "phase": "Nové Město",
+      "venue": "Vysočina Arena, Nové Město na Moravě (Rep. Ceca)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mass start 15 km maschile di Coppa del Mondo di biathlon a Nové Město. Partenza alle 17:10 (ora italiana).",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "salto",
       "competitionId": "cdm-salto",
       "date": "2027-01-24",
@@ -2236,66 +2523,6 @@
         {
           "label": "FIS – Schonach",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63019&seasoncode=2027"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "biathlon",
-      "competitionId": "cdm-biathlon",
-      "date": "2027-01-24",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Mass start 15 km maschile",
-      "home": null,
-      "away": null,
-      "phase": "Nové Město",
-      "venue": "Vysočina Arena, Nové Město na Moravě (Rep. Ceca)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Mass start 15 km maschile di Coppa del Mondo di biathlon a Nové Město. Orari non ancora disponibili.",
-      "sources": [
-        {
-          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
-          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
-        },
-        {
-          "label": "IBU – calendario",
-          "url": "https://www.biathlonworld.com/calendar"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "biathlon",
-      "competitionId": "cdm-biathlon",
-      "date": "2027-01-24",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Staffetta 4x6 km femminile",
-      "home": null,
-      "away": null,
-      "phase": "Nové Město",
-      "venue": "Vysočina Arena, Nové Město na Moravě (Rep. Ceca)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Staffetta 4x6 km femminile di Coppa del Mondo di biathlon a Nové Město. Orari non ancora disponibili.",
-      "sources": [
-        {
-          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
-          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
-        },
-        {
-          "label": "IBU – calendario",
-          "url": "https://www.biathlonworld.com/calendar"
         }
       ],
       "result": null
@@ -3470,6 +3697,32 @@
       "result": null
     },
     {
+      "sportId": "short-track",
+      "competitionId": "cdm-short-track",
+      "date": "2027-02-05",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "World Tour di short track",
+      "home": null,
+      "away": null,
+      "phase": "Danzica",
+      "venue": "Danzica (Polonia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa del World Tour di short track a Danzica (5-7 febbraio). Programma orario non ancora pubblicato.",
+      "sources": [
+        {
+          "label": "ISU – calendario short track 2026/27",
+          "url": "https://isu-skating.com/short-track/news/isu-short-track-event-calendar-202627/"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "sci-alpino",
       "competitionId": "mondiali-sci-alpino",
       "date": "2027-02-06",
@@ -3779,8 +4032,8 @@
       "sportId": "biathlon",
       "competitionId": "mondiali-biathlon",
       "date": "2027-02-10",
-      "time": null,
-      "timeTbd": true,
+      "time": "16:10",
+      "timeTbd": false,
       "dateApprox": false,
       "title": "Staffetta mista 4x6 km",
       "home": null,
@@ -3792,7 +4045,7 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Si aprono i Mondiali di biathlon di Otepää 2027 (10-21 febbraio) con la staffetta mista, prima medaglia iridata. Orari non ancora disponibili.",
+      "description": "Si aprono i Mondiali di biathlon di Otepää 2027 (10-21 febbraio) con la staffetta mista, prima medaglia iridata. Partenza alle 16:10 (ora italiana).",
       "sources": [
         {
           "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
@@ -3801,6 +4054,10 @@
         {
           "label": "IBU – calendario",
           "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
         }
       ],
       "result": null
@@ -3888,6 +4145,40 @@
         {
           "label": "FIS – Crans-Montana (Mondiali)",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62998&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "mondiali-biathlon",
+      "date": "2027-02-12",
+      "time": "16:30",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Sprint 10 km maschile",
+      "home": null,
+      "away": null,
+      "phase": "Otepää",
+      "venue": "Tehvandi, Otepää (Estonia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali di biathlon di Otepää 2027 (10-21 febbraio): sprint 10 km maschile, valida per il titolo iridato. Partenza alle 16:30 (ora italiana).",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
         }
       ],
       "result": null
@@ -3997,31 +4288,27 @@
       "result": null
     },
     {
-      "sportId": "biathlon",
-      "competitionId": "mondiali-biathlon",
+      "sportId": "short-track",
+      "competitionId": "cdm-short-track",
       "date": "2027-02-12",
       "time": null,
       "timeTbd": true,
       "dateApprox": false,
-      "title": "Sprint 10 km maschile",
+      "title": "World Tour di short track",
       "home": null,
       "away": null,
-      "phase": "Otepää",
-      "venue": "Tehvandi, Otepää (Estonia)",
+      "phase": "Tilburg",
+      "venue": "Tilburg (Paesi Bassi)",
       "athletes": [],
       "italians": true,
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Mondiali di biathlon di Otepää 2027 (10-21 febbraio): sprint 10 km maschile, valida per il titolo iridato. Orari non ancora disponibili.",
+      "description": "Ultima tappa del World Tour di short track a Tilburg (12-14 febbraio), prima dei Mondiali di Seul. Programma orario non ancora pubblicato.",
       "sources": [
         {
-          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
-          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
-        },
-        {
-          "label": "IBU – calendario",
-          "url": "https://www.biathlonworld.com/calendar"
+          "label": "ISU – calendario short track 2026/27",
+          "url": "https://isu-skating.com/short-track/news/isu-short-track-event-calendar-202627/"
         }
       ],
       "result": null
@@ -4143,6 +4430,40 @@
       "result": null
     },
     {
+      "sportId": "biathlon",
+      "competitionId": "mondiali-biathlon",
+      "date": "2027-02-13",
+      "time": "17:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Sprint 7,5 km femminile",
+      "home": null,
+      "away": null,
+      "phase": "Otepää",
+      "venue": "Tehvandi, Otepää (Estonia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali di biathlon di Otepää 2027 (10-21 febbraio): sprint 7,5 km femminile, valida per il titolo iridato. Partenza alle 17:00 (ora italiana).",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "salto",
       "competitionId": "cdm-salto",
       "date": "2027-02-13",
@@ -4190,36 +4511,6 @@
         {
           "label": "FIS – Lahti",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63022&seasoncode=2027"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "biathlon",
-      "competitionId": "mondiali-biathlon",
-      "date": "2027-02-13",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Sprint 7,5 km femminile",
-      "home": null,
-      "away": null,
-      "phase": "Otepää",
-      "venue": "Tehvandi, Otepää (Estonia)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Mondiali di biathlon di Otepää 2027 (10-21 febbraio): sprint 7,5 km femminile, valida per il titolo iridato. Orari non ancora disponibili.",
-      "sources": [
-        {
-          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
-          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
-        },
-        {
-          "label": "IBU – calendario",
-          "url": "https://www.biathlonworld.com/calendar"
         }
       ],
       "result": null
@@ -4369,6 +4660,74 @@
       "result": null
     },
     {
+      "sportId": "biathlon",
+      "competitionId": "mondiali-biathlon",
+      "date": "2027-02-14",
+      "time": "16:05",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Inseguimento 12,5 km maschile",
+      "home": null,
+      "away": null,
+      "phase": "Otepää",
+      "venue": "Tehvandi, Otepää (Estonia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali di biathlon di Otepää 2027 (10-21 febbraio): inseguimento 12,5 km maschile, valido per il titolo iridato. Partenza alle 16:05; l'inseguimento femminile alle 18:30.",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "mondiali-biathlon",
+      "date": "2027-02-14",
+      "time": "18:30",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Inseguimento 10 km femminile",
+      "home": null,
+      "away": null,
+      "phase": "Otepää",
+      "venue": "Tehvandi, Otepää (Estonia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali di biathlon di Otepää 2027 (10-21 febbraio): inseguimento 10 km femminile, valido per il titolo iridato. Partenza alle 18:30; l'inseguimento maschile alle 16:05.",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "salto",
       "competitionId": "cdm-salto",
       "date": "2027-02-14",
@@ -4397,39 +4756,9 @@
     {
       "sportId": "biathlon",
       "competitionId": "mondiali-biathlon",
-      "date": "2027-02-14",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Inseguimento maschile (12,5 km) e femminile (10 km)",
-      "home": null,
-      "away": null,
-      "phase": "Otepää",
-      "venue": "Tehvandi, Otepää (Estonia)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Mondiali di biathlon di Otepää 2027 (10-21 febbraio): inseguimento maschile (12,5 km) e femminile (10 km), valida per il titolo iridato. Orari non ancora disponibili.",
-      "sources": [
-        {
-          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
-          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
-        },
-        {
-          "label": "IBU – calendario",
-          "url": "https://www.biathlonworld.com/calendar"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "biathlon",
-      "competitionId": "mondiali-biathlon",
       "date": "2027-02-16",
-      "time": null,
-      "timeTbd": true,
+      "time": "17:10",
+      "timeTbd": false,
       "dateApprox": false,
       "title": "Single mixed relay",
       "home": null,
@@ -4441,7 +4770,7 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Mondiali di biathlon di Otepää 2027 (10-21 febbraio): single mixed relay, valida per il titolo iridato. Orari non ancora disponibili.",
+      "description": "Mondiali di biathlon di Otepää 2027 (10-21 febbraio): single mixed relay, valida per il titolo iridato. Partenza alle 17:10 (ora italiana).",
       "sources": [
         {
           "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
@@ -4450,6 +4779,10 @@
         {
           "label": "IBU – calendario",
           "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
         }
       ],
       "result": null
@@ -4458,8 +4791,8 @@
       "sportId": "biathlon",
       "competitionId": "mondiali-biathlon",
       "date": "2027-02-17",
-      "time": null,
-      "timeTbd": true,
+      "time": "17:10",
+      "timeTbd": false,
       "dateApprox": false,
       "title": "Individuale 20 km maschile",
       "home": null,
@@ -4471,7 +4804,7 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Mondiali di biathlon di Otepää 2027 (10-21 febbraio): individuale 20 km maschile, valida per il titolo iridato. Orari non ancora disponibili.",
+      "description": "Mondiali di biathlon di Otepää 2027 (10-21 febbraio): individuale 20 km maschile, valida per il titolo iridato. Partenza alle 17:10 (ora italiana).",
       "sources": [
         {
           "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
@@ -4480,6 +4813,44 @@
         {
           "label": "IBU – calendario",
           "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "mondiali-biathlon",
+      "date": "2027-02-18",
+      "time": "17:10",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Individuale 15 km femminile",
+      "home": null,
+      "away": null,
+      "phase": "Otepää",
+      "venue": "Tehvandi, Otepää (Estonia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali di biathlon di Otepää 2027 (10-21 febbraio): individuale 15 km femminile, valida per il titolo iridato. Partenza alle 17:10 (ora italiana).",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
         }
       ],
       "result": null
@@ -4488,7 +4859,7 @@
       "sportId": "freestyle",
       "competitionId": "cdm-freestyle",
       "date": "2027-02-18",
-      "time": "18:00",
+      "time": "19:00",
       "timeTbd": false,
       "dateApprox": false,
       "title": "Halfpipe freeski maschile e femminile",
@@ -4501,7 +4872,7 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Halfpipe freeski maschile e femminile di Coppa del Mondo di freestyle a Calgary. Inizio gara alle 18:00 ora italiana.",
+      "description": "Halfpipe freeski maschile e femminile di Coppa del Mondo di freestyle a Calgary. Inizio gara alle 11:00 locali, le 19:00 in Italia.",
       "sources": [
         {
           "label": "FIS – Calgary",
@@ -4563,36 +4934,6 @@
       "result": null
     },
     {
-      "sportId": "biathlon",
-      "competitionId": "mondiali-biathlon",
-      "date": "2027-02-18",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Individuale 15 km femminile",
-      "home": null,
-      "away": null,
-      "phase": "Otepää",
-      "venue": "Tehvandi, Otepää (Estonia)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Mondiali di biathlon di Otepää 2027 (10-21 febbraio): individuale 15 km femminile, valida per il titolo iridato. Orari non ancora disponibili.",
-      "sources": [
-        {
-          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
-          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
-        },
-        {
-          "label": "IBU – calendario",
-          "url": "https://www.biathlonworld.com/calendar"
-        }
-      ],
-      "result": null
-    },
-    {
       "sportId": "skeleton",
       "competitionId": "mondiali-skeleton",
       "date": "2027-02-18",
@@ -4622,7 +4963,7 @@
       "sportId": "snowboard",
       "competitionId": "cdm-snowboard",
       "date": "2027-02-19",
-      "time": "02:00",
+      "time": "03:00",
       "timeTbd": false,
       "dateApprox": false,
       "title": "Halfpipe maschile e femminile",
@@ -4635,7 +4976,7 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Halfpipe maschile e femminile di Coppa del Mondo di snowboard a Calgary. Inizio gara alle 02:00 ora italiana. Si gara il 18 febbraio in orario locale (notte italiana).",
+      "description": "Halfpipe maschile e femminile di Coppa del Mondo di snowboard a Calgary, in notturna il 18 febbraio alle 19:00 locali: in Italia sono le 03:00 del 19 febbraio.",
       "sources": [
         {
           "label": "FIS – Calgary",
@@ -4700,8 +5041,8 @@
       "sportId": "biathlon",
       "competitionId": "mondiali-biathlon",
       "date": "2027-02-19",
-      "time": null,
-      "timeTbd": true,
+      "time": "17:30",
+      "timeTbd": false,
       "dateApprox": false,
       "title": "Staffetta 4x7,5 km maschile",
       "home": null,
@@ -4713,7 +5054,7 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Mondiali di biathlon di Otepää 2027 (10-21 febbraio): staffetta 4x7,5 km maschile, valida per il titolo iridato. Orari non ancora disponibili.",
+      "description": "Mondiali di biathlon di Otepää 2027 (10-21 febbraio): staffetta 4x7,5 km maschile, valida per il titolo iridato. Partenza alle 17:30 (ora italiana).",
       "sources": [
         {
           "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
@@ -4722,6 +5063,10 @@
         {
           "label": "IBU – calendario",
           "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
         }
       ],
       "result": null
@@ -4840,6 +5185,40 @@
       "result": null
     },
     {
+      "sportId": "biathlon",
+      "competitionId": "mondiali-biathlon",
+      "date": "2027-02-20",
+      "time": "17:30",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Staffetta 4x6 km femminile",
+      "home": null,
+      "away": null,
+      "phase": "Otepää",
+      "venue": "Tehvandi, Otepää (Estonia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali di biathlon di Otepää 2027 (10-21 febbraio): staffetta 4x6 km femminile, valida per il titolo iridato. Partenza alle 17:30 (ora italiana).",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "salto",
       "competitionId": "cdm-salto",
       "date": "2027-02-20",
@@ -4887,36 +5266,6 @@
         {
           "label": "FIS – Villach",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63042&seasoncode=2027"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "biathlon",
-      "competitionId": "mondiali-biathlon",
-      "date": "2027-02-20",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Staffetta 4x6 km femminile",
-      "home": null,
-      "away": null,
-      "phase": "Otepää",
-      "venue": "Tehvandi, Otepää (Estonia)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Mondiali di biathlon di Otepää 2027 (10-21 febbraio): staffetta 4x6 km femminile, valida per il titolo iridato. Orari non ancora disponibili.",
-      "sources": [
-        {
-          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
-          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
-        },
-        {
-          "label": "IBU – calendario",
-          "url": "https://www.biathlonworld.com/calendar"
         }
       ],
       "result": null
@@ -5091,6 +5440,74 @@
       "result": null
     },
     {
+      "sportId": "biathlon",
+      "competitionId": "mondiali-biathlon",
+      "date": "2027-02-21",
+      "time": "15:45",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Mass start 15 km maschile",
+      "home": null,
+      "away": null,
+      "phase": "Otepää",
+      "venue": "Tehvandi, Otepää (Estonia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata dei Mondiali di Otepää 2027: le mass start chiudono il programma iridato. Partenza alle 15:45; la mass start femminile alle 18:10.",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "mondiali-biathlon",
+      "date": "2027-02-21",
+      "time": "18:10",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Mass start 12,5 km femminile",
+      "home": null,
+      "away": null,
+      "phase": "Otepää",
+      "venue": "Tehvandi, Otepää (Estonia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata dei Mondiali di Otepää 2027: le mass start chiudono il programma iridato. Partenza alle 18:10; la mass start maschile alle 15:45.",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "salto",
       "competitionId": "cdm-salto",
       "date": "2027-02-21",
@@ -5138,36 +5555,6 @@
         {
           "label": "FIS – Villach",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63042&seasoncode=2027"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "biathlon",
-      "competitionId": "mondiali-biathlon",
-      "date": "2027-02-21",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Mass start maschile (15 km) e femminile (12,5 km)",
-      "home": null,
-      "away": null,
-      "phase": "Otepää",
-      "venue": "Tehvandi, Otepää (Estonia)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Ultima giornata dei Mondiali di Otepää 2027: le mass start chiudono il programma iridato. Orari non ancora disponibili.",
-      "sources": [
-        {
-          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
-          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
-        },
-        {
-          "label": "IBU – calendario",
-          "url": "https://www.biathlonworld.com/calendar"
         }
       ],
       "result": null
@@ -6016,6 +6403,40 @@
       "result": null
     },
     {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-03-04",
+      "time": "14:45",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Sprint 10 km maschile",
+      "home": null,
+      "away": null,
+      "phase": "Oberhof",
+      "venue": "Oberhof (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Sprint 10 km maschile di Coppa del Mondo di biathlon a Oberhof. Partenza alle 14:45 (ora italiana).",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "sci-fondo",
       "competitionId": "mondiali-sci-fondo",
       "date": "2027-03-04",
@@ -6089,36 +6510,6 @@
         {
           "label": "FIS – Falun (Mondiali)",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63109&seasoncode=2027"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "biathlon",
-      "competitionId": "cdm-biathlon",
-      "date": "2027-03-04",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Sprint 10 km maschile",
-      "home": null,
-      "away": null,
-      "phase": "Oberhof",
-      "venue": "Oberhof (Germania)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Sprint 10 km maschile di Coppa del Mondo di biathlon a Oberhof. Orari non ancora disponibili.",
-      "sources": [
-        {
-          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
-          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
-        },
-        {
-          "label": "IBU – calendario",
-          "url": "https://www.biathlonworld.com/calendar"
         }
       ],
       "result": null
@@ -6207,6 +6598,40 @@
       "result": null
     },
     {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-03-05",
+      "time": "14:10",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Sprint 7,5 km femminile",
+      "home": null,
+      "away": null,
+      "phase": "Oberhof",
+      "venue": "Oberhof (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Sprint 7,5 km femminile di Coppa del Mondo di biathlon a Oberhof. Partenza alle 14:10 (ora italiana).",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "sci-fondo",
       "competitionId": "mondiali-sci-fondo",
       "date": "2027-03-05",
@@ -6254,36 +6679,6 @@
         {
           "label": "FIS – Falun (Mondiali)",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63108&seasoncode=2027"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "biathlon",
-      "competitionId": "cdm-biathlon",
-      "date": "2027-03-05",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Sprint 7,5 km femminile",
-      "home": null,
-      "away": null,
-      "phase": "Oberhof",
-      "venue": "Oberhof (Germania)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Sprint 7,5 km femminile di Coppa del Mondo di biathlon a Oberhof. Orari non ancora disponibili.",
-      "sources": [
-        {
-          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
-          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
-        },
-        {
-          "label": "IBU – calendario",
-          "url": "https://www.biathlonworld.com/calendar"
         }
       ],
       "result": null
@@ -6453,6 +6848,74 @@
       "result": null
     },
     {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-03-06",
+      "time": "13:45",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Inseguimento 12,5 km maschile",
+      "home": null,
+      "away": null,
+      "phase": "Oberhof",
+      "venue": "Oberhof (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Inseguimento 12,5 km maschile di Coppa del Mondo di biathlon a Oberhof. Partenza alle 13:45; l'inseguimento femminile alle 16:00.",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-03-06",
+      "time": "16:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Inseguimento 10 km femminile",
+      "home": null,
+      "away": null,
+      "phase": "Oberhof",
+      "venue": "Oberhof (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Inseguimento 10 km femminile di Coppa del Mondo di biathlon a Oberhof. Partenza alle 16:00; l'inseguimento maschile alle 13:45.",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "sci-fondo",
       "competitionId": "mondiali-sci-fondo",
       "date": "2027-03-06",
@@ -6526,36 +6989,6 @@
         {
           "label": "FIS – Falun (Mondiali)",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63109&seasoncode=2027"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "biathlon",
-      "competitionId": "cdm-biathlon",
-      "date": "2027-03-06",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Inseguimento maschile (12,5 km) e femminile (10 km)",
-      "home": null,
-      "away": null,
-      "phase": "Oberhof",
-      "venue": "Oberhof (Germania)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Inseguimento maschile (12,5 km) e femminile (10 km) di Coppa del Mondo di biathlon a Oberhof. Orari non ancora disponibili.",
-      "sources": [
-        {
-          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
-          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
-        },
-        {
-          "label": "IBU – calendario",
-          "url": "https://www.biathlonworld.com/calendar"
         }
       ],
       "result": null
@@ -6723,6 +7156,40 @@
       "result": null
     },
     {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-03-07",
+      "time": "12:45",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Staffetta 4x7,5 km maschile",
+      "home": null,
+      "away": null,
+      "phase": "Oberhof",
+      "venue": "Oberhof (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Staffetta 4x7,5 km maschile di Coppa del Mondo di biathlon a Oberhof. Partenza alle 12:45; la staffetta femminile alle 15:50.",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "snowboard",
       "competitionId": "mondiali-snowboard",
       "date": "2027-03-07",
@@ -6758,6 +7225,40 @@
       "result": null
     },
     {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-03-07",
+      "time": "15:50",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Staffetta 4x6 km femminile",
+      "home": null,
+      "away": null,
+      "phase": "Oberhof",
+      "venue": "Oberhof (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Staffetta 4x6 km femminile di Coppa del Mondo di biathlon a Oberhof. Partenza alle 15:50; la staffetta maschile alle 12:45.",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "sci-fondo",
       "competitionId": "mondiali-sci-fondo",
       "date": "2027-03-07",
@@ -6779,36 +7280,6 @@
         {
           "label": "FIS – Falun (Mondiali)",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63107&seasoncode=2027"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "biathlon",
-      "competitionId": "cdm-biathlon",
-      "date": "2027-03-07",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Staffette maschile (4x7,5 km) e femminile (4x6 km)",
-      "home": null,
-      "away": null,
-      "phase": "Oberhof",
-      "venue": "Oberhof (Germania)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Staffette maschile (4x7,5 km) e femminile (4x6 km) di Coppa del Mondo di biathlon a Oberhof. Orari non ancora disponibili.",
-      "sources": [
-        {
-          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
-          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
-        },
-        {
-          "label": "IBU – calendario",
-          "url": "https://www.biathlonworld.com/calendar"
         }
       ],
       "result": null
@@ -6982,8 +7453,8 @@
       "sportId": "biathlon",
       "competitionId": "cdm-biathlon",
       "date": "2027-03-11",
-      "time": null,
-      "timeTbd": true,
+      "time": "16:10",
+      "timeTbd": false,
       "dateApprox": false,
       "title": "Individuale 15 km femminile",
       "home": null,
@@ -6995,7 +7466,7 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Individuale 15 km femminile di Coppa del Mondo di biathlon a Östersund. Orari non ancora disponibili.",
+      "description": "Individuale 15 km femminile di Coppa del Mondo di biathlon a Östersund. Partenza alle 16:10 (ora italiana).",
       "sources": [
         {
           "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
@@ -7004,6 +7475,10 @@
         {
           "label": "IBU – calendario",
           "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
         }
       ],
       "result": null
@@ -7075,6 +7550,40 @@
       "result": null
     },
     {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-03-12",
+      "time": "16:10",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Individuale 20 km maschile",
+      "home": null,
+      "away": null,
+      "phase": "Östersund",
+      "venue": "Östersund (Svezia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Individuale 20 km maschile di Coppa del Mondo di biathlon a Östersund. Partenza alle 16:10 (ora italiana).",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "combinata-nordica",
       "competitionId": "cdm-combinata-nordica",
       "date": "2027-03-12",
@@ -7122,36 +7631,6 @@
         {
           "label": "FIS – Oslo Holmenkollen",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63023&seasoncode=2027"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "biathlon",
-      "competitionId": "cdm-biathlon",
-      "date": "2027-03-12",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Individuale 20 km maschile",
-      "home": null,
-      "away": null,
-      "phase": "Östersund",
-      "venue": "Östersund (Svezia)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Individuale 20 km maschile di Coppa del Mondo di biathlon a Östersund. Orari non ancora disponibili.",
-      "sources": [
-        {
-          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
-          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
-        },
-        {
-          "label": "IBU – calendario",
-          "url": "https://www.biathlonworld.com/calendar"
         }
       ],
       "result": null
@@ -7344,6 +7823,40 @@
       "result": null
     },
     {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-03-13",
+      "time": "14:30",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Single mixed relay",
+      "home": null,
+      "away": null,
+      "phase": "Östersund",
+      "venue": "Östersund (Svezia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Single mixed relay di Coppa del Mondo di biathlon a Östersund. Partenza alle 14:30; la staffetta mista alle 17:10.",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "freestyle",
       "competitionId": "mondiali-freestyle",
       "date": "2027-03-13",
@@ -7365,6 +7878,40 @@
         {
           "label": "FIS – Montafon (Mondiali)",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=63000&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-03-13",
+      "time": "17:10",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Staffetta mista 4x6 km",
+      "home": null,
+      "away": null,
+      "phase": "Östersund",
+      "venue": "Östersund (Svezia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Staffetta mista 4x6 km di Coppa del Mondo di biathlon a Östersund. Partenza alle 17:10.",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
         }
       ],
       "result": null
@@ -7443,36 +7990,6 @@
         {
           "label": "FIS – Oslo Holmenkollen",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63023&seasoncode=2027"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "biathlon",
-      "competitionId": "cdm-biathlon",
-      "date": "2027-03-13",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Single mixed relay e staffetta mista",
-      "home": null,
-      "away": null,
-      "phase": "Östersund",
-      "venue": "Östersund (Svezia)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Single mixed relay e staffetta mista di Coppa del Mondo di biathlon a Östersund. Orari non ancora disponibili.",
-      "sources": [
-        {
-          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
-          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
-        },
-        {
-          "label": "IBU – calendario",
-          "url": "https://www.biathlonworld.com/calendar"
         }
       ],
       "result": null
@@ -7568,6 +8085,74 @@
       "result": null
     },
     {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-03-14",
+      "time": "14:30",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Mass start 12,5 km femminile",
+      "home": null,
+      "away": null,
+      "phase": "Östersund",
+      "venue": "Östersund (Svezia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mass start 12,5 km femminile di Coppa del Mondo di biathlon a Östersund. Partenza alle 14:30; la mass start maschile alle 17:10.",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-03-14",
+      "time": "17:10",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Mass start 15 km maschile",
+      "home": null,
+      "away": null,
+      "phase": "Östersund",
+      "venue": "Östersund (Svezia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mass start 15 km maschile di Coppa del Mondo di biathlon a Östersund. Partenza alle 17:10; la mass start femminile alle 14:30.",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "salto",
       "competitionId": "cdm-salto",
       "date": "2027-03-14",
@@ -7589,36 +8174,6 @@
         {
           "label": "FIS – Oslo Holmenkollen",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63044&seasoncode=2027"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "biathlon",
-      "competitionId": "cdm-biathlon",
-      "date": "2027-03-14",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Mass start maschile (15 km) e femminile (12,5 km)",
-      "home": null,
-      "away": null,
-      "phase": "Östersund",
-      "venue": "Östersund (Svezia)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Mass start maschile (15 km) e femminile (12,5 km) di Coppa del Mondo di biathlon a Östersund. Orari non ancora disponibili.",
-      "sources": [
-        {
-          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
-          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
-        },
-        {
-          "label": "IBU – calendario",
-          "url": "https://www.biathlonworld.com/calendar"
         }
       ],
       "result": null
@@ -7757,8 +8312,8 @@
       "sportId": "biathlon",
       "competitionId": "cdm-biathlon",
       "date": "2027-03-18",
-      "time": null,
-      "timeTbd": true,
+      "time": "16:30",
+      "timeTbd": false,
       "dateApprox": false,
       "title": "Sprint 10 km maschile",
       "home": null,
@@ -7770,7 +8325,7 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Sprint 10 km maschile di Coppa del Mondo di biathlon a Oslo Holmenkollen. Orari non ancora disponibili.",
+      "description": "Sprint 10 km maschile di Coppa del Mondo di biathlon a Oslo Holmenkollen. Partenza alle 16:30 (ora italiana).",
       "sources": [
         {
           "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
@@ -7779,6 +8334,10 @@
         {
           "label": "IBU – calendario",
           "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
         }
       ],
       "result": null
@@ -7918,6 +8477,40 @@
       "result": null
     },
     {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-03-19",
+      "time": "16:30",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Sprint 7,5 km femminile",
+      "home": null,
+      "away": null,
+      "phase": "Oslo Holmenkollen",
+      "venue": "Holmenkollen, Oslo (Norvegia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Sprint 7,5 km femminile di Coppa del Mondo di biathlon a Oslo Holmenkollen. Partenza alle 16:30 (ora italiana).",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "salto",
       "competitionId": "cdm-salto",
       "date": "2027-03-19",
@@ -7939,36 +8532,6 @@
         {
           "label": "FIS – Planica",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63045&seasoncode=2027"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "biathlon",
-      "competitionId": "cdm-biathlon",
-      "date": "2027-03-19",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Sprint 7,5 km femminile",
-      "home": null,
-      "away": null,
-      "phase": "Oslo Holmenkollen",
-      "venue": "Holmenkollen, Oslo (Norvegia)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Sprint 7,5 km femminile di Coppa del Mondo di biathlon a Oslo Holmenkollen. Orari non ancora disponibili.",
-      "sources": [
-        {
-          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
-          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
-        },
-        {
-          "label": "IBU – calendario",
-          "url": "https://www.biathlonworld.com/calendar"
         }
       ],
       "result": null
@@ -8122,6 +8685,40 @@
       "result": null
     },
     {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-03-20",
+      "time": "14:45",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Inseguimento 12,5 km maschile",
+      "home": null,
+      "away": null,
+      "phase": "Oslo Holmenkollen",
+      "venue": "Holmenkollen, Oslo (Norvegia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Inseguimento 12,5 km maschile di Coppa del Mondo di biathlon a Oslo Holmenkollen. Partenza alle 14:45; l'inseguimento femminile alle 17:00.",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "freestyle",
       "competitionId": "cdm-freestyle",
       "date": "2027-03-20",
@@ -8148,6 +8745,40 @@
         {
           "label": "FIS – Craigleith",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62888&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-03-20",
+      "time": "17:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Inseguimento 10 km femminile",
+      "home": null,
+      "away": null,
+      "phase": "Oslo Holmenkollen",
+      "venue": "Holmenkollen, Oslo (Norvegia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Inseguimento 10 km femminile di Coppa del Mondo di biathlon a Oslo Holmenkollen. Partenza alle 17:00; l'inseguimento maschile alle 14:45.",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
         }
       ],
       "result": null
@@ -8311,36 +8942,6 @@
       "result": null
     },
     {
-      "sportId": "biathlon",
-      "competitionId": "cdm-biathlon",
-      "date": "2027-03-20",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Inseguimento maschile (12,5 km) e femminile (10 km)",
-      "home": null,
-      "away": null,
-      "phase": "Oslo Holmenkollen",
-      "venue": "Holmenkollen, Oslo (Norvegia)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Inseguimento maschile (12,5 km) e femminile (10 km) di Coppa del Mondo di biathlon a Oslo Holmenkollen. Orari non ancora disponibili.",
-      "sources": [
-        {
-          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
-          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
-        },
-        {
-          "label": "IBU – calendario",
-          "url": "https://www.biathlonworld.com/calendar"
-        }
-      ],
-      "result": null
-    },
-    {
       "sportId": "snowboard",
       "competitionId": "mondiali-snowboard",
       "date": "2027-03-21",
@@ -8419,6 +9020,40 @@
       "result": null
     },
     {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-03-21",
+      "time": "13:30",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Mass start 15 km maschile",
+      "home": null,
+      "away": null,
+      "phase": "Oslo Holmenkollen",
+      "venue": "Holmenkollen, Oslo (Norvegia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Mass start conclusive della Coppa del Mondo di biathlon a Holmenkollen: ultime gare della stagione, si assegnano le sfere di cristallo. Partenza alle 13:30; la mass start femminile alle 16:00.",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "sci-fondo",
       "competitionId": "cdm-fondo",
       "date": "2027-03-21",
@@ -8471,6 +9106,40 @@
         {
           "label": "FIS – Craigleith",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62888&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-03-21",
+      "time": "16:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Mass start 12,5 km femminile",
+      "home": null,
+      "away": null,
+      "phase": "Oslo Holmenkollen",
+      "venue": "Holmenkollen, Oslo (Norvegia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Mass start conclusive della Coppa del Mondo di biathlon a Holmenkollen: ultime gare della stagione, si assegnano le sfere di cristallo. Partenza alle 16:00; la mass start maschile alle 13:30.",
+      "sources": [
+        {
+          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
         }
       ],
       "result": null
@@ -8577,36 +9246,6 @@
         {
           "label": "FIS – Planica",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63045&seasoncode=2027"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "biathlon",
-      "competitionId": "cdm-biathlon",
-      "date": "2027-03-21",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Mass start maschile (15 km) e femminile (12,5 km)",
-      "home": null,
-      "away": null,
-      "phase": "Oslo Holmenkollen",
-      "venue": "Holmenkollen, Oslo (Norvegia)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": 2,
-      "tv": [],
-      "description": "Mass start conclusive della Coppa del Mondo di biathlon a Holmenkollen: ultime gare della stagione, si assegnano le sfere di cristallo. Orari non ancora disponibili.",
-      "sources": [
-        {
-          "label": "Wikipedia – Coppa del Mondo di biathlon 2026-27",
-          "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
-        },
-        {
-          "label": "IBU – calendario",
-          "url": "https://www.biathlonworld.com/calendar"
         }
       ],
       "result": null
@@ -9515,6 +10154,534 @@
         {
           "label": "Wikipedia – Mondiali femminili di hockey 2027",
           "url": "https://en.wikipedia.org/wiki/2027_IIHF_Women%27s_World_Championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-11-27",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Sprint maschile (10 km) e femminile (7,5 km)",
+      "home": null,
+      "away": null,
+      "phase": "Östersund",
+      "venue": "Östersund (Svezia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Si apre a Östersund la Coppa del Mondo di biathlon 2027-28 con le sprint maschile e femminile. Data dal calendario IBU della stagione 2027-28, orario non ancora pubblicato.",
+      "sources": [
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-11-28",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Inseguimento maschile (12,5 km) e femminile (10 km)",
+      "home": null,
+      "away": null,
+      "phase": "Östersund",
+      "venue": "Östersund (Svezia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Inseguimenti maschile e femminile nel primo weekend di Coppa del Mondo a Östersund. Data dal calendario IBU della stagione 2027-28, orario non ancora pubblicato.",
+      "sources": [
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-12-01",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Staffetta 4x6 km femminile",
+      "home": null,
+      "away": null,
+      "phase": "Östersund",
+      "venue": "Östersund (Svezia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Staffetta femminile nella seconda settimana di gare a Östersund, doppia tappa d'apertura della stagione. Data dal calendario IBU della stagione 2027-28, orario non ancora pubblicato.",
+      "sources": [
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-12-02",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Staffetta 4x7,5 km maschile",
+      "home": null,
+      "away": null,
+      "phase": "Östersund",
+      "venue": "Östersund (Svezia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Staffetta maschile di Coppa del Mondo a Östersund. Data dal calendario IBU della stagione 2027-28, orario non ancora pubblicato.",
+      "sources": [
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "slittino",
+      "competitionId": "cdm-slittino",
+      "date": "2027-12-02",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Coppa del Mondo di slittino",
+      "home": null,
+      "away": null,
+      "phase": "Whistler",
+      "venue": "Whistler Sliding Centre, Whistler (Canada)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa di Coppa del Mondo di slittino 2027-28 a Whistler, gare dal 2 al 4 dicembre 2027 secondo il calendario quadriennale FIL. Programma per specialità non ancora pubblicato.",
+      "sources": [
+        {
+          "label": "FIL – calendario quadriennale 2026-2030",
+          "url": "https://www.fil-luge.org/en/news/fil-publishes-first-ever-4-year-calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-12-03",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Individuale 15 km femminile",
+      "home": null,
+      "away": null,
+      "phase": "Östersund",
+      "venue": "Östersund (Svezia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Individuale femminile di Coppa del Mondo a Östersund. Data dal calendario IBU della stagione 2027-28, orario non ancora pubblicato.",
+      "sources": [
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-12-04",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Individuale 20 km maschile",
+      "home": null,
+      "away": null,
+      "phase": "Östersund",
+      "venue": "Östersund (Svezia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Individuale maschile di Coppa del Mondo a Östersund. Data dal calendario IBU della stagione 2027-28, orario non ancora pubblicato.",
+      "sources": [
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-12-05",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Single mixed relay e staffetta mista",
+      "home": null,
+      "away": null,
+      "phase": "Östersund",
+      "venue": "Östersund (Svezia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Le due staffette miste chiudono la doppia tappa d'apertura di Östersund. Data dal calendario IBU della stagione 2027-28, orario non ancora pubblicato.",
+      "sources": [
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-12-09",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Sprint 10 km maschile",
+      "home": null,
+      "away": null,
+      "phase": "Kontiolahti",
+      "venue": "Kontiolahti (Finlandia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Sprint maschile di Coppa del Mondo di biathlon a Kontiolahti. Data dal calendario IBU della stagione 2027-28, orario non ancora pubblicato.",
+      "sources": [
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "slittino",
+      "competitionId": "cdm-slittino",
+      "date": "2027-12-09",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Coppa del Mondo di slittino",
+      "home": null,
+      "away": null,
+      "phase": "Park City",
+      "venue": "Utah Olympic Park, Park City (USA)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa di Coppa del Mondo di slittino 2027-28 a Park City, gare dal 9 all'11 dicembre 2027 secondo il calendario quadriennale FIL. Programma per specialità non ancora pubblicato.",
+      "sources": [
+        {
+          "label": "FIL – calendario quadriennale 2026-2030",
+          "url": "https://www.fil-luge.org/en/news/fil-publishes-first-ever-4-year-calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-12-10",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Sprint 7,5 km femminile",
+      "home": null,
+      "away": null,
+      "phase": "Kontiolahti",
+      "venue": "Kontiolahti (Finlandia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Sprint femminile di Coppa del Mondo di biathlon a Kontiolahti. Data dal calendario IBU della stagione 2027-28, orario non ancora pubblicato.",
+      "sources": [
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-12-11",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Inseguimento maschile (12,5 km) e femminile (10 km)",
+      "home": null,
+      "away": null,
+      "phase": "Kontiolahti",
+      "venue": "Kontiolahti (Finlandia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Inseguimenti maschile e femminile di Coppa del Mondo a Kontiolahti. Data dal calendario IBU della stagione 2027-28, orario non ancora pubblicato.",
+      "sources": [
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-12-12",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Staffette maschile (4x7,5 km) e femminile (4x6 km)",
+      "home": null,
+      "away": null,
+      "phase": "Kontiolahti",
+      "venue": "Kontiolahti (Finlandia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Staffette maschile e femminile di Coppa del Mondo a Kontiolahti. Data dal calendario IBU della stagione 2027-28, orario non ancora pubblicato.",
+      "sources": [
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-12-16",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Sprint 7,5 km femminile",
+      "home": null,
+      "away": null,
+      "phase": "Otepää",
+      "venue": "Tehvandi, Otepää (Estonia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Sprint femminile di Coppa del Mondo di biathlon a Otepää, ultima tappa prima di Natale. Data dal calendario IBU della stagione 2027-28, orario non ancora pubblicato.",
+      "sources": [
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "slittino",
+      "competitionId": "cdm-slittino",
+      "date": "2027-12-16",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Coppa del Mondo di slittino",
+      "home": null,
+      "away": null,
+      "phase": "Lake Placid",
+      "venue": "Lake Placid (USA)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa di Coppa del Mondo di slittino 2027-28 a Lake Placid, gare dal 16 al 18 dicembre 2027 secondo il calendario quadriennale FIL. Programma per specialità non ancora pubblicato.",
+      "sources": [
+        {
+          "label": "FIL – calendario quadriennale 2026-2030",
+          "url": "https://www.fil-luge.org/en/news/fil-publishes-first-ever-4-year-calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-12-17",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Sprint 10 km maschile",
+      "home": null,
+      "away": null,
+      "phase": "Otepää",
+      "venue": "Tehvandi, Otepää (Estonia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Sprint maschile di Coppa del Mondo di biathlon a Otepää. Data dal calendario IBU della stagione 2027-28, orario non ancora pubblicato.",
+      "sources": [
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-12-18",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Inseguimento maschile (12,5 km) e femminile (10 km)",
+      "home": null,
+      "away": null,
+      "phase": "Otepää",
+      "venue": "Tehvandi, Otepää (Estonia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Inseguimenti maschile e femminile di Coppa del Mondo a Otepää. Data dal calendario IBU della stagione 2027-28, orario non ancora pubblicato.",
+      "sources": [
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "biathlon",
+      "competitionId": "cdm-biathlon",
+      "date": "2027-12-19",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Mass start maschile (15 km) e femminile (12,5 km)",
+      "home": null,
+      "away": null,
+      "phase": "Otepää",
+      "venue": "Tehvandi, Otepää (Estonia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Le mass start di Otepää chiudono il 2027 della Coppa del Mondo di biathlon. Data dal calendario IBU della stagione 2027-28, orario non ancora pubblicato.",
+      "sources": [
+        {
+          "label": "IBU – datacenter, programma gare",
+          "url": "https://www.biathlonresults.com/"
+        },
+        {
+          "label": "IBU – calendario",
+          "url": "https://www.biathlonworld.com/calendar"
         }
       ],
       "result": null

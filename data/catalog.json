@@ -37,6 +37,12 @@
    "tier": 1
   },
   {
+   "id": "coppa-italia-volley",
+   "name": "Coppa Italia volley (maschile e femminile)",
+   "sportId": "volley",
+   "tier": 1
+  },
+  {
    "id": "coppa-italia-volley-femminile",
    "name": "Coppa Italia A1 femminile volley",
    "sportId": "volley",
@@ -119,6 +125,54 @@
    "name": "Mondiali juniores e U23 di sci di fondo",
    "sportId": "sci-fondo",
    "tier": 2
+  },
+  {
+   "id": "qualificazioni-europeo-u19-femminile-calcio",
+   "name": "Europeo Under 19 femminile · qualificazioni",
+   "sportId": "calcio",
+   "tier": 1
+  },
+  {
+   "id": "qualificazioni-europeo-u17-femminile-calcio",
+   "name": "Europeo Under 17 femminile · qualificazioni",
+   "sportId": "calcio",
+   "tier": 1
+  },
+  {
+   "id": "europei-giovanili-scherma",
+   "name": "Europei Under 20 di scherma",
+   "sportId": "scherma",
+   "tier": 1
+  },
+  {
+   "id": "mondiali-giovanili-scherma",
+   "name": "Mondiali Under 20 e Under 17 di scherma",
+   "sportId": "scherma",
+   "tier": 2
+  },
+  {
+   "id": "mondiali-juniores-tiro",
+   "name": "Mondiali juniores di tiro ISSF",
+   "sportId": "tiro",
+   "tier": 1
+  },
+  {
+   "id": "mondiali-u23-canottaggio",
+   "name": "Mondiali Under 19 e Under 23 di canottaggio",
+   "sportId": "canottaggio",
+   "tier": 1
+  },
+  {
+   "id": "mondiali-giovanili-tiro-con-l-arco",
+   "name": "Mondiali giovanili di tiro con l'arco",
+   "sportId": "tiro-con-arco",
+   "tier": 1
+  },
+  {
+   "id": "mondiali-giovanili-arrampicata",
+   "name": "Mondiali giovanili di arrampicata",
+   "sportId": "arrampicata",
+   "tier": 1
   },
   {
    "id": "cdm-salto",
@@ -237,6 +291,12 @@
    "tier": 1
   },
   {
+   "id": "bjk-cup",
+   "name": "Billie Jean King Cup · fase finale",
+   "sportId": "tennis",
+   "tier": 2
+  },
+  {
    "id": "giochi-europei-2027",
    "name": "Giochi Europei Istanbul 2027",
    "sportId": null,
@@ -309,6 +369,24 @@
    "tier": 1
   },
   {
+   "id": "triathlon-world-tour",
+   "name": "Triathlon World Tour",
+   "sportId": "triathlon",
+   "tier": 1
+  },
+  {
+   "id": "cdm-canottaggio",
+   "name": "Coppa del Mondo di canottaggio",
+   "sportId": "canottaggio",
+   "tier": 1
+  },
+  {
+   "id": "cdm-canoa-slalom",
+   "name": "Coppa del Mondo di canoa slalom",
+   "sportId": "canoa",
+   "tier": 1
+  },
+  {
    "id": "coppa-mondo-pallanuoto",
    "name": "Coppa del Mondo di pallanuoto",
    "sportId": "pallanuoto",
@@ -348,12 +426,6 @@
    "id": "nazionale-basket",
    "name": "Nazionale basket · qualificazioni",
    "sportId": "basket",
-   "tier": 1
-  },
-  {
-   "id": "coppa-italia-volley",
-   "name": "Coppa Italia volley (maschile e femminile)",
-   "sportId": "volley",
    "tier": 1
   },
   {
@@ -2015,6 +2087,94 @@
    "color": "#1C3F94"
   },
   {
+   "id": "irlanda-u20-rugby",
+   "kind": "team",
+   "name": "Irlanda U20",
+   "sportId": "rugby",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "IRL",
+   "color": "#007A3D"
+  },
+  {
+   "id": "inghilterra-u20-rugby",
+   "kind": "team",
+   "name": "Inghilterra U20",
+   "sportId": "rugby",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "ING",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "belgio-u17-femminile",
+   "kind": "team",
+   "name": "Belgio U17 femminile",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "BEL",
+   "color": "#AD9665"
+  },
+  {
+   "id": "italia-u17-femminile",
+   "kind": "team",
+   "name": "Italia U17 femminile",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": true,
+   "italyNational": true,
+   "short": "ITA",
+   "color": "#007A3D"
+  },
+  {
+   "id": "spagna-u17-femminile",
+   "kind": "team",
+   "name": "Spagna U17 femminile",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "SPA",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "francia-u20-rugby",
+   "kind": "team",
+   "name": "Francia U20",
+   "sportId": "rugby",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "FRA",
+   "color": "#472624"
+  },
+  {
+   "id": "irlanda-u17-femminile",
+   "kind": "team",
+   "name": "Irlanda U17 femminile",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "IRL",
+   "color": "#472624"
+  },
+  {
+   "id": "galles-u20-rugby",
+   "kind": "team",
+   "name": "Galles U20",
+   "sportId": "rugby",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "GAL",
+   "color": "#2B3E5E"
+  },
+  {
    "id": "italia-u19",
    "kind": "team",
    "name": "Italia U19",
@@ -2090,6 +2250,50 @@
    "italyNational": false,
    "short": "SVI",
    "color": "#2B3E5E"
+  },
+  {
+   "id": "italia-u19-femminile",
+   "kind": "team",
+   "name": "Italia U19 femminile",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": true,
+   "italyNational": true,
+   "short": "ITA",
+   "color": "#1A4233"
+  },
+  {
+   "id": "norvegia-u19-femminile",
+   "kind": "team",
+   "name": "Norvegia U19 femminile",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "NOR",
+   "color": "#472624"
+  },
+  {
+   "id": "cechia-u19-femminile",
+   "kind": "team",
+   "name": "Cechia U19 femminile",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "CEC",
+   "color": "#3A3A3A"
+  },
+  {
+   "id": "danimarca-u19-femminile",
+   "kind": "team",
+   "name": "Danimarca U19 femminile",
+   "sportId": "calcio",
+   "category": "giovanile",
+   "italian": false,
+   "italyNational": false,
+   "short": "DAN",
+   "color": "#1A4233"
   },
   {
    "id": "georgia-u19",
@@ -2807,15 +3011,15 @@
    "color": "#007A3D"
   },
   {
-   "id": "pro-victoria-monza-volley",
+   "id": "ratiopharm-ulm-basket",
    "kind": "team",
-   "name": "Pro Victoria Monza",
-   "sportId": "volley",
+   "name": "Ratiopharm Ulm",
+   "sportId": "basket",
    "category": "maschile",
    "italian": false,
    "italyNational": false,
-   "short": "PRO",
-   "color": "#5B2A86"
+   "short": "RAT",
+   "color": "#AD9665"
   },
   {
    "id": "vasas-volley",
@@ -2827,6 +3031,17 @@
    "italyNational": false,
    "short": "VAS",
    "color": "#0B3D91"
+  },
+  {
+   "id": "skyliners-francoforte-basket",
+   "kind": "team",
+   "name": "Skyliners Francoforte",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "SKY",
+   "color": "#AD9665"
   },
   {
    "id": "italia-pallamano",
@@ -2862,6 +3077,17 @@
    "color": "#8E1F2F"
   },
   {
+   "id": "hapoel-gerusalemme-basket",
+   "kind": "team",
+   "name": "Hapoel Gerusalemme",
+   "sportId": "basket",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "HAP",
+   "color": "#472624"
+  },
+  {
    "id": "asvel-basket",
    "kind": "team",
    "name": "ASVEL",
@@ -2893,39 +3119,6 @@
    "italyNational": false,
    "short": "EGI",
    "color": "#1C3F94"
-  },
-  {
-   "id": "busto-arsizio-volley",
-   "kind": "team",
-   "name": "Busto Arsizio",
-   "sportId": "volley",
-   "category": "maschile",
-   "italian": true,
-   "italyNational": false,
-   "short": "BUS",
-   "color": "#5B2A86"
-  },
-  {
-   "id": "san-giovanni-in-marignano-volley",
-   "kind": "team",
-   "name": "San Giovanni in Marignano",
-   "sportId": "volley",
-   "category": "maschile",
-   "italian": true,
-   "italyNational": false,
-   "short": "SAN",
-   "color": "#007A3D"
-  },
-  {
-   "id": "firenze-volley",
-   "kind": "team",
-   "name": "Firenze",
-   "sportId": "volley",
-   "category": "maschile",
-   "italian": true,
-   "italyNational": false,
-   "short": "FIR",
-   "color": "#AD9665"
   },
   {
    "id": "ziraat-bankas-volley",
@@ -3214,6 +3407,50 @@
    "color": "#1C3F94"
   },
   {
+   "id": "slovenia-femminile-basket",
+   "kind": "team",
+   "name": "Slovenia femminile",
+   "sportId": "basket",
+   "category": "femminile",
+   "italian": false,
+   "italyNational": false,
+   "short": "SLO",
+   "color": "#007A3D"
+  },
+  {
+   "id": "italia-femminile-basket",
+   "kind": "team",
+   "name": "Italia femminile",
+   "sportId": "basket",
+   "category": "femminile",
+   "italian": true,
+   "italyNational": true,
+   "short": "ITA",
+   "color": "#472624"
+  },
+  {
+   "id": "austria-femminile-basket",
+   "kind": "team",
+   "name": "Austria femminile",
+   "sportId": "basket",
+   "category": "femminile",
+   "italian": false,
+   "italyNational": false,
+   "short": "AUS",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "lettonia-femminile-basket",
+   "kind": "team",
+   "name": "Lettonia femminile",
+   "sportId": "basket",
+   "category": "femminile",
+   "italian": false,
+   "italyNational": false,
+   "short": "LET",
+   "color": "#3A3A3A"
+  },
+  {
    "id": "italia-basket-basket",
    "kind": "team",
    "name": "Italia",
@@ -3333,6 +3570,28 @@
    "italyNational": false,
    "short": "CAR",
    "color": "#AD9665"
+  },
+  {
+   "id": "brasile-femminile-volley",
+   "kind": "team",
+   "name": "Brasile femminile",
+   "sportId": "volley",
+   "category": "femminile",
+   "italian": false,
+   "italyNational": false,
+   "short": "BRA",
+   "color": "#8E1F2F"
+  },
+  {
+   "id": "italia-femminile-volley",
+   "kind": "team",
+   "name": "Italia femminile",
+   "sportId": "volley",
+   "category": "femminile",
+   "italian": true,
+   "italyNational": true,
+   "short": "ITA",
+   "color": "#8E1F2F"
   },
   {
    "id": "scozia-hockey-prato",
@@ -3569,6 +3828,13 @@
    "italian": true
   },
   {
+   "id": "yeman-crippa",
+   "kind": "athlete",
+   "name": "Yeman Crippa",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
    "id": "elisabetta-cocciaretto",
    "kind": "athlete",
    "name": "Elisabetta Cocciaretto",
@@ -3587,6 +3853,13 @@
    "kind": "athlete",
    "name": "Matteo Berrettini",
    "sportId": "tennis",
+   "italian": true
+  },
+  {
+   "id": "pasquale-selvarolo",
+   "kind": "athlete",
+   "name": "Pasquale Selvarolo",
+   "sportId": "atletica",
    "italian": true
   },
   {
@@ -3769,6 +4042,27 @@
    "kind": "athlete",
    "name": "Patrick Baumgartner",
    "sportId": "bob",
+   "italian": true
+  },
+  {
+   "id": "jessica-malsiner",
+   "kind": "athlete",
+   "name": "Jessica Malsiner",
+   "sportId": "salto",
+   "italian": true
+  },
+  {
+   "id": "martina-zanitzer",
+   "kind": "athlete",
+   "name": "Martina Zanitzer",
+   "sportId": "salto",
+   "italian": true
+  },
+  {
+   "id": "martina-ambrosi",
+   "kind": "athlete",
+   "name": "Martina Ambrosi",
+   "sportId": "salto",
    "italian": true
   },
   {

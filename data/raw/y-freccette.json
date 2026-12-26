@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T12:00:00+01:00",
-  "notes": "Fonti: Wikipedia (programma per sessione del Mondiale 2026/27, risultati) e Flashscore per le date dei turni; calendario 2027 da Sky Sports (articolo 'Darts 2027 schedule and dates') e PDC (25/09/2026). Mondiale 2026/27: primo turno 11–19 dicembre (non 11, 14, 15, 18), secondo turno 20–23, pausa 24–26, terzo turno 27–29, quarto turno 29–30, quarti 1/1, semifinali 2/1, finale 3/1. Sessioni alle 12:30 e 19:00 GMT = 13:30 e 20:00 italiane; per ogni giorno l'orario è quello della prima sessione. Risultati solo per l'11 e il 12 dicembre (13 dicembre in corso). Nessun italiano nel tabellone da 128 giocatori (verificato sull'elenco qualificati di Wikipedia). TV: il Mondiale è in esclusiva su DAZN in Italia (Corriere dello Sport, Tuttosport); sessioni fino al 30 dicembre gratis con registrazione, dall'1 gennaio solo abbonati. Nessuna fonte affidabile sui diritti italiani 2027 per Premier League e altri major (in passato su DAZN): tv vuoto. Orari 2027 non ancora pubblicati: time null. Premier League 2027: 10 giocatori, nomi non ancora annunciati (di solito dopo il Mondiale). Coppie della World Cup 2027 non note: italians false. Non inclusi: Mondiale 2027/28 (dicembre 2027, date non ufficiali), tornei European Tour e Players Championship, North American Premier League. Aggiornamento 23/12/2026: risultati delle sessioni 13-22 dicembre (partite principali) da PDC, Sky Sports e tabellone Wikipedia; programma del 23/12 confermato.",
+  "generatedAt": "2026-12-26T09:00:00+01:00",
+  "notes": "Fonti: Wikipedia (programma per sessione del Mondiale 2026/27, risultati) e Flashscore per le date dei turni; calendario 2027 da Sky Sports (articolo 'Darts 2027 schedule and dates') e PDC (25/09/2026). Mondiale 2026/27: primo turno 11–19 dicembre (non 11, 14, 15, 18), secondo turno 20–23, pausa 24–26, terzo turno 27–29, quarto turno 29–30, quarti 1/1, semifinali 2/1, finale 3/1. Sessioni alle 12:30 e 19:00 GMT = 13:30 e 20:00 italiane; per ogni giorno l'orario è quello della prima sessione. Risultati solo per l'11 e il 12 dicembre (13 dicembre in corso). Nessun italiano nel tabellone da 128 giocatori (verificato sull'elenco qualificati di Wikipedia). TV: il Mondiale è in esclusiva su DAZN in Italia (Corriere dello Sport, Tuttosport); sessioni fino al 30 dicembre gratis con registrazione, dall'1 gennaio solo abbonati. Nessuna fonte affidabile sui diritti italiani 2027 per Premier League e altri major (in passato su DAZN): tv vuoto. Orari 2027 non ancora pubblicati: time null. Premier League 2027: 10 giocatori, nomi non ancora annunciati (di solito dopo il Mondiale). Coppie della World Cup 2027 non note: italians false. Non inclusi: Mondiale 2027/28 (dicembre 2027, date non ufficiali), tornei European Tour e Players Championship, North American Premier League. Aggiornamento 23/12/2026: risultati delle sessioni 13-22 dicembre (partite principali) da PDC, Sky Sports e tabellone Wikipedia; programma del 23/12 confermato. Aggiornamento 26/12/2026: ordine di gioco del 29/12 (Wikipedia); nessuna sessione giocata dal 24 al 26 dicembre (pausa natalizia). Calendario 2027 riverificato su Sky Sports, invariato. Date del Mondiale 2027/28 ancora non annunciate (Sky Sports: 'December TBC'); diritti TV italiani 2027 di Premier League e major ancora non comunicati.",
   "newCompetitions": [],
   "events": [
     {
@@ -629,6 +629,10 @@
         {
           "label": "Flashscore – Mondiali PDC 2027, programma",
           "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-2027-schedule-results-and-where-to-watch/hr1VmLzo/"
+        },
+        {
+          "label": "Sky Sports – programma del Mondiale",
+          "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
         }
       ],
       "result": null
@@ -655,7 +659,7 @@
           "free": false
         }
       ],
-      "description": "Pomeriggio (13:30) con le ultime partite del terzo turno, in serata (20:00) iniziano gli ottavi di finale (quarto turno). Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
+      "description": "Alle 13:30 le ultime partite del terzo turno (al meglio dei 7 set): Crabtree–Leung, Hopp–Chisnall e Bunting–Van Barneveld; alle 20:00 Van Gerwen–Joyce, poi i primi due ottavi di finale (quarto turno), con giocatori da definire. Diretta gratuita su DAZN (con registrazione) fino al 30 dicembre.",
       "sources": [
         {
           "label": "Wikipedia – 2027 PDC World Darts Championship",

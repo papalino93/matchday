@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T21:00:00+01:00",
-  "notes": "Orari in ora italiana; per Yanqing e Chongqing convertiti dall'ora locale (UTC+8), per Sigulda dal programma provvisorio in ora locale lettone (UTC+2, -1h). Combinata nordica: 'time' = inizio del primo segmento, l'orario del fondo è in descrizione. Lacune: orari non ancora pubblicati per Engelberg (salto), Ljubno, Klingenthal, Cortina bob/skeleton (solo date 18-20/12, nessun dettaglio per specialità), Europei speed skating di Heerenveen e Assoluti di figura di Rho; Stavanger con solo orario indicativo d'inizio giornata. Canali TV verificati solo per le gare di questo weekend (OA Sport); per biathlon da gennaio sono indicati i titolari dei diritti della stagione (Eurosport via Discovery+/HBO Max/DAZN) secondo OA Sport, senza palinsesto specifico; per Tour de Ski, 4 trampolini, combinata, slittino, bob dopo il 13/12 i palinsesti italiani non sono ancora pubblicati (tv vuoto). Risultati del 12/12 inseriti solo per la Finale Grand Prix (verificati su ISU); gli altri risultati di oggi non sono stati verificati. Presenza italiana per salto, slittino e speed skating assunta dalla partecipazione regolare della squadra in Coppa, non verificata gara per gara. Short track: nessuna gara internazionale nel periodo (Europei a Dresda 15-17/1) e Assoluti 2026/27 non trovati. Biathlon: le date IBU per Pokljuka sono 2-3/1 (il sito dell'organizzatore cita anche l'1/1).",
+  "generatedAt": "2026-12-26T09:00:00+01:00",
+  "notes": "Orari in ora italiana; per Yanqing e Chongqing convertiti dall'ora locale (UTC+8), per Sigulda dal programma provvisorio in ora locale lettone (UTC+2, -1h). Combinata nordica: 'time' = inizio del primo segmento, l'orario del fondo è in descrizione. Lacune: orari non ancora pubblicati per Engelberg (salto), Ljubno, Klingenthal, Cortina bob/skeleton (solo date 18-20/12, nessun dettaglio per specialità), Europei speed skating di Heerenveen e Assoluti di figura di Rho; Stavanger con solo orario indicativo d'inizio giornata. Canali TV verificati solo per le gare di questo weekend (OA Sport); per biathlon da gennaio sono indicati i titolari dei diritti della stagione (Eurosport via Discovery+/HBO Max/DAZN) secondo OA Sport, senza palinsesto specifico; per Tour de Ski, 4 trampolini, combinata, slittino, bob dopo il 13/12 i palinsesti italiani non sono ancora pubblicati (tv vuoto). Risultati del 12/12 inseriti solo per la Finale Grand Prix (verificati su ISU); gli altri risultati di oggi non sono stati verificati. Presenza italiana per salto, slittino e speed skating assunta dalla partecipazione regolare della squadra in Coppa, non verificata gara per gara. Short track: nessuna gara internazionale nel periodo (Europei a Dresda 15-17/1) e Assoluti 2026/27 non trovati. Biathlon: le date IBU per Pokljuka sono 2-3/1 (il sito dell'organizzatore cita anche l'1/1). Aggiornamento 26/12/2026: nessun evento del 24-25/12 da completare. Orari della Tournée a Oberstdorf (28-29/12) confermati (qualificazioni e gare come da programma dell'organizzatore); canali TV italiani della Tournée non ancora annunciati (tv vuota). Azzurre convocate per Oberstdorf: Malsiner, Zanitzer, Ambrosi (OA Sport); convocati maschili non pubblicati. Orari biathlon di Pokljuka e Ruhpolding verificati sul datacenter IBU. Il 30/12 c'è l'esibizione Biathlon auf Schalke (World Team Challenge), non inserita perché fuori Coppa del Mondo.",
   "newCompetitions": [
     {
       "id": "cdm-salto",
@@ -1659,12 +1659,16 @@
       "away": null,
       "phase": "Torneo dei 4 trampolini – Oberstdorf",
       "venue": "Schattenbergschanze, Oberstdorf (Germania)",
-      "athletes": [],
+      "athletes": [
+        "Jessica Malsiner",
+        "Martina Zanitzer",
+        "Martina Ambrosi"
+      ],
       "italians": true,
       "italyNational": false,
       "tier": 2,
       "tv": [],
-      "description": "Storica prima edizione del Torneo dei 4 trampolini femminile, con gare nei giorni di qualificazione maschile: qualificazione alle 13:30, gara alle 15:15; alle 17:45 la qualificazione maschile per la gara del 29.",
+      "description": "Storica prima edizione del Torneo dei 4 trampolini femminile, con gare nei giorni di qualificazione maschile: qualificazione alle 13:30, gara alle 15:15; alle 17:45 la qualificazione maschile per la gara del 29. Per l'Italia convocate Jessica Malsiner, Martina Zanitzer e Martina Ambrosi.",
       "sources": [
         {
           "label": "Vierschanzentournee – Oberstdorf",
@@ -1677,6 +1681,10 @@
         {
           "label": "OA Sport – gli sport invernali delle feste",
           "url": "https://www.oasport.it/2026/12/quali-sport-invernali-seguire-durante-le-festivita-natalizie-sci-alpino-protagonista-una-kermesse-di-biathlon-ma-niente-tour-de-ski/"
+        },
+        {
+          "label": "OA Sport – le convocate dell'Italia per la Tournée",
+          "url": "https://www.oasport.it/2026/12/salto-con-gli-sci-le-convocate-dellitalia-per-tournee-dei-quattro-trampolini/"
         }
       ],
       "result": null
@@ -1696,7 +1704,7 @@
       "italyNational": false,
       "tier": 2,
       "tv": [],
-      "description": "Apertura della 75ª Tournée maschile; qualificazione il 28 dicembre alle 17:45.",
+      "description": "Apertura della 75ª Tournée maschile: serie di prova alle 15:00, gara alle 16:30; qualificazione il 28 dicembre alle 17:45.",
       "sources": [
         {
           "label": "Vierschanzentournee – Oberstdorf",

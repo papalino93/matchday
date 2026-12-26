@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-12T21:00:00+01:00",
- "notes": "Periodo 11/01/2027-12/12/2027. Fonti consultate il 12/12/2026. Orari in ora italiana: Mondiali di atletica dal timetable ufficiale World Athletics (ora locale Pechino −6 h); Mondiali ciclocross dal programma ufficiale Ostenda 2027 (stesso fuso). Tutti gli altri eventi senza orario (time null, timeTbd true). TV: nessun canale italiano verificato per il 2027, tv sempre vuoto. Giro d'Italia: tutte le 21 tappe (LaPresse + Sky). Tour de France: elenco tappe da Hedgehog Cycling, coerente con BikeRadar/AP; incluse solo partenza, crono, arrivi in salita/tappe chiave e Parigi; il primo giorno di riposo (trasferimento, probabile 5 luglio) non è esplicitato dalla fonte. Vuelta: solo partenza (4/9 Santiago de Compostela) e arrivo (26/9 Madrid); il percorso completo sarà presentato il 14/01/2027. Tirreno-Adriatico e Il Lombardia: percorsi 2027 non ancora noti (venue null). Classiche femminili: inserite Strade Bianche, Sanremo, Fiandre e Liegi (stessa data degli uomini secondo Cyclingnews); esclusa la Parigi-Roubaix Femmes perché la data (11/4 per Cyclingnews) potrebbe essere il sabato precedente. Mondiali di ciclismo Alta Savoia (24/8-5/9): date per giorno ricavate dal PDF ufficiale UCI del 20/07/2026 (crono élite 1/9, staffetta mista 2/9); Mondiali pista élite 26-30/8 a Saint-Quentin-en-Yvelines. Europei su pista 2027: non trovati (lacuna). Diamond League: 15 tappe dal calendario ufficiale; la Finale non è etichettata esplicitamente, ma Zurigo (25-26/8) è l'unica tappa su due giorni e il regolamento prevede 14 tappe + Finale di due giorni: indicata come Finale per deduzione. 'italians' true solo per il Golden Gala (presenza azzurra nelle altre tappe non verificabile). Mondiali indoor di atletica: non previsti nel 2027; Europei indoor Valencia 4-7/3 (programma per sessione, senza orari). Maratone: Tokyo, Boston, Londra (su due giorni 24-25/4, giornata élite non indicata: dateApprox), Berlino, Chicago dai siti ufficiali; New York e Sydney 2027 non verificate (lacuna). Mondiali di nuoto Budapest 26/6-18/7: World Aquatics ha pubblicato solo le finestre per disciplina, non il programma giornaliero delle finali; inseriti inizio/fine di ogni disciplina. Europei di nuoto in vasca lunga non previsti nel 2027 (prossimi 2028); Europei in vasca corta 2027 non trovati. Inseriti Europei di acque libere ad Alghero (19-22/5). Settecolli 16-19/6 dal sito Federnuoto. Champions League pallanuoto: Final Four 2027 senza data/sede annunciate (lacuna); sorteggio dei quarti il 18/12/2026. Nota: il budget di ricerche web si è esaurito durante la raccolta; le ultime verifiche sono state fatte solo su siti ufficiali e Wikipedia.",
+ "generatedAt": "2026-12-26T05:30:00+01:00",
+ "notes": "Periodo 17/01/2027-26/12/2027 (dal 26/12/2026 l'agenda fino a metà gennaio è in altri-sport.json). Fonti consultate il 12/12/2026, rinnovo del 26/12/2026. Orari in ora italiana: Mondiali di atletica dal timetable ufficiale World Athletics (ora locale Pechino −6 h); Mondiali ciclocross dal programma ufficiale Ostenda 2027 (stesso fuso); tappe di Coppa del Mondo di gennaio (Benidorm, Hamme, Hoogerheide) dai programmi ufficiali UCI, élite donne 13:40 e uomini 15:10. Tutti gli altri eventi senza orario (time null, timeTbd true). TV: nessun canale italiano verificato per il 2027, tv sempre vuoto. Giro d'Italia: tutte le 21 tappe (LaPresse + Sky). Tour de France: elenco tappe da Hedgehog Cycling, coerente con BikeRadar/AP; incluse solo partenza, crono, arrivi in salita/tappe chiave e Parigi; il primo giorno di riposo (trasferimento, probabile 5 luglio) non è esplicitato dalla fonte. Vuelta: solo partenza (4/9 Santiago de Compostela) e arrivo (26/9 Madrid); il percorso completo sarà presentato il 14/01/2027. Tirreno-Adriatico e Il Lombardia: percorsi 2027 non ancora noti (venue null). Classiche femminili: inserite Strade Bianche, Sanremo, Fiandre e Liegi (stessa data degli uomini secondo Cyclingnews); Parigi-Roubaix Femmes inserita l'11/4 con dateApprox (potrebbe essere il sabato precedente). Mondiali di ciclismo Alta Savoia (24/8-5/9): date per giorno ricavate dal PDF ufficiale UCI del 20/07/2026 (crono élite 1/9, staffetta mista 2/9); Mondiali pista élite 26-30/8 a Saint-Quentin-en-Yvelines. Diamond League: 15 tappe dal comunicato ufficiale World Athletics del 13/10/2026, che conferma la Finale di due giorni a Zurigo (25-26/8). 'italians' true solo per il Golden Gala (presenza azzurra nelle altre tappe non verificabile). Mondiali indoor di atletica: non previsti nel 2027; Europei indoor Valencia 4-7/3 (programma per sessione, senza orari). Maratone: Tokyo, Boston, Londra (su due giorni 24-25/4, giornata élite non indicata: dateApprox), Berlino, Chicago dai siti ufficiali; Sydney 2027 non verificata (lacuna). Mondiali di nuoto Budapest 26/6-18/7: World Aquatics ha pubblicato solo le finestre per disciplina, non il programma giornaliero delle finali; inseriti inizio/fine di ogni disciplina. Europei di nuoto in vasca lunga non previsti nel 2027 (prossimi 2028); Inseriti Europei di acque libere ad Alghero (19-22/5). Settecolli 16-19/6 dal sito Federnuoto. Champions League pallanuoto: Final Four 2027 senza data/sede annunciate (lacuna); sorteggio dei quarti il 18/12/2026. Nota: il budget di ricerche web si è esaurito durante la raccolta; le ultime verifiche sono state fatte solo su siti ufficiali e Wikipedia. Rinnovo 26/12/2026: aggiunte dal calendario UCI WorldTour 2027 (Cyclingnews/Wikipedia) Tour Down Under (tappe da Domestique), UAE Tour, Omloop, Parigi-Nizza, Trofeo Binda, E3, Gand-Wevelgem, Roubaix Femmes (giorno esatto da confermare: dateApprox), Amstel, Freccia Vallone, Tour de Suisse, San Sebastián, Québec e Montréal; Europei su pista Berlino 10-14/2 (UEC); Europei di corsa su strada Belgrado 17-18/4; Europei a squadre di atletica a Istanbul 25-27/6 (Giochi Europei); Maratona di New York 7/11 (dateApprox). Lacune: percorsi 2027 di UAE Tour e Parigi-Nizza non presentati; Vuelta 2027 presentata il 14/01/2027; calendario Coppa del Mondo ciclocross 2027-28 e sede degli Europei di ciclocross 2027 non ancora pubblicati; Europei di nuoto in vasca corta 2027 (Basilea, 7-12/12) in dubbio per problemi di finanziamento, non inseriti; programma giornaliero delle finali dei Mondiali di Budapest non pubblicato. Europei su strada 2027 (Danimarca) sono in y-grandi-momenti.json; Mondiali di pallanuoto presenti anche in y-squadre.json.",
  "newCompetitions": [
   {
    "id": "grandi-giri-donne",
@@ -49,7 +49,7 @@
    "italyNational": false,
    "tier": null,
    "tv": [],
-   "description": "Prova di Coppa del Mondo di ciclocross, gare élite maschili e femminili.",
+   "description": "Decima prova di Coppa del Mondo, unica tappa spagnola. Élite donne alle 13:40, élite uomini alle 15:10 (ora italiana).",
    "sources": [
     {
      "label": "UCI Cyclo-cross World Cup – calendario 2026-27",
@@ -65,7 +65,6 @@
     }
    ],
    "result": null,
-   "timeTbd": true,
    "endTime": "16:10",
    "endNote": "Élite uomini alle 15:10 + 60' da regolamento UCI (in Coppa 2025-26 sono durate tra 56' e 63')"
   },
@@ -84,7 +83,7 @@
    "italyNational": false,
    "tier": null,
    "tv": [],
-   "description": "Prova di Coppa del Mondo di ciclocross, gare élite maschili e femminili.",
+   "description": "Undicesima e penultima prova di Coppa del Mondo. Élite donne alle 13:40, élite uomini alle 15:10 (ora italiana).",
    "sources": [
     {
      "label": "UCI Cyclo-cross World Cup – calendario 2026-27",
@@ -100,7 +99,6 @@
     }
    ],
    "result": null,
-   "timeTbd": true,
    "endTime": "16:10",
    "endNote": "Élite uomini alle 15:10 + 60' da regolamento UCI (in Coppa 2025-26 sono durate tra 56' e 63')"
   },
@@ -135,7 +133,6 @@
     }
    ],
    "result": null,
-   "timeTbd": true,
    "endTime": "16:10",
    "endNote": "Élite uomini alle 15:10 + 60' da regolamento UCI (in Coppa 2025-26 sono durate tra 56' e 63')"
   },
@@ -2523,7 +2520,7 @@
    "competitionId": "diamond-league",
    "date": "2027-08-25",
    "time": null,
-   "title": "Diamond League: Zurigo – Weltklasse (Finale, 25-26 agosto)",
+   "title": "Diamond League: Finale di Zurigo – prima giornata",
    "home": null,
    "away": null,
    "phase": "Zurigo",
@@ -2533,15 +2530,11 @@
    "italyNational": false,
    "tier": 2,
    "tv": [],
-   "description": "Weltklasse Zürich, ultimo appuntamento in calendario e unico su due giorni (25-26 agosto), formato previsto per la Finale in cui si assegnano i Diamond Trophy.",
+   "description": "La Finale della Diamond League 2027 si disputa in due giornate (25-26 agosto) al Weltklasse di Zurigo: in palio i Diamond Trophy di specialità, a due settimane dai Mondiali di Pechino.",
    "sources": [
     {
-     "label": "Diamond League – calendario 2027",
-     "url": "https://www.diamondleague.com/calendar/"
-    },
-    {
-     "label": "Diamond League – regolamento e Finale",
-     "url": "https://www.diamondleague.com/rules-format/"
+     "label": "World Athletics – calendario Diamond League 2027",
+     "url": "https://worldathletics.org/news/press-releases/wanda-diamond-league-2027-calendar"
     },
     {
      "label": "Weltklasse Zürich",
@@ -3931,6 +3924,725 @@
    "result": null,
    "endTime": "13:55",
    "endNote": "45' da regolamento UCI (Hulst 2026: 43')"
+  },
+  {
+   "sportId": "atletica",
+   "competitionId": "diamond-league",
+   "date": "2027-08-26",
+   "time": null,
+   "title": "Diamond League: Finale di Zurigo – seconda giornata",
+   "home": null,
+   "away": null,
+   "phase": "Zurigo",
+   "venue": "Zurigo (Svizzera)",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": 2,
+   "tv": [],
+   "description": "Seconda e ultima giornata della Finale della Diamond League a Zurigo: si chiude la stagione dei meeting prima dei Mondiali di Pechino.",
+   "sources": [
+    {
+     "label": "World Athletics – calendario Diamond League 2027",
+     "url": "https://worldathletics.org/news/press-releases/wanda-diamond-league-2027-calendar"
+    },
+    {
+     "label": "Weltklasse Zürich",
+     "url": "https://zurich.diamondleague.com/"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "ciclismo",
+   "competitionId": "world-tour",
+   "date": "2027-01-19",
+   "time": null,
+   "title": "Tour Down Under, 1ª tappa: Henley Beach – Gumeracha",
+   "home": null,
+   "away": null,
+   "phase": "1ª tappa",
+   "venue": "Australia Meridionale",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Si apre la stagione WorldTour 2027 in Australia: sei tappe dal 19 al 24 gennaio (874 km). Dal 2027 la corsa femminile (22-24 gennaio) si disputa sulle stesse strade e negli stessi giorni.",
+   "sources": [
+    {
+     "label": "Cyclingnews – calendari WorldTour 2027",
+     "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+    },
+    {
+     "label": "Domestique – tappe Tour Down Under 2027",
+     "url": "https://www.domestiquecycling.com/en/cycling-races/tour-down-under/2027/stages/"
+    },
+    {
+     "label": "Tour Down Under – guida alle tappe 2027",
+     "url": "https://tourdownunder.com.au/blog-articles/your-guide-to-the-2027-santos-tour-down-under-stages"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "ciclismo",
+   "competitionId": "world-tour",
+   "date": "2027-01-24",
+   "time": null,
+   "title": "Tour Down Under, 6ª tappa: Norwood – Stirling",
+   "home": null,
+   "away": null,
+   "phase": "6ª tappa",
+   "venue": "Stirling (Australia Meridionale)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Ultima tappa del Tour Down Under con arrivo a Stirling, il giorno dopo il tappone di Willunga Hill.",
+   "sources": [
+    {
+     "label": "Cyclingnews – calendari WorldTour 2027",
+     "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+    },
+    {
+     "label": "Domestique – tappe Tour Down Under 2027",
+     "url": "https://www.domestiquecycling.com/en/cycling-races/tour-down-under/2027/stages/"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "ciclismo",
+   "competitionId": "world-tour",
+   "date": "2027-02-15",
+   "time": null,
+   "title": "UAE Tour: 1ª tappa",
+   "home": null,
+   "away": null,
+   "phase": "1ª tappa",
+   "venue": "Emirati Arabi Uniti",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Prima corsa a tappe WorldTour in Medio Oriente (15-21 febbraio); percorso 2027 non ancora presentato.",
+   "sources": [
+    {
+     "label": "Cyclingnews – calendari WorldTour 2027",
+     "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+    },
+    {
+     "label": "Wikipedia – UCI World Tour 2027",
+     "url": "https://en.wikipedia.org/wiki/2027_UCI_World_Tour"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "ciclismo",
+   "competitionId": "world-tour",
+   "date": "2027-02-21",
+   "time": null,
+   "title": "UAE Tour: ultima tappa",
+   "home": null,
+   "away": null,
+   "phase": "7ª tappa",
+   "venue": "Emirati Arabi Uniti",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Giornata conclusiva dell'UAE Tour; percorso 2027 non ancora presentato.",
+   "sources": [
+    {
+     "label": "Cyclingnews – calendari WorldTour 2027",
+     "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+    },
+    {
+     "label": "Wikipedia – UCI World Tour 2027",
+     "url": "https://en.wikipedia.org/wiki/2027_UCI_World_Tour"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "ciclismo",
+   "competitionId": "world-tour",
+   "date": "2027-02-27",
+   "time": null,
+   "title": "Omloop Nieuwsblad",
+   "home": null,
+   "away": null,
+   "phase": "Belgio",
+   "venue": "Fiandre (Belgio)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Apertura della stagione delle classiche del pavé in Belgio, per uomini e donne nello stesso giorno.",
+   "sources": [
+    {
+     "label": "Cyclingnews – calendari WorldTour 2027",
+     "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+    },
+    {
+     "label": "Wikipedia – UCI World Tour 2027",
+     "url": "https://en.wikipedia.org/wiki/2027_UCI_World_Tour"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "ciclismo",
+   "competitionId": "world-tour",
+   "date": "2027-03-07",
+   "time": null,
+   "title": "Parigi-Nizza: 1ª tappa",
+   "home": null,
+   "away": null,
+   "phase": "1ª tappa",
+   "venue": "Francia",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "La «corsa verso il sole» (7-14 marzo), in contemporanea con la Tirreno-Adriatico; percorso 2027 non ancora presentato.",
+   "sources": [
+    {
+     "label": "Cyclingnews – calendari WorldTour 2027",
+     "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+    },
+    {
+     "label": "Wikipedia – UCI World Tour 2027",
+     "url": "https://en.wikipedia.org/wiki/2027_UCI_World_Tour"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "ciclismo",
+   "competitionId": "world-tour",
+   "date": "2027-03-14",
+   "time": null,
+   "title": "Parigi-Nizza: ultima tappa",
+   "home": null,
+   "away": null,
+   "phase": "8ª tappa",
+   "venue": "Francia",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Ultima tappa della Parigi-Nizza, lo stesso giorno della conclusione della Tirreno-Adriatico.",
+   "sources": [
+    {
+     "label": "Cyclingnews – calendari WorldTour 2027",
+     "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+    },
+    {
+     "label": "Wikipedia – UCI World Tour 2027",
+     "url": "https://en.wikipedia.org/wiki/2027_UCI_World_Tour"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "ciclismo",
+   "competitionId": "world-tour",
+   "date": "2027-03-14",
+   "time": null,
+   "title": "Trofeo Alfredo Binda",
+   "home": null,
+   "away": null,
+   "phase": "Cittiglio",
+   "venue": "Cittiglio (Varese)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "La classica femminile del Varesotto, unica prova italiana del Women's WorldTour a marzo dopo Strade Bianche.",
+   "sources": [
+    {
+     "label": "Cyclingnews – calendari WorldTour 2027",
+     "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "ciclismo",
+   "competitionId": "world-tour",
+   "date": "2027-03-26",
+   "time": null,
+   "title": "E3 Saxo Classic",
+   "home": null,
+   "away": null,
+   "phase": "Harelbeke (Belgio)",
+   "venue": "Harelbeke (Belgio)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Prova generale del Giro delle Fiandre sui muri fiamminghi.",
+   "sources": [
+    {
+     "label": "Cyclingnews – calendari WorldTour 2027",
+     "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+    },
+    {
+     "label": "Wikipedia – UCI World Tour 2027",
+     "url": "https://en.wikipedia.org/wiki/2027_UCI_World_Tour"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "ciclismo",
+   "competitionId": "world-tour",
+   "date": "2027-03-28",
+   "time": null,
+   "title": "Gand-Wevelgem",
+   "home": null,
+   "away": null,
+   "phase": "Wevelgem (Belgio)",
+   "venue": "Da Middelkerke a Wevelgem (Belgio)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "In Flanders Fields: la classica dei Kemmelberg da Middelkerke a Wevelgem; nello stesso giorno la corsa femminile.",
+   "sources": [
+    {
+     "label": "Cyclingnews – calendari WorldTour 2027",
+     "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+    },
+    {
+     "label": "Wikipedia – UCI World Tour 2027",
+     "url": "https://en.wikipedia.org/wiki/2027_UCI_World_Tour"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "ciclismo",
+   "competitionId": "world-tour",
+   "date": "2027-04-11",
+   "time": null,
+   "title": "Parigi-Roubaix Femmes",
+   "home": null,
+   "away": null,
+   "phase": "Roubaix (Francia)",
+   "venue": "Arrivo al velodromo di Roubaix",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "L'Inferno del Nord femminile. Il calendario UCI la indica nel weekend della corsa maschile (11 aprile): il giorno esatto, finora il sabato, non è ancora confermato.",
+   "sources": [
+    {
+     "label": "Cyclingnews – calendari WorldTour 2027",
+     "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+    }
+   ],
+   "result": null,
+   "timeTbd": true,
+   "dateApprox": true
+  },
+  {
+   "sportId": "ciclismo",
+   "competitionId": "world-tour",
+   "date": "2027-04-18",
+   "time": null,
+   "title": "Amstel Gold Race",
+   "home": null,
+   "away": null,
+   "phase": "Limburgo (Paesi Bassi)",
+   "venue": "Limburgo (Paesi Bassi)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Apre il trittico delle Ardenne; nello stesso giorno la Amstel Gold Race femminile.",
+   "sources": [
+    {
+     "label": "Cyclingnews – calendari WorldTour 2027",
+     "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+    },
+    {
+     "label": "Wikipedia – UCI World Tour 2027",
+     "url": "https://en.wikipedia.org/wiki/2027_UCI_World_Tour"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "ciclismo",
+   "competitionId": "world-tour",
+   "date": "2027-04-21",
+   "time": null,
+   "title": "Freccia Vallone",
+   "home": null,
+   "away": null,
+   "phase": "Muro di Huy (Belgio)",
+   "venue": "Huy (Belgio)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "La classica del Muro di Huy, a metà del trittico delle Ardenne; corsa maschile e femminile nello stesso giorno.",
+   "sources": [
+    {
+     "label": "Cyclingnews – calendari WorldTour 2027",
+     "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+    },
+    {
+     "label": "Wikipedia – UCI World Tour 2027",
+     "url": "https://en.wikipedia.org/wiki/2027_UCI_World_Tour"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "ciclismo",
+   "competitionId": "world-tour",
+   "date": "2027-06-16",
+   "time": null,
+   "title": "Tour de Suisse: 1ª tappa",
+   "home": null,
+   "away": null,
+   "phase": "1ª tappa",
+   "venue": "Svizzera",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Il Giro di Svizzera (16-20 giugno), in formato ridotto a cinque giorni, è l'ultima grande corsa a tappe di preparazione al Tour de France; nelle stesse date il Tour de Suisse femminile.",
+   "sources": [
+    {
+     "label": "Cyclingnews – calendari WorldTour 2027",
+     "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+    },
+    {
+     "label": "Wikipedia – UCI World Tour 2027",
+     "url": "https://en.wikipedia.org/wiki/2027_UCI_World_Tour"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "ciclismo",
+   "competitionId": "world-tour",
+   "date": "2027-07-31",
+   "time": null,
+   "title": "Clásica San Sebastián",
+   "home": null,
+   "away": null,
+   "phase": "San Sebastián (Spagna)",
+   "venue": "San Sebastián (Spagna)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Prima classica WorldTour dopo il Tour de France, sulle salite dei Paesi Baschi.",
+   "sources": [
+    {
+     "label": "Cyclingnews – calendari WorldTour 2027",
+     "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+    },
+    {
+     "label": "Wikipedia – UCI World Tour 2027",
+     "url": "https://en.wikipedia.org/wiki/2027_UCI_World_Tour"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "ciclismo",
+   "competitionId": "world-tour",
+   "date": "2027-09-10",
+   "time": null,
+   "title": "Gran Premio del Québec",
+   "home": null,
+   "away": null,
+   "phase": "Québec (Canada)",
+   "venue": "Québec (Canada)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Prima delle due classiche canadesi WorldTour, sul circuito cittadino del Québec.",
+   "sources": [
+    {
+     "label": "Cyclingnews – calendari WorldTour 2027",
+     "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+    },
+    {
+     "label": "Wikipedia – UCI World Tour 2027",
+     "url": "https://en.wikipedia.org/wiki/2027_UCI_World_Tour"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "ciclismo",
+   "competitionId": "world-tour",
+   "date": "2027-09-12",
+   "time": null,
+   "title": "Gran Premio di Montréal",
+   "home": null,
+   "away": null,
+   "phase": "Montréal (Canada)",
+   "venue": "Montréal (Canada)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "La classica del Mont Royal, ultima prova nordamericana del WorldTour.",
+   "sources": [
+    {
+     "label": "Cyclingnews – calendari WorldTour 2027",
+     "url": "https://www.cyclingnews.com/pro-cycling/racing/uci-reveals-2027-worldtour-racing-calendars-with-super-world-championships-in-france-forcing-changes/"
+    },
+    {
+     "label": "Wikipedia – UCI World Tour 2027",
+     "url": "https://en.wikipedia.org/wiki/2027_UCI_World_Tour"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "ciclismo",
+   "competitionId": "europei-ciclismo",
+   "date": "2027-02-10",
+   "time": null,
+   "title": "Europei su pista: prima giornata",
+   "home": null,
+   "away": null,
+   "phase": "Berlino",
+   "venue": "Velodrom, Berlino (Germania)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": null,
+   "tv": [],
+   "description": "Europei élite su pista a Berlino (10-14 febbraio), validi per la qualificazione olimpica a Los Angeles 2028; nel programma entrano anche derny e stayer.",
+   "sources": [
+    {
+     "label": "UEC – Berlino ospiterà gli Europei su pista 2027",
+     "url": "https://uec.ch/fr/actu/372/berlin-accueillera-eurotrack27-elite?lang=en"
+    },
+    {
+     "label": "Tuttobiciweb – Europei su pista a Berlino",
+     "url": "https://www.tuttobiciweb.it/article/2026/06/03/1780481567/cycling-track-european-championships-berlin-velodrome?lang=en"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "ciclismo",
+   "competitionId": "europei-ciclismo",
+   "date": "2027-02-14",
+   "time": null,
+   "title": "Europei su pista: ultima giornata",
+   "home": null,
+   "away": null,
+   "phase": "Berlino",
+   "venue": "Velodrom, Berlino (Germania)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": null,
+   "tv": [],
+   "description": "Ultima giornata degli Europei élite su pista di Berlino.",
+   "sources": [
+    {
+     "label": "UEC – Berlino ospiterà gli Europei su pista 2027",
+     "url": "https://uec.ch/fr/actu/372/berlin-accueillera-eurotrack27-elite?lang=en"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "atletica",
+   "competitionId": "europei-atletica",
+   "date": "2027-04-17",
+   "time": null,
+   "title": "Europei di corsa su strada: prima giornata",
+   "home": null,
+   "away": null,
+   "phase": "Belgrado",
+   "venue": "Belgrado (Serbia)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": 2,
+   "tv": [],
+   "description": "Seconda edizione degli Europei di corsa su strada (17-18 aprile) con titoli su 10 km, mezza maratona e maratona; programma per giornata non ancora pubblicato. Nadia Battocletti li ha indicati tra i suoi obiettivi stagionali.",
+   "sources": [
+    {
+     "label": "Belgrade Marathon – Europei di corsa su strada 2027",
+     "url": "https://bgdmarathon.org/belgrade-proud-host-of-the-european-running-championship-2027/?lang=en"
+    },
+    {
+     "label": "European Athletics – Belgrado ospiterà gli Europei di corsa 2027",
+     "url": "https://www.birmingham26.com/news/belgrade-awarded-2027-european-running-championships"
+    },
+    {
+     "label": "OA Sport – Battocletti: «Europei su strada di aprile»",
+     "url": "https://www.oasport.it/2026/12/nadia-battocletti-correra-il-campaccio-svelate-le-avversarie-per-la-classica-dellepifania/"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "atletica",
+   "competitionId": "europei-atletica",
+   "date": "2027-04-18",
+   "time": null,
+   "title": "Europei di corsa su strada: ultima giornata",
+   "home": null,
+   "away": null,
+   "phase": "Belgrado",
+   "venue": "Belgrado (Serbia)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": 2,
+   "tv": [],
+   "description": "Ultima giornata degli Europei di corsa su strada di Belgrado.",
+   "sources": [
+    {
+     "label": "Belgrade Marathon – Europei di corsa su strada 2027",
+     "url": "https://bgdmarathon.org/belgrade-proud-host-of-the-european-running-championship-2027/?lang=en"
+    },
+    {
+     "label": "European Athletics – Belgrado ospiterà gli Europei di corsa 2027",
+     "url": "https://www.birmingham26.com/news/belgrade-awarded-2027-european-running-championships"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "atletica",
+   "competitionId": "europei-atletica",
+   "date": "2027-06-25",
+   "time": null,
+   "title": "Europei a squadre di atletica: prima giornata",
+   "home": null,
+   "away": null,
+   "phase": "Istanbul",
+   "venue": "Istanbul (Turchia)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": 2,
+   "tv": [],
+   "description": "La Prima divisione degli Europei a squadre (25-27 giugno) si disputa all'interno dei Giochi Europei di Istanbul; l'Italia difende il titolo vinto a Madrid nel 2025.",
+   "sources": [
+    {
+     "label": "Wikipedia – Europei a squadre di atletica 2027",
+     "url": "https://en.wikipedia.org/wiki/2027_European_Athletics_Team_Championships"
+    },
+    {
+     "label": "EOC – Giochi Europei Istanbul 2027",
+     "url": "https://www.eurolympic.org/4th-european-games-istanbul-2027-confirmed-with-26-sports-in-the-programme-on-the-road-to-la28/"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "atletica",
+   "competitionId": "europei-atletica",
+   "date": "2027-06-27",
+   "time": null,
+   "title": "Europei a squadre di atletica: ultima giornata",
+   "home": null,
+   "away": null,
+   "phase": "Istanbul",
+   "venue": "Istanbul (Turchia)",
+   "athletes": [],
+   "italians": true,
+   "italyNational": true,
+   "tier": 2,
+   "tv": [],
+   "description": "Ultima giornata della Prima divisione degli Europei a squadre: si decide la classifica finale per nazioni.",
+   "sources": [
+    {
+     "label": "Wikipedia – Europei a squadre di atletica 2027",
+     "url": "https://en.wikipedia.org/wiki/2027_European_Athletics_Team_Championships"
+    }
+   ],
+   "result": null,
+   "timeTbd": true
+  },
+  {
+   "sportId": "atletica",
+   "competitionId": "maratone-major",
+   "date": "2027-11-07",
+   "time": null,
+   "title": "Maratona di New York",
+   "home": null,
+   "away": null,
+   "phase": "New York",
+   "venue": "New York (Stati Uniti)",
+   "athletes": [],
+   "italians": false,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "La maratona più partecipata del mondo, dai ponti di Staten Island a Central Park; data indicata dal conto alla rovescia ufficiale NYRR, soggetta a conferma.",
+   "sources": [
+    {
+     "label": "Marathon Ballot – NYC Marathon 2027",
+     "url": "https://www.marathonballot.com/news/nyc-marathon-2027"
+    },
+    {
+     "label": "NYRR – TCS New York City Marathon",
+     "url": "https://www.nyrr.org/tcsnycmarathon"
+    }
+   ],
+   "result": null,
+   "timeTbd": true,
+   "dateApprox": true
   }
  ]
 }

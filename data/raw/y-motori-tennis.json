@@ -1,7 +1,14 @@
 {
-  "generatedAt": "2026-12-12T21:00:00+01:00",
-  "notes": "Periodo 11/01/2027-12/12/2027. F1: calendario ufficiale 24 GP (formula1.com) e orari italiani da Sky Sport (articolo del 9/12/2026), verificati a campione sugli orari UTC di formula1.com (Australia, Canada, Monaco, Las Vegas); le sessioni Sprint Qualifying sono nella descrizione dell'evento Sprint. Las Vegas: qualifiche e gara il sabato e la domenica alle 05:00 italiane (venerdì/sabato sera locali). TV F1: tutte le sessioni su Sky Sport F1 e NOW (diritti Sky fino al 2032); TV8 trasmetterà 'alcuni appuntamenti' in chiaro ma il palinsesto 2027 non è pubblicato (nel 2026 in diretta su TV8 c'erano Monza e le Sprint), quindi TV8 non è indicata sui singoli eventi F1. MotoGP: calendario provvisorio di 22 GP (motogp.com 25/9/2026); Sprint al sabato e gara la domenica, orari 2027 non pubblicati; Sky Sport MotoGP e NOW (diritti fino al 2027), TV8 solo una selezione di gare non ancora specificata. Piloti italiani da Wikipedia (line-up 2027). Superbike: calendario provvisorio di 12 round (1/10/2026); Most 4-6 giugno (crash.net; moto.it riporta 2-4 giugno, incoerente con un weekend); Gara 1 al sabato e Gara 2 la domenica, orari non pubblicati; Sky, NOW e TV8 in chiaro (accordo 2026-2027). Tennis: date di inizio da Tennis Majors (4/12/2026) e calendario ATP; date delle finali ricavate dalla durata dei tornei e dalle settimane del calendario ATP (finale femminile Slam al sabato, maschile la domenica); Toronto, Cincinnati, finale femminile di Roma e Coppa Davis hanno data indicativa (dateApprox). Canali TV del tennis 2027 non verificati: 'tv' lasciato vuoto. Lacune: United Cup 2027 (1-10 gennaio circa) conclusa prima del periodo; date e sede delle Billie Jean King Cup Finals 2027 non annunciate; sede della Final 8 di Coppa Davis non ufficiale (fonti discordanti tra Bologna e Torino); calendario Premier Padel 2027 (incluso Italy Major) non reperito, nessun evento padel inserito; WTA Finals e WTA 1000 non combinati esclusi perché fuori ambito richiesto.",
-  "newCompetitions": [],
+  "generatedAt": "2026-12-26T09:00:00+01:00",
+  "notes": "Periodo 11/01/2027-12/12/2027. F1: calendario ufficiale 24 GP (formula1.com) e orari italiani da Sky Sport (articolo del 9/12/2026), verificati a campione sugli orari UTC di formula1.com (Australia, Canada, Monaco, Las Vegas); le sessioni Sprint Qualifying sono nella descrizione dell'evento Sprint. Las Vegas: qualifiche e gara il sabato e la domenica alle 05:00 italiane (venerdì/sabato sera locali). TV F1: tutte le sessioni su Sky Sport F1 e NOW (diritti Sky fino al 2032); TV8 trasmetterà 'alcuni appuntamenti' in chiaro ma il palinsesto 2027 non è pubblicato (nel 2026 in diretta su TV8 c'erano Monza e le Sprint), quindi TV8 non è indicata sui singoli eventi F1. MotoGP: calendario provvisorio di 22 GP (motogp.com 25/9/2026); Sprint al sabato e gara la domenica, orari 2027 non pubblicati; Sky Sport MotoGP e NOW (diritti fino al 2027), TV8 solo una selezione di gare non ancora specificata. Piloti italiani da Wikipedia (line-up 2027). Superbike: calendario provvisorio di 12 round (1/10/2026); Most 4-6 giugno (crash.net; moto.it riporta 2-4 giugno, incoerente con un weekend); Gara 1 al sabato e Gara 2 la domenica, orari non pubblicati; Sky, NOW e TV8 in chiaro (accordo 2026-2027). Tennis: date di inizio da Tennis Majors (4/12/2026) e calendario ATP; date delle finali ricavate dalla durata dei tornei e dalle settimane del calendario ATP (finale femminile Slam al sabato, maschile la domenica); Toronto, Cincinnati, finale femminile di Roma e Coppa Davis hanno data indicativa (dateApprox). Canali TV del tennis 2027 non verificati: 'tv' lasciato vuoto. Lacune: United Cup 2027 (1-10 gennaio circa) conclusa prima del periodo; città della Final 8 di Billie Jean King Cup 2027 non annunciata; impianto della Final 8 di Coppa Davis a Bologna non ufficiale; calendario Premier Padel 2027 (incluso Italy Major) non reperito, nessun evento padel inserito; WTA Finals e WTA 1000 non combinati esclusi perché fuori ambito richiesto. Aggiornamento 26/12/2026 (finestra fino al 26/12/2027): Coppa Davis 2027 confermata a Bologna (Tennis Majors 29/11/2026); aggiunte le date indicative della Final 8 di Billie Jean King Cup negli Stati Uniti (settimana dal 20 settembre 2027, annuncio del 21/12/2026), con nuova competizione bjk-cup. Nessuna modifica ufficiale ai calendari F1 (24 GP fino ad Abu Dhabi 12/12/2027), MotoGP (provvisorio 22 GP) e Superbike (provvisorio) dopo il 12/12/2026; orari MotoGP/Superbike 2027 e TV del tennis 2027 non ancora pubblicati. Dopo il 12/12/2027 non ci sono altri eventi di queste discipline. Non inclusi: WEC/24 Ore di Le Mans (nessuno sportId adatto in matchday), Dakar 2027 (già in altri-sport.json: 9-23 gennaio, Portogallo-Marocco), United Cup e tornei di inizio gennaio (in altri-sport.json).",
+  "newCompetitions": [
+    {
+      "id": "bjk-cup",
+      "name": "Billie Jean King Cup · fase finale",
+      "sportId": "tennis",
+      "tier": 2
+    }
+  ],
   "events": [
     {
       "sportId": "tennis",
@@ -4613,6 +4620,32 @@
       "result": null
     },
     {
+      "sportId": "tennis",
+      "competitionId": "bjk-cup",
+      "date": "2027-09-20",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": true,
+      "title": "Billie Jean King Cup · Final 8 · inizio",
+      "home": null,
+      "away": null,
+      "phase": "Stati Uniti",
+      "venue": "Stati Uniti (città da annunciare)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Fase finale a otto squadre della Billie Jean King Cup, per la prima volta negli Stati Uniti dal 2010 (accordo pluriennale annunciato il 21 dicembre 2026): settimana dal 20 settembre, città da annunciare a inizio 2027. Gli USA sono qualificati di diritto, le altre squadre passano dai qualificatori; la Repubblica Ceca è campione in carica (2026).",
+      "sources": [
+        {
+          "label": "TSN (AP) – BJK Cup Final 8 negli Stati Uniti dal 2027",
+          "url": "https://www.tsn.ca/tennis/article/us-picked-to-host-billie-jean-king-cup-final-eight-under-multi-year-deal-starting-2027/"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "f1",
       "competitionId": "f1-gp",
       "date": "2027-09-25",
@@ -4780,6 +4813,32 @@
         {
           "label": "Moto.it – SBK, il calendario 2027",
           "url": "https://www.moto.it/superbike/sbk-ecco-il-calendario-2027.html"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "bjk-cup",
+      "date": "2027-09-26",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": true,
+      "title": "Billie Jean King Cup · Final 8 · finale",
+      "home": null,
+      "away": null,
+      "phase": "Finale",
+      "venue": "Stati Uniti (città da annunciare)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Giornata conclusiva (data indicativa: domenica della settimana della Final 8) della Billie Jean King Cup negli Stati Uniti; date esatte e città non ancora ufficiali.",
+      "sources": [
+        {
+          "label": "TSN (AP) – BJK Cup Final 8 negli Stati Uniti dal 2027",
+          "url": "https://www.tsn.ca/tennis/article/us-picked-to-host-billie-jean-king-cup-final-eight-under-multi-year-deal-starting-2027/"
         }
       ],
       "result": null
@@ -6239,18 +6298,18 @@
       "title": "Coppa Davis · Final 8",
       "home": null,
       "away": null,
-      "phase": "Italia",
-      "venue": "Italia (sede da confermare)",
+      "phase": "Bologna",
+      "venue": "Bologna",
       "athletes": [],
       "italians": true,
       "italyNational": false,
       "tier": 3,
       "tv": [],
-      "description": "Fase finale a otto squadre in Italia, nella settimana del 22-28 novembre; l'Italia partecipa di diritto come paese ospitante. Sede e date esatte non ancora ufficiali.",
+      "description": "Fase finale a otto squadre a Bologna, nella settimana del 22-28 novembre: ultima delle tre edizioni assegnate all'Italia, che partecipa di diritto come paese ospitante. Bologna è confermata (il Torino indicato in un calendario ATP era un refuso, secondo World Tennis); impianto e date esatte non ancora ufficiali.",
       "sources": [
         {
-          "label": "Wikipedia – 2027 Davis Cup",
-          "url": "https://en.wikipedia.org/wiki/2027_Davis_Cup"
+          "label": "Tennis Majors – Final 8 di Davis a Bologna nel 2027",
+          "url": "https://tennismajors.com/others-news/davis-cup-news/davis-cup-final-8-stays-in-bologna-in-2027-future-undecided-beyond-867980.html"
         },
         {
           "label": "Tennis Majors – Calendari ATP e WTA 2027",

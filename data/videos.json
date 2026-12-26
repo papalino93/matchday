@@ -1089,7 +1089,7 @@
     "channel": "UCI"
    }
   ],
-  "2027-01-17--serie-a-atalanta-roma": [
+  "2027-01-15--serie-a-atalanta-roma": [
    {
     "id": "BcGJd0fz4WY",
     "label": "Ultimo precedente · Roma – Atalanta 2-1, settembre 2026",
@@ -1097,7 +1097,7 @@
     "channel": "Serie A"
    }
   ],
-  "2027-01-17--serie-a-cagliari-como": [
+  "2027-01-16--serie-a-cagliari-como": [
    {
     "id": "jx_IzHIRrps",
     "label": "Ultimo precedente · Como – Cagliari 2-0, novembre 2026",
@@ -1113,7 +1113,7 @@
     "channel": "Serie A"
    }
   ],
-  "2027-01-17--serie-a-lazio-bologna": [
+  "2027-01-16--serie-a-lazio-bologna": [
    {
     "id": "YS-YcfQ9RVA",
     "label": "Ultimo precedente · Bologna – Lazio 0-1, agosto 2026",
@@ -1137,7 +1137,7 @@
     "channel": "Serie A"
    }
   ],
-  "2027-01-17--serie-a-napoli-fiorentina": [
+  "2027-01-16--serie-a-napoli-fiorentina": [
    {
     "id": "fa0DH-3sg8U",
     "label": "Ultimo precedente in A · Fiorentina – Napoli 1-1, settembre 2026",
@@ -1145,7 +1145,7 @@
     "channel": "Serie A"
    }
   ],
-  "2027-01-17--serie-a-parma-inter": [
+  "2027-01-15--serie-a-parma-inter": [
    {
     "id": "jEXQ-1kGhWo",
     "label": "Ultimo precedente · Inter – Parma 3-0, ottobre 2026",
@@ -1161,7 +1161,7 @@
     "channel": "Serie A"
    }
   ],
-  "2027-01-17--serie-a-venezia-frosinone": [
+  "2027-01-18--serie-a-venezia-frosinone": [
    {
     "id": "dOWvWWcFvjk",
     "label": "Ultimo precedente · Frosinone – Venezia 3-2, settembre 2026",
@@ -1269,7 +1269,7 @@
     "channel": "FIS Cross Country"
    }
   ],
-  "2027-01-24--serie-a-bologna-atalanta": [
+  "2027-01-22--serie-a-bologna-atalanta": [
    {
     "id": "LYOXkS8JqM0",
     "label": "Ultimo precedente · Atalanta – Bologna 1-0, agosto 2026",
@@ -1285,7 +1285,7 @@
     "channel": "Serie A"
    }
   ],
-  "2027-01-24--serie-a-fiorentina-sassuolo": [
+  "2027-01-23--serie-a-fiorentina-sassuolo": [
    {
     "id": "uwztsWFgOXQ",
     "label": "Ultimo precedente · Sassuolo – Fiorentina 2-4, novembre 2026",
@@ -1309,7 +1309,7 @@
     "channel": "Serie A"
    }
   ],
-  "2027-01-24--serie-a-inter-venezia": [
+  "2027-01-23--serie-a-inter-venezia": [
    {
     "id": "h1kj0vUm9jM",
     "label": "Ultimo precedente · Venezia – Inter 0-2, ottobre 2026",
@@ -1325,7 +1325,7 @@
     "channel": "Serie A"
    }
   ],
-  "2027-01-24--serie-a-lecce-torino": [
+  "2027-01-23--serie-a-lecce-torino": [
    {
     "id": "-COMOZxfY7U",
     "label": "Ultimo precedente · Torino – Lecce 1-1, novembre 2026",
@@ -1333,7 +1333,7 @@
     "channel": "Serie A"
    }
   ],
-  "2027-01-24--serie-a-monza-lazio": [
+  "2027-01-25--serie-a-monza-lazio": [
    {
     "id": "CShAJFhPMvo",
     "label": "Ultimo precedente · Lazio – Monza 3-1, ottobre 2026",
@@ -1341,7 +1341,7 @@
     "channel": "Serie A"
    }
   ],
-  "2027-01-24--serie-a-roma-udinese": [
+  "2027-01-23--serie-a-roma-udinese": [
    {
     "id": "DFHlEsaMURE",
     "label": "Ultimo precedente · Udinese – Roma 2-5, ottobre 2026",

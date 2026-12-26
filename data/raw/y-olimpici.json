@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T21:00:00+01:00",
-  "notes": "Periodo 11/01/2027-12/12/2027, sport olimpici estivi 'minori' (programma LA 2028). Orari mai noti a questa distanza: time null + timeTbd. TV non indicate (nessun accordo 2027 verificato). sportId 'multisport' per cerimonie di Giochi Europei e Universiadi. dateApprox=true dove le date provengono da calendari non ufficiali o provvisori: Mondiali pugilato Astana (aprile), Mondiali/Europei pesistica, Mondiali taekwondo Astana, Mondiali tennistavolo Astana, Mondiali pentathlon Budapest, Mondiali artistica Chengdu (fonti discordi 23/28/29 set-6/7/8 ott), Europei salto ostacoli Waregem, Mondiali slalom La Seu, Europei scherma (date interne ai Giochi Europei). Ryder Cup: si gioca nel 2027 (17-19 settembre, Adare Manor), quindi inclusa. Majors 2027: The Open è a St Andrews (non Carnoustie). LACUNE (dati non trovati o non verificabili, eventi omessi): Mondiali canoa velocità a Szeged (date non pubblicate); Europei canottaggio 2027 (sede non trovata); Europei lotta (5-11 aprile secondo un calendario, sede ignota); Europei tiro a segno 10m Granada (date discordanti) e 25/50m e shotgun (sede/date non confermate); Finale CdM arco (sede da annunciare); CdM pentathlon (Cairo, Kaunas, Pazardzhik, West Hollywood, senza date); skateboard (calendario WST 2027 non pubblicato); Europei di baseball a Regensburg (date non trovate), softball, flag football (Italia argento mondiale 2026, nessun evento 2027 trovato), lacrosse (Mondiali maschili 2027 in Giappone senza date), squash (presente ai Giochi Europei; Mondiali 2027 non trovati); Europei badminton/tennistavolo/taekwondo/pugilato 2027 non trovati (taekwondo, pugilato - qualificazione continentale - e altri si disputano ai Giochi Europei); Piazza di Siena 2027 e Finali di Coppa del Mondo FEI a Göteborg (date non trovate); Coppa del Mondo e Grand Slam judo oltre Parigi (date IJF non ufficiali); Giochi Panamericani Lima 2027 (non inclusi, nessun azzurro). Budget di ricerche web esaurito prima di completare baseball/softball, flag football, lacrosse, squash, skateboard: da integrare.",
+  "generatedAt": "2026-12-26T09:00:00+01:00",
+  "notes": "Periodo 11/01/2027-12/12/2027, sport olimpici estivi 'minori' (programma LA 2028). Orari mai noti a questa distanza: time null + timeTbd. TV non indicate (nessun accordo 2027 verificato). sportId 'multisport' per cerimonie di Giochi Europei e Universiadi. dateApprox=true dove le date provengono da calendari non ufficiali o provvisori: Mondiali pugilato Astana (aprile), Mondiali/Europei pesistica, Mondiali taekwondo Astana, Mondiali tennistavolo Astana, Mondiali pentathlon Budapest, Mondiali artistica Chengdu (fonti discordi 23/28/29 set-6/7/8 ott), Europei salto ostacoli Waregem, Mondiali slalom La Seu, Ryder Cup: si gioca nel 2027 (17-19 settembre, Adare Manor), quindi inclusa. Majors 2027: The Open è a St Andrews (non Carnoustie). LACUNE (dati non trovati o non verificabili, eventi omessi): Mondiali canoa velocità a Szeged (date non pubblicate); Europei lotta (5-11 aprile secondo un calendario, sede ignota); Europei tiro a segno 25/50m e shotgun (sede/date non confermate); CdM pentathlon (Cairo, Kaunas, Pazardzhik, West Hollywood, senza date); skateboard (calendario WST 2027 non pubblicato); Europei di baseball a Regensburg (date non trovate), softball, flag football (Italia argento mondiale 2026, nessun evento 2027 trovato), lacrosse (Mondiali maschili 2027 in Giappone senza date), squash (presente ai Giochi Europei; Mondiali 2027 non trovati); Europei badminton/tennistavolo/taekwondo/pugilato 2027 non trovati (taekwondo, pugilato - qualificazione continentale - e altri si disputano ai Giochi Europei); Piazza di Siena 2027 e Finali di Coppa del Mondo FEI a Göteborg (date non trovate); Giochi Panamericani Lima 2027 (non inclusi, nessun azzurro). Budget di ricerche web esaurito prima di completare baseball/softball, flag football, lacrosse, squash, skateboard: da integrare. AGGIORNAMENTO 26/12/2026: la FIE (dicembre 2026) ha spostato fuori dall'UE diverse gare per consentire la presenza dei russi: CdM fioretto M Parigi → Tbilisi; CdM spada M Heidenheim → Rio de Janeiro (doppia); CdM sciabola Padova → Tbilisi (doppia); GP fioretto Torino → Il Cairo; GP spada Budapest → sede da definire; CdM sciabola Panagyurishte/Budapest → Xi'an (doppia). L'Italia non ha più tappe senior di scherma in casa nel 2027. Aggiunte da calendari ufficiali: CdM sciabola Tashkent e spada Astana (FIE), tutti i Grand Slam/Grand Prix IJF 2027 e l'European Open di Roma, 7 tappe World Climbing Series mancanti, Finale CdM ISSF Daegu ed Europei 10m Granada, Finale CdM arco (sede da definire), Europei canottaggio Bled e CdM III Račice, CdM canoa slalom Praga e Augusta, nuovo Triathlon World Tour (Mondiali élite ora gara secca T50 ad Amburgo 11-12/9; tappe italiane Roma con Mondiali staffetta mista, Cesenatico, Porto Cervo, Forte Village; Finals in Qatar). Lacune residue: CdM canoa slalom di Lee Valley e Pau (date discordanti tra ICF e Paddle UK) e Montgomery; CdM canoa velocità; sedi CdM canottaggio I e II; calendario Premier Padel 2027 (sito FIP non accessibile; il Major di Roma è in y-lacune.json); date Mondiali artistica Chengdu ancora discordanti; Mondiali pugilato Astana date non ufficiali (AllSportDB 12-25/4). Nessun evento di questo file nei giorni 26-29/12/2026.",
   "newCompetitions": [
     {
       "id": "giochi-europei-2027",
@@ -73,6 +73,24 @@
       "name": "Coppa del Mondo di arrampicata",
       "sportId": "arrampicata",
       "tier": 1
+    },
+    {
+      "id": "triathlon-world-tour",
+      "name": "Triathlon World Tour",
+      "sportId": "triathlon",
+      "tier": 1
+    },
+    {
+      "id": "cdm-canottaggio",
+      "name": "Coppa del Mondo di canottaggio",
+      "sportId": "canottaggio",
+      "tier": 1
+    },
+    {
+      "id": "cdm-canoa-slalom",
+      "name": "Coppa del Mondo di canoa slalom",
+      "sportId": "canoa",
+      "tier": 1
     }
   ],
   "events": [
@@ -85,18 +103,22 @@
       "title": "Coppa del Mondo di fioretto maschile",
       "home": null,
       "away": null,
-      "phase": "Parigi",
-      "venue": "Parigi (Francia)",
+      "phase": "Tbilisi",
+      "venue": "Tbilisi (Georgia)",
       "athletes": [],
       "italians": true,
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Tappa di Coppa del Mondo di fioretto maschile dal 15 al 17 gennaio, prima prova del 2027 per l'arma.",
+      "description": "Tappa di Coppa del Mondo di fioretto maschile dal 15 al 17 gennaio, prima prova del 2027 per l'arma: la FIE l'ha spostata da Parigi a Tbilisi (date invariate), insieme ad altre gare tolte ai Paesi UE.",
       "sources": [
         {
-          "label": "OA Sport – calendario scherma 2026-27",
-          "url": "https://www.oasport.it/2026/09/scherma-inizio-di-stagione-2026-27-anticipato-mondiali-in-uzbekistan-due-tappa-in-italia-tra-gp-e-coppa-del-mondo-tutte-le-date/"
+          "label": "FIE – Tbilisi World Cup 2027 (fioretto maschile)",
+          "url": "https://fie.org/tournaments/2027/140"
+        },
+        {
+          "label": "OA Sport – tappe di scherma spostate fuori dall'UE (22/12/2026)",
+          "url": "https://www.oasport.it/2026/12/la-scherma-aggira-lo-stop-della-ue-ai-russi-tappe-di-coppa-del-mondo-fuori-dalleuropa-litalia-ci-rimette/"
         }
       ],
       "result": null
@@ -214,6 +236,31 @@
     {
       "sportId": "scherma",
       "competitionId": "cdm-scherma",
+      "date": "2027-01-28",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di sciabola maschile e femminile",
+      "home": null,
+      "away": null,
+      "phase": "Tashkent",
+      "venue": "Tashkent (Uzbekistan)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Doppia Coppa del Mondo di sciabola dal 28 al 31 gennaio: individuale maschile 28-30, femminile 29-30, gare a squadre domenica 31.",
+      "sources": [
+        {
+          "label": "FIE – Tashkent World Cup 2027 (sciabola)",
+          "url": "https://fie.org/tournaments/2027/173"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "scherma",
+      "competitionId": "cdm-scherma",
       "date": "2027-01-29",
       "time": null,
       "timeTbd": true,
@@ -257,6 +304,10 @@
         {
           "label": "Idman.biz – calendario judo 2027",
           "url": "https://www.idman.biz/en/news/judo/141284"
+        },
+        {
+          "label": "IJF – Paris Grand Slam 2027",
+          "url": "https://ijf.org/events/gs_fra2027"
         }
       ],
       "result": null
@@ -267,21 +318,25 @@
       "date": "2027-02-18",
       "time": null,
       "timeTbd": true,
-      "title": "Coppa del Mondo di spada maschile",
+      "title": "Coppa del Mondo di spada maschile e femminile",
       "home": null,
       "away": null,
-      "phase": "Heidenheim",
-      "venue": "Heidenheim (Germania)",
+      "phase": "Rio de Janeiro",
+      "venue": "Rio de Janeiro (Brasile)",
       "athletes": [],
       "italians": true,
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Tappa di Coppa del Mondo di spada maschile dal 18 al 20 febbraio.",
+      "description": "Doppia Coppa del Mondo di spada (maschile e femminile) dal 18 al 21 febbraio a Rio de Janeiro: la tappa maschile, prevista a Heidenheim, è stata spostata dalla FIE fuori dall'UE e unita alla femminile.",
       "sources": [
         {
-          "label": "OA Sport – calendario scherma 2026-27",
-          "url": "https://www.oasport.it/2026/09/scherma-inizio-di-stagione-2026-27-anticipato-mondiali-in-uzbekistan-due-tappa-in-italia-tra-gp-e-coppa-del-mondo-tutte-le-date/"
+          "label": "FIE – Rio de Janeiro World Cup 2027 (spada)",
+          "url": "https://fie.org/tournaments/2027/154"
+        },
+        {
+          "label": "Sportcal – FIE moves European events outside EU",
+          "url": "https://www.sportcal.com/news/fie-moves-european-events-outside-eu-over-russian-athlete-rules/"
         }
       ],
       "result": null
@@ -289,24 +344,57 @@
     {
       "sportId": "scherma",
       "competitionId": "cdm-scherma",
-      "date": "2027-02-19",
+      "date": "2027-02-18",
       "time": null,
       "timeTbd": true,
-      "title": "Coppa del Mondo di sciabola maschile",
+      "title": "Coppa del Mondo di sciabola maschile e femminile",
       "home": null,
       "away": null,
-      "phase": "Padova",
-      "venue": "Padova",
+      "phase": "Tbilisi",
+      "venue": "Tbilisi (Georgia)",
       "athletes": [],
       "italians": true,
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Tappa italiana di Coppa del Mondo di sciabola maschile dal 19 al 21 febbraio, una delle due prove internazionali ospitate in Italia nella stagione.",
+      "description": "Doppia Coppa del Mondo di sciabola (18-21 febbraio): doveva essere il Trofeo Luxardo di Padova, ma la FIE l'ha spostata a Tbilisi per consentire la partecipazione degli atleti russi, esclusi dai Paesi UE. L'Italia perde così una delle sue tappe di casa.",
       "sources": [
         {
-          "label": "OA Sport – calendario scherma 2026-27",
-          "url": "https://www.oasport.it/2026/09/scherma-inizio-di-stagione-2026-27-anticipato-mondiali-in-uzbekistan-due-tappa-in-italia-tra-gp-e-coppa-del-mondo-tutte-le-date/"
+          "label": "FIE – Tbilisi World Cup 2027 (sciabola)",
+          "url": "https://fie.org/tournaments/2027/153"
+        },
+        {
+          "label": "OA Sport – tappe di scherma spostate fuori dall'UE (22/12/2026)",
+          "url": "https://www.oasport.it/2026/12/la-scherma-aggira-lo-stop-della-ue-ai-russi-tappe-di-coppa-del-mondo-fuori-dalleuropa-litalia-ci-rimette/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "judo",
+      "competitionId": "ijf-world-tour",
+      "date": "2027-02-19",
+      "time": null,
+      "timeTbd": true,
+      "title": "Grand Slam di Baku",
+      "home": null,
+      "away": null,
+      "phase": "Baku",
+      "venue": "Baku (Azerbaigian)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Grand Slam del circuito IJF dal 19 al 21 febbraio, con punti per la classifica mondiale IJF.",
+      "sources": [
+        {
+          "label": "IJF – Baku Grand Slam 2027",
+          "url": "https://ijf.org/events/gs_aze2027"
+        },
+        {
+          "label": "IJF – calendario 2027",
+          "url": "https://ijf.org/events?year=2027"
         }
       ],
       "result": null
@@ -320,18 +408,76 @@
       "title": "Grand Prix di fioretto",
       "home": null,
       "away": null,
-      "phase": "Torino",
-      "venue": "Torino",
+      "phase": "Il Cairo",
+      "venue": "Il Cairo (Egitto)",
       "athletes": [],
       "italians": true,
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Grand Prix FIE di fioretto a Torino dal 26 al 28 febbraio, appuntamento di casa per il fioretto azzurro.",
+      "description": "Grand Prix FIE di fioretto maschile e femminile dal 26 al 28 febbraio: era in programma a Torino, ma la FIE lo ha trasferito al Cairo (date invariate) dopo lo stop UE agli atleti russi.",
       "sources": [
         {
-          "label": "OA Sport – calendario scherma 2026-27",
-          "url": "https://www.oasport.it/2026/09/scherma-inizio-di-stagione-2026-27-anticipato-mondiali-in-uzbekistan-due-tappa-in-italia-tra-gp-e-coppa-del-mondo-tutte-le-date/"
+          "label": "FIE – Cairo Grand Prix 2027 (fioretto)",
+          "url": "https://fie.org/tournaments/2027/155"
+        },
+        {
+          "label": "OA Sport – tappe di scherma spostate fuori dall'UE (22/12/2026)",
+          "url": "https://www.oasport.it/2026/12/la-scherma-aggira-lo-stop-della-ue-ai-russi-tappe-di-coppa-del-mondo-fuori-dalleuropa-litalia-ci-rimette/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "judo",
+      "competitionId": "ijf-world-tour",
+      "date": "2027-03-05",
+      "time": null,
+      "timeTbd": true,
+      "title": "Grand Slam di Tashkent",
+      "home": null,
+      "away": null,
+      "phase": "Tashkent",
+      "venue": "Tashkent (Uzbekistan)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Grand Slam del circuito IJF dal 5 al 7 marzo, con punti per la classifica mondiale IJF.",
+      "sources": [
+        {
+          "label": "IJF – Tashkent Grand Slam 2027",
+          "url": "https://ijf.org/events/gs_uzb2027"
+        },
+        {
+          "label": "IJF – calendario 2027",
+          "url": "https://ijf.org/events?year=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tiro-a-segno",
+      "competitionId": "europei-tiro-a-segno",
+      "date": "2027-03-06",
+      "time": null,
+      "timeTbd": true,
+      "title": "Europei di tiro a segno 10 metri – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Granada",
+      "venue": "Granada (Spagna)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Europei di carabina e pistola ad aria compressa (10 m) dal 6 al 13 marzo a Granada.",
+      "sources": [
+        {
+          "label": "ISSF – calendario competizioni (European Championship 10m, Granada 6-13/3/2027)",
+          "url": "https://www.issf-sports.org/competitions"
         }
       ],
       "result": null
@@ -396,18 +542,105 @@
       "title": "Grand Prix di spada",
       "home": null,
       "away": null,
-      "phase": "Budapest",
-      "venue": "Budapest (Ungheria)",
+      "phase": "Sede da definire",
+      "venue": null,
       "athletes": [],
       "italians": true,
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Grand Prix FIE di spada dal 12 al 14 marzo.",
+      "description": "Grand Prix FIE di spada maschile e femminile dal 12 al 14 marzo: tolto a Budapest dopo lo stop UE agli atleti russi, la nuova sede non è ancora stata comunicata dalla FIE.",
       "sources": [
         {
-          "label": "OA Sport – calendario scherma 2026-27",
-          "url": "https://www.oasport.it/2026/09/scherma-inizio-di-stagione-2026-27-anticipato-mondiali-in-uzbekistan-due-tappa-in-italia-tra-gp-e-coppa-del-mondo-tutte-le-date/"
+          "label": "FIE – Epee Grand Prix 2027 (sede da definire)",
+          "url": "https://fie.org/tournaments/2027/172"
+        },
+        {
+          "label": "Sportcal – FIE moves European events outside EU",
+          "url": "https://www.sportcal.com/news/fie-moves-european-events-outside-eu-over-russian-athlete-rules/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "judo",
+      "competitionId": "ijf-world-tour",
+      "date": "2027-03-12",
+      "time": null,
+      "timeTbd": true,
+      "title": "Grand Prix dell'Alta Austria",
+      "home": null,
+      "away": null,
+      "phase": "Linz",
+      "venue": "Linz (Austria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Grand Prix del circuito IJF dal 12 al 14 marzo, con punti per la classifica mondiale IJF.",
+      "sources": [
+        {
+          "label": "IJF – Grand Prix Upper Austria 2027",
+          "url": "https://ijf.org/events/gp_aut2027"
+        },
+        {
+          "label": "IJF – calendario 2027",
+          "url": "https://ijf.org/events?year=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "scherma",
+      "competitionId": "cdm-scherma",
+      "date": "2027-03-18",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di sciabola maschile e femminile",
+      "home": null,
+      "away": null,
+      "phase": "Xi'an",
+      "venue": "Xi'an (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Doppia Coppa del Mondo di sciabola dal 18 al 21 marzo a Xi'an: riunisce le tappe di Panagyurishte (femminile) e Budapest (maschile), spostate dalla FIE fuori dall'UE.",
+      "sources": [
+        {
+          "label": "FIE – Xi'an World Cup 2027 (sciabola)",
+          "url": "https://fie.org/tournaments/2027/158"
+        },
+        {
+          "label": "Sportcal – FIE moves European events outside EU",
+          "url": "https://www.sportcal.com/news/fie-moves-european-events-outside-eu-over-russian-athlete-rules/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "scherma",
+      "competitionId": "cdm-scherma",
+      "date": "2027-03-25",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di spada maschile e femminile",
+      "home": null,
+      "away": null,
+      "phase": "Astana",
+      "venue": "Astana (Kazakistan)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Doppia Coppa del Mondo di spada dal 25 al 28 marzo: gare individuali 25-27, squadre domenica 28. Ultima prova prima dell'apertura (1° aprile) del periodo di qualificazione olimpica per LA 2028.",
+      "sources": [
+        {
+          "label": "FIE – Astana World Cup 2027 (spada)",
+          "url": "https://fie.org/tournaments/2027/159"
         }
       ],
       "result": null
@@ -433,6 +666,35 @@
         {
           "label": "OA Sport – calendario scherma 2026-27",
           "url": "https://www.oasport.it/2026/09/scherma-inizio-di-stagione-2026-27-anticipato-mondiali-in-uzbekistan-due-tappa-in-italia-tra-gp-e-coppa-del-mondo-tutte-le-date/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "judo",
+      "competitionId": "ijf-world-tour",
+      "date": "2027-03-26",
+      "time": null,
+      "timeTbd": true,
+      "title": "Grand Slam di Tbilisi",
+      "home": null,
+      "away": null,
+      "phase": "Tbilisi",
+      "venue": "Tbilisi (Georgia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Grand Slam del circuito IJF dal 26 al 28 marzo, con punti per la classifica mondiale IJF.",
+      "sources": [
+        {
+          "label": "IJF – Tbilisi Grand Slam 2027",
+          "url": "https://ijf.org/events/gs_geo2027"
+        },
+        {
+          "label": "IJF – calendario 2027",
+          "url": "https://ijf.org/events?year=2027"
         }
       ],
       "result": null
@@ -632,6 +894,35 @@
         {
           "label": "AllSportDB – Europei di judo 2027",
           "url": "https://allsportdb.com/Events/2027-European-Judo-Championships-20273"
+        },
+        {
+          "label": "IJF – European Senior Championships 2027",
+          "url": "https://ijf.org/events/eju_sen2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "arrampicata",
+      "competitionId": "cdm-arrampicata",
+      "date": "2027-04-16",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di arrampicata – boulder",
+      "home": null,
+      "away": null,
+      "phase": "Keqiao",
+      "venue": "Keqiao (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa boulder delle World Climbing Series (ex Coppa del Mondo) dal 16 al 18 aprile.",
+      "sources": [
+        {
+          "label": "World Climbing – World Climbing Series Keqiao 2027",
+          "url": "https://ifsc.results.info/event/1545"
         }
       ],
       "result": null
@@ -690,6 +981,31 @@
       ],
       "result": null,
       "laQual": "Assegna 1 posto a LA 2028 per ognuna delle 12 gare olimpiche individuali"
+    },
+    {
+      "sportId": "arrampicata",
+      "competitionId": "cdm-arrampicata",
+      "date": "2027-04-23",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di arrampicata – lead e speed",
+      "home": null,
+      "away": null,
+      "phase": "Shanghai",
+      "venue": "Shanghai (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa lead e speed delle World Climbing Series dal 23 al 25 aprile.",
+      "sources": [
+        {
+          "label": "World Climbing – World Climbing Series Shanghai 2027",
+          "url": "https://ifsc.results.info/event/1546"
+        }
+      ],
+      "result": null
     },
     {
       "sportId": "ginnastica",
@@ -787,6 +1103,60 @@
         {
           "label": "OA Sport – calendario scherma 2026-27",
           "url": "https://www.oasport.it/2026/09/scherma-inizio-di-stagione-2026-27-anticipato-mondiali-in-uzbekistan-due-tappa-in-italia-tra-gp-e-coppa-del-mondo-tutte-le-date/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "judo",
+      "competitionId": "ijf-world-tour",
+      "date": "2027-04-30",
+      "time": null,
+      "timeTbd": true,
+      "title": "Grand Slam di Dushanbe",
+      "home": null,
+      "away": null,
+      "phase": "Dushanbe",
+      "venue": "Dushanbe (Tagikistan)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Grand Slam del circuito IJF dal 30 aprile al 2 maggio, con punti per la classifica mondiale IJF.",
+      "sources": [
+        {
+          "label": "IJF – Dushanbe Grand Slam 2027",
+          "url": "https://ijf.org/events/gs_tjk2027"
+        },
+        {
+          "label": "IJF – calendario 2027",
+          "url": "https://ijf.org/events?year=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "arrampicata",
+      "competitionId": "cdm-arrampicata",
+      "date": "2027-04-30",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di arrampicata – speed",
+      "home": null,
+      "away": null,
+      "phase": "Wujiang",
+      "venue": "Wujiang (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa speed (anche staffetta) delle World Climbing Series dal 30 aprile al 2 maggio.",
+      "sources": [
+        {
+          "label": "World Climbing – World Climbing Series Wujiang 2027",
+          "url": "https://ifsc.results.info/event/1547"
         }
       ],
       "result": null
@@ -892,6 +1262,31 @@
       "result": null
     },
     {
+      "sportId": "arrampicata",
+      "competitionId": "cdm-arrampicata",
+      "date": "2027-05-07",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di arrampicata – speed",
+      "home": null,
+      "away": null,
+      "phase": "Gunsan",
+      "venue": "Gunsan (Corea del Sud)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa speed (anche staffetta) delle World Climbing Series dal 7 al 9 maggio.",
+      "sources": [
+        {
+          "label": "World Climbing – World Climbing Series Gunsan 2027",
+          "url": "https://ifsc.results.info/event/1548"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "ginnastica",
       "competitionId": "europei-ginnastica",
       "date": "2027-05-12",
@@ -937,6 +1332,31 @@
         {
           "label": "OA Sport – calendario scherma 2026-27",
           "url": "https://www.oasport.it/2026/09/scherma-inizio-di-stagione-2026-27-anticipato-mondiali-in-uzbekistan-due-tappa-in-italia-tra-gp-e-coppa-del-mondo-tutte-le-date/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "triathlon",
+      "competitionId": "triathlon-world-tour",
+      "date": "2027-05-15",
+      "time": null,
+      "timeTbd": true,
+      "title": "Triathlon World Tour di Cesenatico",
+      "home": null,
+      "away": null,
+      "phase": "Cesenatico",
+      "venue": "Cesenatico (FC)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa T100 Challenger del Triathlon World Tour il 15-16 maggio a Cesenatico.",
+      "sources": [
+        {
+          "label": "World Triathlon – calendario Triathlon World Tour 2027 (23/12/2026)",
+          "url": "https://triathlon.org/news/triathlon-world-tour-announces-single-day-t50-world-championship-record-t50-prize-fund--new-triathlon-world-tour-finals"
         }
       ],
       "result": null
@@ -1215,6 +1635,31 @@
       "result": null
     },
     {
+      "sportId": "canottaggio",
+      "competitionId": "europei-canottaggio",
+      "date": "2027-05-28",
+      "time": null,
+      "timeTbd": true,
+      "title": "Europei di canottaggio – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Bled",
+      "venue": "Bled (Slovenia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Europei assoluti di canottaggio dal 28 al 30 maggio sul lago di Bled.",
+      "sources": [
+        {
+          "label": "World Rowing – calendario 2025-2028 (agg. 10/08/2026)",
+          "url": "https://worldrowing.com/wp-content/uploads/2026/08/World-Rowing-Long-Term-Planning-Calendar-2025-2028-version_10.08.2026.pdf"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "surf",
       "competitionId": "mondiali-surf",
       "date": "2027-05-30",
@@ -1245,6 +1690,31 @@
       "laQual": "Pass per la nazione prima a squadre (per genere) e per i migliori di Africa e Oceania"
     },
     {
+      "sportId": "canottaggio",
+      "competitionId": "europei-canottaggio",
+      "date": "2027-05-30",
+      "time": null,
+      "timeTbd": true,
+      "title": "Europei di canottaggio – finali",
+      "home": null,
+      "away": null,
+      "phase": "Bled",
+      "venue": "Bled (Slovenia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Giornata conclusiva degli Europei di Bled.",
+      "sources": [
+        {
+          "label": "World Rowing – calendario 2025-2028 (agg. 10/08/2026)",
+          "url": "https://worldrowing.com/wp-content/uploads/2026/08/World-Rowing-Long-Term-Planning-Calendar-2025-2028-version_10.08.2026.pdf"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "tiro-a-volo",
       "competitionId": "cdm-tiro-a-volo",
       "date": "2027-06-03",
@@ -1271,6 +1741,85 @@
       "laQual": "Assegna 1 posto a LA 2028 per ogni gara olimpica (fossa e skeet)"
     },
     {
+      "sportId": "arrampicata",
+      "competitionId": "cdm-arrampicata",
+      "date": "2027-06-04",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di arrampicata – lead e speed",
+      "home": null,
+      "away": null,
+      "phase": "Manchester",
+      "venue": "Manchester (Regno Unito)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa lead e speed delle World Climbing Series dal 4 al 6 giugno.",
+      "sources": [
+        {
+          "label": "World Climbing – World Climbing Series Manchester 2027",
+          "url": "https://ifsc.results.info/event/1550"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "canoa",
+      "competitionId": "cdm-canoa-slalom",
+      "date": "2027-06-04",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di canoa slalom – 1ª tappa",
+      "home": null,
+      "away": null,
+      "phase": "Praga",
+      "venue": "Praga (Repubblica Ceca)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Apertura della Coppa del Mondo di canoa slalom dal 4 al 6 giugno a Praga.",
+      "sources": [
+        {
+          "label": "Paddle UK – calendario internazionale 2027 (bozza, 10/08/2026)",
+          "url": "https://www.canoeslalom.co.uk/wp-content/uploads/2026/08/Paddle-UK-Canoe-Slalom-Kayak-Cross-International-Panel-Statement-10.8.26.pdf"
+        },
+        {
+          "label": "AllSportDB – Coppa del Mondo canoa slalom 2027",
+          "url": "https://allsportdb.com/Competitions/Canoe-Slalom-World-Cup-370?year=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "triathlon",
+      "competitionId": "triathlon-world-tour",
+      "date": "2027-06-05",
+      "time": null,
+      "timeTbd": true,
+      "title": "Triathlon World Tour di Roma e Mondiali di staffetta mista",
+      "home": null,
+      "away": null,
+      "phase": "Roma",
+      "venue": "Roma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Roma ospita il 5-6 giugno una tappa T50 Championship del nuovo Triathlon World Tour e i Mondiali di staffetta mista: l'appuntamento più importante dell'anno in Italia.",
+      "sources": [
+        {
+          "label": "World Triathlon – calendario Triathlon World Tour 2027 (23/12/2026)",
+          "url": "https://triathlon.org/news/triathlon-world-tour-announces-single-day-t50-world-championship-record-t50-prize-fund--new-triathlon-world-tour-finals"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "judo",
       "competitionId": "mondiali-judo",
       "date": "2027-06-07",
@@ -1295,6 +1844,10 @@
         {
           "label": "Idman.biz – calendario judo 2027",
           "url": "https://www.idman.biz/en/news/judo/141284"
+        },
+        {
+          "label": "IJF – World Senior Championships 2027 – individuali 7-13 giugno",
+          "url": "https://ijf.org/events/wc_sen2027"
         }
       ],
       "result": null,
@@ -1376,6 +1929,35 @@
       "result": null
     },
     {
+      "sportId": "canoa",
+      "competitionId": "cdm-canoa-slalom",
+      "date": "2027-06-11",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di canoa slalom – 2ª tappa",
+      "home": null,
+      "away": null,
+      "phase": "Augusta",
+      "venue": "Augusta (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Seconda tappa di Coppa del Mondo di canoa slalom dall'11 al 13 giugno ad Augusta.",
+      "sources": [
+        {
+          "label": "Paddle UK – calendario internazionale 2027 (bozza, 10/08/2026)",
+          "url": "https://www.canoeslalom.co.uk/wp-content/uploads/2026/08/Paddle-UK-Canoe-Slalom-Kayak-Cross-International-Panel-Statement-10.8.26.pdf"
+        },
+        {
+          "label": "AllSportDB – Coppa del Mondo canoa slalom Augusta 2027",
+          "url": "https://allsportdb.com/Events/2027-Canoe-Slalom-World-Cup-20275"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "judo",
       "competitionId": "mondiali-judo",
       "date": "2027-06-14",
@@ -1436,36 +2018,6 @@
       "laQual": "Posti per LA 2028 in vari sport: tiro, arco, boxe, arrampicata, squash..."
     },
     {
-      "sportId": "scherma",
-      "competitionId": "europei-scherma",
-      "date": "2027-06-16",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": true,
-      "title": "Europei di scherma (Giochi Europei)",
-      "home": null,
-      "away": null,
-      "phase": "Istanbul",
-      "venue": "Istanbul (Turchia)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Gli Europei 2027 si disputano all'interno dei Giochi Europei di Istanbul (16-27 giugno); il programma giornaliero delle gare di scherma non è ancora noto.",
-      "sources": [
-        {
-          "label": "OA Sport – calendario scherma 2026-27",
-          "url": "https://www.oasport.it/2026/09/scherma-inizio-di-stagione-2026-27-anticipato-mondiali-in-uzbekistan-due-tappa-in-italia-tra-gp-e-coppa-del-mondo-tutte-le-date/"
-        },
-        {
-          "label": "Wikipedia – Giochi Europei 2027",
-          "url": "https://en.wikipedia.org/wiki/2027_European_Games"
-        }
-      ],
-      "result": null
-    },
-    {
       "sportId": "vela",
       "competitionId": "americas-cup",
       "date": "2027-06-16",
@@ -1486,6 +2038,35 @@
         {
           "label": "OA Sport – calendario America's Cup 2027",
           "url": "https://www.oasport.it/2026/09/calendario-americas-cup-2027-quando-iniziano-round-robin-semifinale-e-finale-a-napoli/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "scherma",
+      "competitionId": "europei-scherma",
+      "date": "2027-06-17",
+      "time": null,
+      "timeTbd": true,
+      "title": "Europei di scherma – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Istanbul",
+      "venue": "Istanbul (Turchia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Al via gli Europei assoluti di Istanbul (17-22 giugno), in concomitanza con i Giochi Europei: 12 titoli tra individuali e squadre nelle tre armi. Il programma giorno per giorno non è ancora pubblicato.",
+      "sources": [
+        {
+          "label": "FIE – Istanbul European Championships 2027",
+          "url": "https://fie.org/tournaments/2027/165"
+        },
+        {
+          "label": "Wikipedia – Giochi Europei 2027",
+          "url": "https://en.wikipedia.org/wiki/2027_European_Games"
         }
       ],
       "result": null
@@ -1549,6 +2130,31 @@
       "result": null
     },
     {
+      "sportId": "scherma",
+      "competitionId": "europei-scherma",
+      "date": "2027-06-22",
+      "time": null,
+      "timeTbd": true,
+      "title": "Europei di scherma – ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Istanbul",
+      "venue": "Istanbul (Turchia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata degli Europei assoluti di Istanbul.",
+      "sources": [
+        {
+          "label": "FIE – Istanbul European Championships 2027",
+          "url": "https://fie.org/tournaments/2027/165"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "golf",
       "competitionId": "open-italia-golf",
       "date": "2027-06-24",
@@ -1569,6 +2175,35 @@
         {
           "label": "Golf News Net – calendario DP World Tour 2027",
           "url": "https://thegolfnewsnet.com/golfnewsnetteam/2026/09/17/2027-dp-world-tour-schedule-tournaments-dates-purses-and-venues-144833/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "judo",
+      "competitionId": "ijf-world-tour",
+      "date": "2027-06-25",
+      "time": null,
+      "timeTbd": true,
+      "title": "Grand Slam di Ulaanbaatar",
+      "home": null,
+      "away": null,
+      "phase": "Ulaanbaatar",
+      "venue": "Ulaanbaatar (Mongolia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Grand Slam del circuito IJF dal 25 al 27 giugno, con punti per la classifica mondiale IJF.",
+      "sources": [
+        {
+          "label": "IJF – Ulaanbaatar Grand Slam 2027",
+          "url": "https://ijf.org/events/gs_mgl2027"
+        },
+        {
+          "label": "IJF – calendario 2027",
+          "url": "https://ijf.org/events?year=2027"
         }
       ],
       "result": null
@@ -1650,6 +2285,35 @@
       "laQual": "Posti per LA 2028 in vari sport: tiro, arco, boxe, arrampicata, squash..."
     },
     {
+      "sportId": "judo",
+      "competitionId": "ijf-world-tour",
+      "date": "2027-07-02",
+      "time": null,
+      "timeTbd": true,
+      "title": "Grand Prix di Qingdao",
+      "home": null,
+      "away": null,
+      "phase": "Qingdao",
+      "venue": "Qingdao (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Grand Prix del circuito IJF dal 2 al 4 luglio, con punti per la classifica mondiale IJF.",
+      "sources": [
+        {
+          "label": "IJF – Qingdao Grand Prix 2027",
+          "url": "https://ijf.org/events/gp_chn2027"
+        },
+        {
+          "label": "IJF – calendario 2027",
+          "url": "https://ijf.org/events?year=2027"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "tiro-con-l-arco",
       "competitionId": "cdm-tiro-con-l-arco",
       "date": "2027-07-06",
@@ -1726,6 +2390,35 @@
         {
           "label": "Lacrux – calendario World Climbing 2027",
           "url": "https://www.lacrux.com/en/competition/World-Cups--World-Championships--Olympic-qualification%3A-World-Climbing-presents-its-2027-season-calendar./"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "canottaggio",
+      "competitionId": "cdm-canottaggio",
+      "date": "2027-07-09",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di canottaggio – 3ª tappa",
+      "home": null,
+      "away": null,
+      "phase": "Račice",
+      "venue": "Račice (Repubblica Ceca)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Terza prova della World Rowing Cup dal 9 all'11 luglio, la prima mai ospitata da Račice. Le sedi delle prime due tappe (12-13 e 26-27 giugno) non sono ancora confermate.",
+      "sources": [
+        {
+          "label": "World Rowing – Coppa del Mondo III a Račice nel 2027",
+          "url": "https://worldrowing.com/2026/06/30/world-rowing-cup-iii-heads-to-racice-and-duisburg-for-2027-and-2028/"
+        },
+        {
+          "label": "World Rowing – calendario 2025-2028 (agg. 10/08/2026)",
+          "url": "https://worldrowing.com/wp-content/uploads/2026/08/World-Rowing-Long-Term-Planning-Calendar-2025-2028-version_10.08.2026.pdf"
         }
       ],
       "result": null
@@ -1845,6 +2538,31 @@
       "laQual": "Assegna 1 posto a LA 2028 per ogni gara olimpica di carabina e pistola"
     },
     {
+      "sportId": "arrampicata",
+      "competitionId": "cdm-arrampicata",
+      "date": "2027-07-16",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di arrampicata – lead",
+      "home": null,
+      "away": null,
+      "phase": "Alcobendas (Madrid)",
+      "venue": "Alcobendas, Madrid (Spagna)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa lead delle World Climbing Series il 16 e 17 luglio.",
+      "sources": [
+        {
+          "label": "World Climbing – World Climbing Series Comunidad de Madrid 2027",
+          "url": "https://ifsc.results.info/event/1553"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "golf",
       "competitionId": "major-golf",
       "date": "2027-07-18",
@@ -1924,6 +2642,10 @@
         {
           "label": "OA Sport – calendario scherma 2026-27",
           "url": "https://www.oasport.it/2026/09/scherma-inizio-di-stagione-2026-27-anticipato-mondiali-in-uzbekistan-due-tappa-in-italia-tra-gp-e-coppa-del-mondo-tutte-le-date/"
+        },
+        {
+          "label": "FIE – Tashkent World Championships 2027",
+          "url": "https://fie.org/tournaments/2027/169"
         }
       ],
       "result": null,
@@ -1980,6 +2702,10 @@
         {
           "label": "OA Sport – calendario scherma 2026-27",
           "url": "https://www.oasport.it/2026/09/scherma-inizio-di-stagione-2026-27-anticipato-mondiali-in-uzbekistan-due-tappa-in-italia-tra-gp-e-coppa-del-mondo-tutte-le-date/"
+        },
+        {
+          "label": "FIE – Tashkent World Championships 2027",
+          "url": "https://fie.org/tournaments/2027/169"
         }
       ],
       "result": null,
@@ -2036,10 +2762,39 @@
         {
           "label": "OA Sport – calendario scherma 2026-27",
           "url": "https://www.oasport.it/2026/09/scherma-inizio-di-stagione-2026-27-anticipato-mondiali-in-uzbekistan-due-tappa-in-italia-tra-gp-e-coppa-del-mondo-tutte-le-date/"
+        },
+        {
+          "label": "FIE – Tashkent World Championships 2027",
+          "url": "https://fie.org/tournaments/2027/169"
         }
       ],
       "result": null,
       "laQual": "Punti pesanti per il ranking FIE che assegna i posti per LA 2028"
+    },
+    {
+      "sportId": "tiro-con-l-arco",
+      "competitionId": "cdm-tiro-con-l-arco",
+      "date": "2027-07-29",
+      "time": null,
+      "timeTbd": true,
+      "title": "Finale di Coppa del Mondo di tiro con l'arco",
+      "home": null,
+      "away": null,
+      "phase": "Sede da definire",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Finale della Hyundai Archery World Cup dal 29 luglio al 1° agosto, riservata ai migliori della stagione di arco olimpico e compound; la sede non è ancora stata annunciata.",
+      "sources": [
+        {
+          "label": "World Archery – Hyundai Archery World Cup Final 2027",
+          "url": "https://www.worldarchery.sport/competition/31554"
+        }
+      ],
+      "result": null
     },
     {
       "sportId": "equitazione",
@@ -2253,7 +3008,6 @@
       "date": "2027-08-21",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
       "title": "Mondiali di arrampicata – ultima giornata",
       "home": null,
       "away": null,
@@ -2264,8 +3018,12 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Giornata conclusiva dei Mondiali di Brno (la data di chiusura è indicata tra il 21 e il 22 agosto).",
+      "description": "Giornata conclusiva dei Mondiali di Brno (13-21 agosto).",
       "sources": [
+        {
+          "label": "World Climbing – World Climbing Championship Brno 2027",
+          "url": "https://ifsc.results.info/event/1554"
+        },
         {
           "label": "Lacrux – calendario World Climbing 2027",
           "url": "https://www.lacrux.com/en/competition/World-Cups--World-Championships--Olympic-qualification%3A-World-Climbing-presents-its-2027-season-calendar./"
@@ -2307,6 +3065,35 @@
       ],
       "result": null,
       "laQual": "Assegna la maggior parte dei posti per LA 2028 (es. 10 barche nel singolo)"
+    },
+    {
+      "sportId": "judo",
+      "competitionId": "ijf-world-tour",
+      "date": "2027-08-27",
+      "time": null,
+      "timeTbd": true,
+      "title": "Grand Slam di Losanna",
+      "home": null,
+      "away": null,
+      "phase": "Losanna",
+      "venue": "Losanna (Svizzera)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Grand Slam del circuito IJF dal 27 al 29 agosto, con punti per la classifica mondiale IJF.",
+      "sources": [
+        {
+          "label": "IJF – Lausanne Grand Slam 2027",
+          "url": "https://ijf.org/events/gs_sui2027"
+        },
+        {
+          "label": "IJF – calendario 2027",
+          "url": "https://ijf.org/events?year=2027"
+        }
+      ],
+      "result": null
     },
     {
       "sportId": "canottaggio",
@@ -2367,6 +3154,31 @@
     {
       "sportId": "arrampicata",
       "competitionId": "cdm-arrampicata",
+      "date": "2027-09-03",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di arrampicata – lead",
+      "home": null,
+      "away": null,
+      "phase": "Koper",
+      "venue": "Koper (Slovenia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa lead delle World Climbing Series il 3 e 4 settembre.",
+      "sources": [
+        {
+          "label": "World Climbing – World Climbing Series Koper 2027",
+          "url": "https://ifsc.results.info/event/1555"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "arrampicata",
+      "competitionId": "cdm-arrampicata",
       "date": "2027-09-07",
       "time": null,
       "timeTbd": true,
@@ -2419,10 +3231,10 @@
     {
       "sportId": "triathlon",
       "competitionId": "mondiali-triathlon",
-      "date": "2027-09-08",
+      "date": "2027-09-11",
       "time": null,
       "timeTbd": true,
-      "title": "Finali mondiali di triathlon (WTCS Grand Final) – inizio",
+      "title": "Mondiali di triathlon (T50 World Championships) – inizio",
       "home": null,
       "away": null,
       "phase": "Amburgo",
@@ -2432,8 +3244,12 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Settimana delle finali mondiali (8-12 settembre): la Grand Final WTCS assegna i titoli élite su distanza sprint, olimpica e staffetta mista.",
+      "description": "Con il nuovo Triathlon World Tour il titolo mondiale élite non si assegna più con la serie WTCS ma in una gara secca ad Amburgo (11-12 settembre): chi taglia per primo il traguardo è campione del mondo. La gara vale 1250 punti di ranking.",
       "sources": [
+        {
+          "label": "World Triathlon – calendario Triathlon World Tour 2027 (23/12/2026)",
+          "url": "https://triathlon.org/news/triathlon-world-tour-announces-single-day-t50-world-championship-record-t50-prize-fund--new-triathlon-world-tour-finals"
+        },
         {
           "label": "World Triathlon – Finali mondiali Amburgo 2027",
           "url": "https://triathlon.org/news/save-the-date-2027-hamburg-world-triathlon-championship-finals-scheduled"
@@ -2477,7 +3293,7 @@
       "date": "2027-09-12",
       "time": null,
       "timeTbd": true,
-      "title": "Finali mondiali di triathlon (WTCS Grand Final) – ultima giornata",
+      "title": "Mondiali di triathlon (T50 World Championships) – ultima giornata",
       "home": null,
       "away": null,
       "phase": "Amburgo",
@@ -2487,8 +3303,12 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Ultima giornata delle finali mondiali di Amburgo.",
+      "description": "Ultima giornata dei Mondiali T50 di Amburgo, gara secca che assegna il titolo élite.",
       "sources": [
+        {
+          "label": "World Triathlon – calendario Triathlon World Tour 2027 (23/12/2026)",
+          "url": "https://triathlon.org/news/triathlon-world-tour-announces-single-day-t50-world-championship-record-t50-prize-fund--new-triathlon-world-tour-finals"
+        },
         {
           "label": "World Triathlon – Finali mondiali Amburgo 2027",
           "url": "https://triathlon.org/news/save-the-date-2027-hamburg-world-triathlon-championship-finals-scheduled"
@@ -2577,6 +3397,35 @@
         {
           "label": "Irish Times – date Ryder Cup 2027",
           "url": "https://www.irishtimes.com/sport/golf/2025/05/28/dates-for-the-2027-ryder-cup-in-adare-manor-confirmed"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "judo",
+      "competitionId": "ijf-world-tour",
+      "date": "2027-09-17",
+      "time": null,
+      "timeTbd": true,
+      "title": "Grand Prix di Lima",
+      "home": null,
+      "away": null,
+      "phase": "Lima",
+      "venue": "Lima (Perù)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Grand Prix del circuito IJF dal 17 al 19 settembre, con punti per la classifica mondiale IJF.",
+      "sources": [
+        {
+          "label": "IJF – Lima Grand Prix 2027",
+          "url": "https://ijf.org/events/gp_per2027"
+        },
+        {
+          "label": "IJF – calendario 2027",
+          "url": "https://ijf.org/events?year=2027"
         }
       ],
       "result": null
@@ -2840,6 +3689,35 @@
       "laQual": "Qualificazioni: 9 squadre per genere e diversi individualisti per LA 2028"
     },
     {
+      "sportId": "judo",
+      "competitionId": "ijf-world-tour",
+      "date": "2027-10-01",
+      "time": null,
+      "timeTbd": true,
+      "title": "Grand Slam di Ungheria",
+      "home": null,
+      "away": null,
+      "phase": "Budapest",
+      "venue": "Budapest (Ungheria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Grand Slam del circuito IJF dal 1° al 3 ottobre, con punti per la classifica mondiale IJF.",
+      "sources": [
+        {
+          "label": "IJF – Hungary Grand Slam 2027",
+          "url": "https://ijf.org/events/gs_hun2027"
+        },
+        {
+          "label": "IJF – calendario 2027",
+          "url": "https://ijf.org/events?year=2027"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "cricket",
       "competitionId": "mondiali-cricket",
       "date": "2027-10-02",
@@ -2948,6 +3826,85 @@
       "laQual": "Assegna 9 squadre per genere e posti individuali (all-around e attrezzi)"
     },
     {
+      "sportId": "triathlon",
+      "competitionId": "triathlon-world-tour",
+      "date": "2027-10-09",
+      "time": null,
+      "timeTbd": true,
+      "title": "Triathlon World Tour di Porto Cervo",
+      "home": null,
+      "away": null,
+      "phase": "Porto Cervo",
+      "venue": "Porto Cervo (SS)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa T50 Cup del Triathlon World Tour il 9-10 ottobre in Costa Smeralda.",
+      "sources": [
+        {
+          "label": "World Triathlon – calendario Triathlon World Tour 2027 (23/12/2026)",
+          "url": "https://triathlon.org/news/triathlon-world-tour-announces-single-day-t50-world-championship-record-t50-prize-fund--new-triathlon-world-tour-finals"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "judo",
+      "competitionId": "ijf-world-tour",
+      "date": "2027-10-22",
+      "time": null,
+      "timeTbd": true,
+      "title": "Grand Slam di Abu Dhabi",
+      "home": null,
+      "away": null,
+      "phase": "Abu Dhabi",
+      "venue": "Abu Dhabi (EAU)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Grand Slam del circuito IJF dal 22 al 24 ottobre, con punti per la classifica mondiale IJF.",
+      "sources": [
+        {
+          "label": "IJF – Abu Dhabi Grand Slam 2027",
+          "url": "https://ijf.org/events/gs_uae2027"
+        },
+        {
+          "label": "IJF – calendario 2027",
+          "url": "https://ijf.org/events?year=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "triathlon",
+      "competitionId": "triathlon-world-tour",
+      "date": "2027-10-23",
+      "time": null,
+      "timeTbd": true,
+      "title": "Triathlon World Tour di Forte Village",
+      "home": null,
+      "away": null,
+      "phase": "Forte Village",
+      "venue": "Forte Village, Santa Margherita di Pula (CA)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa T100 Challenger del Triathlon World Tour il 23-24 ottobre in Sardegna.",
+      "sources": [
+        {
+          "label": "World Triathlon – calendario Triathlon World Tour 2027 (23/12/2026)",
+          "url": "https://triathlon.org/news/triathlon-world-tour-announces-single-day-t50-world-championship-record-t50-prize-fund--new-triathlon-world-tour-finals"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "tiro-a-segno",
       "competitionId": "mondiali-tiro-a-segno",
       "date": "2027-10-28",
@@ -2978,6 +3935,35 @@
       "laQual": "Assegna 3 posti a LA 2028 per ogni gara olimpica di carabina e pistola"
     },
     {
+      "sportId": "judo",
+      "competitionId": "ijf-world-tour",
+      "date": "2027-11-06",
+      "time": null,
+      "timeTbd": true,
+      "title": "European Open di Roma",
+      "home": null,
+      "away": null,
+      "phase": "Roma",
+      "venue": "Roma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa italiana del circuito continentale EJU (6-7 novembre), seguita da un training camp internazionale a Roma dall'8 al 12 novembre.",
+      "sources": [
+        {
+          "label": "IJF – Rome European Open 2027",
+          "url": "https://ijf.org/events/cont_open_ita2027"
+        },
+        {
+          "label": "IJF – calendario 2027",
+          "url": "https://ijf.org/events?year=2027"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "tiro-a-segno",
       "competitionId": "mondiali-tiro-a-segno",
       "date": "2027-11-09",
@@ -3002,6 +3988,60 @@
       ],
       "result": null,
       "laQual": "Assegna 3 posti a LA 2028 per ogni gara olimpica di carabina e pistola"
+    },
+    {
+      "sportId": "tiro-a-segno",
+      "competitionId": "cdm-tiro-a-segno",
+      "date": "2027-11-10",
+      "time": null,
+      "timeTbd": true,
+      "title": "Finale di Coppa del Mondo ISSF carabina, pistola e shotgun",
+      "home": null,
+      "away": null,
+      "phase": "Daegu",
+      "venue": "Daegu (Corea del Sud)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Finale di Coppa del Mondo ISSF dal 10 al 15 novembre a Daegu, subito dopo i Mondiali di carabina e pistola: in gara i migliori della stagione in tutte le specialità olimpiche.",
+      "sources": [
+        {
+          "label": "ISSF – World Cup Final 2027 Daegu",
+          "url": "https://www.issf-sports.org/competitions/3477"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "judo",
+      "competitionId": "ijf-world-tour",
+      "date": "2027-11-12",
+      "time": null,
+      "timeTbd": true,
+      "title": "Grand Prix di Zagabria",
+      "home": null,
+      "away": null,
+      "phase": "Zagabria",
+      "venue": "Zagabria (Croazia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Grand Prix del circuito IJF dal 12 al 14 novembre, con punti per la classifica mondiale IJF.",
+      "sources": [
+        {
+          "label": "IJF – Zagreb Grand Prix 2027",
+          "url": "https://ijf.org/events/gp_cro2027"
+        },
+        {
+          "label": "IJF – calendario 2027",
+          "url": "https://ijf.org/events?year=2027"
+        }
+      ],
+      "result": null
     },
     {
       "sportId": "golf",
@@ -3049,6 +4089,60 @@
         {
           "label": "Wikipedia – 2027 Cricket World Cup",
           "url": "https://en.wikipedia.org/wiki/2027_Cricket_World_Cup"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "triathlon",
+      "competitionId": "triathlon-world-tour",
+      "date": "2027-11-26",
+      "time": null,
+      "timeTbd": true,
+      "title": "Triathlon World Tour Finals – T50 Championship Final",
+      "home": null,
+      "away": null,
+      "phase": "Doha",
+      "venue": "Doha (Qatar)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Finale della stagione T50 (26-27 novembre) che chiude la classifica «Race to Qatar» e assegna il titolo di campione del Tour; il 3-4 dicembre, sempre in Qatar, si corrono i Mondiali T100.",
+      "sources": [
+        {
+          "label": "World Triathlon – calendario Triathlon World Tour 2027 (23/12/2026)",
+          "url": "https://triathlon.org/news/triathlon-world-tour-announces-single-day-t50-world-championship-record-t50-prize-fund--new-triathlon-world-tour-finals"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "judo",
+      "competitionId": "ijf-world-tour",
+      "date": "2027-12-04",
+      "time": null,
+      "timeTbd": true,
+      "title": "Grand Slam di Tokyo",
+      "home": null,
+      "away": null,
+      "phase": "Tokyo",
+      "venue": "Tokyo (Giappone)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Grand Slam del circuito IJF dal 4 al 5 dicembre, con punti per la classifica mondiale IJF.",
+      "sources": [
+        {
+          "label": "IJF – Tokyo Grand Slam 2027",
+          "url": "https://ijf.org/events/gs_jpn2027"
+        },
+        {
+          "label": "IJF – calendario 2027",
+          "url": "https://ijf.org/events?year=2027"
         }
       ],
       "result": null

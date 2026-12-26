@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T21:00:00+01:00",
-  "notes": "VERIFICA FINALE MONDIALE U17: l'informazione dell'utente è CORRETTA. Domenica 13/12/2026 alle 17:00 italiane (19:00 locali) allo stadio Ahmad Bin Ali di Doha si gioca la finale della FIFA U-17 World Cup Qatar 2026 Italia-Spagna, in diretta su Rai 2 (fonte FIGC; la FIGC archivia la squadra sotto 'Nazionale U18' perché la stagione federale è la 2026/27, ma il torneo è il Mondiale Under 17). Cammino dell'Italia (risultati FIGC, partite fuori periodo e quindi non inserite come eventi): 20/11 Italia-Giamaica 6-0, 23/11 Italia-Costa d'Avorio 2-1, 26/11 Italia-Uzbekistan 3-1 (1ª nel Gruppo E a 9 punti), 30/11 sedicesimi Italia-Tagikistan 3-0, 3/12 ottavi Italia-Belgio 2-0, 7/12 quarti Italia-Brasile 0-0 (3-2 dcr), 10/12 semifinale Italia-Francia 3-0 (Croci, Landi 2). Finale 3° posto Senegal-Francia 13/12 ore 13:30 (TV non indicata). Altre lacune e scelte: Under 21 qualificata direttamente all'Europeo 2027 (Albania-Serbia), canale TV non ancora comunicato; inserita la finale del 3/7 con italians=false perché le finaliste non sono note (quarti 26-27/6 e semifinali 30/6 non inseriti per accoppiamenti ignoti). Under 20: NON qualificata al Mondiale U20 2027 (eliminata ai rigori dalla Danimarca nel playoff dell'8/7/2026); nessuna gara U20 Elite League 2027 pubblicata. Under 19 e Under 17: inserite le fasi decisive di marzo 2027 (orari e stadi da definire) e i primi turni del ciclo 2027-28 (giugno e novembre 2027); l'abbinamento casa/trasferta riflette la scrittura FIGC 'ITALIA-avversaria' in campo neutro/estero. Fasi finali Europeo U19 (Cechia, 18/6-1/7/2027), Europeo U17 (Lettonia, 24/5-6/6/2027) e Mondiale U17 2027 (Qatar) non inserite perché l'Italia non è ancora qualificata. Femminili: U19 e U17 qualificate al Round 2 (primavera 2027) ma sorteggio/calendario non reperito; fasi finali 2027 in Ungheria (U19) e Finlandia (U17). Under 16: amichevoli in Portogallo il 16 e 18/12 'alle 12' senza fuso indicato (time=null). Rugby: del Sei Nazioni U20 2027 è verificata solo la 1ª giornata Scozia-Italia (ven. 5/2/2027); le altre giornate fino al 12/3 non sono state pubblicate in forma verificabile; Mondiale U20 2027 non reperito. Basket: Italia qualificata al Mondiale U19 2027 (26/6-4/7, sede non indicata sulla pagina FIBA); Europei U18/U20 2027 e Mondiale U19 femminile non reperiti. Sci: Mondiali juniores alpino (Lake Placid 2-12/3) e fondo juniores/U23 (Otepää 19-24/1) inseriti come inizio/fine con italians=true (partecipazione azzurra abituale, convocati non ancora noti). Atletica: inserite le quattro gare U20/U23 degli Europei di cross di Belgrado del 13/12 con convocati FIDAL; Europei U20/U23 2027 non reperiti. Volley (Mondiali U19/U21 2027), pallanuoto giovanile e nuoto juniores: nessun dato verificato reperito. Nota operativa: il budget di ricerche web della sessione era esaurito; i dati sono stati verificati aprendo direttamente le pagine ufficiali (FIGC, FIBA, FIS, Six Nations, FIDAL).",
+  "generatedAt": "2026-12-26T09:00:00+01:00",
+  "notes": "VERIFICA FINALE MONDIALE U17: l'informazione dell'utente è CORRETTA. Domenica 13/12/2026 alle 17:00 italiane (19:00 locali) allo stadio Ahmad Bin Ali di Doha si gioca la finale della FIFA U-17 World Cup Qatar 2026 Italia-Spagna, in diretta su Rai 2 (fonte FIGC; la FIGC archivia la squadra sotto 'Nazionale U18' perché la stagione federale è la 2026/27, ma il torneo è il Mondiale Under 17). Cammino dell'Italia (risultati FIGC, partite fuori periodo e quindi non inserite come eventi): 20/11 Italia-Giamaica 6-0, 23/11 Italia-Costa d'Avorio 2-1, 26/11 Italia-Uzbekistan 3-1 (1ª nel Gruppo E a 9 punti), 30/11 sedicesimi Italia-Tagikistan 3-0, 3/12 ottavi Italia-Belgio 2-0, 7/12 quarti Italia-Brasile 0-0 (3-2 dcr), 10/12 semifinale Italia-Francia 3-0 (Croci, Landi 2). Finale 3° posto Senegal-Francia 13/12 ore 13:30 (TV non indicata). Altre lacune e scelte: Under 21 qualificata direttamente all'Europeo 2027 (Albania-Serbia), canale TV non ancora comunicato; inserita la finale del 3/7 con italians=false perché le finaliste non sono note (quarti 26-27/6 e semifinali 30/6 non inseriti per accoppiamenti ignoti). Under 20: NON qualificata al Mondiale U20 2027 (eliminata ai rigori dalla Danimarca nel playoff dell'8/7/2026); nessuna gara U20 Elite League 2027 pubblicata. Under 19 e Under 17: inserite le fasi decisive di marzo 2027 (orari e stadi da definire) e i primi turni del ciclo 2027-28 (giugno e novembre 2027); l'abbinamento casa/trasferta riflette la scrittura FIGC 'ITALIA-avversaria' in campo neutro/estero. Fasi finali Europeo U19 (Cechia, 18/6-1/7/2027), Europeo U17 (Lettonia, 24/5-6/6/2027) e Mondiale U17 2027 (Qatar) non inserite perché l'Italia non è ancora qualificata. Femminili: inseriti i Round 2 di qualificazione (U19 in Norvegia 18-24/4, U17 in Belgio 28/2-6/3, fonte FIGC 9/12/2026); fasi finali 2027 in Ungheria (U19, 5-18/6) e Finlandia (U17, 9-22/5). Under 16: amichevoli in Portogallo il 16 e 18/12 'alle 12' senza fuso indicato (time=null). Rugby: calendario completo dell'Italia nel Sei Nazioni U20 2027 (orari italiani da RugbyPass, TV non ancora nota); Mondiale U20 2027 non reperito. Basket: Italia qualificata al Mondiale U19 2027 (26/6-4/7, sede non indicata sulla pagina FIBA); Europei U18/U20 2027 e Mondiale U19 femminile non reperiti. Sci: Mondiali juniores alpino (Lake Placid 2-12/3) e fondo juniores/U23 (Otepää 19-24/1) inseriti come inizio/fine con italians=true (partecipazione azzurra abituale, convocati non ancora noti). Atletica: inserite le quattro gare U20/U23 degli Europei di cross di Belgrado del 13/12 con convocati FIDAL; Europei U20/U23 2027 non reperiti. Volley (Mondiali U19/U21 2027), pallanuoto giovanile e nuoto juniores: nessun dato verificato reperito. Nota operativa: il budget di ricerche web della sessione era esaurito; i dati sono stati verificati aprendo direttamente le pagine ufficiali (FIGC, FIBA, FIS, Six Nations, FIDAL). AGGIORNAMENTO 26/12/2026: tutti gli eventi già giocati hanno risultato e recap; nessun evento giovanile nei giorni 26-29/12. Aggiunti: Sei Nazioni U20 giornate 2-5 (con orari), Round 2 femminili U19/U17, Mondiale U19 basket in Repubblica Ceca (sorteggio 27/1/2027, città non ancora indicata da FIBA), Europei U20 di scherma (spostati da Plovdiv a Tbilisi) e Mondiali U20/U17 di Erzurum, Mondiali juniores ISSF (tiro a volo Larnaca, carabina/pistola Zigong), Mondiali U19/U23 di canottaggio (Plovdiv), Mondiali giovanili di tiro con l'arco (Antalya) e arrampicata (Jamshedpur). Lacune: nessuna amichevole Under 21 ufficializzata per marzo 2027; TV dell'Europeo U21 non comunicata; Mondiali volley U19 2027 (Astana per le ragazze, 5-15/8) senza notizie sulla qualificazione azzurra; sedi degli Europei giovanili di basket 2027 non leggibili sulla pagina FIBA Europe.",
   "newCompetitions": [
     {
       "id": "mondiale-u17-calcio",
@@ -55,6 +55,54 @@
       "name": "Mondiali juniores e U23 di sci di fondo",
       "sportId": "sci-fondo",
       "tier": 2
+    },
+    {
+      "id": "qualificazioni-europeo-u19-femminile-calcio",
+      "name": "Europeo Under 19 femminile · qualificazioni",
+      "sportId": "calcio",
+      "tier": 1
+    },
+    {
+      "id": "qualificazioni-europeo-u17-femminile-calcio",
+      "name": "Europeo Under 17 femminile · qualificazioni",
+      "sportId": "calcio",
+      "tier": 1
+    },
+    {
+      "id": "europei-giovanili-scherma",
+      "name": "Europei Under 20 di scherma",
+      "sportId": "scherma",
+      "tier": 1
+    },
+    {
+      "id": "mondiali-giovanili-scherma",
+      "name": "Mondiali Under 20 e Under 17 di scherma",
+      "sportId": "scherma",
+      "tier": 2
+    },
+    {
+      "id": "mondiali-juniores-tiro",
+      "name": "Mondiali juniores di tiro ISSF",
+      "sportId": "tiro-a-segno",
+      "tier": 1
+    },
+    {
+      "id": "mondiali-u23-canottaggio",
+      "name": "Mondiali Under 19 e Under 23 di canottaggio",
+      "sportId": "canottaggio",
+      "tier": 1
+    },
+    {
+      "id": "mondiali-giovanili-tiro-con-l-arco",
+      "name": "Mondiali giovanili di tiro con l'arco",
+      "sportId": "tiro-con-l-arco",
+      "tier": 1
+    },
+    {
+      "id": "mondiali-giovanili-arrampicata",
+      "name": "Mondiali giovanili di arrampicata",
+      "sportId": "arrampicata",
+      "tier": 1
     }
   ],
   "events": [
@@ -483,26 +531,139 @@
       "sportId": "rugby",
       "competitionId": "sei-nazioni-u20",
       "date": "2027-02-05",
-      "time": null,
+      "time": "20:45",
       "title": "Scozia U20 – Italia U20",
       "home": "Scozia U20",
       "away": "Italia U20",
       "phase": "1ª giornata",
-      "venue": null,
+      "venue": "Hive Stadium, Edimburgo (Scozia)",
       "athletes": [],
       "italians": true,
       "italyNational": true,
       "tier": null,
       "tv": [],
-      "description": "Esordio dell'Italia Under 20 nel Sei Nazioni di categoria 2027, in Scozia nel venerdì sera della prima giornata; il torneo si chiude venerdì 12 marzo.",
+      "description": "Esordio dell'Italia Under 20 nel Sei Nazioni di categoria 2027, in Scozia nel venerdì sera della prima giornata; il torneo si chiude venerdì 12 marzo con Italia-Galles a Treviso.",
       "sources": [
         {
           "label": "Six Nations Rugby – U20 Six Nations returns in 2027",
           "url": "https://www.sixnationsrugby.com/en/news/1209968/future-stars-set-for-spotlight-as-u20-six-nations-returns-in-2027"
+        },
+        {
+          "label": "RugbyPass – Scozia U20-Italia U20",
+          "url": "https://www.rugbypass.com/live/italy-u20-vs-scotland-u20/?g=297456"
         }
       ],
-      "result": null,
-      "timeTbd": true
+      "result": null
+    },
+    {
+      "sportId": "scherma",
+      "competitionId": "europei-giovanili-scherma",
+      "date": "2027-02-11",
+      "time": null,
+      "timeTbd": true,
+      "title": "Europei Under 20 di scherma – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Tbilisi",
+      "venue": "Tbilisi (Georgia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Europei giovani (Under 20) dall'11 al 14 febbraio in tutte e sei le specialità: previsti a Plovdiv, sono stati spostati dalla FIE a Tbilisi.",
+      "sources": [
+        {
+          "label": "FIE – Tbilisi Junior European Championships 2027",
+          "url": "https://fie.org/tournaments/2027/147"
+        },
+        {
+          "label": "OA Sport – tappe di scherma spostate fuori dall'UE",
+          "url": "https://www.oasport.it/2026/12/la-scherma-aggira-lo-stop-della-ue-ai-russi-tappe-di-coppa-del-mondo-fuori-dalleuropa-litalia-ci-rimette/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "rugby",
+      "competitionId": "sei-nazioni-u20",
+      "date": "2027-02-12",
+      "time": "20:45",
+      "title": "Italia U20 – Irlanda U20",
+      "home": "Italia U20",
+      "away": "Irlanda U20",
+      "phase": "2ª giornata",
+      "venue": "Stadio Monigo, Treviso",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Prima partita casalinga dell'Italia Under 20 nel Sei Nazioni 2027, allo Stadio Monigo di Treviso contro l'Irlanda.",
+      "sources": [
+        {
+          "label": "RugbyPass – Italia U20 – Irlanda U20",
+          "url": "https://www.rugbypass.com/live/ireland-u20-vs-italy-u20/?g=297459"
+        },
+        {
+          "label": "RugbyPass – calendario U20 Six Nations 2027",
+          "url": "https://www.rugbypass.com/u20-six-nations/fixtures-results/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "rugby",
+      "competitionId": "sei-nazioni-u20",
+      "date": "2027-02-19",
+      "time": "20:15",
+      "title": "Inghilterra U20 – Italia U20",
+      "home": "Inghilterra U20",
+      "away": "Italia U20",
+      "phase": "3ª giornata",
+      "venue": "LNER Community Stadium, Lincoln (Inghilterra)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Terza giornata del Sei Nazioni Under 20: trasferta in Inghilterra per gli azzurrini.",
+      "sources": [
+        {
+          "label": "RugbyPass – Inghilterra U20 – Italia U20",
+          "url": "https://www.rugbypass.com/live/england-u20-vs-italy-u20/?g=297460"
+        },
+        {
+          "label": "RugbyPass – calendario U20 Six Nations 2027",
+          "url": "https://www.rugbypass.com/u20-six-nations/fixtures-results/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "qualificazioni-europeo-u17-femminile-calcio",
+      "date": "2027-02-28",
+      "time": null,
+      "timeTbd": true,
+      "title": "Belgio U17 femminile – Italia U17 femminile",
+      "home": "Belgio U17 femminile",
+      "away": "Italia U17 femminile",
+      "phase": "Round 2, Gruppo A4 – 1ª giornata",
+      "venue": "Belgio (sede da definire)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Round 2 delle qualificazioni all'Europeo femminile Under 17, mini-torneo in Belgio con Spagna, Belgio e Irlanda: la fase finale si gioca in Finlandia dal 9 al 22 maggio 2027.",
+      "sources": [
+        {
+          "label": "FIGC – Round 2 di qualificazione all'Europeo femminile U19 e U17 (9/12/2026)",
+          "url": "https://www.figc.it/it/nazionali/news/round-2-di-qualificazione-alleuropeo-lunder-19-sfida-danimarca-norvegia-e-cechia-ostacoli-spagna-belgio-e-irlanda-per-lunder-17-oh60sji5"
+        }
+      ],
+      "result": null
     },
     {
       "sportId": "sci-alpino",
@@ -528,6 +689,112 @@
       ],
       "result": null,
       "timeTbd": true
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "qualificazioni-europeo-u17-femminile-calcio",
+      "date": "2027-03-03",
+      "time": null,
+      "timeTbd": true,
+      "title": "Spagna U17 femminile – Italia U17 femminile",
+      "home": "Spagna U17 femminile",
+      "away": "Italia U17 femminile",
+      "phase": "Round 2, Gruppo A4 – 2ª giornata",
+      "venue": "Belgio (sede da definire)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Round 2 delle qualificazioni all'Europeo femminile Under 17, mini-torneo in Belgio con Spagna, Belgio e Irlanda: la fase finale si gioca in Finlandia dal 9 al 22 maggio 2027.",
+      "sources": [
+        {
+          "label": "FIGC – Round 2 di qualificazione all'Europeo femminile U19 e U17 (9/12/2026)",
+          "url": "https://www.figc.it/it/nazionali/news/round-2-di-qualificazione-alleuropeo-lunder-19-sfida-danimarca-norvegia-e-cechia-ostacoli-spagna-belgio-e-irlanda-per-lunder-17-oh60sji5"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "rugby",
+      "competitionId": "sei-nazioni-u20",
+      "date": "2027-03-05",
+      "time": "19:10",
+      "title": "Italia U20 – Francia U20",
+      "home": "Italia U20",
+      "away": "Francia U20",
+      "phase": "4ª giornata",
+      "venue": "Stadio Monigo, Treviso",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Quarta giornata del Sei Nazioni Under 20: l'Italia ospita la Francia a Treviso.",
+      "sources": [
+        {
+          "label": "RugbyPass – Italia U20 – Francia U20",
+          "url": "https://www.rugbypass.com/live/france-u20-vs-italy-u20/?g=297464"
+        },
+        {
+          "label": "RugbyPass – calendario U20 Six Nations 2027",
+          "url": "https://www.rugbypass.com/u20-six-nations/fixtures-results/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "qualificazioni-europeo-u17-femminile-calcio",
+      "date": "2027-03-06",
+      "time": null,
+      "timeTbd": true,
+      "title": "Italia U17 femminile – Irlanda U17 femminile",
+      "home": "Italia U17 femminile",
+      "away": "Irlanda U17 femminile",
+      "phase": "Round 2, Gruppo A4 – 3ª giornata",
+      "venue": "Belgio (sede da definire)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Round 2 delle qualificazioni all'Europeo femminile Under 17, mini-torneo in Belgio con Spagna, Belgio e Irlanda: la fase finale si gioca in Finlandia dal 9 al 22 maggio 2027.",
+      "sources": [
+        {
+          "label": "FIGC – Round 2 di qualificazione all'Europeo femminile U19 e U17 (9/12/2026)",
+          "url": "https://www.figc.it/it/nazionali/news/round-2-di-qualificazione-alleuropeo-lunder-19-sfida-danimarca-norvegia-e-cechia-ostacoli-spagna-belgio-e-irlanda-per-lunder-17-oh60sji5"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "rugby",
+      "competitionId": "sei-nazioni-u20",
+      "date": "2027-03-12",
+      "time": "20:15",
+      "title": "Italia U20 – Galles U20",
+      "home": "Italia U20",
+      "away": "Galles U20",
+      "phase": "5ª giornata",
+      "venue": "Stadio Monigo, Treviso",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata del Sei Nazioni Under 20 2027: Italia-Galles a Treviso chiude il torneo degli azzurrini.",
+      "sources": [
+        {
+          "label": "RugbyPass – Italia U20 – Galles U20",
+          "url": "https://www.rugbypass.com/live/italy-u20-vs-wales-u20/?g=297468"
+        },
+        {
+          "label": "RugbyPass – calendario U20 Six Nations 2027",
+          "url": "https://www.rugbypass.com/u20-six-nations/fixtures-results/"
+        }
+      ],
+      "result": null
     },
     {
       "sportId": "sci-alpino",
@@ -705,6 +972,156 @@
       "timeTbd": true
     },
     {
+      "sportId": "scherma",
+      "competitionId": "mondiali-giovanili-scherma",
+      "date": "2027-04-01",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali Under 20 e Under 17 di scherma – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Erzurum",
+      "venue": "Erzurum (Turchia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali giovani e cadetti dal 1° al 9 aprile a Erzurum, in tutte le armi individuali e a squadre: appuntamento clou della stagione giovanile.",
+      "sources": [
+        {
+          "label": "FIE – Erzurum Junior & Cadet World Championships 2027",
+          "url": "https://fie.org/tournaments/2027/161"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "scherma",
+      "competitionId": "mondiali-giovanili-scherma",
+      "date": "2027-04-09",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali Under 20 e Under 17 di scherma – ultima giornata",
+      "home": null,
+      "away": null,
+      "phase": "Erzurum",
+      "venue": "Erzurum (Turchia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata dei Mondiali giovani e cadetti di Erzurum.",
+      "sources": [
+        {
+          "label": "FIE – Erzurum Junior & Cadet World Championships 2027",
+          "url": "https://fie.org/tournaments/2027/161"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "qualificazioni-europeo-u19-femminile-calcio",
+      "date": "2027-04-18",
+      "time": null,
+      "timeTbd": true,
+      "title": "Italia U19 femminile – Norvegia U19 femminile",
+      "home": "Italia U19 femminile",
+      "away": "Norvegia U19 femminile",
+      "phase": "Round 2, Gruppo A3 – 1ª giornata",
+      "venue": "Norvegia (sede da definire)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Round 2 delle qualificazioni all'Europeo femminile Under 19, mini-torneo in Norvegia con Danimarca, Norvegia e Cechia: la fase finale si gioca in Ungheria dal 5 al 18 giugno 2027.",
+      "sources": [
+        {
+          "label": "FIGC – Round 2 di qualificazione all'Europeo femminile U19 e U17 (9/12/2026)",
+          "url": "https://www.figc.it/it/nazionali/news/round-2-di-qualificazione-alleuropeo-lunder-19-sfida-danimarca-norvegia-e-cechia-ostacoli-spagna-belgio-e-irlanda-per-lunder-17-oh60sji5"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "qualificazioni-europeo-u19-femminile-calcio",
+      "date": "2027-04-21",
+      "time": null,
+      "timeTbd": true,
+      "title": "Italia U19 femminile – Cechia U19 femminile",
+      "home": "Italia U19 femminile",
+      "away": "Cechia U19 femminile",
+      "phase": "Round 2, Gruppo A3 – 2ª giornata",
+      "venue": "Norvegia (sede da definire)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Round 2 delle qualificazioni all'Europeo femminile Under 19, mini-torneo in Norvegia con Danimarca, Norvegia e Cechia: la fase finale si gioca in Ungheria dal 5 al 18 giugno 2027.",
+      "sources": [
+        {
+          "label": "FIGC – Round 2 di qualificazione all'Europeo femminile U19 e U17 (9/12/2026)",
+          "url": "https://www.figc.it/it/nazionali/news/round-2-di-qualificazione-alleuropeo-lunder-19-sfida-danimarca-norvegia-e-cechia-ostacoli-spagna-belgio-e-irlanda-per-lunder-17-oh60sji5"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "calcio",
+      "competitionId": "qualificazioni-europeo-u19-femminile-calcio",
+      "date": "2027-04-24",
+      "time": null,
+      "timeTbd": true,
+      "title": "Danimarca U19 femminile – Italia U19 femminile",
+      "home": "Danimarca U19 femminile",
+      "away": "Italia U19 femminile",
+      "phase": "Round 2, Gruppo A3 – 3ª giornata",
+      "venue": "Norvegia (sede da definire)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Round 2 delle qualificazioni all'Europeo femminile Under 19, mini-torneo in Norvegia con Danimarca, Norvegia e Cechia: la fase finale si gioca in Ungheria dal 5 al 18 giugno 2027.",
+      "sources": [
+        {
+          "label": "FIGC – Round 2 di qualificazione all'Europeo femminile U19 e U17 (9/12/2026)",
+          "url": "https://www.figc.it/it/nazionali/news/round-2-di-qualificazione-alleuropeo-lunder-19-sfida-danimarca-norvegia-e-cechia-ostacoli-spagna-belgio-e-irlanda-per-lunder-17-oh60sji5"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tiro-a-volo",
+      "competitionId": "mondiali-juniores-tiro",
+      "date": "2027-05-07",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali juniores di tiro a volo – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Larnaca",
+      "venue": "Larnaca (Cipro)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali juniores di fossa, skeet e double trap dal 7 al 16 maggio a Larnaca.",
+      "sources": [
+        {
+          "label": "ISSF – Junior World Championship Shotgun 2027",
+          "url": "https://www.issf-sports.org/competitions/3467"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "calcio",
       "competitionId": "qualificazioni-europeo-u19-calcio",
       "date": "2027-06-09",
@@ -867,17 +1284,25 @@
       "home": null,
       "away": null,
       "phase": "1ª giornata",
-      "venue": null,
+      "venue": "Repubblica Ceca (sede da definire)",
       "athletes": [],
       "italians": true,
       "italyNational": true,
       "tier": 2,
       "tv": [],
-      "description": "Prima giornata della FIBA U19 Basketball World Cup 2027 (26 giugno-4 luglio): l'Italia è tra le 16 nazionali qualificate, con Stati Uniti, Francia, Spagna, Germania e Slovenia tra le altre.",
+      "description": "Prima giornata della FIBA U19 Basketball World Cup 2027 (26 giugno-4 luglio) organizzata dalla federazione ceca: l'Italia è tra le 16 nazionali qualificate. Il sorteggio dei gironi è in programma il 27 gennaio 2027.",
       "sources": [
         {
           "label": "FIBA – U19 Basketball World Cup 2027",
           "url": "https://www.fiba.basketball/en/events/fiba-u19-basketball-world-cup-2027"
+        },
+        {
+          "label": "FIBA – U19 World Cup 2027, completato il quadro delle partecipanti",
+          "url": "https://about.fiba.basketball/en/news/fiba-u19-basketball-world-cup-2027-field-complete"
+        },
+        {
+          "label": "FIBA – sorteggio U19 World Cup 2027 (27 gennaio 2027)",
+          "url": "https://www.fiba.basketball/en/events/fiba-u19-basketball-world-cup-2027/draw"
         }
       ],
       "result": null,
@@ -918,7 +1343,7 @@
       "home": null,
       "away": null,
       "phase": "Finale",
-      "venue": null,
+      "venue": "Repubblica Ceca (sede da definire)",
       "athletes": [],
       "italians": true,
       "italyNational": true,
@@ -929,10 +1354,97 @@
         {
           "label": "FIBA – U19 Basketball World Cup 2027",
           "url": "https://www.fiba.basketball/en/events/fiba-u19-basketball-world-cup-2027"
+        },
+        {
+          "label": "FIBA – U19 World Cup 2027, completato il quadro delle partecipanti",
+          "url": "https://about.fiba.basketball/en/news/fiba-u19-basketball-world-cup-2027-field-complete"
+        },
+        {
+          "label": "FIBA – sorteggio U19 World Cup 2027 (27 gennaio 2027)",
+          "url": "https://www.fiba.basketball/en/events/fiba-u19-basketball-world-cup-2027/draw"
         }
       ],
       "result": null,
       "timeTbd": true
+    },
+    {
+      "sportId": "canottaggio",
+      "competitionId": "mondiali-u23-canottaggio",
+      "date": "2027-07-27",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali Under 19 e Under 23 di canottaggio – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Plovdiv",
+      "venue": "Plovdiv (Bulgaria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali Under 19 e Under 23 riuniti in un'unica regata a Plovdiv dal 27 luglio al 1° agosto.",
+      "sources": [
+        {
+          "label": "World Rowing – Plovdiv ospita i Mondiali U19 e U23 2027",
+          "url": "https://worldrowing.com/2026/08/08/plovdiv-to-host-2027-world-rowing-under-19-and-under-23-championships-50-years-after-bulgarias-olympic-rowing-pioneers/"
+        },
+        {
+          "label": "World Rowing – calendario 2025-2028 (agg. 10/08/2026)",
+          "url": "https://worldrowing.com/wp-content/uploads/2026/08/World-Rowing-Long-Term-Planning-Calendar-2025-2028-version_10.08.2026.pdf"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "canottaggio",
+      "competitionId": "mondiali-u23-canottaggio",
+      "date": "2027-08-01",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali Under 19 e Under 23 di canottaggio – finali",
+      "home": null,
+      "away": null,
+      "phase": "Plovdiv",
+      "venue": "Plovdiv (Bulgaria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Giornata conclusiva dei Mondiali Under 19 e Under 23 di Plovdiv.",
+      "sources": [
+        {
+          "label": "World Rowing – calendario 2025-2028 (agg. 10/08/2026)",
+          "url": "https://worldrowing.com/wp-content/uploads/2026/08/World-Rowing-Long-Term-Planning-Calendar-2025-2028-version_10.08.2026.pdf"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tiro-con-l-arco",
+      "competitionId": "mondiali-giovanili-tiro-con-l-arco",
+      "date": "2027-10-04",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali giovanili di tiro con l'arco – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Antalya",
+      "venue": "Antalya (Turchia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali giovanili (Under 18 e Under 21) di arco olimpico e compound dal 4 al 10 ottobre ad Antalya.",
+      "sources": [
+        {
+          "label": "World Archery – Antalya 2027 World Archery Youth Championships",
+          "url": "https://www.worldarchery.sport/competition/31557"
+        }
+      ],
+      "result": null
     },
     {
       "sportId": "calcio",
@@ -1008,6 +1520,56 @@
       ],
       "result": null,
       "timeTbd": true
+    },
+    {
+      "sportId": "tiro-a-segno",
+      "competitionId": "mondiali-juniores-tiro",
+      "date": "2027-11-19",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali juniores di carabina e pistola – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Zigong",
+      "venue": "Zigong (Cina)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali juniores di carabina e pistola dal 19 al 29 novembre a Zigong.",
+      "sources": [
+        {
+          "label": "ISSF – Junior World Championship Rifle/Pistol 2027",
+          "url": "https://www.issf-sports.org/competitions/3476"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "arrampicata",
+      "competitionId": "mondiali-giovanili-arrampicata",
+      "date": "2027-11-21",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali giovanili di arrampicata – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Jamshedpur",
+      "venue": "Jamshedpur (India)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali giovanili di lead, boulder e speed dal 21 al 28 novembre a Jamshedpur.",
+      "sources": [
+        {
+          "label": "World Climbing – Youth Championship Jamshedpur 2027",
+          "url": "https://ifsc.results.info/event/1564"
+        }
+      ],
+      "result": null
     }
   ]
 }

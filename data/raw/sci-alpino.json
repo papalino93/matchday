@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T12:00:00+01:00",
-  "notes": "Date, orari e programma verificati sui calendari ufficiali FIS (event-details) al 12/12/2026; orari convertiti in ora italiana (Beaver Creek/Breckenridge/Copper -8h, Ruka -1h, Secret Garden -7h, Lac-Beauport -6h). Per le gare a due manche 'time' è la 1ª manche, la 2ª è in 'description'. TV sci alpino: per il 12-13/12 canali da OA Sport; dalle gare successive la Rai trasmette tutta la Coppa del Mondo (ripartizione Rai 2/Rai Sport decisa gara per gara, non ancora nota) ed Eurosport/discovery+ in streaming a pagamento. TV snowboard/freestyle dopo il 13/12 non ancora annunciata (tv vuota). Discesa femminile di Beaver Creek del 12/12 in corso al momento della raccolta: risultato non inserito. Slopestyle freeski Breckenridge 12/12 in corso: risultato non inserito. Val Gardena: aggiunta una discesa il 17/12 in recupero di quella annullata a Beaver Creek il 3/12. Ski cross di Arosa (14-15/12) annullato e quindi escluso. Kranjska Gora maschile: FIS indica 2-3 gennaio (Sky Sport riportava il 7). Atleti italiani attesi desunti da start list/risultati FIS di questa stagione; per i Big Air di Kreischberg presenza italiana probabile ma atleti non indicati. Gli orari dei paralleli di snowboard si riferiscono alla fase finale. Le gare di gobbe/aerials non vedono azzurri di vertice. Aggiornamento 23/12/2026: risultati 13-22 dicembre da FIS, FISI, OA Sport e altre fonti. Annullati per neve e nebbia superG (18/12) e discesa (19/12) maschili in Val Gardena, superG femminile di St. Moritz del 19/12 e gigante femminile di St. Moritz del 20/12: recuperi non ancora fissati dalla FIS. Ski cross di San Candido anticipato di un giorno (gare il 18 e 19/12). Superg di St. Moritz del 18/12 interrotto dopo il pettorale 31 ma omologato.",
+  "generatedAt": "2026-12-26T09:00:00+01:00",
+  "notes": "Date, orari e programma verificati sui calendari ufficiali FIS (event-details) al 12/12/2026; orari convertiti in ora italiana (Beaver Creek/Breckenridge/Copper -8h, Ruka -1h, Secret Garden -7h, Lac-Beauport -6h). Per le gare a due manche 'time' è la 1ª manche, la 2ª è in 'description'. TV sci alpino: per il 12-13/12 canali da OA Sport; dalle gare successive la Rai trasmette tutta la Coppa del Mondo (ripartizione Rai 2/Rai Sport decisa gara per gara, non ancora nota) ed Eurosport/discovery+ in streaming a pagamento. TV snowboard/freestyle dopo il 13/12 non ancora annunciata (tv vuota). Discesa femminile di Beaver Creek del 12/12 in corso al momento della raccolta: risultato non inserito. Slopestyle freeski Breckenridge 12/12 in corso: risultato non inserito. Val Gardena: aggiunta una discesa il 17/12 in recupero di quella annullata a Beaver Creek il 3/12. Ski cross di Arosa (14-15/12) annullato e quindi escluso. Kranjska Gora maschile: FIS indica 2-3 gennaio (Sky Sport riportava il 7). Atleti italiani attesi desunti da start list/risultati FIS di questa stagione; per i Big Air di Kreischberg presenza italiana probabile ma atleti non indicati. Gli orari dei paralleli di snowboard si riferiscono alla fase finale. Le gare di gobbe/aerials non vedono azzurri di vertice. Aggiornamento 23/12/2026: risultati 13-22 dicembre da FIS, FISI, OA Sport e altre fonti. Annullati per neve e nebbia superG (18/12) e discesa (19/12) maschili in Val Gardena, superG femminile di St. Moritz del 19/12 e gigante femminile di St. Moritz del 20/12: recuperi non ancora fissati dalla FIS. Ski cross di San Candido anticipato di un giorno (gare il 18 e 19/12). Superg di St. Moritz del 18/12 interrotto dopo il pettorale 31 ma omologato. Aggiornamento 26/12/2026: confermati sulla FIS gli orari di Bormio (discesa 28/12 e superG 29/12 alle 11:30, prove 26-27/12 alle 11:30 senza TV) e Gosau (28-29/12, manche alle 10:00 e 13:00); TV da OA Sport: Bormio su Rai 2, Gosau su Rai Sport, entrambe anche su Eurosport/discovery+ e DAZN. Kranjska Gora maschile (2-3/1) confermata dopo il controllo neve. I salti di Lac-Beauport previsti il 9-10/1 sono stati spostati dalla FIS al 22-23/1 (ora in y-invernali). Recuperi di superG e discesa della Val Gardena e del secondo superG di St. Moritz non ancora fissati dalla FIS; il gigante di Tremblant del 5/12 sarà recuperato a Plan de Corones il 20/1 (in y-invernali).",
   "newCompetitions": [
     {
       "id": "cdm-freestyle",
@@ -1399,19 +1399,27 @@
       "tier": null,
       "tv": [
         {
-          "name": "Rai 2 / Rai Sport",
+          "name": "Rai Sport",
           "free": true
         },
         {
           "name": "Eurosport / discovery+",
           "free": false
+        },
+        {
+          "name": "DAZN",
+          "free": false
         }
       ],
-      "description": "Slalom femminile a Gosau: 1ª manche alle 10:00, 2ª manche alle 13:00. Ultima gara femminile dell'anno solare.",
+      "description": "Slalom femminile a Gosau (Dachstein West): 1ª manche alle 10:00, 2ª manche alle 13:00 secondo la FIS. Ultima gara femminile dell'anno solare. In chiaro su Rai Sport (streaming su RaiPlay), in abbonamento su Eurosport/discovery+ e DAZN.",
       "sources": [
         {
           "label": "FIS – Gosau",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62814&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – sci alpino dopo Natale: orari Bormio e Gosau, TV e streaming",
+          "url": "https://www.oasport.it/2026/12/quando-ricomincia-lo-sci-alpino-dopo-le-feste-di-natale-orari-bormio-e-dachstein-west-gosau-tv-streaming/"
         }
       ],
       "result": null
@@ -1437,19 +1445,27 @@
       "tier": 2,
       "tv": [
         {
-          "name": "Rai 2 / Rai Sport",
+          "name": "Rai 2",
           "free": true
         },
         {
           "name": "Eurosport / discovery+",
           "free": false
+        },
+        {
+          "name": "DAZN",
+          "free": false
         }
       ],
-      "description": "Supergigante sulla Stelvio che chiude il 2026 della velocità maschile.",
+      "description": "Supergigante sulla Stelvio che chiude il 2026 della velocità maschile, partenza alle 11:30. In chiaro su Rai 2 (streaming su RaiPlay), in abbonamento su Eurosport/discovery+ e DAZN.",
       "sources": [
         {
           "label": "FIS – Bormio",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62997&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – sci alpino dopo Natale: orari Bormio e Gosau, TV e streaming",
+          "url": "https://www.oasport.it/2026/12/quando-ricomincia-lo-sci-alpino-dopo-le-feste-di-natale-orari-bormio-e-dachstein-west-gosau-tv-streaming/"
         }
       ],
       "result": null
@@ -1481,11 +1497,15 @@
           "free": false
         }
       ],
-      "description": "Il 2027 maschile si apre con il gigante di Kranjska Gora: 1ª manche alle 10:00, 2ª manche alle 13:00.",
+      "description": "Il 2027 maschile si apre con il gigante di Kranjska Gora: 1ª manche alle 10:00, 2ª manche alle 13:00. Il controllo neve della FIS ha dato esito positivo, ma il meteo complica la preparazione della pista Podkoren.",
       "sources": [
         {
           "label": "FIS – Kranjska Gora maschile",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62944&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – Kranjska Gora, via libera della FIS",
+          "url": "https://www.oasport.it/2026/12/sci-alpino-semaforo-verde-della-fis-per-kranjska-gora-ma-sara-una-corsa-contro-il-tempo/"
         }
       ],
       "result": null
@@ -1517,11 +1537,15 @@
           "free": false
         }
       ],
-      "description": "Slalom a Kranjska Gora: 1ª manche alle 10:00, 2ª manche alle 13:00.",
+      "description": "Slalom a Kranjska Gora: 1ª manche alle 10:00, 2ª manche alle 13:00. Il controllo neve della FIS ha dato esito positivo, ma il meteo complica la preparazione della pista Podkoren.",
       "sources": [
         {
           "label": "FIS – Kranjska Gora maschile",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62944&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – Kranjska Gora, via libera della FIS",
+          "url": "https://www.oasport.it/2026/12/sci-alpino-semaforo-verde-della-fis-per-kranjska-gora-ma-sara-una-corsa-contro-il-tempo/"
         }
       ],
       "result": null
@@ -1759,30 +1783,6 @@
       "result": null
     },
     {
-      "sportId": "freestyle",
-      "competitionId": "cdm-freestyle",
-      "date": "2027-01-09",
-      "time": null,
-      "title": "Salti a squadre (aerials team)",
-      "home": null,
-      "away": null,
-      "phase": "Lac-Beauport",
-      "venue": "Lac-Beauport (Canada)",
-      "athletes": [],
-      "italians": false,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Gara a squadre di salti (aerials) in Québec; orario non ancora pubblicato dalla FIS.",
-      "sources": [
-        {
-          "label": "FIS – Lac-Beauport",
-          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62794&seasoncode=2027"
-        }
-      ],
-      "result": null
-    },
-    {
       "sportId": "sci-alpino",
       "competitionId": "cdm-sci",
       "date": "2027-01-10",
@@ -1852,30 +1852,6 @@
         {
           "label": "FIS – Val di Fassa",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62879&seasoncode=2027"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "freestyle",
-      "competitionId": "cdm-freestyle",
-      "date": "2027-01-10",
-      "time": "17:45",
-      "title": "Salti (aerials) femminili e maschili",
-      "home": null,
-      "away": null,
-      "phase": "Lac-Beauport",
-      "venue": "Lac-Beauport (Canada)",
-      "athletes": [],
-      "italians": false,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Gare individuali di salti a Lac-Beauport: femminile alle 11:45 locali (17:45 italiane), maschile alle 14:00 locali (20:00 italiane).",
-      "sources": [
-        {
-          "label": "FIS – Lac-Beauport",
-          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62794&seasoncode=2027"
         }
       ],
       "result": null

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T12:00:00+01:00",
-  "notes": "Premier League 2026/27, 17ª-38ª giornata (26/12/2026-30/05/2027): tutte le 220 partite non ancora giocate, dal calendario ufficiale premierleague.com (stessi accoppiamenti anche su fixturedownload.com). Orari in ora italiana (Regno Unito +1). 17ª-27ª giornata (fino al 28/02): date e orari ufficiali, già fissati dalla Premier League con le scelte TV (le gare di febbraio annunciate nella settimana del 21/12). 28ª-37ª giornata: date provvisorie del calendario (sabato, mercoledì 3/03 per la 28ª, domenica 23/05 per la 37ª), orario non fissato: time null, timeTbd e dateApprox. 38ª giornata: domenica 30/05 tutte alle 17:00 italiane (16:00 inglesi) come da calendario ufficiale. Le partite possono essere spostate per le coppe (FA Cup, coppe europee). TV Italia: Premier League in esclusiva su Sky (pacchetto Calcio, Sky Sport Calcio canale 202) e in streaming su NOW, diritti fino al 2027/28 (sport.sky.it 28/03/2024, calcioefinanza.it 20/06/2026, programmi.sky.it); canale Sky specifico per le singole partite non verificato. tier 2 per Boxing Day (26/12), scontri tra le prime quattro al 23/12 (Arsenal, Manchester City, Brighton, Liverpool), derby di Manchester, del Merseyside e di Londra tra Arsenal, Chelsea e Tottenham; nessun tier 3. Italiani verificati sulle rose ufficiali premierleague.com al 23/12/2026: Calafiori (Arsenal), Ruggeri (Aston Villa), Di Gregorio (Bournemouth), Kayode (Brentford), Palestra (Chelsea), Ahanor (Crystal Palace, in prestito dal Chelsea), Chiesa e Leoni (Liverpool), Donnarumma e l'allenatore Maresca (Manchester City), Savona (Nottingham Forest), Tonali, Udogie e l'allenatore De Zerbi (Tottenham). Gnonto non risulta più nella rosa del Leeds. Leoni, Savona e Di Gregorio non hanno ancora giocato in campionato in questa stagione.",
+  "generatedAt": "2026-12-26T10:00:00+01:00",
+  "notes": "Premier League 2026/27, 17ª-38ª giornata (26/12/2026-30/05/2027): tutte le 220 partite non ancora giocate, dal calendario ufficiale premierleague.com (stessi accoppiamenti anche su fixturedownload.com). Orari in ora italiana (Regno Unito +1). 17ª-27ª giornata (fino al 28/02): date e orari ufficiali, già fissati dalla Premier League con le scelte TV (le gare di febbraio annunciate nella settimana del 21/12). 28ª-37ª giornata: date provvisorie del calendario (sabato, mercoledì 3/03 per la 28ª, domenica 23/05 per la 37ª), orario non fissato: time null, timeTbd e dateApprox. 38ª giornata: domenica 30/05 tutte alle 17:00 italiane (16:00 inglesi) come da calendario ufficiale. Le partite possono essere spostate per le coppe (FA Cup, coppe europee). TV Italia: Premier League in esclusiva su Sky (pacchetto Calcio, Sky Sport Calcio canale 202) e in streaming su NOW, diritti fino al 2027/28 (sport.sky.it 28/03/2024, calcioefinanza.it 20/06/2026, programmi.sky.it); canale Sky specifico verificato solo per la 17ª giornata (articolo Sky Sport del 25/12/2026: le quattro gare delle 16:00 del 26/12 anche in Diretta Gol su Sky Sport Uno); per le altre partite non verificato. tier 2 per Boxing Day (26/12), scontri tra le prime quattro al 23/12 (Arsenal, Manchester City, Brighton, Liverpool), derby di Manchester, del Merseyside e di Londra tra Arsenal, Chelsea e Tottenham; nessun tier 3. Italiani verificati sulle rose ufficiali premierleague.com al 23/12/2026: Calafiori (Arsenal), Ruggeri (Aston Villa), Di Gregorio (Bournemouth), Kayode (Brentford), Palestra (Chelsea), Ahanor (Crystal Palace, in prestito dal Chelsea), Chiesa e Leoni (Liverpool), Donnarumma e l'allenatore Maresca (Manchester City), Savona (Nottingham Forest), Tonali, Udogie e l'allenatore De Zerbi (Tottenham). Gnonto non risulta più nella rosa del Leeds. Leoni, Savona e Di Gregorio non hanno ancora giocato in campionato in questa stagione.",
   "newCompetitions": [],
   "events": [
     {
@@ -52,8 +52,8 @@
           "url": "https://sport.sky.it/calcio/premier-league/giocatori-italiani-premier-league"
         },
         {
-          "label": "Sky – guida TV",
-          "url": "https://programmi.sky.it/"
+          "label": "Sky Sport – Boxing Day 2026: le partite della 17ª giornata su Sky (25/12/2026)",
+          "url": "https://sport.sky.it/calcio/premier-league/2026/12/25/premier-league-boxing-day-partite-giornata-17"
         }
       ],
       "result": null
@@ -93,8 +93,8 @@
           "url": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
         },
         {
-          "label": "Sky – guida TV",
-          "url": "https://programmi.sky.it/"
+          "label": "Sky Sport – Boxing Day 2026: le partite della 17ª giornata su Sky (25/12/2026)",
+          "url": "https://sport.sky.it/calcio/premier-league/2026/12/25/premier-league-boxing-day-partite-giornata-17"
         }
       ],
       "result": null
@@ -134,8 +134,8 @@
           "url": "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/"
         },
         {
-          "label": "Sky – guida TV",
-          "url": "https://programmi.sky.it/"
+          "label": "Sky Sport – Boxing Day 2026: le partite della 17ª giornata su Sky (25/12/2026)",
+          "url": "https://sport.sky.it/calcio/premier-league/2026/12/25/premier-league-boxing-day-partite-giornata-17"
         }
       ],
       "result": null
@@ -181,8 +181,8 @@
           "url": "https://sport.sky.it/calcio/premier-league/giocatori-italiani-premier-league"
         },
         {
-          "label": "Sky – guida TV",
-          "url": "https://programmi.sky.it/"
+          "label": "Sky Sport – Boxing Day 2026: le partite della 17ª giornata su Sky (25/12/2026)",
+          "url": "https://sport.sky.it/calcio/premier-league/2026/12/25/premier-league-boxing-day-partite-giornata-17"
         }
       ],
       "result": null
@@ -238,8 +238,8 @@
           "url": "https://en.wikipedia.org/wiki/List_of_current_Premier_League_and_English_Football_League_managers"
         },
         {
-          "label": "Sky – guida TV",
-          "url": "https://programmi.sky.it/"
+          "label": "Sky Sport – Boxing Day 2026: le partite della 17ª giornata su Sky (25/12/2026)",
+          "url": "https://sport.sky.it/calcio/premier-league/2026/12/25/premier-league-boxing-day-partite-giornata-17"
         }
       ],
       "result": null
@@ -290,8 +290,8 @@
           "url": "https://sport.sky.it/calcio/premier-league/giocatori-italiani-premier-league"
         },
         {
-          "label": "Sky – guida TV",
-          "url": "https://programmi.sky.it/"
+          "label": "Sky Sport – Boxing Day 2026: le partite della 17ª giornata su Sky (25/12/2026)",
+          "url": "https://sport.sky.it/calcio/premier-league/2026/12/25/premier-league-boxing-day-partite-giornata-17"
         }
       ],
       "result": null
@@ -345,8 +345,8 @@
           "url": "https://en.wikipedia.org/wiki/List_of_current_Premier_League_and_English_Football_League_managers"
         },
         {
-          "label": "Sky – guida TV",
-          "url": "https://programmi.sky.it/"
+          "label": "Sky Sport – Boxing Day 2026: le partite della 17ª giornata su Sky (25/12/2026)",
+          "url": "https://sport.sky.it/calcio/premier-league/2026/12/25/premier-league-boxing-day-partite-giornata-17"
         }
       ],
       "result": null
@@ -396,8 +396,8 @@
           "url": "https://sport.sky.it/calcio/premier-league/giocatori-italiani-premier-league"
         },
         {
-          "label": "Sky – guida TV",
-          "url": "https://programmi.sky.it/"
+          "label": "Sky Sport – Boxing Day 2026: le partite della 17ª giornata su Sky (25/12/2026)",
+          "url": "https://sport.sky.it/calcio/premier-league/2026/12/25/premier-league-boxing-day-partite-giornata-17"
         }
       ],
       "result": null
@@ -447,8 +447,8 @@
           "url": "https://sport.sky.it/calcio/premier-league/giocatori-italiani-premier-league"
         },
         {
-          "label": "Sky – guida TV",
-          "url": "https://programmi.sky.it/"
+          "label": "Sky Sport – Boxing Day 2026: le partite della 17ª giornata su Sky (25/12/2026)",
+          "url": "https://sport.sky.it/calcio/premier-league/2026/12/25/premier-league-boxing-day-partite-giornata-17"
         }
       ],
       "result": null
@@ -507,8 +507,8 @@
           "url": "https://www.cpfc.co.uk/news/announcement/palace-sign-honest-ahanor-on-loan/"
         },
         {
-          "label": "Sky – guida TV",
-          "url": "https://programmi.sky.it/"
+          "label": "Sky Sport – Boxing Day 2026: le partite della 17ª giornata su Sky (25/12/2026)",
+          "url": "https://sport.sky.it/calcio/premier-league/2026/12/25/premier-league-boxing-day-partite-giornata-17"
         }
       ],
       "result": null

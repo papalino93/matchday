@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-12T21:00:00+01:00",
- "notes": "Fonti principali: voci Wikipedia aggiornate al 9-12/12/2026 (calendari ufficiali riportati da Lega Serie A, UEFA, FIFA), TuttoMercatoWeb, Fantamaster. SERIE A 2026-27: tutte le 190 partite dalla 20ª alla 38ª giornata con data della domenica del turno (dateApprox) perché anticipi e posticipi sono pubblicati solo fino alla 19ª; incluse con orario le due gare dell'11/01 (Cagliari-Sassuolo, Udinese-Napoli). 37ª e 38ª: domenica 23 e 30 maggio, tutte alle 15:00 salvo blocchi orari, quindi time null. Accoppiamenti verificati incrociando Wikipedia e il calendario TMW. TV: tutte su DAZN; le co-esclusive Sky dalla 20ª in poi non sono ancora note. SERIE A 2027-28: calendario e date di inizio non ancora pubblicati, nessun evento. Coppa Italia 2027-28 e Supercoppa italiana 2027-28: date non note, nessun evento. COPPA ITALIA: quarti il 3 o il 10 febbraio senza data per singola partita (messi al 3/02 con dateApprox); semifinali 3/03 e 21/04 (Fantamaster indica 24/03 per il ritorno, ma le date ufficiali riportate da TMW e Wikipedia dicono 21/04); finale 19/05 all'Olimpico, orario non confermato. TV Mediaset (in chiaro) senza canale specifico. COPPE EUROPEE: partite delle italiane alla 7ª e 8ª giornata con orari Wikipedia/UEFA; turni a eliminazione diretta come eventi di turno (date certe, avversarie da sorteggiare). Emittenti (Sky/Prime/DAZN) per singola partita non verificate, quindi tv vuoto. Champions 2027-28: solo date delle giornate 1-6; Europa e Conference League 2027-28 e Supercoppa UEFA 2027 (Amsterdam) senza date pubblicate. NAZIONALI: Italia nel gruppo K delle qualificazioni a Euro 2028 (sorteggio del 6/12/2026), orari UEFA; stadi delle gare casalinghe da definire. Eventuali amichevoli 2027 non ancora annunciate. L'Italia, terza nel gruppo A1, non gioca i quarti di Nations League di marzo. Femminile: Women's Nations League 2027 gruppo A3 (solo date) e Mondiale 2027 in Brasile (gruppo D, orari convertiti dall'ora di Brasilia, UTC-3, all'ora italiana estiva; China-Italia cade all'01:00 del 7 luglio). Usato competitionId 'mondiali-calcio' per il Mondiale femminile. PRIMAVERA 1 e SERIE A FEMMINILE: solo le partite della Fiorentina, con la data di riferimento del turno (dateApprox). Fase finale Primavera e coppe femminili senza date. Venue Viola Park per le gare casalinghe viola: sede abituale, non confermata per singola gara. Ricerca web interrotta per esaurimento del budget di ricerche: le verifiche incrociate su siti ufficiali (legaseriea.it, uefa.com, figc.it) non sono complete.",
+ "generatedAt": "2026-12-26T10:00:00+01:00",
+ "notes": "Aggiornamento del 26/12/2026. SERIE A 2026-27: 20ª e 21ª giornata con date, orari e TV ufficiali (programma Lega riportato da TuttoMercatoWeb il 22/12, con lo spostamento di Genoa-Parma e Fiorentina-Sassuolo chiesto dalla Questura di Genova); 22ª-38ª giornata con la data della domenica del turno (dateApprox) perché anticipi e posticipi non sono ancora pubblicati; incluse con orario le due gare dell'11/01 (Cagliari-Sassuolo, Udinese-Napoli). 37ª e 38ª: domenica 23 e 30 maggio, tutte alle 15:00 salvo blocchi orari, quindi time null. TV: tutte su DAZN; co-esclusive Sky note fino alla 21ª. SERIE A 2027-28, Coppa Italia 2027-28 e Supercoppa italiana 2027-28: date non ancora pubblicate, nessun evento. COPPA ITALIA: ottavi Roma-Verona 12/01, Milan-Monza 13/01, Atalanta-Udinese 26/01 (21:00); quarti Inter-Bologna, Cremonese-vincente Milan-Monza, vincente Roma-Verona-Juventus, Fiorentina-vincente Atalanta-Udinese il 3 o il 10 febbraio (messi al 3/02 con dateApprox); semifinali 3/03 e 21/04; finale 19/05 all'Olimpico. TV Mediaset (in chiaro) senza canale specifico. COPPE EUROPEE: partite delle italiane alla 7ª e 8ª giornata con orari UEFA; turni a eliminazione diretta come eventi di turno (date dal calendario UEFA 2027 pubblicato il 21/12). Atalanta 3ª nella fase campionato di Conference League, direttamente agli ottavi (11 e 18 marzo): gli spareggi di febbraio non hanno italiane. Emittenti per singola partita non verificate, quindi tv vuoto. Stagione 2027-28: giornate 1-6 della fase campionato di Champions, Europa e Conference League dal calendario UEFA; Supercoppa UEFA 2027 (11/08, Amsterdam) è in y-grandi-momenti. NAZIONALI: Italia nel gruppo K delle qualificazioni a Euro 2028 (sorteggio del 6/12/2026), orari UEFA; stadi delle gare casalinghe e amichevoli 2027 non ancora annunciati. L'Italia, terza nel gruppo A1, non gioca i quarti di Nations League di marzo. Femminile: Women's Nations League 2027 gruppo A3 (solo date, sedi e orari non pubblicati) e Mondiale 2027 in Brasile (gruppo D, orari convertiti dall'ora di Brasilia; Cina-Italia cade all'01:00 del 7 luglio). Coppa Italia Women: quarti d'andata 19-20/01 su Sky Sport e NOW, ritorno tra il 16 e il 18/02 (messo al 17/02 con dateApprox). PRIMAVERA 1 e SERIE A FEMMINILE: solo le partite della Fiorentina, con la data di riferimento del turno (dateApprox); il C.U. Lega n.78 con gli orari di 20ª e 21ª giornata Primavera non è stato reperito per intero. Fase finale Primavera senza date.",
  "newCompetitions": [],
  "events": [
   {
@@ -142,255 +142,8 @@
   {
    "sportId": "calcio",
    "competitionId": "serie-a",
-   "date": "2027-01-17",
-   "time": null,
-   "timeTbd": true,
-   "dateApprox": true,
-   "title": "Atalanta – Roma",
-   "home": "Atalanta",
-   "away": "Roma",
-   "phase": "20ª giornata",
-   "venue": "New Balance Arena, Bergamo",
-   "athletes": [],
-   "italians": true,
-   "italyNational": false,
-   "tier": null,
-   "tv": [
-    {
-     "name": "DAZN",
-     "free": false
-    }
-   ],
-   "description": "L'Atalanta ospita la Roma. 20ª giornata di Serie A (girone di ritorno), nel weekend del 17 gennaio: giorno e orario esatti saranno fissati dalla Lega con il programma di anticipi e posticipi.",
-   "sources": [
-    {
-     "label": "Wikipedia – Serie A 2026-2027 (calendario)",
-     "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
-    },
-    {
-     "label": "TuttoMercatoWeb – calendario Serie A",
-     "url": "https://www.tuttomercatoweb.com/calendario_classifica/serie_a"
-    }
-   ],
-   "result": null
-  },
-  {
-   "sportId": "calcio",
-   "competitionId": "serie-a",
-   "date": "2027-01-17",
-   "time": null,
-   "timeTbd": true,
-   "dateApprox": true,
-   "title": "Cagliari – Como",
-   "home": "Cagliari",
-   "away": "Como",
-   "phase": "20ª giornata",
-   "venue": "Unipol Domus, Cagliari",
-   "athletes": [],
-   "italians": true,
-   "italyNational": false,
-   "tier": null,
-   "tv": [
-    {
-     "name": "DAZN",
-     "free": false
-    }
-   ],
-   "description": "Il Cagliari ospita il Como. 20ª giornata di Serie A (girone di ritorno), nel weekend del 17 gennaio: giorno e orario esatti saranno fissati dalla Lega con il programma di anticipi e posticipi.",
-   "sources": [
-    {
-     "label": "Wikipedia – Serie A 2026-2027 (calendario)",
-     "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
-    },
-    {
-     "label": "TuttoMercatoWeb – calendario Serie A",
-     "url": "https://www.tuttomercatoweb.com/calendario_classifica/serie_a"
-    }
-   ],
-   "result": null
-  },
-  {
-   "sportId": "calcio",
-   "competitionId": "serie-a",
-   "date": "2027-01-17",
-   "time": null,
-   "timeTbd": true,
-   "dateApprox": true,
-   "title": "Juventus – Genoa",
-   "home": "Juventus",
-   "away": "Genoa",
-   "phase": "20ª giornata",
-   "venue": "Allianz Stadium, Torino",
-   "athletes": [],
-   "italians": true,
-   "italyNational": false,
-   "tier": null,
-   "tv": [
-    {
-     "name": "DAZN",
-     "free": false
-    }
-   ],
-   "description": "La Juventus ospita il Genoa. 20ª giornata di Serie A (girone di ritorno), nel weekend del 17 gennaio: giorno e orario esatti saranno fissati dalla Lega con il programma di anticipi e posticipi.",
-   "sources": [
-    {
-     "label": "Wikipedia – Serie A 2026-2027 (calendario)",
-     "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
-    },
-    {
-     "label": "TuttoMercatoWeb – calendario Serie A",
-     "url": "https://www.tuttomercatoweb.com/calendario_classifica/serie_a"
-    }
-   ],
-   "result": null
-  },
-  {
-   "sportId": "calcio",
-   "competitionId": "serie-a",
-   "date": "2027-01-17",
-   "time": null,
-   "timeTbd": true,
-   "dateApprox": true,
-   "title": "Lazio – Bologna",
-   "home": "Lazio",
-   "away": "Bologna",
-   "phase": "20ª giornata",
-   "venue": "Stadio Olimpico, Roma",
-   "athletes": [],
-   "italians": true,
-   "italyNational": false,
-   "tier": null,
-   "tv": [
-    {
-     "name": "DAZN",
-     "free": false
-    }
-   ],
-   "description": "La Lazio ospita il Bologna. 20ª giornata di Serie A (girone di ritorno), nel weekend del 17 gennaio: giorno e orario esatti saranno fissati dalla Lega con il programma di anticipi e posticipi.",
-   "sources": [
-    {
-     "label": "Wikipedia – Serie A 2026-2027 (calendario)",
-     "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
-    },
-    {
-     "label": "TuttoMercatoWeb – calendario Serie A",
-     "url": "https://www.tuttomercatoweb.com/calendario_classifica/serie_a"
-    }
-   ],
-   "result": null
-  },
-  {
-   "sportId": "calcio",
-   "competitionId": "serie-a",
-   "date": "2027-01-17",
-   "time": null,
-   "timeTbd": true,
-   "dateApprox": true,
-   "title": "Lecce – Udinese",
-   "home": "Lecce",
-   "away": "Udinese",
-   "phase": "20ª giornata",
-   "venue": "Stadio Via del Mare, Lecce",
-   "athletes": [],
-   "italians": true,
-   "italyNational": false,
-   "tier": null,
-   "tv": [
-    {
-     "name": "DAZN",
-     "free": false
-    }
-   ],
-   "description": "Il Lecce ospita l'Udinese. 20ª giornata di Serie A (girone di ritorno), nel weekend del 17 gennaio: giorno e orario esatti saranno fissati dalla Lega con il programma di anticipi e posticipi.",
-   "sources": [
-    {
-     "label": "Wikipedia – Serie A 2026-2027 (calendario)",
-     "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
-    },
-    {
-     "label": "TuttoMercatoWeb – calendario Serie A",
-     "url": "https://www.tuttomercatoweb.com/calendario_classifica/serie_a"
-    }
-   ],
-   "result": null
-  },
-  {
-   "sportId": "calcio",
-   "competitionId": "serie-a",
-   "date": "2027-01-17",
-   "time": null,
-   "timeTbd": true,
-   "dateApprox": true,
-   "title": "Milan – Torino",
-   "home": "Milan",
-   "away": "Torino",
-   "phase": "20ª giornata",
-   "venue": "Stadio Giuseppe Meazza (San Siro), Milano",
-   "athletes": [],
-   "italians": true,
-   "italyNational": false,
-   "tier": null,
-   "tv": [
-    {
-     "name": "DAZN",
-     "free": false
-    }
-   ],
-   "description": "Il Milan ospita il Torino. 20ª giornata di Serie A (girone di ritorno), nel weekend del 17 gennaio: giorno e orario esatti saranno fissati dalla Lega con il programma di anticipi e posticipi.",
-   "sources": [
-    {
-     "label": "Wikipedia – Serie A 2026-2027 (calendario)",
-     "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
-    },
-    {
-     "label": "TuttoMercatoWeb – calendario Serie A",
-     "url": "https://www.tuttomercatoweb.com/calendario_classifica/serie_a"
-    }
-   ],
-   "result": null
-  },
-  {
-   "sportId": "calcio",
-   "competitionId": "serie-a",
-   "date": "2027-01-17",
-   "time": null,
-   "timeTbd": true,
-   "dateApprox": true,
-   "title": "Napoli – Fiorentina",
-   "home": "Napoli",
-   "away": "Fiorentina",
-   "phase": "20ª giornata",
-   "venue": "Stadio Diego Armando Maradona, Napoli",
-   "athletes": [],
-   "italians": true,
-   "italyNational": false,
-   "tier": null,
-   "tv": [
-    {
-     "name": "DAZN",
-     "free": false
-    }
-   ],
-   "description": "Il Napoli ospita la Fiorentina. 20ª giornata di Serie A (girone di ritorno), nel weekend del 17 gennaio: giorno e orario esatti saranno fissati dalla Lega con il programma di anticipi e posticipi.",
-   "sources": [
-    {
-     "label": "Wikipedia – Serie A 2026-2027 (calendario)",
-     "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
-    },
-    {
-     "label": "TuttoMercatoWeb – calendario Serie A",
-     "url": "https://www.tuttomercatoweb.com/calendario_classifica/serie_a"
-    }
-   ],
-   "result": null
-  },
-  {
-   "sportId": "calcio",
-   "competitionId": "serie-a",
-   "date": "2027-01-17",
-   "time": null,
-   "timeTbd": true,
-   "dateApprox": true,
+   "date": "2027-01-15",
+   "time": "18:30",
    "title": "Parma – Inter",
    "home": "Parma",
    "away": "Inter",
@@ -406,15 +159,171 @@
      "free": false
     }
    ],
-   "description": "Il Parma ospita l'Inter. 20ª giornata di Serie A (girone di ritorno), nel weekend del 17 gennaio: giorno e orario esatti saranno fissati dalla Lega con il programma di anticipi e posticipi.",
+   "description": "Il Parma ospita l'Inter nella 20ª giornata di Serie A, la prima del girone di ritorno. In esclusiva su DAZN.",
    "sources": [
+    {
+     "label": "TuttoMercatoWeb – programma TV Serie A fino alla 21ª giornata (22/12/2026)",
+     "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-21a-giornata-serie-2304414"
+    },
+    {
+     "label": "SOS Fanta – ufficiali date e orari di 20ª e 21ª giornata",
+     "url": "https://www.sosfanta.com/news/ufficiale-serie-a-date-orari-20a-21a-giornata/"
+    },
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "serie-a",
+   "date": "2027-01-15",
+   "time": "20:45",
+   "title": "Atalanta – Roma",
+   "home": "Atalanta",
+   "away": "Roma",
+   "phase": "20ª giornata",
+   "venue": "New Balance Arena, Bergamo",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN",
+     "free": false
+    }
+   ],
+   "description": "L'Atalanta ospita la Roma nella 20ª giornata di Serie A, la prima del girone di ritorno. In esclusiva su DAZN.",
+   "sources": [
+    {
+     "label": "TuttoMercatoWeb – programma TV Serie A fino alla 21ª giornata (22/12/2026)",
+     "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-21a-giornata-serie-2304414"
     },
     {
-     "label": "TuttoMercatoWeb – calendario Serie A",
-     "url": "https://www.tuttomercatoweb.com/calendario_classifica/serie_a"
+     "label": "SOS Fanta – ufficiali date e orari di 20ª e 21ª giornata",
+     "url": "https://www.sosfanta.com/news/ufficiale-serie-a-date-orari-20a-21a-giornata/"
+    },
+    {
+     "label": "Wikipedia – Serie A 2026-2027 (calendario)",
+     "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "serie-a",
+   "date": "2027-01-16",
+   "time": "15:00",
+   "title": "Cagliari – Como",
+   "home": "Cagliari",
+   "away": "Como",
+   "phase": "20ª giornata",
+   "venue": "Unipol Domus, Cagliari",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN",
+     "free": false
+    }
+   ],
+   "description": "Il Cagliari ospita il Como nella 20ª giornata di Serie A, la prima del girone di ritorno. In esclusiva su DAZN.",
+   "sources": [
+    {
+     "label": "TuttoMercatoWeb – programma TV Serie A fino alla 21ª giornata (22/12/2026)",
+     "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-21a-giornata-serie-2304414"
+    },
+    {
+     "label": "SOS Fanta – ufficiali date e orari di 20ª e 21ª giornata",
+     "url": "https://www.sosfanta.com/news/ufficiale-serie-a-date-orari-20a-21a-giornata/"
+    },
+    {
+     "label": "Wikipedia – Serie A 2026-2027 (calendario)",
+     "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "serie-a",
+   "date": "2027-01-16",
+   "time": "18:00",
+   "title": "Lazio – Bologna",
+   "home": "Lazio",
+   "away": "Bologna",
+   "phase": "20ª giornata",
+   "venue": "Stadio Olimpico, Roma",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN",
+     "free": false
+    }
+   ],
+   "description": "La Lazio ospita il Bologna nella 20ª giornata di Serie A, la prima del girone di ritorno. In esclusiva su DAZN.",
+   "sources": [
+    {
+     "label": "TuttoMercatoWeb – programma TV Serie A fino alla 21ª giornata (22/12/2026)",
+     "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-21a-giornata-serie-2304414"
+    },
+    {
+     "label": "SOS Fanta – ufficiali date e orari di 20ª e 21ª giornata",
+     "url": "https://www.sosfanta.com/news/ufficiale-serie-a-date-orari-20a-21a-giornata/"
+    },
+    {
+     "label": "Wikipedia – Serie A 2026-2027 (calendario)",
+     "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "serie-a",
+   "date": "2027-01-16",
+   "time": "20:45",
+   "title": "Napoli – Fiorentina",
+   "home": "Napoli",
+   "away": "Fiorentina",
+   "phase": "20ª giornata",
+   "venue": "Stadio Diego Armando Maradona, Napoli",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN",
+     "free": false
+    },
+    {
+     "name": "Sky Sport",
+     "free": false
+    }
+   ],
+   "description": "Il Napoli ospita la Fiorentina nella 20ª giornata di Serie A, la prima del girone di ritorno. In co-esclusiva DAZN e Sky.",
+   "sources": [
+    {
+     "label": "TuttoMercatoWeb – programma TV Serie A fino alla 21ª giornata (22/12/2026)",
+     "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-21a-giornata-serie-2304414"
+    },
+    {
+     "label": "SOS Fanta – ufficiali date e orari di 20ª e 21ª giornata",
+     "url": "https://www.sosfanta.com/news/ufficiale-serie-a-date-orari-20a-21a-giornata/"
+    },
+    {
+     "label": "Wikipedia – Serie A 2026-2027 (calendario)",
+     "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
     }
    ],
    "result": null
@@ -423,9 +332,44 @@
    "sportId": "calcio",
    "competitionId": "serie-a",
    "date": "2027-01-17",
-   "time": null,
-   "timeTbd": true,
-   "dateApprox": true,
+   "time": "12:30",
+   "title": "Lecce – Udinese",
+   "home": "Lecce",
+   "away": "Udinese",
+   "phase": "20ª giornata",
+   "venue": "Stadio Via del Mare, Lecce",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN",
+     "free": false
+    }
+   ],
+   "description": "Il Lecce ospita l'Udinese nella 20ª giornata di Serie A, la prima del girone di ritorno. In esclusiva su DAZN.",
+   "sources": [
+    {
+     "label": "TuttoMercatoWeb – programma TV Serie A fino alla 21ª giornata (22/12/2026)",
+     "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-21a-giornata-serie-2304414"
+    },
+    {
+     "label": "SOS Fanta – ufficiali date e orari di 20ª e 21ª giornata",
+     "url": "https://www.sosfanta.com/news/ufficiale-serie-a-date-orari-20a-21a-giornata/"
+    },
+    {
+     "label": "Wikipedia – Serie A 2026-2027 (calendario)",
+     "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "serie-a",
+   "date": "2027-01-17",
+   "time": "15:00",
    "title": "Sassuolo – Monza",
    "home": "Sassuolo",
    "away": "Monza",
@@ -441,15 +385,19 @@
      "free": false
     }
    ],
-   "description": "Il Sassuolo ospita il Monza. 20ª giornata di Serie A (girone di ritorno), nel weekend del 17 gennaio: giorno e orario esatti saranno fissati dalla Lega con il programma di anticipi e posticipi.",
+   "description": "Il Sassuolo ospita il Monza nella 20ª giornata di Serie A, la prima del girone di ritorno. In esclusiva su DAZN.",
    "sources": [
+    {
+     "label": "TuttoMercatoWeb – programma TV Serie A fino alla 21ª giornata (22/12/2026)",
+     "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-21a-giornata-serie-2304414"
+    },
+    {
+     "label": "SOS Fanta – ufficiali date e orari di 20ª e 21ª giornata",
+     "url": "https://www.sosfanta.com/news/ufficiale-serie-a-date-orari-20a-21a-giornata/"
+    },
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
-    },
-    {
-     "label": "TuttoMercatoWeb – calendario Serie A",
-     "url": "https://www.tuttomercatoweb.com/calendario_classifica/serie_a"
     }
    ],
    "result": null
@@ -458,14 +406,53 @@
    "sportId": "calcio",
    "competitionId": "serie-a",
    "date": "2027-01-17",
-   "time": null,
-   "timeTbd": true,
-   "dateApprox": true,
-   "title": "Venezia – Frosinone",
-   "home": "Venezia",
-   "away": "Frosinone",
+   "time": "18:00",
+   "title": "Milan – Torino",
+   "home": "Milan",
+   "away": "Torino",
    "phase": "20ª giornata",
-   "venue": "Stadio Pier Luigi Penzo, Venezia",
+   "venue": "Stadio Giuseppe Meazza (San Siro), Milano",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN",
+     "free": false
+    },
+    {
+     "name": "Sky Sport",
+     "free": false
+    }
+   ],
+   "description": "Il Milan ospita il Torino nella 20ª giornata di Serie A, la prima del girone di ritorno. In co-esclusiva DAZN e Sky.",
+   "sources": [
+    {
+     "label": "TuttoMercatoWeb – programma TV Serie A fino alla 21ª giornata (22/12/2026)",
+     "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-21a-giornata-serie-2304414"
+    },
+    {
+     "label": "SOS Fanta – ufficiali date e orari di 20ª e 21ª giornata",
+     "url": "https://www.sosfanta.com/news/ufficiale-serie-a-date-orari-20a-21a-giornata/"
+    },
+    {
+     "label": "Wikipedia – Serie A 2026-2027 (calendario)",
+     "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "serie-a",
+   "date": "2027-01-17",
+   "time": "20:45",
+   "title": "Juventus – Genoa",
+   "home": "Juventus",
+   "away": "Genoa",
+   "phase": "20ª giornata",
+   "venue": "Allianz Stadium, Torino",
    "athletes": [],
    "italians": true,
    "italyNational": false,
@@ -476,15 +463,19 @@
      "free": false
     }
    ],
-   "description": "Il Venezia ospita il Frosinone. 20ª giornata di Serie A (girone di ritorno), nel weekend del 17 gennaio: giorno e orario esatti saranno fissati dalla Lega con il programma di anticipi e posticipi.",
+   "description": "La Juventus ospita il Genoa nella 20ª giornata di Serie A, la prima del girone di ritorno. In esclusiva su DAZN.",
    "sources": [
+    {
+     "label": "TuttoMercatoWeb – programma TV Serie A fino alla 21ª giornata (22/12/2026)",
+     "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-21a-giornata-serie-2304414"
+    },
+    {
+     "label": "SOS Fanta – ufficiali date e orari di 20ª e 21ª giornata",
+     "url": "https://www.sosfanta.com/news/ufficiale-serie-a-date-orari-20a-21a-giornata/"
+    },
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
-    },
-    {
-     "label": "TuttoMercatoWeb – calendario Serie A",
-     "url": "https://www.tuttomercatoweb.com/calendario_classifica/serie_a"
     }
    ],
    "result": null
@@ -543,6 +534,84 @@
   },
   {
    "sportId": "calcio",
+   "competitionId": "serie-a",
+   "date": "2027-01-18",
+   "time": "20:45",
+   "title": "Venezia – Frosinone",
+   "home": "Venezia",
+   "away": "Frosinone",
+   "phase": "20ª giornata",
+   "venue": "Stadio Pier Luigi Penzo, Venezia",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN",
+     "free": false
+    },
+    {
+     "name": "Sky Sport",
+     "free": false
+    }
+   ],
+   "description": "Il Venezia ospita il Frosinone nella 20ª giornata di Serie A, la prima del girone di ritorno. In co-esclusiva DAZN e Sky.",
+   "sources": [
+    {
+     "label": "TuttoMercatoWeb – programma TV Serie A fino alla 21ª giornata (22/12/2026)",
+     "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-21a-giornata-serie-2304414"
+    },
+    {
+     "label": "SOS Fanta – ufficiali date e orari di 20ª e 21ª giornata",
+     "url": "https://www.sosfanta.com/news/ufficiale-serie-a-date-orari-20a-21a-giornata/"
+    },
+    {
+     "label": "Wikipedia – Serie A 2026-2027 (calendario)",
+     "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "coppa-italia-femminile",
+   "date": "2027-01-19",
+   "time": "18:00",
+   "title": "Milan Women – Juventus Women",
+   "home": "Milan Women",
+   "away": "Juventus Women",
+   "phase": "Quarti di finale (andata)",
+   "venue": null,
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "Sky Sport",
+     "free": false
+    },
+    {
+     "name": "NOW",
+     "free": false
+    }
+   ],
+   "description": "Andata dei quarti di finale di Coppa Italia Women: Milan e Juventus si giocano l'accesso alle semifinali. Ritorno tra il 16 e il 18 febbraio; tutte le gare d'andata in diretta su Sky Sport e NOW.",
+   "sources": [
+    {
+     "label": "TuttoMercatoWeb – Coppa Italia Women, date e orari dell'andata dei quarti",
+     "url": "https://www.tuttomercatoweb.com/calcio-femminile/coppa-italia-women-date-orari-andata-quarti-finale-apre-milan-juve-18-2306771"
+    },
+    {
+     "label": "FIGC – tabellone Coppa Italia Women 2026-27",
+     "url": "https://www.figc.it/it/serie-a-women/competizioni/coppa-italia-women/il-tabellone/il-tabellone-della-coppa-italia-2026-27"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
    "competitionId": "champions-league",
    "date": "2027-01-19",
    "time": "21:00",
@@ -591,6 +660,80 @@
   },
   {
    "sportId": "calcio",
+   "competitionId": "coppa-italia-femminile",
+   "date": "2027-01-20",
+   "time": "18:00",
+   "title": "Sassuolo Women – Roma Women",
+   "home": "Sassuolo Women",
+   "away": "Roma Women",
+   "phase": "Quarti di finale (andata)",
+   "venue": null,
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "Sky Sport",
+     "free": false
+    },
+    {
+     "name": "NOW",
+     "free": false
+    }
+   ],
+   "description": "Andata dei quarti di finale di Coppa Italia Women: Sassuolo e Roma si giocano l'accesso alle semifinali. Ritorno tra il 16 e il 18 febbraio; tutte le gare d'andata in diretta su Sky Sport e NOW.",
+   "sources": [
+    {
+     "label": "TuttoMercatoWeb – Coppa Italia Women, date e orari dell'andata dei quarti",
+     "url": "https://www.tuttomercatoweb.com/calcio-femminile/coppa-italia-women-date-orari-andata-quarti-finale-apre-milan-juve-18-2306771"
+    },
+    {
+     "label": "FIGC – tabellone Coppa Italia Women 2026-27",
+     "url": "https://www.figc.it/it/serie-a-women/competizioni/coppa-italia-women/il-tabellone/il-tabellone-della-coppa-italia-2026-27"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "coppa-italia-femminile",
+   "date": "2027-01-20",
+   "time": "18:00",
+   "title": "Ternana Women – Inter Women",
+   "home": "Ternana Women",
+   "away": "Inter Women",
+   "phase": "Quarti di finale (andata)",
+   "venue": null,
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "Sky Sport",
+     "free": false
+    },
+    {
+     "name": "NOW",
+     "free": false
+    }
+   ],
+   "description": "Andata dei quarti di finale di Coppa Italia Women: Ternana e Inter si giocano l'accesso alle semifinali. Ritorno tra il 16 e il 18 febbraio; tutte le gare d'andata in diretta su Sky Sport e NOW.",
+   "sources": [
+    {
+     "label": "TuttoMercatoWeb – Coppa Italia Women, date e orari dell'andata dei quarti",
+     "url": "https://www.tuttomercatoweb.com/calcio-femminile/coppa-italia-women-date-orari-andata-quarti-finale-apre-milan-juve-18-2306771"
+    },
+    {
+     "label": "FIGC – tabellone Coppa Italia Women 2026-27",
+     "url": "https://www.figc.it/it/serie-a-women/competizioni/coppa-italia-women/il-tabellone/il-tabellone-della-coppa-italia-2026-27"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
    "competitionId": "champions-league",
    "date": "2027-01-20",
    "time": "18:45",
@@ -609,6 +752,43 @@
     {
      "label": "Wikipedia – UEFA Champions League 2026-2027",
      "url": "https://it.wikipedia.org/wiki/UEFA_Champions_League_2026-2027"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "coppa-italia-femminile",
+   "date": "2027-01-20",
+   "time": "20:30",
+   "title": "Lazio Women – Fiorentina Women",
+   "home": "Lazio Women",
+   "away": "Fiorentina Women",
+   "phase": "Quarti di finale (andata)",
+   "venue": null,
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "Sky Sport",
+     "free": false
+    },
+    {
+     "name": "NOW",
+     "free": false
+    }
+   ],
+   "description": "Andata dei quarti di finale di Coppa Italia Women: Lazio e Fiorentina si giocano l'accesso alle semifinali. Ritorno tra il 16 e il 18 febbraio; tutte le gare d'andata in diretta su Sky Sport e NOW.",
+   "sources": [
+    {
+     "label": "TuttoMercatoWeb – Coppa Italia Women, date e orari dell'andata dei quarti",
+     "url": "https://www.tuttomercatoweb.com/calcio-femminile/coppa-italia-women-date-orari-andata-quarti-finale-apre-milan-juve-18-2306771"
+    },
+    {
+     "label": "FIGC – tabellone Coppa Italia Women 2026-27",
+     "url": "https://www.figc.it/it/serie-a-women/competizioni/coppa-italia-women/il-tabellone/il-tabellone-della-coppa-italia-2026-27"
     }
    ],
    "result": null
@@ -688,10 +868,8 @@
   {
    "sportId": "calcio",
    "competitionId": "serie-a",
-   "date": "2027-01-24",
-   "time": null,
-   "timeTbd": true,
-   "dateApprox": true,
+   "date": "2027-01-22",
+   "time": "20:45",
    "title": "Bologna – Atalanta",
    "home": "Bologna",
    "away": "Atalanta",
@@ -707,15 +885,19 @@
      "free": false
     }
    ],
-   "description": "Il Bologna ospita l'Atalanta. 21ª giornata di Serie A (girone di ritorno), nel weekend del 24 gennaio: giorno e orario esatti saranno fissati dalla Lega con il programma di anticipi e posticipi.",
+   "description": "Il Bologna ospita l'Atalanta nella 21ª giornata di Serie A. In esclusiva su DAZN.",
    "sources": [
+    {
+     "label": "TuttoMercatoWeb – programma TV Serie A fino alla 21ª giornata (22/12/2026)",
+     "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-21a-giornata-serie-2304414"
+    },
+    {
+     "label": "SOS Fanta – ufficiali date e orari di 20ª e 21ª giornata",
+     "url": "https://www.sosfanta.com/news/ufficiale-serie-a-date-orari-20a-21a-giornata/"
+    },
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
-    },
-    {
-     "label": "TuttoMercatoWeb – calendario Serie A",
-     "url": "https://www.tuttomercatoweb.com/calendario_classifica/serie_a"
     }
    ],
    "result": null
@@ -723,45 +905,8 @@
   {
    "sportId": "calcio",
    "competitionId": "serie-a",
-   "date": "2027-01-24",
-   "time": null,
-   "timeTbd": true,
-   "dateApprox": true,
-   "title": "Como – Napoli",
-   "home": "Como",
-   "away": "Napoli",
-   "phase": "21ª giornata",
-   "venue": "Stadio Giuseppe Sinigaglia, Como",
-   "athletes": [],
-   "italians": true,
-   "italyNational": false,
-   "tier": null,
-   "tv": [
-    {
-     "name": "DAZN",
-     "free": false
-    }
-   ],
-   "description": "Il Como ospita il Napoli. 21ª giornata di Serie A (girone di ritorno), nel weekend del 24 gennaio: giorno e orario esatti saranno fissati dalla Lega con il programma di anticipi e posticipi.",
-   "sources": [
-    {
-     "label": "Wikipedia – Serie A 2026-2027 (calendario)",
-     "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
-    },
-    {
-     "label": "TuttoMercatoWeb – calendario Serie A",
-     "url": "https://www.tuttomercatoweb.com/calendario_classifica/serie_a"
-    }
-   ],
-   "result": null
-  },
-  {
-   "sportId": "calcio",
-   "competitionId": "serie-a",
-   "date": "2027-01-24",
-   "time": null,
-   "timeTbd": true,
-   "dateApprox": true,
+   "date": "2027-01-23",
+   "time": "15:00",
    "title": "Fiorentina – Sassuolo",
    "home": "Fiorentina",
    "away": "Sassuolo",
@@ -777,15 +922,19 @@
      "free": false
     }
    ],
-   "description": "La Fiorentina ospita il Sassuolo. 21ª giornata di Serie A (girone di ritorno), nel weekend del 24 gennaio: giorno e orario esatti saranno fissati dalla Lega con il programma di anticipi e posticipi.",
+   "description": "La Fiorentina ospita il Sassuolo nella 21ª giornata di Serie A. In esclusiva su DAZN. Anticipata a sabato 23 alle 15:00 dopo lo spostamento di Genoa-Parma chiesto dalla Questura di Genova.",
    "sources": [
+    {
+     "label": "TuttoMercatoWeb – programma TV Serie A fino alla 21ª giornata (22/12/2026)",
+     "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-21a-giornata-serie-2304414"
+    },
+    {
+     "label": "TuttoMercatoWeb – cambiano data e orario di Fiorentina-Sassuolo e Genoa-Parma",
+     "url": "https://www.tuttomercatoweb.com/serie-a/serie-a-cambia-data-fiorentina-sassuolo-genoa-parma-programma-21-a-giornata-2306317"
+    },
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
-    },
-    {
-     "label": "TuttoMercatoWeb – calendario Serie A",
-     "url": "https://www.tuttomercatoweb.com/calendario_classifica/serie_a"
     }
    ],
    "result": null
@@ -793,150 +942,8 @@
   {
    "sportId": "calcio",
    "competitionId": "serie-a",
-   "date": "2027-01-24",
-   "time": null,
-   "timeTbd": true,
-   "dateApprox": true,
-   "title": "Frosinone – Milan",
-   "home": "Frosinone",
-   "away": "Milan",
-   "phase": "21ª giornata",
-   "venue": "Stadio Benito Stirpe, Frosinone",
-   "athletes": [],
-   "italians": true,
-   "italyNational": false,
-   "tier": null,
-   "tv": [
-    {
-     "name": "DAZN",
-     "free": false
-    }
-   ],
-   "description": "Il Frosinone ospita il Milan. 21ª giornata di Serie A (girone di ritorno), nel weekend del 24 gennaio: giorno e orario esatti saranno fissati dalla Lega con il programma di anticipi e posticipi.",
-   "sources": [
-    {
-     "label": "Wikipedia – Serie A 2026-2027 (calendario)",
-     "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
-    },
-    {
-     "label": "TuttoMercatoWeb – calendario Serie A",
-     "url": "https://www.tuttomercatoweb.com/calendario_classifica/serie_a"
-    }
-   ],
-   "result": null
-  },
-  {
-   "sportId": "calcio",
-   "competitionId": "serie-a",
-   "date": "2027-01-24",
-   "time": null,
-   "timeTbd": true,
-   "dateApprox": true,
-   "title": "Genoa – Parma",
-   "home": "Genoa",
-   "away": "Parma",
-   "phase": "21ª giornata",
-   "venue": "Stadio Luigi Ferraris, Genova",
-   "athletes": [],
-   "italians": true,
-   "italyNational": false,
-   "tier": null,
-   "tv": [
-    {
-     "name": "DAZN",
-     "free": false
-    }
-   ],
-   "description": "Il Genoa ospita il Parma. 21ª giornata di Serie A (girone di ritorno), nel weekend del 24 gennaio: giorno e orario esatti saranno fissati dalla Lega con il programma di anticipi e posticipi.",
-   "sources": [
-    {
-     "label": "Wikipedia – Serie A 2026-2027 (calendario)",
-     "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
-    },
-    {
-     "label": "TuttoMercatoWeb – calendario Serie A",
-     "url": "https://www.tuttomercatoweb.com/calendario_classifica/serie_a"
-    }
-   ],
-   "result": null
-  },
-  {
-   "sportId": "calcio",
-   "competitionId": "serie-a",
-   "date": "2027-01-24",
-   "time": null,
-   "timeTbd": true,
-   "dateApprox": true,
-   "title": "Inter – Venezia",
-   "home": "Inter",
-   "away": "Venezia",
-   "phase": "21ª giornata",
-   "venue": "Stadio Giuseppe Meazza (San Siro), Milano",
-   "athletes": [],
-   "italians": true,
-   "italyNational": false,
-   "tier": null,
-   "tv": [
-    {
-     "name": "DAZN",
-     "free": false
-    }
-   ],
-   "description": "L'Inter ospita il Venezia. 21ª giornata di Serie A (girone di ritorno), nel weekend del 24 gennaio: giorno e orario esatti saranno fissati dalla Lega con il programma di anticipi e posticipi.",
-   "sources": [
-    {
-     "label": "Wikipedia – Serie A 2026-2027 (calendario)",
-     "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
-    },
-    {
-     "label": "TuttoMercatoWeb – calendario Serie A",
-     "url": "https://www.tuttomercatoweb.com/calendario_classifica/serie_a"
-    }
-   ],
-   "result": null
-  },
-  {
-   "sportId": "calcio",
-   "competitionId": "serie-a",
-   "date": "2027-01-24",
-   "time": null,
-   "timeTbd": true,
-   "dateApprox": true,
-   "title": "Juventus – Cagliari",
-   "home": "Juventus",
-   "away": "Cagliari",
-   "phase": "21ª giornata",
-   "venue": "Allianz Stadium, Torino",
-   "athletes": [],
-   "italians": true,
-   "italyNational": false,
-   "tier": null,
-   "tv": [
-    {
-     "name": "DAZN",
-     "free": false
-    }
-   ],
-   "description": "La Juventus ospita il Cagliari. 21ª giornata di Serie A (girone di ritorno), nel weekend del 24 gennaio: giorno e orario esatti saranno fissati dalla Lega con il programma di anticipi e posticipi.",
-   "sources": [
-    {
-     "label": "Wikipedia – Serie A 2026-2027 (calendario)",
-     "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
-    },
-    {
-     "label": "TuttoMercatoWeb – calendario Serie A",
-     "url": "https://www.tuttomercatoweb.com/calendario_classifica/serie_a"
-    }
-   ],
-   "result": null
-  },
-  {
-   "sportId": "calcio",
-   "competitionId": "serie-a",
-   "date": "2027-01-24",
-   "time": null,
-   "timeTbd": true,
-   "dateApprox": true,
+   "date": "2027-01-23",
+   "time": "15:00",
    "title": "Lecce – Torino",
    "home": "Lecce",
    "away": "Torino",
@@ -952,15 +959,19 @@
      "free": false
     }
    ],
-   "description": "Il Lecce ospita il Torino. 21ª giornata di Serie A (girone di ritorno), nel weekend del 24 gennaio: giorno e orario esatti saranno fissati dalla Lega con il programma di anticipi e posticipi.",
+   "description": "Il Lecce ospita il Torino nella 21ª giornata di Serie A. In esclusiva su DAZN.",
    "sources": [
+    {
+     "label": "TuttoMercatoWeb – programma TV Serie A fino alla 21ª giornata (22/12/2026)",
+     "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-21a-giornata-serie-2304414"
+    },
+    {
+     "label": "SOS Fanta – ufficiali date e orari di 20ª e 21ª giornata",
+     "url": "https://www.sosfanta.com/news/ufficiale-serie-a-date-orari-20a-21a-giornata/"
+    },
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
-    },
-    {
-     "label": "TuttoMercatoWeb – calendario Serie A",
-     "url": "https://www.tuttomercatoweb.com/calendario_classifica/serie_a"
     }
    ],
    "result": null
@@ -968,15 +979,13 @@
   {
    "sportId": "calcio",
    "competitionId": "serie-a",
-   "date": "2027-01-24",
-   "time": null,
-   "timeTbd": true,
-   "dateApprox": true,
-   "title": "Monza – Lazio",
-   "home": "Monza",
-   "away": "Lazio",
+   "date": "2027-01-23",
+   "time": "18:00",
+   "title": "Inter – Venezia",
+   "home": "Inter",
+   "away": "Venezia",
    "phase": "21ª giornata",
-   "venue": "Stadio Brianteo, Monza",
+   "venue": "Stadio Giuseppe Meazza (San Siro), Milano",
    "athletes": [],
    "italians": true,
    "italyNational": false,
@@ -987,15 +996,19 @@
      "free": false
     }
    ],
-   "description": "Il Monza ospita la Lazio. 21ª giornata di Serie A (girone di ritorno), nel weekend del 24 gennaio: giorno e orario esatti saranno fissati dalla Lega con il programma di anticipi e posticipi.",
+   "description": "L'Inter ospita il Venezia nella 21ª giornata di Serie A. In esclusiva su DAZN.",
    "sources": [
+    {
+     "label": "TuttoMercatoWeb – programma TV Serie A fino alla 21ª giornata (22/12/2026)",
+     "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-21a-giornata-serie-2304414"
+    },
+    {
+     "label": "SOS Fanta – ufficiali date e orari di 20ª e 21ª giornata",
+     "url": "https://www.sosfanta.com/news/ufficiale-serie-a-date-orari-20a-21a-giornata/"
+    },
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
-    },
-    {
-     "label": "TuttoMercatoWeb – calendario Serie A",
-     "url": "https://www.tuttomercatoweb.com/calendario_classifica/serie_a"
     }
    ],
    "result": null
@@ -1003,10 +1016,8 @@
   {
    "sportId": "calcio",
    "competitionId": "serie-a",
-   "date": "2027-01-24",
-   "time": null,
-   "timeTbd": true,
-   "dateApprox": true,
+   "date": "2027-01-23",
+   "time": "20:45",
    "title": "Roma – Udinese",
    "home": "Roma",
    "away": "Udinese",
@@ -1020,17 +1031,177 @@
     {
      "name": "DAZN",
      "free": false
+    },
+    {
+     "name": "Sky Sport",
+     "free": false
     }
    ],
-   "description": "La Roma ospita l'Udinese. 21ª giornata di Serie A (girone di ritorno), nel weekend del 24 gennaio: giorno e orario esatti saranno fissati dalla Lega con il programma di anticipi e posticipi.",
+   "description": "La Roma ospita l'Udinese nella 21ª giornata di Serie A. In co-esclusiva DAZN e Sky.",
    "sources": [
+    {
+     "label": "TuttoMercatoWeb – programma TV Serie A fino alla 21ª giornata (22/12/2026)",
+     "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-21a-giornata-serie-2304414"
+    },
+    {
+     "label": "SOS Fanta – ufficiali date e orari di 20ª e 21ª giornata",
+     "url": "https://www.sosfanta.com/news/ufficiale-serie-a-date-orari-20a-21a-giornata/"
+    },
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "serie-a",
+   "date": "2027-01-24",
+   "time": "12:30",
+   "title": "Genoa – Parma",
+   "home": "Genoa",
+   "away": "Parma",
+   "phase": "21ª giornata",
+   "venue": "Stadio Luigi Ferraris, Genova",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN",
+     "free": false
+    }
+   ],
+   "description": "Il Genoa ospita il Parma nella 21ª giornata di Serie A. In esclusiva su DAZN. Spostata da sabato 23 a domenica 24 alle 12:30 su richiesta della Questura di Genova, per la concomitanza con Virtus Entella-Sampdoria.",
+   "sources": [
+    {
+     "label": "TuttoMercatoWeb – programma TV Serie A fino alla 21ª giornata (22/12/2026)",
+     "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-21a-giornata-serie-2304414"
     },
     {
-     "label": "TuttoMercatoWeb – calendario Serie A",
-     "url": "https://www.tuttomercatoweb.com/calendario_classifica/serie_a"
+     "label": "TuttoMercatoWeb – cambiano data e orario di Fiorentina-Sassuolo e Genoa-Parma",
+     "url": "https://www.tuttomercatoweb.com/serie-a/serie-a-cambia-data-fiorentina-sassuolo-genoa-parma-programma-21-a-giornata-2306317"
+    },
+    {
+     "label": "Wikipedia – Serie A 2026-2027 (calendario)",
+     "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "serie-a",
+   "date": "2027-01-24",
+   "time": "15:00",
+   "title": "Como – Napoli",
+   "home": "Como",
+   "away": "Napoli",
+   "phase": "21ª giornata",
+   "venue": "Stadio Giuseppe Sinigaglia, Como",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN",
+     "free": false
+    }
+   ],
+   "description": "Il Como ospita il Napoli nella 21ª giornata di Serie A. In esclusiva su DAZN.",
+   "sources": [
+    {
+     "label": "TuttoMercatoWeb – programma TV Serie A fino alla 21ª giornata (22/12/2026)",
+     "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-21a-giornata-serie-2304414"
+    },
+    {
+     "label": "SOS Fanta – ufficiali date e orari di 20ª e 21ª giornata",
+     "url": "https://www.sosfanta.com/news/ufficiale-serie-a-date-orari-20a-21a-giornata/"
+    },
+    {
+     "label": "Wikipedia – Serie A 2026-2027 (calendario)",
+     "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "serie-a",
+   "date": "2027-01-24",
+   "time": "18:00",
+   "title": "Frosinone – Milan",
+   "home": "Frosinone",
+   "away": "Milan",
+   "phase": "21ª giornata",
+   "venue": "Stadio Benito Stirpe, Frosinone",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN",
+     "free": false
+    },
+    {
+     "name": "Sky Sport",
+     "free": false
+    }
+   ],
+   "description": "Il Frosinone ospita il Milan nella 21ª giornata di Serie A. In co-esclusiva DAZN e Sky.",
+   "sources": [
+    {
+     "label": "TuttoMercatoWeb – programma TV Serie A fino alla 21ª giornata (22/12/2026)",
+     "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-21a-giornata-serie-2304414"
+    },
+    {
+     "label": "SOS Fanta – ufficiali date e orari di 20ª e 21ª giornata",
+     "url": "https://www.sosfanta.com/news/ufficiale-serie-a-date-orari-20a-21a-giornata/"
+    },
+    {
+     "label": "Wikipedia – Serie A 2026-2027 (calendario)",
+     "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "serie-a",
+   "date": "2027-01-24",
+   "time": "20:45",
+   "title": "Juventus – Cagliari",
+   "home": "Juventus",
+   "away": "Cagliari",
+   "phase": "21ª giornata",
+   "venue": "Allianz Stadium, Torino",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN",
+     "free": false
+    }
+   ],
+   "description": "La Juventus ospita il Cagliari nella 21ª giornata di Serie A. In esclusiva su DAZN.",
+   "sources": [
+    {
+     "label": "TuttoMercatoWeb – programma TV Serie A fino alla 21ª giornata (22/12/2026)",
+     "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-21a-giornata-serie-2304414"
+    },
+    {
+     "label": "SOS Fanta – ufficiali date e orari di 20ª e 21ª giornata",
+     "url": "https://www.sosfanta.com/news/ufficiale-serie-a-date-orari-20a-21a-giornata/"
+    },
+    {
+     "label": "Wikipedia – Serie A 2026-2027 (calendario)",
+     "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
     }
    ],
    "result": null
@@ -1083,6 +1254,47 @@
     {
      "label": "Wikipedia – Serie A 2026-2027 (calcio femminile)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027_(calcio_femminile)"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "serie-a",
+   "date": "2027-01-25",
+   "time": "20:45",
+   "title": "Monza – Lazio",
+   "home": "Monza",
+   "away": "Lazio",
+   "phase": "21ª giornata",
+   "venue": "Stadio Brianteo, Monza",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "DAZN",
+     "free": false
+    },
+    {
+     "name": "Sky Sport",
+     "free": false
+    }
+   ],
+   "description": "Il Monza ospita la Lazio nella 21ª giornata di Serie A. In co-esclusiva DAZN e Sky.",
+   "sources": [
+    {
+     "label": "TuttoMercatoWeb – programma TV Serie A fino alla 21ª giornata (22/12/2026)",
+     "url": "https://www.tuttomercatoweb.com/serie-a/esclusiva-dazn-co-esclusiva-sky-programma-21a-giornata-serie-2304414"
+    },
+    {
+     "label": "SOS Fanta – ufficiali date e orari di 20ª e 21ª giornata",
+     "url": "https://www.sosfanta.com/news/ufficiale-serie-a-date-orari-20a-21a-giornata/"
+    },
+    {
+     "label": "Wikipedia – Serie A 2026-2027 (calendario)",
+     "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
     }
    ],
    "result": null
@@ -1673,9 +1885,9 @@
    "time": null,
    "timeTbd": true,
    "dateApprox": true,
-   "title": "Inter – vincente Bologna-Palermo",
+   "title": "Inter – Bologna",
    "home": "Inter",
-   "away": "Bologna/Palermo",
+   "away": "Bologna",
    "phase": "Quarti di finale",
    "venue": "Stadio Giuseppe Meazza (San Siro), Milano",
    "athletes": [],
@@ -1688,15 +1900,15 @@
      "free": true
     }
    ],
-   "description": "L'Inter campione in carica, che ha battuto il Genoa negli ottavi, ospita a San Siro la vincente di Bologna-Palermo (ottavo del 15 dicembre). Gara secca in programma mercoledì 3 o mercoledì 10 febbraio: data esatta e orario da definire.",
+   "description": "L'Inter campione in carica, che ha battuto il Genoa negli ottavi, ospita a San Siro il Bologna, passato ai rigori contro il Palermo il 15 dicembre. Gara secca in programma mercoledì 3 o mercoledì 10 febbraio: data esatta e orario da definire.",
    "sources": [
+    {
+     "label": "Sky Sport – tabellone Coppa Italia 2026-27",
+     "url": "https://sport.sky.it/calcio/coppa-italia/tabellone-coppa-italia-2026-2027"
+    },
     {
      "label": "Wikipedia – Coppa Italia 2026-2027 (fase finale)",
      "url": "https://it.wikipedia.org/wiki/Coppa_Italia_2026-2027_(fase_finale)"
-    },
-    {
-     "label": "TuttoMercatoWeb – date ufficiali Serie A e Coppa Italia 2026/27",
-     "url": "https://www.tuttomercatoweb.com/serie-a/serie-a-e-coppa-italia-le-date-ufficiali-della-stagione-2026-2027-il-campionato-parte-il-23-agosto-2238071"
     }
    ],
    "result": null
@@ -1778,9 +1990,9 @@
    "time": null,
    "timeTbd": true,
    "dateApprox": true,
-   "title": "Vincente Atalanta-Udinese – vincente Napoli-Fiorentina",
+   "title": "Vincente Atalanta-Udinese – Fiorentina",
    "home": "Atalanta/Udinese",
-   "away": "Napoli/Fiorentina",
+   "away": "Fiorentina",
    "phase": "Quarti di finale",
    "venue": null,
    "athletes": [],
@@ -1793,15 +2005,15 @@
      "free": true
     }
    ],
-   "description": "Quarto di finale tra le vincenti di Atalanta-Udinese e Napoli-Fiorentina. Gara secca in programma mercoledì 3 o mercoledì 10 febbraio: data esatta e orario da definire.",
+   "description": "La Fiorentina, che ha eliminato il Napoli ai rigori al Maradona il 16 dicembre, affronta la vincente di Atalanta-Udinese (ottavo del 26 gennaio). Gara secca in programma mercoledì 3 o mercoledì 10 febbraio: data esatta, campo e orario da definire.",
    "sources": [
+    {
+     "label": "Sky Sport – tabellone Coppa Italia 2026-27",
+     "url": "https://sport.sky.it/calcio/coppa-italia/tabellone-coppa-italia-2026-2027"
+    },
     {
      "label": "Wikipedia – Coppa Italia 2026-2027 (fase finale)",
      "url": "https://it.wikipedia.org/wiki/Coppa_Italia_2026-2027_(fase_finale)"
-    },
-    {
-     "label": "TuttoMercatoWeb – date ufficiali Serie A e Coppa Italia 2026/27",
-     "url": "https://www.tuttomercatoweb.com/serie-a/serie-a-e-coppa-italia-le-date-ufficiali-della-stagione-2026-2027-il-campionato-parte-il-23-agosto-2238071"
     }
    ],
    "result": null
@@ -2638,6 +2850,110 @@
   },
   {
    "sportId": "calcio",
+   "competitionId": "coppa-italia-femminile",
+   "date": "2027-02-17",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": true,
+   "title": "Juventus Women – Milan Women",
+   "home": "Juventus Women",
+   "away": "Milan Women",
+   "phase": "Quarti di finale (ritorno)",
+   "venue": null,
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Ritorno dei quarti di finale di Coppa Italia Women dopo l'andata del 19 gennaio. In programma tra il 16 e il 18 febbraio: giorno, orario e canale da definire.",
+   "sources": [
+    {
+     "label": "TuttoMercatoWeb – Coppa Italia Women, date e orari dell'andata dei quarti",
+     "url": "https://www.tuttomercatoweb.com/calcio-femminile/coppa-italia-women-date-orari-andata-quarti-finale-apre-milan-juve-18-2306771"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "coppa-italia-femminile",
+   "date": "2027-02-17",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": true,
+   "title": "Roma Women – Sassuolo Women",
+   "home": "Roma Women",
+   "away": "Sassuolo Women",
+   "phase": "Quarti di finale (ritorno)",
+   "venue": null,
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Ritorno dei quarti di finale di Coppa Italia Women dopo l'andata del 20 gennaio. In programma tra il 16 e il 18 febbraio: giorno, orario e canale da definire.",
+   "sources": [
+    {
+     "label": "TuttoMercatoWeb – Coppa Italia Women, date e orari dell'andata dei quarti",
+     "url": "https://www.tuttomercatoweb.com/calcio-femminile/coppa-italia-women-date-orari-andata-quarti-finale-apre-milan-juve-18-2306771"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "coppa-italia-femminile",
+   "date": "2027-02-17",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": true,
+   "title": "Inter Women – Ternana Women",
+   "home": "Inter Women",
+   "away": "Ternana Women",
+   "phase": "Quarti di finale (ritorno)",
+   "venue": null,
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Ritorno dei quarti di finale di Coppa Italia Women dopo l'andata del 20 gennaio. In programma tra il 16 e il 18 febbraio: giorno, orario e canale da definire.",
+   "sources": [
+    {
+     "label": "TuttoMercatoWeb – Coppa Italia Women, date e orari dell'andata dei quarti",
+     "url": "https://www.tuttomercatoweb.com/calcio-femminile/coppa-italia-women-date-orari-andata-quarti-finale-apre-milan-juve-18-2306771"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "coppa-italia-femminile",
+   "date": "2027-02-17",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": true,
+   "title": "Fiorentina Women – Lazio Women",
+   "home": "Fiorentina Women",
+   "away": "Lazio Women",
+   "phase": "Quarti di finale (ritorno)",
+   "venue": null,
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "Ritorno dei quarti di finale di Coppa Italia Women dopo l'andata del 20 gennaio. In programma tra il 16 e il 18 febbraio: giorno, orario e canale da definire.",
+   "sources": [
+    {
+     "label": "TuttoMercatoWeb – Coppa Italia Women, date e orari dell'andata dei quarti",
+     "url": "https://www.tuttomercatoweb.com/calcio-femminile/coppa-italia-women-date-orari-andata-quarti-finale-apre-milan-juve-18-2306771"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
    "competitionId": "europa-league",
    "date": "2027-02-18",
    "time": null,
@@ -2673,15 +2989,19 @@
    "phase": "Spareggi (andata)",
    "venue": null,
    "athletes": [],
-   "italians": true,
+   "italians": false,
    "italyNational": false,
    "tier": null,
    "tv": [],
-   "description": "Spareggi (andata) di Conference League, partite in programma giovedì; l'Atalanta è già certa almeno degli spareggi (sorteggio il 15 gennaio).",
+   "description": "Spareggi (andata) di Conference League tra le classificate dal 9° al 24° posto, partite in programma giovedì (sorteggio il 15 gennaio). Nessuna italiana: l'Atalanta, 3ª nella fase campionato, è già agli ottavi.",
    "sources": [
     {
-     "label": "Wikipedia – 2026–27 UEFA Conference League",
-     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League"
+     "label": "Sky Sport – Conference League, classifica e verdetti della fase campionato",
+     "url": "https://sport.sky.it/calcio/conference-league/classifica-conference-league-verdetti-league-phase-2026-2027"
+    },
+    {
+     "label": "UEFA – calendario 2027 di tutte le competizioni",
+     "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-225ba8d42cdc-cf6fed58f858-1000--2027-european-football-calendar-dates-for-all-uefa-competiti/"
     }
    ],
    "result": null
@@ -3151,15 +3471,19 @@
    "phase": "Spareggi (ritorno)",
    "venue": null,
    "athletes": [],
-   "italians": true,
+   "italians": false,
    "italyNational": false,
    "tier": null,
    "tv": [],
-   "description": "Spareggi (ritorno) di Conference League, partite in programma giovedì; l'Atalanta è già certa almeno degli spareggi (sorteggio il 15 gennaio).",
+   "description": "Spareggi (ritorno) di Conference League tra le classificate dal 9° al 24° posto, partite in programma giovedì (sorteggio il 15 gennaio). Nessuna italiana: l'Atalanta, 3ª nella fase campionato, è già agli ottavi.",
    "sources": [
     {
-     "label": "Wikipedia – 2026–27 UEFA Conference League",
-     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League"
+     "label": "Sky Sport – Conference League, classifica e verdetti della fase campionato",
+     "url": "https://sport.sky.it/calcio/conference-league/classifica-conference-league-verdetti-league-phase-2026-2027"
+    },
+    {
+     "label": "UEFA – calendario 2027 di tutte le competizioni",
+     "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-225ba8d42cdc-cf6fed58f858-1000--2027-european-football-calendar-dates-for-all-uefa-competiti/"
     }
    ],
    "result": null
@@ -4095,11 +4419,15 @@
    "italyNational": false,
    "tier": null,
    "tv": [],
-   "description": "Ottavi di finale (andata) di Conference League, partite in programma giovedì; l'Atalanta è già certa almeno degli spareggi (sorteggio il 15 gennaio).",
+   "description": "Ottavi di finale (andata) di Conference League, partite in programma giovedì: c'è l'Atalanta, 3ª nella fase campionato e qualificata direttamente agli ottavi. Avversaria dal sorteggio del 26 febbraio.",
    "sources": [
     {
-     "label": "Wikipedia – 2026–27 UEFA Conference League",
-     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League"
+     "label": "Sky Sport – Conference League, classifica e verdetti della fase campionato",
+     "url": "https://sport.sky.it/calcio/conference-league/classifica-conference-league-verdetti-league-phase-2026-2027"
+    },
+    {
+     "label": "UEFA – calendario 2027 di tutte le competizioni",
+     "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-225ba8d42cdc-cf6fed58f858-1000--2027-european-football-calendar-dates-for-all-uefa-competiti/"
     }
    ],
    "result": null
@@ -4573,11 +4901,15 @@
    "italyNational": false,
    "tier": null,
    "tv": [],
-   "description": "Ottavi di finale (ritorno) di Conference League, partite in programma giovedì; l'Atalanta è già certa almeno degli spareggi (sorteggio il 15 gennaio).",
+   "description": "Ottavi di finale (ritorno) di Conference League, partite in programma giovedì: c'è l'Atalanta, 3ª nella fase campionato e qualificata direttamente agli ottavi. Avversaria dal sorteggio del 26 febbraio.",
    "sources": [
     {
-     "label": "Wikipedia – 2026–27 UEFA Conference League",
-     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League"
+     "label": "Sky Sport – Conference League, classifica e verdetti della fase campionato",
+     "url": "https://sport.sky.it/calcio/conference-league/classifica-conference-league-verdetti-league-phase-2026-2027"
+    },
+    {
+     "label": "UEFA – calendario 2027 di tutte le competizioni",
+     "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-225ba8d42cdc-cf6fed58f858-1000--2027-european-football-calendar-dates-for-all-uefa-competiti/"
     }
    ],
    "result": null
@@ -5509,11 +5841,15 @@
    "italyNational": false,
    "tier": null,
    "tv": [],
-   "description": "Quarti di finale (andata) di Conference League, partite in programma giovedì; l'Atalanta è già certa almeno degli spareggi (sorteggio il 15 gennaio).",
+   "description": "Quarti di finale (andata) di Conference League, partite in programma giovedì; l'Atalanta è qualificata direttamente agli ottavi (sorteggio del tabellone fino alla finale il 26 febbraio).",
    "sources": [
     {
-     "label": "Wikipedia – 2026–27 UEFA Conference League",
-     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League"
+     "label": "Sky Sport – Conference League, classifica e verdetti della fase campionato",
+     "url": "https://sport.sky.it/calcio/conference-league/classifica-conference-league-verdetti-league-phase-2026-2027"
+    },
+    {
+     "label": "UEFA – calendario 2027 di tutte le competizioni",
+     "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-225ba8d42cdc-cf6fed58f858-1000--2027-european-football-calendar-dates-for-all-uefa-competiti/"
     }
    ],
    "result": null
@@ -5987,11 +6323,15 @@
    "italyNational": false,
    "tier": null,
    "tv": [],
-   "description": "Quarti di finale (ritorno) di Conference League, partite in programma giovedì; l'Atalanta è già certa almeno degli spareggi (sorteggio il 15 gennaio).",
+   "description": "Quarti di finale (ritorno) di Conference League, partite in programma giovedì; l'Atalanta è qualificata direttamente agli ottavi (sorteggio del tabellone fino alla finale il 26 febbraio).",
    "sources": [
     {
-     "label": "Wikipedia – 2026–27 UEFA Conference League",
-     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League"
+     "label": "Sky Sport – Conference League, classifica e verdetti della fase campionato",
+     "url": "https://sport.sky.it/calcio/conference-league/classifica-conference-league-verdetti-league-phase-2026-2027"
+    },
+    {
+     "label": "UEFA – calendario 2027 di tutte le competizioni",
+     "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-225ba8d42cdc-cf6fed58f858-1000--2027-european-football-calendar-dates-for-all-uefa-competiti/"
     }
    ],
    "result": null
@@ -6901,11 +7241,15 @@
    "italyNational": false,
    "tier": null,
    "tv": [],
-   "description": "Semifinali (andata) di Conference League, partite in programma giovedì; l'Atalanta è già certa almeno degli spareggi (sorteggio il 15 gennaio).",
+   "description": "Semifinali (andata) di Conference League, partite in programma giovedì; l'Atalanta è qualificata direttamente agli ottavi (sorteggio del tabellone fino alla finale il 26 febbraio).",
    "sources": [
     {
-     "label": "Wikipedia – 2026–27 UEFA Conference League",
-     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League"
+     "label": "Sky Sport – Conference League, classifica e verdetti della fase campionato",
+     "url": "https://sport.sky.it/calcio/conference-league/classifica-conference-league-verdetti-league-phase-2026-2027"
+    },
+    {
+     "label": "UEFA – calendario 2027 di tutte le competizioni",
+     "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-225ba8d42cdc-cf6fed58f858-1000--2027-european-football-calendar-dates-for-all-uefa-competiti/"
     }
    ],
    "result": null
@@ -7379,11 +7723,15 @@
    "italyNational": false,
    "tier": null,
    "tv": [],
-   "description": "Semifinali (ritorno) di Conference League, partite in programma giovedì; l'Atalanta è già certa almeno degli spareggi (sorteggio il 15 gennaio).",
+   "description": "Semifinali (ritorno) di Conference League, partite in programma giovedì; l'Atalanta è qualificata direttamente agli ottavi (sorteggio del tabellone fino alla finale il 26 febbraio).",
    "sources": [
     {
-     "label": "Wikipedia – 2026–27 UEFA Conference League",
-     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Conference_League"
+     "label": "Sky Sport – Conference League, classifica e verdetti della fase campionato",
+     "url": "https://sport.sky.it/calcio/conference-league/classifica-conference-league-verdetti-league-phase-2026-2027"
+    },
+    {
+     "label": "UEFA – calendario 2027 di tutte le competizioni",
+     "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-225ba8d42cdc-cf6fed58f858-1000--2027-european-football-calendar-dates-for-all-uefa-competiti/"
     }
    ],
    "result": null
@@ -9361,6 +9709,36 @@
   },
   {
    "sportId": "calcio",
+   "competitionId": "europa-league",
+   "date": "2027-09-16",
+   "time": null,
+   "timeTbd": true,
+   "dateApprox": true,
+   "title": "Europa League 2027-28: 1ª giornata",
+   "home": null,
+   "away": null,
+   "phase": "1ª giornata fase campionato",
+   "venue": null,
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "1ª giornata della fase campionato della Europa League 2027-28, in programma il 15 e 16 settembre; sorteggio della fase campionato il 27 agosto 2027. Squadre italiane e accoppiamenti ancora da definire.",
+   "sources": [
+    {
+     "label": "UEFA – calendario 2027 di tutte le competizioni",
+     "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-225ba8d42cdc-cf6fed58f858-1000--2027-european-football-calendar-dates-for-all-uefa-competiti/"
+    },
+    {
+     "label": "Calcio e Finanza – le date ufficiali delle coppe 2027/28",
+     "url": "https://www.calcioefinanza.it/?p=236370"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
    "competitionId": "nazionale-calcio",
    "date": "2027-09-23",
    "time": "20:45",
@@ -9471,6 +9849,64 @@
   },
   {
    "sportId": "calcio",
+   "competitionId": "europa-league",
+   "date": "2027-10-14",
+   "time": null,
+   "timeTbd": true,
+   "title": "Europa League 2027-28: 2ª giornata",
+   "home": null,
+   "away": null,
+   "phase": "2ª giornata fase campionato",
+   "venue": null,
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "2ª giornata della fase campionato della Europa League 2027-28, in programma giovedì 14 ottobre; sorteggio della fase campionato il 27 agosto 2027. Squadre italiane e accoppiamenti ancora da definire.",
+   "sources": [
+    {
+     "label": "UEFA – calendario 2027 di tutte le competizioni",
+     "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-225ba8d42cdc-cf6fed58f858-1000--2027-european-football-calendar-dates-for-all-uefa-competiti/"
+    },
+    {
+     "label": "Calcio e Finanza – le date ufficiali delle coppe 2027/28",
+     "url": "https://www.calcioefinanza.it/?p=236370"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "conference-league",
+   "date": "2027-10-14",
+   "time": null,
+   "timeTbd": true,
+   "title": "Conference League 2027-28: 1ª giornata",
+   "home": null,
+   "away": null,
+   "phase": "1ª giornata fase campionato",
+   "venue": null,
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "1ª giornata della fase campionato della Conference League 2027-28, in programma giovedì 14 ottobre; sorteggio della fase campionato il 27 agosto 2027. Squadre italiane e accoppiamenti ancora da definire.",
+   "sources": [
+    {
+     "label": "UEFA – calendario 2027 di tutte le competizioni",
+     "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-225ba8d42cdc-cf6fed58f858-1000--2027-european-football-calendar-dates-for-all-uefa-competiti/"
+    },
+    {
+     "label": "Calcio e Finanza – le date ufficiali delle coppe 2027/28",
+     "url": "https://www.calcioefinanza.it/?p=236370"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
    "competitionId": "champions-league",
    "date": "2027-10-26",
    "time": null,
@@ -9497,6 +9933,64 @@
   },
   {
    "sportId": "calcio",
+   "competitionId": "europa-league",
+   "date": "2027-10-28",
+   "time": null,
+   "timeTbd": true,
+   "title": "Europa League 2027-28: 3ª giornata",
+   "home": null,
+   "away": null,
+   "phase": "3ª giornata fase campionato",
+   "venue": null,
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "3ª giornata della fase campionato della Europa League 2027-28, in programma giovedì 28 ottobre; sorteggio della fase campionato il 27 agosto 2027. Squadre italiane e accoppiamenti ancora da definire.",
+   "sources": [
+    {
+     "label": "UEFA – calendario 2027 di tutte le competizioni",
+     "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-225ba8d42cdc-cf6fed58f858-1000--2027-european-football-calendar-dates-for-all-uefa-competiti/"
+    },
+    {
+     "label": "Calcio e Finanza – le date ufficiali delle coppe 2027/28",
+     "url": "https://www.calcioefinanza.it/?p=236370"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "conference-league",
+   "date": "2027-10-28",
+   "time": null,
+   "timeTbd": true,
+   "title": "Conference League 2027-28: 2ª giornata",
+   "home": null,
+   "away": null,
+   "phase": "2ª giornata fase campionato",
+   "venue": null,
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "2ª giornata della fase campionato della Conference League 2027-28, in programma giovedì 28 ottobre; sorteggio della fase campionato il 27 agosto 2027. Squadre italiane e accoppiamenti ancora da definire.",
+   "sources": [
+    {
+     "label": "UEFA – calendario 2027 di tutte le competizioni",
+     "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-225ba8d42cdc-cf6fed58f858-1000--2027-european-football-calendar-dates-for-all-uefa-competiti/"
+    },
+    {
+     "label": "Calcio e Finanza – le date ufficiali delle coppe 2027/28",
+     "url": "https://www.calcioefinanza.it/?p=236370"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
    "competitionId": "champions-league",
    "date": "2027-11-02",
    "time": null,
@@ -9517,6 +10011,64 @@
     {
      "label": "Wikipedia – 2027–28 UEFA Champions League",
      "url": "https://en.wikipedia.org/wiki/2027%E2%80%9328_UEFA_Champions_League"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "europa-league",
+   "date": "2027-11-04",
+   "time": null,
+   "timeTbd": true,
+   "title": "Europa League 2027-28: 4ª giornata",
+   "home": null,
+   "away": null,
+   "phase": "4ª giornata fase campionato",
+   "venue": null,
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "4ª giornata della fase campionato della Europa League 2027-28, in programma giovedì 4 novembre; sorteggio della fase campionato il 27 agosto 2027. Squadre italiane e accoppiamenti ancora da definire.",
+   "sources": [
+    {
+     "label": "UEFA – calendario 2027 di tutte le competizioni",
+     "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-225ba8d42cdc-cf6fed58f858-1000--2027-european-football-calendar-dates-for-all-uefa-competiti/"
+    },
+    {
+     "label": "Calcio e Finanza – le date ufficiali delle coppe 2027/28",
+     "url": "https://www.calcioefinanza.it/?p=236370"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "conference-league",
+   "date": "2027-11-04",
+   "time": null,
+   "timeTbd": true,
+   "title": "Conference League 2027-28: 3ª giornata",
+   "home": null,
+   "away": null,
+   "phase": "3ª giornata fase campionato",
+   "venue": null,
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "3ª giornata della fase campionato della Conference League 2027-28, in programma giovedì 4 novembre; sorteggio della fase campionato il 27 agosto 2027. Squadre italiane e accoppiamenti ancora da definire.",
+   "sources": [
+    {
+     "label": "UEFA – calendario 2027 di tutte le competizioni",
+     "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-225ba8d42cdc-cf6fed58f858-1000--2027-european-football-calendar-dates-for-all-uefa-competiti/"
+    },
+    {
+     "label": "Calcio e Finanza – le date ufficiali delle coppe 2027/28",
+     "url": "https://www.calcioefinanza.it/?p=236370"
     }
    ],
    "result": null
@@ -9577,6 +10129,64 @@
   },
   {
    "sportId": "calcio",
+   "competitionId": "europa-league",
+   "date": "2027-11-25",
+   "time": null,
+   "timeTbd": true,
+   "title": "Europa League 2027-28: 5ª giornata",
+   "home": null,
+   "away": null,
+   "phase": "5ª giornata fase campionato",
+   "venue": null,
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "5ª giornata della fase campionato della Europa League 2027-28, in programma giovedì 25 novembre; sorteggio della fase campionato il 27 agosto 2027. Squadre italiane e accoppiamenti ancora da definire.",
+   "sources": [
+    {
+     "label": "UEFA – calendario 2027 di tutte le competizioni",
+     "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-225ba8d42cdc-cf6fed58f858-1000--2027-european-football-calendar-dates-for-all-uefa-competiti/"
+    },
+    {
+     "label": "Calcio e Finanza – le date ufficiali delle coppe 2027/28",
+     "url": "https://www.calcioefinanza.it/?p=236370"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "conference-league",
+   "date": "2027-11-25",
+   "time": null,
+   "timeTbd": true,
+   "title": "Conference League 2027-28: 4ª giornata",
+   "home": null,
+   "away": null,
+   "phase": "4ª giornata fase campionato",
+   "venue": null,
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "4ª giornata della fase campionato della Conference League 2027-28, in programma giovedì 25 novembre; sorteggio della fase campionato il 27 agosto 2027. Squadre italiane e accoppiamenti ancora da definire.",
+   "sources": [
+    {
+     "label": "UEFA – calendario 2027 di tutte le competizioni",
+     "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-225ba8d42cdc-cf6fed58f858-1000--2027-european-football-calendar-dates-for-all-uefa-competiti/"
+    },
+    {
+     "label": "Calcio e Finanza – le date ufficiali delle coppe 2027/28",
+     "url": "https://www.calcioefinanza.it/?p=236370"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
    "competitionId": "champions-league",
    "date": "2027-12-07",
    "time": null,
@@ -9597,6 +10207,93 @@
     {
      "label": "Wikipedia – 2027–28 UEFA Champions League",
      "url": "https://en.wikipedia.org/wiki/2027%E2%80%9328_UEFA_Champions_League"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "europa-league",
+   "date": "2027-12-09",
+   "time": null,
+   "timeTbd": true,
+   "title": "Europa League 2027-28: 6ª giornata",
+   "home": null,
+   "away": null,
+   "phase": "6ª giornata fase campionato",
+   "venue": null,
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "6ª giornata della fase campionato della Europa League 2027-28, in programma giovedì 9 dicembre; sorteggio della fase campionato il 27 agosto 2027. Squadre italiane e accoppiamenti ancora da definire.",
+   "sources": [
+    {
+     "label": "UEFA – calendario 2027 di tutte le competizioni",
+     "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-225ba8d42cdc-cf6fed58f858-1000--2027-european-football-calendar-dates-for-all-uefa-competiti/"
+    },
+    {
+     "label": "Calcio e Finanza – le date ufficiali delle coppe 2027/28",
+     "url": "https://www.calcioefinanza.it/?p=236370"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "conference-league",
+   "date": "2027-12-09",
+   "time": null,
+   "timeTbd": true,
+   "title": "Conference League 2027-28: 5ª giornata",
+   "home": null,
+   "away": null,
+   "phase": "5ª giornata fase campionato",
+   "venue": null,
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "5ª giornata della fase campionato della Conference League 2027-28, in programma giovedì 9 dicembre; sorteggio della fase campionato il 27 agosto 2027. Squadre italiane e accoppiamenti ancora da definire.",
+   "sources": [
+    {
+     "label": "UEFA – calendario 2027 di tutte le competizioni",
+     "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-225ba8d42cdc-cf6fed58f858-1000--2027-european-football-calendar-dates-for-all-uefa-competiti/"
+    },
+    {
+     "label": "Calcio e Finanza – le date ufficiali delle coppe 2027/28",
+     "url": "https://www.calcioefinanza.it/?p=236370"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "conference-league",
+   "date": "2027-12-16",
+   "time": null,
+   "timeTbd": true,
+   "title": "Conference League 2027-28: 6ª giornata",
+   "home": null,
+   "away": null,
+   "phase": "6ª giornata fase campionato",
+   "venue": null,
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [],
+   "description": "6ª giornata della fase campionato della Conference League 2027-28, in programma giovedì 16 dicembre; sorteggio della fase campionato il 27 agosto 2027. Squadre italiane e accoppiamenti ancora da definire.",
+   "sources": [
+    {
+     "label": "UEFA – calendario 2027 di tutte le competizioni",
+     "url": "https://www.uefa.com/uefaeuropaleague/news/02ac-225ba8d42cdc-cf6fed58f858-1000--2027-european-football-calendar-dates-for-all-uefa-competiti/"
+    },
+    {
+     "label": "Calcio e Finanza – le date ufficiali delle coppe 2027/28",
+     "url": "https://www.calcioefinanza.it/?p=236370"
     }
    ],
    "result": null

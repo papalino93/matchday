@@ -1,11 +1,17 @@
 {
   "generatedAt": "2026-12-12T21:00:00+01:00",
-  "notes": "Dati presi soprattutto dai calendari ufficiali: API LBA, API EuroLeague/EuroCup, legavolley.it, legavolleyfemminile.it, CEV. Le 4 gare LBA del 12/12 e Chieri-Scandicci (A1F, 12/12 20:45) erano in corso alla generazione: result null. Il budget di ricerca web si è esaurito durante il lavoro, per cui alcune verifiche (canali TV di Champions volley e Mondiale per club) non sono state completate. Lacune: (1) NBA Natale: orari convertiti da ET (+6h); canali italiani non pubblicati per partita (in stagione l'NBA è su Sky Sport/NOW), tv vuota. Altre partite NBA con italiani (Fontecchio, Miami Heat) non incluse perché poco rilevanti. (2) Champions League volley: tv vuota; la pagina broadcaster CEV indica per l'Italia sia DAZN sia Sky senza dettaglio per partita. Fase a gironi femminile: nel periodo solo la 3ª giornata (16-17/12); maschile: 2ª giornata (5-7/1). CEV Cup/Challenge Cup (Piacenza, Modena) escluse. (3) Mondiale per club maschile (Polonia, 15-20/12): Corriere dello Sport indicava 10-15/12, ma Lega Volley e Tuttosport (più recenti) danno 15-20/12, e si sono usate queste date; tv non verificata; semifinale di Perugia senza orario (15:00 o 18:30). Il Mondiale per club femminile 2026 non è stato trovato/verificato; Cuneo-Conegliano di A1 (1ª ritorno) è rinviata al 20/01/2027. (4) Coppa Italia SuperLega 2026/27: calendario non ancora definito dalla Lega. (5) Superlega/A1: per gli italiani nelle squadre la Lega elenca anche streaming esteri, omessi; inclusi solo DAZN, VBTV, Rai. (6) Nessuna partita delle Nazionali di basket o volley nel periodo. (7) EuroCup: incluse tutte le gare delle 6 italiane; TV Sky/NOW come da accordo di esclusiva (le italiane sono in diretta su Sky e NOW), senza canale specifico per partita.",
+  "notes": "Dati presi soprattutto dai calendari ufficiali: API LBA, API EuroLeague/EuroCup, legavolley.it, legavolleyfemminile.it, CEV. Le 4 gare LBA del 12/12 e Chieri-Scandicci (A1F, 12/12 20:45) erano in corso alla generazione: result null. Il budget di ricerca web si è esaurito durante il lavoro, per cui alcune verifiche (canali TV di Champions volley e Mondiale per club) non sono state completate. Lacune: (1) NBA Natale: orari convertiti da ET (+6h); canali italiani non pubblicati per partita (in stagione l'NBA è su Sky Sport/NOW), tv vuota. Altre partite NBA con italiani (Fontecchio, Miami Heat) non incluse perché poco rilevanti. (2) Champions League volley: tv vuota; la pagina broadcaster CEV indica per l'Italia sia DAZN sia Sky senza dettaglio per partita. Fase a gironi femminile: nel periodo solo la 3ª giornata (16-17/12); maschile: 2ª giornata (5-7/1). CEV Cup/Challenge Cup (Piacenza, Modena) escluse. (3) Mondiale per club maschile (Polonia, 15-20/12): Corriere dello Sport indicava 10-15/12, ma Lega Volley e Tuttosport (più recenti) danno 15-20/12, e si sono usate queste date; tv non verificata; semifinale di Perugia senza orario (15:00 o 18:30). Il Mondiale per club femminile 2026 non è stato trovato/verificato; Cuneo-Conegliano di A1 (1ª ritorno) è rinviata al 20/01/2027. (4) Coppa Italia SuperLega 2026/27: calendario non ancora definito dalla Lega. (5) Superlega/A1: per gli italiani nelle squadre la Lega elenca anche streaming esteri, omessi; inclusi solo DAZN, VBTV, Rai. (6) Nessuna partita delle Nazionali di basket o volley nel periodo. (7) EuroCup: incluse tutte le gare delle 6 italiane; TV Sky/NOW come da accordo di esclusiva (le italiane sono in diretta su Sky e NOW), senza canale specifico per partita. Aggiornamento 26/12/2026: risultati e resoconti delle partite NBA di Natale (fonte ESPN; Golden State-Denver delle 04:30 era ancora in corso al momento dell'aggiornamento, risultato da inserire); aggiunti i quarti di Coppa Italia SuperLega (29-30/12) con orari e TV ufficiali della Lega; verificati orari e sedi di LBA (13ª giornata), SuperLega e A1 femminile del 26-27/12 ed EuroCup del 29/12.",
   "newCompetitions": [
     {
       "id": "eurocup",
       "name": "EuroCup",
       "sportId": "basket",
+      "tier": 1
+    },
+    {
+      "id": "coppa-italia-volley",
+      "name": "Coppa Italia volley (maschile e femminile)",
+      "sportId": "volley",
       "tier": 1
     },
     {
@@ -2773,9 +2779,14 @@
         {
           "label": "Sky Sport – il basket di Natale su Sky",
           "url": "https://sport.sky.it/basket/eurolega/2026/12/21/basket-nba-eurolega-eurocup-serie-a-natale-su-sky"
+        },
+        {
+          "label": "ESPN – box score e cronaca",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909097"
         }
       ],
-      "result": null
+      "result": "91-93",
+      "recap": "I San Antonio Spurs vincono 93-91 al Madison Square Garden nella rivincita delle ultime Finali NBA. Victor Wembanyama domina con 41 punti e 13 rimbalzi; gli Spurs, avanti 54-42 all'intervallo, resistono al rientro dei Knicks nell'ultimo quarto (30-25). A New York non bastano i 32 punti di Jalen Brunson."
     },
     {
       "sportId": "basket",
@@ -2820,9 +2831,14 @@
         {
           "label": "Sky Sport – il basket di Natale su Sky",
           "url": "https://sport.sky.it/basket/eurolega/2026/12/21/basket-nba-eurolega-eurocup-serie-a-natale-su-sky"
+        },
+        {
+          "label": "ESPN – box score e cronaca",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909098"
         }
       ],
-      "result": null
+      "result": "131-85",
+      "recap": "Boston travolge Miami 131-85 nella sfida tra le prime due della Eastern Conference e allunga a 11 la striscia di vittorie in regular season. Jayson Tatum segna 30 punti con 9 assist, Derrick White 20 e Payton Pritchard 19; per gli Heat 21 punti di Giannis Antetokounmpo. L'azzurro Simone Fontecchio resta in campo 4 minuti senza segnare."
     },
     {
       "sportId": "basket",
@@ -2865,9 +2881,14 @@
         {
           "label": "Sky Sport – il basket di Natale su Sky",
           "url": "https://sport.sky.it/basket/eurolega/2026/12/21/basket-nba-eurolega-eurocup-serie-a-natale-su-sky"
+        },
+        {
+          "label": "ESPN – box score e cronaca",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909099"
         }
       ],
-      "result": null
+      "result": "104-126",
+      "recap": "Philadelphia vince 126-104 a Los Angeles. LeBron James, al ritorno da avversario e alla sua 21ª partita di Natale (record), chiude con 24 punti e 12 rimbalzi; il migliore è Tyrese Maxey con 29 punti, 21 per VJ Edgecombe. Ai Lakers, avanti 39-26 dopo il primo quarto, non bastano i 25 punti di Austin Reaves."
     },
     {
       "sportId": "basket",
@@ -2910,9 +2931,14 @@
         {
           "label": "Sky Sport – il basket di Natale su Sky",
           "url": "https://sport.sky.it/basket/eurolega/2026/12/21/basket-nba-eurolega-eurocup-serie-a-natale-su-sky"
+        },
+        {
+          "label": "ESPN – box score e cronaca",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909100"
         }
       ],
-      "result": null
+      "result": "107-114",
+      "recap": "Oklahoma City vince 114-107 a Minneapolis con 38 punti di Shai Gilgeous-Alexander e 31 di Jared McCain. I Timberwolves, avanti 35-26 dopo il primo quarto e 56-52 all'intervallo, vengono superati nella ripresa (62-51 il parziale del Thunder); per Minnesota 22 punti di Jaden McDaniels e 21 di LaMelo Ball."
     },
     {
       "sportId": "basket",
@@ -3753,6 +3779,39 @@
       "result": null
     },
     {
+      "sportId": "volley",
+      "competitionId": "coppa-italia-volley",
+      "date": "2026-12-29",
+      "time": "20:45",
+      "title": "Piacenza – Modena",
+      "home": "Piacenza",
+      "away": "Modena",
+      "phase": "Quarti di finale",
+      "venue": "PalabancaSport, Piacenza",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "VBTV",
+          "free": false
+        },
+        {
+          "name": "Rai Sport",
+          "free": true
+        }
+      ],
+      "description": "Quarti di finale di Coppa Italia SuperLega in gara secca: Piacenza ospita Modena. Le vincenti vanno alla Final Four di febbraio.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – Coppa Italia SuperLega, quarti",
+          "url": "https://www.legavolley.it/calendario/?campionato=1015"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "basket",
       "competitionId": "eurocup",
       "date": "2026-12-30",
@@ -3827,6 +3886,35 @@
       "result": null
     },
     {
+      "sportId": "volley",
+      "competitionId": "coppa-italia-volley",
+      "date": "2026-12-30",
+      "time": "20:00",
+      "title": "Perugia – Monza",
+      "home": "Perugia",
+      "away": "Monza",
+      "phase": "Quarti di finale",
+      "venue": "Pala Barton Energy, Perugia",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "Quarti di finale di Coppa Italia SuperLega in gara secca: Perugia ospita Monza. Le vincenti vanno alla Final Four di febbraio.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – Coppa Italia SuperLega, quarti",
+          "url": "https://www.legavolley.it/calendario/?campionato=1015"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "basket",
       "competitionId": "eurolega",
       "date": "2026-12-30",
@@ -3859,6 +3947,68 @@
         {
           "label": "EuroLeague – dati ufficiali partite 2026-27",
           "url": "https://api-live.euroleague.net/v2/competitions/E/seasons/E2026/games"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "coppa-italia-volley",
+      "date": "2026-12-30",
+      "time": "20:30",
+      "title": "Lube Civitanova – Cisterna",
+      "home": "Lube Civitanova",
+      "away": "Cisterna",
+      "phase": "Quarti di finale",
+      "venue": "Eurosuole Forum, Civitanova Marche",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "Quarti di finale di Coppa Italia SuperLega in gara secca: Lube Civitanova ospita Cisterna. Le vincenti vanno alla Final Four di febbraio.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – Coppa Italia SuperLega, quarti",
+          "url": "https://www.legavolley.it/calendario/?campionato=1015"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "coppa-italia-volley",
+      "date": "2026-12-30",
+      "time": "20:30",
+      "title": "Trento – Verona",
+      "home": "Trento",
+      "away": "Verona",
+      "phase": "Quarti di finale",
+      "venue": "BTS Arena, Trento",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "VBTV",
+          "free": false
+        },
+        {
+          "name": "Rai Sport",
+          "free": true
+        }
+      ],
+      "description": "Quarti di finale di Coppa Italia SuperLega in gara secca: Trento ospita Verona. Le vincenti vanno alla Final Four di febbraio.",
+      "sources": [
+        {
+          "label": "Lega Pallavolo Serie A – Coppa Italia SuperLega, quarti",
+          "url": "https://www.legavolley.it/calendario/?campionato=1015"
         }
       ],
       "result": null

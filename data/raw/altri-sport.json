@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T21:00:00+01:00",
-  "notes": "Lacune: (1) Pallanuoto: calendario Serie A1 2026-27 e date della Champions League (fase successiva ai gironi) non reperiti su fonti verificabili, nessun evento inserito. (2) Scherma: calendario FIE 2026-27 non verificato; le prime prove di Coppa del Mondo del 2027 risultano dal 15 gennaio (fioretto), quindi fuori periodo; nessun evento inserito. (3) Nuoto: Mondiali in vasca corta (Pechino, 1-6 dicembre) e Assoluti invernali già conclusi, Europei vasca corta 2026 non previsti/non trovati: nessun evento. (4) Tennis: Sinner operato al ginocchio il 24/11, salta l'inizio stagione; canali TV italiani per United Cup, Brisbane e Hong Kong 2027 non confermati (nel 2026 United Cup su SuperTennis). Date di Brisbane e Hong Kong '3-10 gennaio' come comunicate dagli organizzatori (tabellone principale presumibilmente dal 4). (5) Ciclocross: orari ufficiali noti solo per Glasgow; per le tappe belghe/francese time=null e TV non confermata (in genere Eurosport/HBO Max). Atleti italiani nominati solo per Glasgow (startlist provvisoria). (6) Europei di cross: TV italiana non confermata (streaming gratuito Eurovision Sport). (7) Campaccio: data gara élite 6 gennaio dedotta dal programma 5-6 gennaio. BOclassic: atleti élite 2026 non ancora annunciati. (8) Rugby: TV per singola partita non verificata, indicati i detentori dei diritti (URC: Sky Sport/NOW; Challenge Cup: DAZN); Champions Cup senza squadre italiane, non inserita. (9) NFL: diritti TV italiani per le partite di Natale non verificati. Dakar: sportId 'rally-raid' proposto (non presente in lista). Premier Padel Finals: presenza italiana non verificata (posta a false).",
+  "generatedAt": "2026-12-26T05:30:00+01:00",
+  "notes": "Lacune: (1) Pallanuoto: calendario Serie A1 2026-27 e date della Champions League (fase successiva ai gironi) non reperiti su fonti verificabili, nessun evento inserito. (2) Scherma: calendario FIE 2026-27 non verificato; le prime prove di Coppa del Mondo del 2027 risultano dal 15 gennaio (fioretto), quindi fuori periodo; nessun evento inserito. (3) Nuoto: Mondiali in vasca corta (Pechino, 1-6 dicembre) e Assoluti invernali già conclusi, Europei vasca corta 2026 non previsti/non trovati: nessun evento. (4) Tennis: Sinner operato al ginocchio il 24/11, salta l'inizio stagione; canali TV italiani per United Cup, Brisbane e Hong Kong 2027 non confermati (nel 2026 United Cup su SuperTennis). Date di Brisbane e Hong Kong '3-10 gennaio' come comunicate dagli organizzatori (tabellone principale presumibilmente dal 4). (5) Ciclocross: orari élite (13:40 donne, 15:10 uomini) dai programmi UCI; TV dal palinsesto Rai Sport (26/12): in diretta élite donne a Gavere e Namur, élite uomini a Besançon; streaming in abbonamento (Eurosport 1, discovery+, HBO Max, DAZN) verificato solo per Gavere. (6) Europei di cross: TV italiana non confermata (streaming gratuito Eurovision Sport). (7) Campaccio: gara élite il 6 gennaio (confermata da OA Sport), orari non pubblicati. BOclassic: Battocletti e Crippa confermati. (8) Rugby: TV per singola partita non verificata, indicati i detentori dei diritti (URC: Sky Sport/NOW; Challenge Cup: DAZN); Champions Cup senza squadre italiane, non inserita. (9) NFL: diritti TV italiani per le partite di Natale non verificati. Dakar: sportId 'rally-raid' proposto (non presente in lista). Premier Padel Finals: presenza italiana non verificata (posta a false).",
   "newCompetitions": [
     {
       "id": "challenge-cup-rugby",
@@ -581,9 +581,18 @@
         {
           "label": "Netflix Tudum – NFL on Netflix 2026",
           "url": "https://www.netflix.com/tudum/features/nfl-on-netflix-schedule"
+        },
+        {
+          "label": "NFL.com – Christmas tripleheader, cosa abbiamo imparato",
+          "url": "https://www.nfl.com/news/christmas-tripleheader-what-we-learned-from-packers-bears-bills-broncos-rams-seahawks"
+        },
+        {
+          "label": "ESPN – Packers-Bears, tabellino",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873141"
         }
       ],
-      "result": null
+      "result": "21-19",
+      "recap": "I Chicago Bears battono 21-19 i Green Bay Packers a Soldier Field e si qualificano per i playoff. Decide D'Andre Swift con due touchdown su corsa nel secondo tempo, l'ultimo per il 21-10 a 9'32\" dalla fine. Green Bay rientra con un field goal di Trey Smack e il touchdown di Savion Williams (6 ricezioni, 105 yard) a 1'16\" dal termine, ma fallisce la trasformazione da due punti del pareggio; Jordan Love chiude con 270 yard, due touchdown e due intercetti. I Packers scendono a 8-7."
     },
     {
       "sportId": "football-americano",
@@ -614,9 +623,18 @@
         {
           "label": "Netflix Tudum – NFL on Netflix 2026",
           "url": "https://www.netflix.com/tudum/features/nfl-on-netflix-schedule"
+        },
+        {
+          "label": "NFL.com – Christmas tripleheader, cosa abbiamo imparato",
+          "url": "https://www.nfl.com/news/christmas-tripleheader-what-we-learned-from-packers-bears-bills-broncos-rams-seahawks"
+        },
+        {
+          "label": "ESPN – Bills-Broncos, tabellino",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873142"
         }
       ],
-      "result": null
+      "result": "20-24",
+      "recap": "I Buffalo Bills vincono 24-20 a Denver con un finale da brividi. Il quarto field goal di Wil Lutz aveva riportato avanti i Broncos 20-17 a 1'30\" dalla fine, ma 20 secondi dopo Josh Allen ha trovato DJ Moore per il touchdown da 46 yard che ha deciso la partita. Allen chiude con 291 yard e tre touchdown su passaggio; a Denver non bastano le 311 yard di Bo Nix e le 131 di Pat Bryant. Buffalo sale a 13-2, i Broncos scendono a 11-4."
     },
     {
       "sportId": "football-americano",
@@ -651,9 +669,18 @@
         {
           "label": "Calcio e Finanza – la NFL su DAZN con il Game Pass",
           "url": "https://calcioefinanza.it/2026/08/18/nfl-game-pass-dazn-super-bowl/"
+        },
+        {
+          "label": "ESPN – Rams-Seahawks, tabellino",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873143"
+        },
+        {
+          "label": "Yahoo Sports – Rams-Seahawks, la diretta",
+          "url": "https://sports.yahoo.com/nfl/live/seahawks-rams-score-live-updates-highlights-stats-week-16-christmas-000506278.html"
         }
       ],
-      "result": null
+      "result": "20-13",
+      "recap": "I Seattle Seahawks battono 20-13 i Los Angeles Rams nel derby della NFC West che chiude il Natale NFL e salgono a 10-5, con i Rams scesi a 8-7 nella corsa ai playoff della NFC. Dopo il 10-10 dell'intervallo, Seattle ha fermato i Rams su un quarto down e a inizio ultimo quarto Sam Darnold ha trovato Jaxon Smith-Njigba (9 ricezioni, 121 yard) per il touchdown da 29 yard; il field goal di Jason Myers a 2'53\" dalla fine ha chiuso i conti, inutile quello da 51 yard di Brandon McManus a 18 secondi dal termine. Matthew Stafford chiude con due intercetti."
     },
     {
       "sportId": "ciclismo",
@@ -671,8 +698,16 @@
       "tier": null,
       "tv": [
         {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
           "name": "RaiPlay",
           "free": true
+        },
+        {
+          "name": "Eurosport 1",
+          "free": false
         },
         {
           "name": "discovery+",
@@ -687,7 +722,7 @@
           "free": false
         }
       ],
-      "description": "Tradizionale tappa di Santo Stefano sul circuito di Gavere. Élite donne alle 13:40, élite uomini alle 15:10 (ora italiana). In Italia niente diretta TV: streaming gratuito su RaiPlay (Rai Play Sport 1) e, in abbonamento, su discovery+, HBO Max e DAZN.",
+      "description": "Tradizionale tappa di Santo Stefano sul circuito di Gavere, sesta delle dodici prove. Élite donne alle 13:40 in diretta su Rai Sport, élite uomini alle 15:10 in streaming gratuito su RaiPlay (Rai Play Sport 1) e in differita su Rai Sport alle 21; in abbonamento entrambe su Eurosport 1, discovery+, HBO Max e DAZN. Per Van der Poel è l'ultima gara del 2026.",
       "sources": [
         {
           "label": "UCI – calendario Coppa del Mondo ciclocross 2026-27",
@@ -708,6 +743,14 @@
         {
           "label": "OA Sport – Gavere 2026, orari e dove vederla in TV",
           "url": "https://www.oasport.it/2026/12/dove-vedere-in-tv-van-der-poel-coppa-del-mondo-ciclocross-gavere-2026-orario-esatto-programma-streaming/"
+        },
+        {
+          "label": "OA Sport – Casasola a Gavere, orario e TV",
+          "url": "https://www.oasport.it/2026/12/quando-corre-sara-casasola-oggi-coppa-del-mondo-ciclocross-gavere-2026-orario-esatto-tv-streaming/"
+        },
+        {
+          "label": "Rai Sport – palinsesto del 26/12/2026",
+          "url": "https://www.raiplay.it/palinsesto/app/rai-sport/26-12-2026.json"
         }
       ],
       "result": null,
@@ -760,6 +803,10 @@
         {
           "label": "Sky – guida TV",
           "url": "https://programmi.sky.it/"
+        },
+        {
+          "label": "OA Sport – Benetton-Zebre, orario e TV",
+          "url": "https://www.oasport.it/2026/12/dove-vedere-in-tv-benetton-treviso-zebre-united-rugby-championship-orario-programma-streaming/"
         }
       ],
       "result": null
@@ -825,8 +872,17 @@
       "italians": true,
       "italyNational": false,
       "tier": null,
-      "tv": [],
-      "description": "Settima prova sulla cittadella di Namur, tra le gare più dure della stagione. Élite donne alle 13:40, élite uomini alle 15:10 (ora italiana).",
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "RaiPlay",
+          "free": true
+        }
+      ],
+      "description": "Settima prova sulla cittadella di Namur, tra le gare più dure della stagione. Élite donne alle 13:40 in diretta su Rai Sport, élite uomini alle 15:10 (in differita su Rai Sport alle 20:30). Van der Poel non corre; al via Van Aert.",
       "sources": [
         {
           "label": "UCI – calendario Coppa del Mondo ciclocross 2026-27",
@@ -843,12 +899,24 @@
         {
           "label": "OA Sport – classifica Coppa del Mondo dopo Koksijde",
           "url": "https://www.oasport.it/2026/12/sara-casasola-allunga-in-testa-alla-coppa-del-mondo-di-ciclocross-poker-galattico-la-nuova-classifica/"
+        },
+        {
+          "label": "Rai Sport – palinsesto del 27/12/2026",
+          "url": "https://www.raiplay.it/palinsesto/app/rai-sport/27-12-2026.json"
+        },
+        {
+          "label": "La Libre – Van Aert aggiunge Namur al suo programma",
+          "url": "https://lalibre.be/dernieres-depeches/2026/12/21/coupe-du-monde-de-cyclocross-wout-van-aert-ajoute-la-manche-de-namur-a-son-programme-3HN6LYECXFB4FLDFM553OE3XI4"
+        },
+        {
+          "label": "OA Sport – Gavere, Van der Poel torna il 3 gennaio a Zonhoven",
+          "url": "https://www.oasport.it/2026/12/dove-vedere-in-tv-van-der-poel-coppa-del-mondo-ciclocross-gavere-2026-orario-esatto-programma-streaming/"
         }
       ],
       "result": null,
       "endTime": "16:10",
       "endNote": "Élite uomini alle 15:10 + 60' da regolamento UCI (in Coppa 2025-26 sono durate tra 56' e 63')",
-      "hot": "Casasola leader di Coppa, 4 vittorie di fila"
+      "hot": "Casasola leader della Coppa del Mondo"
     },
     {
       "sportId": "ciclismo",
@@ -864,8 +932,17 @@
       "italians": true,
       "italyNational": false,
       "tier": null,
-      "tv": [],
-      "description": "Unica tappa francese della Coppa del Mondo, nel turno infrasettimanale tra Natale e Capodanno. Élite donne alle 13:40, élite uomini alle 15:10 (ora italiana).",
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "RaiPlay",
+          "free": true
+        }
+      ],
+      "description": "Unica tappa francese della Coppa del Mondo, nel turno infrasettimanale tra Natale e Capodanno. Élite donne alle 13:40 (in differita su Rai Sport nella notte), élite uomini alle 15:10 in diretta su Rai Sport (ora italiana).",
       "sources": [
         {
           "label": "UCI – calendario Coppa del Mondo ciclocross 2026-27",
@@ -878,6 +955,10 @@
         {
           "label": "Regolamento UCI ciclocross, art. 5.1.048 (durate delle gare)",
           "url": "https://www.belgiancycling.be/app/uploads/2026/06/05-F-UCIKBWB-260701-reglement-cyclocross-2026-2027.pdf"
+        },
+        {
+          "label": "Rai Sport – palinsesto del 29/12/2026",
+          "url": "https://www.raiplay.it/palinsesto/app/rai-sport/29-12-2026.json"
         }
       ],
       "result": null,
@@ -894,7 +975,10 @@
       "away": null,
       "phase": "Bolzano",
       "venue": "Centro storico, Bolzano",
-      "athletes": [],
+      "athletes": [
+        "Nadia Battocletti",
+        "Yeman Crippa"
+      ],
       "italians": true,
       "italyNational": false,
       "tier": null,
@@ -902,9 +986,13 @@
         {
           "name": "Rai Sport",
           "free": true
+        },
+        {
+          "name": "RaiPlay",
+          "free": true
         }
       ],
-      "description": "Classica corsa di San Silvestro nel centro di Bolzano: 10 km élite maschile alle 12:50 e 5 km élite femminile alle 13:30. Nel 2025 vinsero Battocletti e Kejelcha (record del percorso).",
+      "description": "52ª BOclassic nel centro di Bolzano: 10 km élite maschile alle 12:50 e 5 km élite femminile alle 13:30, in diretta su Rai Sport. Nadia Battocletti, vincitrice nel 2023, 2024 e 2025, cerca un poker mai riuscito a nessuna; Yeman Crippa è alla sua undicesima BOclassic, mai fuori dal podio nelle ultime quattro edizioni ma senza vittorie.",
       "sources": [
         {
           "label": "BOclassic – programma 2026",
@@ -913,9 +1001,18 @@
         {
           "label": "Sky Sport – BOclassic 2025",
           "url": "https://sport.sky.it/altri-sport/atletica/2025/12/31/nadia-battocletti-corsa-san-silvestro-bolzano-oggi"
+        },
+        {
+          "label": "OA Sport – BOclassic 2026, Battocletti e Crippa",
+          "url": "https://www.oasport.it/2026/12/boclassic-2026-nadia-battocletti-e-yeman-crippa-illuminano-la-scena-a-bolzano/"
+        },
+        {
+          "label": "Rai Sport – palinsesto del 31/12/2026",
+          "url": "https://www.raiplay.it/palinsesto/app/rai-sport/31-12-2026.json"
         }
       ],
-      "result": null
+      "result": null,
+      "hot": "Battocletti a caccia del 4° successo di fila"
     },
     {
       "sportId": "tennis",
@@ -1078,7 +1175,8 @@
           "url": "https://tennistourtalk.com/139782/brisbane-international-2027-full-field-announced"
         }
       ],
-      "result": null
+      "result": null,
+      "timeTbd": true
     },
     {
       "sportId": "tennis",
@@ -1105,7 +1203,8 @@
           "url": "https://www.thestandard.com.hk/sports-updates/article/350294/Bublik-returns-as-Hong-Kong-Tennis-Open-unveils-star-lineup"
         }
       ],
-      "result": null
+      "result": null,
+      "timeTbd": true
     },
     {
       "sportId": "ciclismo",
@@ -1175,19 +1274,28 @@
       "away": null,
       "phase": "San Giorgio su Legnano",
       "venue": "San Giorgio su Legnano (MI)",
-      "athletes": [],
+      "athletes": [
+        "Nadia Battocletti",
+        "Pasquale Selvarolo",
+        "Luca Alfieri"
+      ],
       "italians": true,
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "70ª edizione dello storico cross di San Giorgio su Legnano (5-6 gennaio), tappa del World Athletics Cross Country Tour; Nadia Battocletti ha vinto le ultime due edizioni.",
+      "description": "70ª edizione dello storico cross di San Giorgio su Legnano, tappa Gold del World Athletics Cross Country Tour, nella tradizionale data dell'Epifania. Nadia Battocletti, fresca del terzo titolo europeo di cross di fila, cerca il terzo successo consecutivo al Campaccio; tra gli uomini gli azzurri Pasquale Selvarolo e Luca Alfieri.",
       "sources": [
         {
           "label": "Il Giorno – 70° Campaccio",
           "url": "https://www.ilgiorno.it/sport/la-storica-corsa-legnanese-settanta-74641853"
+        },
+        {
+          "label": "OA Sport – Battocletti correrà il Campaccio",
+          "url": "https://www.oasport.it/2026/12/nadia-battocletti-correra-il-campaccio-svelate-le-avversarie-per-la-classica-dellepifania/"
         }
       ],
-      "result": null
+      "result": null,
+      "timeTbd": true
     },
     {
       "sportId": "rugby",
@@ -1276,7 +1384,8 @@
           "url": "https://aljazeera.com/sports/2026/10/30/dakar-rally-2027-to-be-held-in-portugal-morocco-as-saudi-hosting-revoked"
         }
       ],
-      "result": null
+      "result": null,
+      "timeTbd": true
     },
     {
       "sportId": "rally-raid",
@@ -1304,7 +1413,8 @@
           "url": "https://aljazeera.com/sports/2026/10/30/dakar-rally-2027-to-be-held-in-portugal-morocco-as-saudi-hosting-revoked"
         }
       ],
-      "result": null
+      "result": null,
+      "timeTbd": true
     },
     {
       "sportId": "tennis",
@@ -1389,7 +1499,8 @@
           "url": "https://tennistourtalk.com/139782/brisbane-international-2027-full-field-announced"
         }
       ],
-      "result": null
+      "result": null,
+      "timeTbd": true
     },
     {
       "sportId": "tennis",
@@ -1413,7 +1524,8 @@
           "url": "https://www.thestandard.com.hk/sports-updates/article/350294/Bublik-returns-as-Hong-Kong-Tennis-Open-unveils-star-lineup"
         }
       ],
-      "result": null
+      "result": null,
+      "timeTbd": true
     }
   ]
 }

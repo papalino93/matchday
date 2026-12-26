@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T23:30:00+01:00",
-  "notes": "Gare che assegnano posti, quote o punti decisivi per LA 2028, non presenti negli altri file (13 dicembre 2026 - 12 dicembre 2027). Fonti: sistemi di qualificazione ufficiali CIO/LA28 (consultati tramite i siti dei Comitati olimpici nazionali) e siti delle federazioni. Gli eventi già presenti negli altri file sono stati solo segnati con il campo laQual. Lacune (date non ufficiali): Coppa del Mondo di nuoto 2027, Europei 10 m di tiro, tornei preolimpici di basket maschile (14-22 agosto 2027, sedi da definire), Mondiali di beach volley 2027, campionati continentali di rugby a 7, qualificazioni di cricket, Europei di flag football, Finale di Coppa del Mondo di pentathlon, Grand Slam e GP Final di taekwondo, eventi a squadre miste di tennistavolo, Mondiali di staffetta mista di triathlon, qualificazioni continentali di arrampicata, tuffi e nuoto artistico, Europei di surf.",
+  "generatedAt": "2026-12-26T08:00:00+01:00",
+  "notes": "Gare che assegnano posti, quote o punti decisivi per LA 2028, non presenti negli altri file (13 dicembre 2026 - 12 dicembre 2027). Fonti: sistemi di qualificazione ufficiali CIO/LA28 (consultati tramite i siti dei Comitati olimpici nazionali) e siti delle federazioni. Gli eventi già presenti negli altri file sono stati solo segnati con il campo laQual. Lacune (date non ufficiali): Coppa del Mondo di nuoto 2027, Europei 10 m di tiro, tornei preolimpici di basket maschile (14-22 agosto 2027, sedi da definire), Mondiali di beach volley 2027, campionati continentali di rugby a 7, qualificazioni di cricket, Europei di flag football, Finale di Coppa del Mondo di pentathlon, Grand Slam e GP Final di taekwondo, eventi a squadre miste di tennistavolo, Mondiali di staffetta mista di triathlon, qualificazioni continentali di arrampicata, tuffi e nuoto artistico, Europei di surf. Aggiornamento 26/12/2026: aggiunta la Division I della World Cup maschile di pallanuoto a Istanbul (11-16 gennaio, Settebello nel girone A con Serbia, Grecia e Stati Uniti; le prime due alla Final di Atene); il Setterosa, ultimo a Coimbra, è fuori dalla Final.",
   "newCompetitions": [
     {
       "id": "coppa-mondo-pallanuoto",
@@ -111,6 +111,66 @@
     {
       "sportId": "pallanuoto",
       "competitionId": "coppa-mondo-pallanuoto",
+      "time": null,
+      "timeTbd": true,
+      "home": null,
+      "away": null,
+      "phase": "Division I · girone A",
+      "venue": "Istanbul (Turchia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "sources": [
+        {
+          "label": "OA Sport – sorteggio World Cup 2027 di pallanuoto",
+          "url": "https://www.oasport.it/2026/11/pallanuoto-sorteggiati-i-gironi-della-prima-fase-della-world-cup/"
+        },
+        {
+          "label": "Swimming World – sedi e date della World Cup 2027",
+          "url": "https://www.swimmingworldmagazine.com/news/coimbra-istanbul-athens-named-2027-water-polo-world-cup-hosts/"
+        }
+      ],
+      "result": null,
+      "laQual": "Le prime 2 del girone vanno alla Final di Atene, che assegna un pass per LA 2028",
+      "date": "2027-01-11",
+      "title": "World Cup di pallanuoto: Settebello a Istanbul, al via la Division I",
+      "description": "Il Settebello apre a Istanbul (11-16 gennaio) la prima fase della World Cup maschile nel girone A con Serbia, Grecia e Stati Uniti. Calendario e orari delle partite da pubblicare."
+    },
+    {
+      "sportId": "pallanuoto",
+      "competitionId": "coppa-mondo-pallanuoto",
+      "time": null,
+      "timeTbd": true,
+      "home": null,
+      "away": null,
+      "phase": "Division I · girone A",
+      "venue": "Istanbul (Turchia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "sources": [
+        {
+          "label": "OA Sport – sorteggio World Cup 2027 di pallanuoto",
+          "url": "https://www.oasport.it/2026/11/pallanuoto-sorteggiati-i-gironi-della-prima-fase-della-world-cup/"
+        },
+        {
+          "label": "Swimming World – sedi e date della World Cup 2027",
+          "url": "https://www.swimmingworldmagazine.com/news/coimbra-istanbul-athens-named-2027-water-polo-world-cup-hosts/"
+        }
+      ],
+      "result": null,
+      "laQual": "Le prime 2 del girone vanno alla Final di Atene, che assegna un pass per LA 2028",
+      "date": "2027-01-16",
+      "title": "World Cup di pallanuoto: ultima giornata della Division I a Istanbul",
+      "description": "Si chiude a Istanbul la prima fase della World Cup maschile: le prime due di ciascun girone accedono alla Final di Atene (24-28 febbraio)."
+    },
+    {
+      "sportId": "pallanuoto",
+      "competitionId": "coppa-mondo-pallanuoto",
       "date": "2027-02-24",
       "time": null,
       "timeTbd": true,
@@ -124,7 +184,7 @@
       "italyNational": false,
       "tier": 2,
       "tv": [],
-      "description": "Ad Atene (24-28 febbraio) la Final della World Cup maschile e femminile: è il primo torneo che assegna un pass olimpico per Los Angeles 2028.",
+      "description": "Ad Atene (24-28 febbraio) la Final della World Cup maschile e femminile: è il primo torneo che assegna un pass olimpico per Los Angeles 2028. Il Setterosa, ultimo nel girone di Coimbra, non è in corsa; il Settebello si gioca l'accesso a Istanbul (11-16 gennaio).",
       "sources": [
         {
           "label": "Swimming World – sedi e date della World Cup 2027",
@@ -133,6 +193,14 @@
         {
           "label": "IOC/World Aquatics – Qualification System LA28 pallanuoto (copia NOC Namibia)",
           "url": "https://olympic.org.na/uploads/documents/WPO-LA28-Qualification-System-170726-054021.pdf"
+        },
+        {
+          "label": "OA Sport – Setterosa ultimo a Coimbra",
+          "url": "https://www.oasport.it/2026/12/setterosa-ultimo-posto-e-tanti-interrogativi-cergol-guarda-ai-mondiali-2027/"
+        },
+        {
+          "label": "OA Sport – sorteggio World Cup 2027 di pallanuoto",
+          "url": "https://www.oasport.it/2026/11/pallanuoto-sorteggiati-i-gironi-della-prima-fase-della-world-cup/"
         }
       ],
       "result": null,
@@ -154,7 +222,7 @@
       "italyNational": false,
       "tier": 2,
       "tv": [],
-      "description": "Ultima giornata della Final di Atene: la nazionale meglio classificata, tra uomini e donne, stacca il primo biglietto per Los Angeles 2028.",
+      "description": "Ultima giornata della Final di Atene: la nazionale meglio classificata, tra uomini e donne, stacca il primo biglietto per Los Angeles 2028. Il Setterosa, ultimo nel girone di Coimbra, non è in corsa; il Settebello si gioca l'accesso a Istanbul (11-16 gennaio).",
       "sources": [
         {
           "label": "Swimming World – sedi e date della World Cup 2027",
@@ -163,6 +231,14 @@
         {
           "label": "IOC/World Aquatics – Qualification System LA28 pallanuoto (copia NOC Namibia)",
           "url": "https://olympic.org.na/uploads/documents/WPO-LA28-Qualification-System-170726-054021.pdf"
+        },
+        {
+          "label": "OA Sport – Setterosa ultimo a Coimbra",
+          "url": "https://www.oasport.it/2026/12/setterosa-ultimo-posto-e-tanti-interrogativi-cergol-guarda-ai-mondiali-2027/"
+        },
+        {
+          "label": "OA Sport – sorteggio World Cup 2027 di pallanuoto",
+          "url": "https://www.oasport.it/2026/11/pallanuoto-sorteggiati-i-gironi-della-prima-fase-della-world-cup/"
         }
       ],
       "result": null,
