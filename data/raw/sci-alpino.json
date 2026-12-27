@@ -1319,6 +1319,10 @@
         {
           "label": "OA Sport – sci alpino dopo Natale: orari Bormio e Gosau, TV e streaming",
           "url": "https://www.oasport.it/2026/12/quando-ricomincia-lo-sci-alpino-dopo-le-feste-di-natale-orari-bormio-e-dachstein-west-gosau-tv-streaming/"
+        },
+        {
+          "label": "Sky Sport – i convocati per Bormio e Gosau",
+          "url": "https://sport.sky.it/altri-sport/sci/2026/12/24/sci-coppa-del-mondo-convocati-bormio-gosau-news-oggi"
         }
       ],
       "result": null
@@ -1356,7 +1360,7 @@
           "free": false
         }
       ],
-      "description": "La discesa della Stelvio, tra le più dure del calendario, tradizionale appuntamento tra Natale e Capodanno; prove cronometrate il 26 e 27 dicembre (senza diretta TV). Dominik Paris, sette vittorie in carriera a Bormio, arriva dal successo nella discesa della Val Gardena; Giovanni Franzoni, convocato dopo l'infortunio di Beaver Creek, deciderà se correre dopo le prove. In chiaro su Rai 2 (streaming su RaiPlay).",
+      "description": "La discesa della Stelvio, tra le più dure del calendario, tradizionale appuntamento tra Natale e Capodanno; prove cronometrate il 26 e 27 dicembre (senza diretta TV). Dominik Paris, sette vittorie in carriera a Bormio, arriva dal successo nella discesa della Val Gardena; Giovanni Franzoni, alle prese con i postumi della botta alla coscia di Beaver Creek, è stato terzo nella prima prova del 26, disputata su un tracciato dimezzato per il caldo; il 27 la seconda prova sull'intero percorso. In chiaro su Rai 2 (streaming su RaiPlay).",
       "sources": [
         {
           "label": "FIS – Bormio",
@@ -1373,6 +1377,14 @@
         {
           "label": "Sbircia la Notizia – gli 11 azzurri per Bormio",
           "url": "https://www.sbircialanotizia.it/articoli/2026/12/24/coppa-mondo-sci-bormio-stelvio-franzoni-k4m8x/"
+        },
+        {
+          "label": "Sky Sport – Franzoni terzo nella prima prova",
+          "url": "https://sport.sky.it/altri-sport/sci/2026/12/26/sci-discesa-bormio-prova-risultati-oggi"
+        },
+        {
+          "label": "Sky Sport – i convocati per Bormio e Gosau",
+          "url": "https://sport.sky.it/altri-sport/sci/2026/12/24/sci-coppa-del-mondo-convocati-bormio-gosau-news-oggi"
         }
       ],
       "result": null,
@@ -1390,9 +1402,9 @@
       "venue": "Dachstein West, Gosau (Austria)",
       "athletes": [
         "Lara Della Mea",
-        "Beatrice Sola",
-        "Martina Peterlini",
-        "Marta Rossetti"
+        "Anna Trocker",
+        "Marta Rossetti",
+        "Beatrice Sola"
       ],
       "italians": true,
       "italyNational": false,
@@ -1420,6 +1432,10 @@
         {
           "label": "OA Sport – sci alpino dopo Natale: orari Bormio e Gosau, TV e streaming",
           "url": "https://www.oasport.it/2026/12/quando-ricomincia-lo-sci-alpino-dopo-le-feste-di-natale-orari-bormio-e-dachstein-west-gosau-tv-streaming/"
+        },
+        {
+          "label": "Sky Sport – i convocati per Bormio e Gosau",
+          "url": "https://sport.sky.it/altri-sport/sci/2026/12/24/sci-coppa-del-mondo-convocati-bormio-gosau-news-oggi"
         }
       ],
       "result": null
@@ -1466,6 +1482,10 @@
         {
           "label": "OA Sport – sci alpino dopo Natale: orari Bormio e Gosau, TV e streaming",
           "url": "https://www.oasport.it/2026/12/quando-ricomincia-lo-sci-alpino-dopo-le-feste-di-natale-orari-bormio-e-dachstein-west-gosau-tv-streaming/"
+        },
+        {
+          "label": "Sky Sport – i convocati per Bormio e Gosau",
+          "url": "https://sport.sky.it/altri-sport/sci/2026/12/24/sci-coppa-del-mondo-convocati-bormio-gosau-news-oggi"
         }
       ],
       "result": null

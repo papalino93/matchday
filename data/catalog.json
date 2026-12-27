@@ -4325,6 +4325,13 @@
    "italian": true
   },
   {
+   "id": "anna-trocker",
+   "kind": "athlete",
+   "name": "Anna Trocker",
+   "sportId": "sci-alpino",
+   "italian": true
+  },
+  {
    "id": "fabio-di-giannantonio",
    "kind": "athlete",
    "name": "Fabio Di Giannantonio",

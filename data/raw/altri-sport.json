@@ -751,12 +751,24 @@
         {
           "label": "Rai Sport – palinsesto del 26/12/2026",
           "url": "https://www.raiplay.it/palinsesto/app/rai-sport/26-12-2026.json"
+        },
+        {
+          "label": "Cyclocross24 – ordine d'arrivo élite donne Gavere 2026",
+          "url": "https://cyclocross24.com/race/18702/"
+        },
+        {
+          "label": "Cyclocross Magazine – ordine d'arrivo élite uomini Gavere 2026",
+          "url": "https://www.cxmagazine.com/2026-uci-cyclocross-world-cup-gavere-results-elite-men"
+        },
+        {
+          "label": "Bicisport – Casasola e Van der Poel vincono a Gavere",
+          "url": "https://www.quibicisport.it/2026/12/26/cdm-ciclocross-a-gavere-trionfano-ancora-sara-casasola-e-mathieu-van-der-poel/"
         }
       ],
-      "result": null,
+      "result": "Donne: 1ª Casasola, 14ª Bramati · Uomini: 1° Van der Poel, 9° Fontana",
       "endTime": "16:10",
       "endNote": "Élite uomini alle 15:10 + 60' da regolamento UCI (in Coppa 2025-26 sono durate tra 56' e 63')",
-      "hot": "Casasola leader di Coppa, 4 vittorie di fila"
+      "recap": "Quinta vittoria consecutiva in Coppa del Mondo per Sara Casasola, che a Gavere se ne va nei primi minuti e chiude in 55'28\" con 1'30\" sulla britannica Zoe Bäckstedt e 1'31\" su Lucinda Brand; 14ª Lucia Bramati. In classifica generale l'azzurra sale a 215 punti, 73 più di Brand, a metà stagione. Tra gli uomini Mathieu van der Poel, nonostante una caduta, stacca Thibau Nys (a 11\") nell'ultimo giro: 27ª vittoria di fila nel ciclocross. 5° Van Aert, 9° Filippo Fontana a 1'49\", 15° Gioele Bertolini."
     },
     {
       "sportId": "rugby",
@@ -854,6 +866,10 @@
         {
           "label": "LaPresse – tabellone e dove vederlo",
           "url": "https://www.lapresse.it/sport/tennis/2026/12/22/six-king-slam-2026-musetti-sfida-gli-altri-big-il-tabellone-completo-e-dove-vederlo-in-tv/"
+        },
+        {
+          "label": "OA Sport – Musetti-Medvedev, orario ufficiale",
+          "url": "https://www.oasport.it/2026/12/musetti-medvedev-six-kings-slam-2026-ufficiale-lorario-programma-canale-streaming/"
         }
       ],
       "result": null
@@ -882,7 +898,7 @@
           "free": true
         }
       ],
-      "description": "Settima prova sulla cittadella di Namur, tra le gare più dure della stagione. Élite donne alle 13:40 in diretta su Rai Sport, élite uomini alle 15:10 (in differita su Rai Sport alle 20:30). Van der Poel non corre; al via Van Aert.",
+      "description": "Settima prova sulla cittadella di Namur, tra le gare più dure della stagione. Sara Casasola arriva da cinque vittorie di fila e guida la Coppa con 73 punti su Lucinda Brand. Élite donne alle 13:40 in diretta su Rai Sport, élite uomini alle 15:10 (in differita su Rai Sport alle 20:30). Van der Poel non corre; al via Van Aert.",
       "sources": [
         {
           "label": "UCI – calendario Coppa del Mondo ciclocross 2026-27",
@@ -911,12 +927,16 @@
         {
           "label": "OA Sport – Gavere, Van der Poel torna il 3 gennaio a Zonhoven",
           "url": "https://www.oasport.it/2026/12/dove-vedere-in-tv-van-der-poel-coppa-del-mondo-ciclocross-gavere-2026-orario-esatto-programma-streaming/"
+        },
+        {
+          "label": "Bicisport – classifica dopo Gavere",
+          "url": "https://www.quibicisport.it/2026/12/26/cdm-ciclocross-a-gavere-trionfano-ancora-sara-casasola-e-mathieu-van-der-poel/"
         }
       ],
       "result": null,
       "endTime": "16:10",
       "endNote": "Élite uomini alle 15:10 + 60' da regolamento UCI (in Coppa 2025-26 sono durate tra 56' e 63')",
-      "hot": "Casasola leader della Coppa del Mondo"
+      "hot": "Casasola leader di Coppa, 5 vittorie di fila"
     },
     {
       "sportId": "ciclismo",

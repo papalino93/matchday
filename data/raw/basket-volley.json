@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-12T21:00:00+01:00",
-  "notes": "Dati presi soprattutto dai calendari ufficiali: API LBA, API EuroLeague/EuroCup, legavolley.it, legavolleyfemminile.it, CEV. Le 4 gare LBA del 12/12 e Chieri-Scandicci (A1F, 12/12 20:45) erano in corso alla generazione: result null. Il budget di ricerca web si è esaurito durante il lavoro, per cui alcune verifiche (canali TV di Champions volley e Mondiale per club) non sono state completate. Lacune: (1) NBA Natale: orari convertiti da ET (+6h); canali italiani non pubblicati per partita (in stagione l'NBA è su Sky Sport/NOW), tv vuota. Altre partite NBA con italiani (Fontecchio, Miami Heat) non incluse perché poco rilevanti. (2) Champions League volley: tv vuota; la pagina broadcaster CEV indica per l'Italia sia DAZN sia Sky senza dettaglio per partita. Fase a gironi femminile: nel periodo solo la 3ª giornata (16-17/12); maschile: 2ª giornata (5-7/1). CEV Cup/Challenge Cup (Piacenza, Modena) escluse. (3) Mondiale per club maschile (Polonia, 15-20/12): Corriere dello Sport indicava 10-15/12, ma Lega Volley e Tuttosport (più recenti) danno 15-20/12, e si sono usate queste date; tv non verificata; semifinale di Perugia senza orario (15:00 o 18:30). Il Mondiale per club femminile 2026 non è stato trovato/verificato; Cuneo-Conegliano di A1 (1ª ritorno) è rinviata al 20/01/2027. (4) Coppa Italia SuperLega 2026/27: calendario non ancora definito dalla Lega. (5) Superlega/A1: per gli italiani nelle squadre la Lega elenca anche streaming esteri, omessi; inclusi solo DAZN, VBTV, Rai. (6) Nessuna partita delle Nazionali di basket o volley nel periodo. (7) EuroCup: incluse tutte le gare delle 6 italiane; TV Sky/NOW come da accordo di esclusiva (le italiane sono in diretta su Sky e NOW), senza canale specifico per partita. Aggiornamento 26/12/2026: risultati e resoconti delle partite NBA di Natale (fonte ESPN; Golden State-Denver delle 04:30 era ancora in corso al momento dell'aggiornamento, risultato da inserire); aggiunti i quarti di Coppa Italia SuperLega (29-30/12) con orari e TV ufficiali della Lega; verificati orari e sedi di LBA (13ª giornata), SuperLega e A1 femminile del 26-27/12 ed EuroCup del 29/12.",
+  "notes": "Dati presi soprattutto dai calendari ufficiali: API LBA, API EuroLeague/EuroCup, legavolley.it, legavolleyfemminile.it, CEV. Le 4 gare LBA del 12/12 e Chieri-Scandicci (A1F, 12/12 20:45) erano in corso alla generazione: result null. Il budget di ricerca web si è esaurito durante il lavoro, per cui alcune verifiche (canali TV di Champions volley e Mondiale per club) non sono state completate. Lacune: (1) NBA Natale: orari convertiti da ET (+6h); canali italiani non pubblicati per partita (in stagione l'NBA è su Sky Sport/NOW), tv vuota. Altre partite NBA con italiani (Fontecchio, Miami Heat) non incluse perché poco rilevanti. (2) Champions League volley: tv vuota; la pagina broadcaster CEV indica per l'Italia sia DAZN sia Sky senza dettaglio per partita. Fase a gironi femminile: nel periodo solo la 3ª giornata (16-17/12); maschile: 2ª giornata (5-7/1). CEV Cup/Challenge Cup (Piacenza, Modena) escluse. (3) Mondiale per club maschile (Polonia, 15-20/12): Corriere dello Sport indicava 10-15/12, ma Lega Volley e Tuttosport (più recenti) danno 15-20/12, e si sono usate queste date; tv non verificata; semifinale di Perugia senza orario (15:00 o 18:30). Il Mondiale per club femminile 2026 non è stato trovato/verificato; Cuneo-Conegliano di A1 (1ª ritorno) è rinviata al 20/01/2027. (4) Coppa Italia SuperLega 2026/27: calendario non ancora definito dalla Lega. (5) Superlega/A1: per gli italiani nelle squadre la Lega elenca anche streaming esteri, omessi; inclusi solo DAZN, VBTV, Rai. (6) Nessuna partita delle Nazionali di basket o volley nel periodo. (7) EuroCup: incluse tutte le gare delle 6 italiane; TV Sky/NOW come da accordo di esclusiva (le italiane sono in diretta su Sky e NOW), senza canale specifico per partita. Aggiornamento 26/12/2026: risultati e resoconti delle partite NBA di Natale (fonte ESPN; Golden State-Denver delle 04:30 era ancora in corso al momento dell'aggiornamento, risultato da inserire); aggiunti i quarti di Coppa Italia SuperLega (29-30/12) con orari e TV ufficiali della Lega; verificati orari e sedi di LBA (13ª giornata), SuperLega e A1 femminile del 26-27/12 ed EuroCup del 29/12. Aggiornamento 27/12/2026: risultati e resoconti di Golden State-Denver (NBA), A1 femminile, SuperLega e LBA del 26/12 (fonti: ESPN, Lega Volley Femminile, Corriere dello Sport/Tuttosport, LBA/Reggio a Canestro); confermati orari e TV di LBA, SuperLega e A1 femminile del 27/12, EuroCup ed Eurolega del 29-30/12 (API EuroLeague) e quarti di Coppa Italia SuperLega del 29-30/12.",
   "newCompetitions": [
     {
       "id": "eurocup",
@@ -2981,9 +2981,14 @@
         {
           "label": "Sky Sport – il basket di Natale su Sky",
           "url": "https://sport.sky.it/basket/eurolega/2026/12/21/basket-nba-eurolega-eurocup-serie-a-natale-su-sky"
+        },
+        {
+          "label": "ESPN – box score e cronaca",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909101"
         }
       ],
-      "result": null
+      "result": "108-116",
+      "recap": "Denver chiude il Christmas Day NBA vincendo 116-108 a San Francisco. Nikola Jokić firma la 205ª tripla doppia in carriera in regular season (22 punti, 14 rimbalzi, 14 assist) e Jamal Murray aggiunge 27 punti: decisivo il terzo quarto vinto 37-25 dai Nuggets, sotto 59-55 all'intervallo. A Golden State non bastano i 23 punti di Stephen Curry, in campo nonostante l'infiammazione al gomito destro."
     },
     {
       "sportId": "volley",
@@ -3014,9 +3019,18 @@
         {
           "label": "Lega Volley Femminile – match center",
           "url": "https://www.legavolleyfemminile.it/match-center/748091/"
+        },
+        {
+          "label": "Lega Volley Femminile – resoconto di Santo Stefano",
+          "url": "https://www.legavolleyfemminile.it/lvf-a1-fineco-il-big-match-di-santo-stefano-sorride-a-milano-e-macerata-torna-alla-vittoria/"
+        },
+        {
+          "label": "Lega Volley Femminile – statistiche",
+          "url": "https://www.legavolleyfemminile.it/match-center/748091/matchstats/"
         }
       ],
-      "result": null
+      "result": "3-2",
+      "recap": "Macerata torna alla vittoria al tie-break (31-29, 19-25, 16-25, 25-19, 15-13) e sale a 10 punti, superando per ora Firenze. Vinto il primo set ai vantaggi, le marchigiane subiscono il ritorno di Omag Consolini trascinata da Martina Bracchi (28 punti) e Jessica Rivero (21); l'ingresso di Mikaela Stoyanova cambia la partita e Nicole Piomboni (21 punti) guida la rimonta fino al 15-13."
     },
     {
       "sportId": "volley",
@@ -3043,9 +3057,18 @@
         {
           "label": "Lega Volley Femminile – match center",
           "url": "https://www.legavolleyfemminile.it/match-center/748093/"
+        },
+        {
+          "label": "Lega Volley Femminile – resoconto di Santo Stefano",
+          "url": "https://www.legavolleyfemminile.it/lvf-a1-fineco-il-big-match-di-santo-stefano-sorride-a-milano-e-macerata-torna-alla-vittoria/"
+        },
+        {
+          "label": "Lega Volley Femminile – statistiche",
+          "url": "https://www.legavolleyfemminile.it/match-center/748093/matchstats/"
         }
       ],
-      "result": null
+      "result": "3-0",
+      "recap": "Conegliano batte Talmassons 3-0 (25-17, 25-22, 25-16) al Palaverde, con il solo secondo set combattuto. MVP Merit Adigwe con 25 punti e 7 ace, 15 per Gabi Guimarães; nel secondo set esordio in A1 per la quindicenne Raisa Andreea Enescu, promessa azzurra. Per Talmassons, 10 punti di Giorgia Frosini, prosegue la lunga serie di sconfitte consecutive."
     },
     {
       "sportId": "volley",
@@ -3076,9 +3099,18 @@
         {
           "label": "Lega Pallavolo Serie A – calendario SuperLega",
           "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
+        },
+        {
+          "label": "Corriere dello Sport – SuperLega, 1ª giornata di ritorno",
+          "url": "https://www.corrieredellosport.it/news/volley/superlega/2026/12/26-153530062/perugia_sbanca_cisterna_piacenza_batte_trento_ed_terza"
+        },
+        {
+          "label": "Tuttosport – SuperLega, Boxing Day",
+          "url": "https://www.tuttosport.com/news/pallavolo/superlega/2026/12/26-153530064/nel_boxing_day_perugia_vince_a_cisterna_piacenza_balza_al_terzo_posto"
         }
       ],
-      "result": null
+      "result": "3-0",
+      "recap": "Prata di Pordenone vince lo scontro di coda con Padova 3-0 (25-23, 25-23, 25-20), recuperando più volte svantaggi di 4-5 punti e dominando a muro (10 punti contro 3). MVP Alessio Alberini, miglior realizzatore Kirill Klets con 20 punti; per Padova 13 di Amir Golzadeh e 10 di Orioli. In classifica Prata sale a 9 punti, Padova resta ultima a 6."
     },
     {
       "sportId": "volley",
@@ -3105,9 +3137,18 @@
         {
           "label": "Lega Pallavolo Serie A – calendario SuperLega",
           "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
+        },
+        {
+          "label": "Corriere dello Sport – SuperLega, 1ª giornata di ritorno",
+          "url": "https://www.corrieredellosport.it/news/volley/superlega/2026/12/26-153530062/perugia_sbanca_cisterna_piacenza_batte_trento_ed_terza"
+        },
+        {
+          "label": "Tuttosport – SuperLega, Boxing Day",
+          "url": "https://www.tuttosport.com/news/pallavolo/superlega/2026/12/26-153530064/nel_boxing_day_perugia_vince_a_cisterna_piacenza_balza_al_terzo_posto"
         }
       ],
-      "result": null
+      "result": "0-3",
+      "recap": "Perugia, fresca campione del mondo per club, vince 3-0 a Cisterna (13-25, 19-25, 23-25) davanti al record di spettatori del palazzetto (3.081) e porta a 40 la serie di vittorie consecutive in tutte le competizioni. MVP Simone Giannelli, 15 punti di Ferre Reggers e 13 di Kamil Semeniuk; Cisterna lotta solo nel terzo set, annullando un match point. I Block Devils restano in testa con 33 punti."
     },
     {
       "sportId": "volley",
@@ -3134,9 +3175,18 @@
         {
           "label": "Lega Pallavolo Serie A – calendario SuperLega",
           "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
+        },
+        {
+          "label": "Corriere dello Sport – SuperLega, 1ª giornata di ritorno",
+          "url": "https://www.corrieredellosport.it/news/volley/superlega/2026/12/26-153530062/perugia_sbanca_cisterna_piacenza_batte_trento_ed_terza"
+        },
+        {
+          "label": "Tuttosport – SuperLega, Boxing Day",
+          "url": "https://www.tuttosport.com/news/pallavolo/superlega/2026/12/26-153530064/nel_boxing_day_perugia_vince_a_cisterna_piacenza_balza_al_terzo_posto"
         }
       ],
-      "result": null
+      "result": "1-3",
+      "recap": "Modena espugna Cuneo 3-1 (19-25, 25-22, 26-28, 21-25) davanti a 4.032 spettatori. Dopo il pareggio piemontese nel secondo set, la svolta arriva nel terzo: gli emiliani rimontano da 21-24 e lo chiudono 28-26, poi allungano nel quarto. MVP Luca Porro con 24 punti, 15 di Mujanovic e 14 di Pardo Mati; a Cuneo non bastano i 18 di Hossein e i 16 di Feral. Modena sale a 24 punti, quinta."
     },
     {
       "sportId": "volley",
@@ -3163,9 +3213,18 @@
         {
           "label": "Lega Volley Femminile – match center",
           "url": "https://www.legavolleyfemminile.it/match-center/748088/"
+        },
+        {
+          "label": "Lega Volley Femminile – resoconto di Santo Stefano",
+          "url": "https://www.legavolleyfemminile.it/lvf-a1-fineco-il-big-match-di-santo-stefano-sorride-a-milano-e-macerata-torna-alla-vittoria/"
+        },
+        {
+          "label": "Lega Volley Femminile – statistiche",
+          "url": "https://www.legavolleyfemminile.it/match-center/748088/matchstats/"
         }
       ],
-      "result": null
+      "result": "2-3",
+      "recap": "Milano vince al tie-break il big match dell'Unipol Forum (25-21, 20-25, 17-25, 25-20, 8-15, davanti a 7.603 spettatori) e interrompe a nove la serie di vittorie consecutive di Novara. Dopo un primo set sottotono, la Numia rimonta con i 34 punti di Paola Egonu e una super Rebecca Piva (MVP, 21 punti). A Novara, seconda squadra dopo Conegliano a togliere punti a Milano, non bastano i 24 punti di Tatiana Tolok e i 13 di capitan Sara Bonifacio."
     },
     {
       "sportId": "volley",
@@ -3196,9 +3255,18 @@
         {
           "label": "Lega Pallavolo Serie A – calendario SuperLega",
           "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
+        },
+        {
+          "label": "Corriere dello Sport – SuperLega, 1ª giornata di ritorno",
+          "url": "https://www.corrieredellosport.it/news/volley/superlega/2026/12/26-153530062/perugia_sbanca_cisterna_piacenza_batte_trento_ed_terza"
+        },
+        {
+          "label": "Tuttosport – SuperLega, Boxing Day",
+          "url": "https://www.tuttosport.com/news/pallavolo/superlega/2026/12/26-153530064/nel_boxing_day_perugia_vince_a_cisterna_piacenza_balza_al_terzo_posto"
         }
       ],
-      "result": null
+      "result": "3-1",
+      "recap": "La Lube batte Verona 3-1 (26-24, 26-24, 21-25, 27-25) davanti a 4.084 spettatori, con tre set vinti ai vantaggi: nel quarto i marchigiani rimontano da 1-8 e da 17-22. MVP Fabio Balaso, alla 300ª presenza in biancorosso; 20 punti di Aleksandar Nikolov e 9 di Mattia Bottolo. A Verona non bastano i 24 di Noumory Keita; Civitanova resta seconda a 31 punti, a -2 da Perugia."
     },
     {
       "sportId": "volley",
@@ -3229,9 +3297,18 @@
         {
           "label": "Lega Pallavolo Serie A – calendario SuperLega",
           "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
+        },
+        {
+          "label": "Corriere dello Sport – SuperLega, 1ª giornata di ritorno",
+          "url": "https://www.corrieredellosport.it/news/volley/superlega/2026/12/26-153530062/perugia_sbanca_cisterna_piacenza_batte_trento_ed_terza"
+        },
+        {
+          "label": "Tuttosport – SuperLega, Boxing Day",
+          "url": "https://www.tuttosport.com/news/pallavolo/superlega/2026/12/26-153530064/nel_boxing_day_perugia_vince_a_cisterna_piacenza_balza_al_terzo_posto"
         }
       ],
-      "result": null
+      "result": "3-2",
+      "recap": "Piacenza rimonta da 1-2 e batte Trento al tie-break (25-19, 20-25, 14-25, 25-21, 16-14), annullando un match point, e la scavalca al terzo posto con 28 punti. Decisivo l'ingresso dal terzo set di Manuel Zlatanov (MVP, 12 punti), con Cooper Robinson a 15 e Gianluca Galassi a 14 con 6 muri. A Trento, ora quarta a 27, non bastano i 23 punti di Alessandro Michieletto, i 18 di Faure e i 17 di Cavalcante."
     },
     {
       "sportId": "basket",
@@ -3262,9 +3339,14 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25456"
+        },
+        {
+          "label": "Reggio a Canestro – Virtus all'overtime, Verona supera la Reyer",
+          "url": "https://www.reggioacanestro.com/virtus-bologna-allovertime-verona-supera-la-reyer/"
         }
       ],
-      "result": null
+      "result": "109-104",
+      "recap": "La Virtus Bologna batte Tortona 109-104 dopo un supplementare e sale a 12-1, sei punti davanti a Varese e Napoli. Avanti 57-44 all'intervallo e fino al +17 (65-48), i bianconeri subiscono la rimonta di Amar Alibegovic (23 punti, 9 rimbalzi) e Christian Vital (22), che portano Tortona avanti 95-94 a 1'20\" dalla fine; Abass pareggia 100-100 ai liberi a un secondo dalla sirena e nell'overtime Hackett, Abass e Carr firmano il 6-0 decisivo. Top scorer Marcus Carr con 22 punti."
     },
     {
       "sportId": "volley",
@@ -3291,9 +3373,18 @@
         {
           "label": "Lega Volley Femminile – match center",
           "url": "https://www.legavolleyfemminile.it/match-center/748090/"
+        },
+        {
+          "label": "Lega Volley Femminile – resoconto di Santo Stefano",
+          "url": "https://www.legavolleyfemminile.it/lvf-a1-fineco-il-big-match-di-santo-stefano-sorride-a-milano-e-macerata-torna-alla-vittoria/"
+        },
+        {
+          "label": "Lega Volley Femminile – statistiche",
+          "url": "https://www.legavolleyfemminile.it/match-center/748090/matchstats/"
         }
       ],
-      "result": null
+      "result": "3-0",
+      "recap": "Bergamo supera la UYBA Busto Arsizio 3-0 (25-15, 25-19, 25-23) alla ChorusLife Arena. MVP Juliette Gelin, ovunque in difesa; in attacco 12 punti a testa per Kendall Kipp e Denise Meli. Momento difficile per Busto, che lotta soprattutto nel terzo set con Yukiko Wada e Leana Grozer (9 punti ciascuna)."
     },
     {
       "sportId": "basket",
@@ -3320,9 +3411,14 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25458"
+        },
+        {
+          "label": "Reggio a Canestro – Virtus all'overtime, Verona supera la Reyer",
+          "url": "https://www.reggioacanestro.com/virtus-bologna-allovertime-verona-supera-la-reyer/"
         }
       ],
-      "result": null
+      "result": "90-79",
+      "recap": "Verona vince il derby veneto con la Reyer 90-79 e la raggiunge a 14 punti in classifica. Partenza 9-0 con Andrea Loro (14 punti) e 51-36 all'intervallo; Venezia rientra fino al 68-63 con i 13 punti di Kyle Wiltjer nel terzo quarto, ma un 8-0 in avvio di ultimo periodo chiude i conti. Al debutto Tyrese Samuel (18) e Izaiah Brockington (13); per la Reyer 30 di Wiltjer e 16 di Amedeo Tessitori."
     },
     {
       "sportId": "basket",
@@ -3910,9 +4006,14 @@
         {
           "label": "Lega Pallavolo Serie A – Coppa Italia SuperLega, quarti",
           "url": "https://www.legavolley.it/calendario/?campionato=1015"
+        },
+        {
+          "label": "Corriere dello Sport – SuperLega, 1ª giornata di ritorno",
+          "url": "https://www.corrieredellosport.it/news/volley/superlega/2026/12/26-153530062/perugia_sbanca_cisterna_piacenza_batte_trento_ed_terza"
         }
       ],
-      "result": null
+      "result": null,
+      "hot": "Perugia a caccia della 41ª vittoria di fila"
     },
     {
       "sportId": "basket",
