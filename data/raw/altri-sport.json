@@ -819,9 +819,18 @@
         {
           "label": "OA Sport – Benetton-Zebre, orario e TV",
           "url": "https://www.oasport.it/2026/12/dove-vedere-in-tv-benetton-treviso-zebre-united-rugby-championship-orario-programma-streaming/"
+        },
+        {
+          "label": "OnRugby – il Benetton si aggiudica anche il secondo derby",
+          "url": "https://www.onrugby.it/2026/12/27/urc-il-benetton-si-aggiudica-anche-il-secondo-derby-con-le-zebre-gli-highlights-della-partita/"
+        },
+        {
+          "label": "QdP News – Benetton-Zebre 31-14",
+          "url": "https://www.qdpnews.it/sport-brevi/il-benetton-si-prende-anche-il-secondo-derby-zebre-battute-31-14-in-un-monigo-tutto-esaurito/"
         }
       ],
-      "result": null
+      "result": "31-14",
+      "recap": "La Benetton vince anche il derby di ritorno, con il bonus offensivo, davanti ai 5.000 di un Monigo esaurito: 14-7 all'intervallo, mete di Jacob Umaga, Onisi Ratave (doppietta e migliore in campo) e Federico Zanandrea, mentre per le Zebre vanno a segno Tommaso Di Bartolomeo e Octavio Barbatti. Con i cinque punti i Leoni salgono a 22, momentaneamente in zona playoff; le Zebre restano ultime con 3."
     },
     {
       "sportId": "tennis",
@@ -845,7 +854,7 @@
           "free": false
         }
       ],
-      "description": "Esibizione milionaria di Riad, rinviata da ottobre a fine dicembre (27, 28 e 30). Lorenzo Musetti, ripescato al posto di De Minaur, apre i quarti contro Daniil Medvedev alle 17:30; a seguire (non prima delle 19) Zverev–Ruud. Se vince, Musetti trova Carlos Alcaraz in semifinale lunedì 28 alle 17:30; Djokovic attende la vincente di Zverev–Ruud. Assente Sinner. In esclusiva su Netflix con il commento di Federico Ferrero e Guido Monaco.",
+      "description": "Esibizione milionaria di Riad, rinviata da ottobre a fine dicembre (27, 28 e 30). Nei quarti Lorenzo Musetti, ripescato al posto di De Minaur, contro Daniil Medvedev alle 17:30; a seguire Zverev–Ruud. Alcaraz e Djokovic entrano direttamente in semifinale. Assente Sinner. In esclusiva su Netflix con il commento di Federico Ferrero e Guido Monaco.",
       "sources": [
         {
           "label": "Netflix Tudum – Six Kings Slam 2026",
@@ -870,6 +879,62 @@
         {
           "label": "OA Sport – Musetti-Medvedev, orario ufficiale",
           "url": "https://www.oasport.it/2026/12/musetti-medvedev-six-kings-slam-2026-ufficiale-lorario-programma-canale-streaming/"
+        },
+        {
+          "label": "Sky Sport – Musetti batte Medvedev",
+          "url": "https://sport.sky.it/tennis/2026/12/27/musetti-medvedev-six-kings-slam-risultato"
+        },
+        {
+          "label": "SuperTennis – Musetti-Medvedev, cronaca e risultato",
+          "url": "https://www.supertennis.tv/News/Eventi-internazionali/musetti-medvedev-cronaca-risultato-six-kings-slam"
+        },
+        {
+          "label": "Eurosport – Musetti batte Medvedev in quasi 2 ore",
+          "url": "https://www.eurosport.it/tennis/six-kings-slam-2026/2026/lorenzo-musetti-un-leone-al-six-kings-slam-2026-vince-la-battaglia-di-quasi-2h-con-daniil-medvedev-e-si-regala-carlos-alcaraz-in-semifinale_sto23367870/story.shtml"
+        }
+      ],
+      "result": "Musetti–Medvedev 7-5 6-3 · Zverev–Ruud 7-6 6-3",
+      "recap": "Lorenzo Musetti, ripescato al posto di De Minaur, batte Daniil Medvedev 7-5 6-3 in 1h58'. Nel primo set l'azzurro, avanti 4-1, subisce quattro game di fila, annulla un set point sul 4-5 e chiude con tre giochi consecutivi; nel secondo rimonta da 2-3 vincendo gli ultimi quattro game. In semifinale lunedì 28 trova Carlos Alcaraz; nell'altra Novak Djokovic sfida Alexander Zverev, che ha superato Casper Ruud 7-6 6-3."
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "six-kings-slam",
+      "date": "2026-12-28",
+      "time": "17:30",
+      "title": "Six Kings Slam – semifinale Musetti–Alcaraz",
+      "home": null,
+      "away": null,
+      "phase": "Semifinale",
+      "venue": "The Venue, Riad (Arabia Saudita)",
+      "athletes": [
+        "Lorenzo Musetti"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Netflix",
+          "free": false
+        }
+      ],
+      "description": "Dopo il 7-5 6-3 a Medvedev, Lorenzo Musetti sfida Carlos Alcaraz, entrato direttamente in semifinale e finalista nelle prime due edizioni; lo spagnolo conduce 7-1 nei precedenti. Alle 17:30 sul cemento indoor di Riad, a seguire (non prima delle 19) Djokovic–Zverev. Comunque vada Musetti tornerà in campo mercoledì 30, in finale o nella finale per il terzo posto. In esclusiva su Netflix, nessuna diretta TV (l'app è disponibile anche su Sky Q, Sky Glass e Sky Stream).",
+      "sources": [
+        {
+          "label": "OA Sport – Musetti-Alcaraz, orario e streaming",
+          "url": "https://www.oasport.it/2026/12/a-che-ora-musetti-alcaraz-six-kings-slam-2026-programma-semifinale-tv-streaming/"
+        },
+        {
+          "label": "OA Sport – semifinali Six Kings Slam, programma",
+          "url": "https://www.oasport.it/2026/12/quando-le-semifinali-del-six-kings-slam-2026-orari-tv-accoppiamenti-streaming/"
+        },
+        {
+          "label": "Corriere dello Sport – Musetti-Alcaraz, orario e TV",
+          "url": "https://www.corrieredellosport.it/news/tennis/2026/12/27-153547057/musetti-alcaraz_six_kings_slam_orario_quando_si_gioca_e_dove_vederla_in_tv"
+        },
+        {
+          "label": "Sky Sport – Musetti in semifinale",
+          "url": "https://sport.sky.it/tennis/2026/12/27/musetti-medvedev-six-kings-slam-risultato"
         }
       ],
       "result": null
@@ -931,12 +996,24 @@
         {
           "label": "Bicisport – classifica dopo Gavere",
           "url": "https://www.quibicisport.it/2026/12/26/cdm-ciclocross-a-gavere-trionfano-ancora-sara-casasola-e-mathieu-van-der-poel/"
+        },
+        {
+          "label": "Sky Sport – Casasola seconda a Namur",
+          "url": "https://sport.sky.it/ciclismo/2026/12/27/ciclocross-sara-casasola-namur-risultato-ogg"
+        },
+        {
+          "label": "Pianeta Mountain Bike – Brand cade, rimonta e batte Casasola",
+          "url": "https://www.pianetamountainbike.it/risultati-gare-mtb/829-uci-world-cup/75558-ciclocross-namur-croccante-brand-cade-rimonta-e-batte-casasola"
+        },
+        {
+          "label": "Sportface – Van Aert vince a Namur",
+          "url": "https://news.sportface.it/ciclismo/ciclocross-coppa-del-mondo-namur-2026-wout-van-aert-vince/2834853"
         }
       ],
-      "result": null,
+      "result": "Donne: 2ª Casasola, 14ª Bramati · Uomini: 1° Van Aert, 16° Fontana",
       "endTime": "16:10",
       "endNote": "Élite uomini alle 15:10 + 60' da regolamento UCI (in Coppa 2025-26 sono durate tra 56' e 63')",
-      "hot": "Casasola leader di Coppa, 5 vittorie di fila"
+      "recap": "Si ferma a cinque la serie di Sara Casasola: vince Lucinda Brand, che cade nelle prime battute, rimonta, si alterna in testa con l'azzurra e se ne va al quinto giro, chiudendo in 50'13\" con 26\" su Casasola; terza Puck Pieterse a 1'18\", 14ª Lucia Bramati, 16ª Rebecca Gariboldi. Casasola resta leader della Coppa con 245 punti, 63 più di Brand. Tra gli uomini, senza Van der Poel, Wout van Aert torna a vincere dopo quasi due anni nonostante una caduta e un cambio di scarpa: 16\" su Tibor Del Grosso. 16° Filippo Fontana a 3'02\", 19° Gioele Bertolini."
     },
     {
       "sportId": "ciclismo",
@@ -962,7 +1039,7 @@
           "free": true
         }
       ],
-      "description": "Unica tappa francese della Coppa del Mondo, nel turno infrasettimanale tra Natale e Capodanno. Élite donne alle 13:40 (in differita su Rai Sport nella notte), élite uomini alle 15:10 in diretta su Rai Sport (ora italiana).",
+      "description": "Unica tappa francese della Coppa del Mondo, nel turno infrasettimanale tra Natale e Capodanno. Sara Casasola, seconda a Namur dopo cinque vittorie di fila, guida la classifica con 245 punti, 63 più di Lucinda Brand. Élite donne alle 13:40 (in differita su Rai Sport nella notte), élite uomini alle 15:10 in diretta su Rai Sport (ora italiana).",
       "sources": [
         {
           "label": "UCI – calendario Coppa del Mondo ciclocross 2026-27",
@@ -979,11 +1056,16 @@
         {
           "label": "Rai Sport – palinsesto del 29/12/2026",
           "url": "https://www.raiplay.it/palinsesto/app/rai-sport/29-12-2026.json"
+        },
+        {
+          "label": "Sky Sport – classifica di Coppa dopo Namur",
+          "url": "https://sport.sky.it/ciclismo/2026/12/27/ciclocross-sara-casasola-namur-risultato-ogg"
         }
       ],
       "result": null,
       "endTime": "16:10",
-      "endNote": "Élite uomini alle 15:10 + 60' da regolamento UCI (in Coppa 2025-26 sono durate tra 56' e 63')"
+      "endNote": "Élite uomini alle 15:10 + 60' da regolamento UCI (in Coppa 2025-26 sono durate tra 56' e 63')",
+      "hot": "Casasola leader di Coppa, +63 su Brand"
     },
     {
       "sportId": "atletica",

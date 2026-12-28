@@ -4325,6 +4325,13 @@
    "italian": true
   },
   {
+   "id": "christof-innerhofer",
+   "kind": "athlete",
+   "name": "Christof Innerhofer",
+   "sportId": "sci-alpino",
+   "italian": true
+  },
+  {
    "id": "anna-trocker",
    "kind": "athlete",
    "name": "Anna Trocker",

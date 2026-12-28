@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-12T21:00:00+01:00",
-  "notes": "Dati presi soprattutto dai calendari ufficiali: API LBA, API EuroLeague/EuroCup, legavolley.it, legavolleyfemminile.it, CEV. Le 4 gare LBA del 12/12 e Chieri-Scandicci (A1F, 12/12 20:45) erano in corso alla generazione: result null. Il budget di ricerca web si è esaurito durante il lavoro, per cui alcune verifiche (canali TV di Champions volley e Mondiale per club) non sono state completate. Lacune: (1) NBA Natale: orari convertiti da ET (+6h); canali italiani non pubblicati per partita (in stagione l'NBA è su Sky Sport/NOW), tv vuota. Altre partite NBA con italiani (Fontecchio, Miami Heat) non incluse perché poco rilevanti. (2) Champions League volley: tv vuota; la pagina broadcaster CEV indica per l'Italia sia DAZN sia Sky senza dettaglio per partita. Fase a gironi femminile: nel periodo solo la 3ª giornata (16-17/12); maschile: 2ª giornata (5-7/1). CEV Cup/Challenge Cup (Piacenza, Modena) escluse. (3) Mondiale per club maschile (Polonia, 15-20/12): Corriere dello Sport indicava 10-15/12, ma Lega Volley e Tuttosport (più recenti) danno 15-20/12, e si sono usate queste date; tv non verificata; semifinale di Perugia senza orario (15:00 o 18:30). Il Mondiale per club femminile 2026 non è stato trovato/verificato; Cuneo-Conegliano di A1 (1ª ritorno) è rinviata al 20/01/2027. (4) Coppa Italia SuperLega 2026/27: calendario non ancora definito dalla Lega. (5) Superlega/A1: per gli italiani nelle squadre la Lega elenca anche streaming esteri, omessi; inclusi solo DAZN, VBTV, Rai. (6) Nessuna partita delle Nazionali di basket o volley nel periodo. (7) EuroCup: incluse tutte le gare delle 6 italiane; TV Sky/NOW come da accordo di esclusiva (le italiane sono in diretta su Sky e NOW), senza canale specifico per partita. Aggiornamento 26/12/2026: risultati e resoconti delle partite NBA di Natale (fonte ESPN; Golden State-Denver delle 04:30 era ancora in corso al momento dell'aggiornamento, risultato da inserire); aggiunti i quarti di Coppa Italia SuperLega (29-30/12) con orari e TV ufficiali della Lega; verificati orari e sedi di LBA (13ª giornata), SuperLega e A1 femminile del 26-27/12 ed EuroCup del 29/12. Aggiornamento 27/12/2026: risultati e resoconti di Golden State-Denver (NBA), A1 femminile, SuperLega e LBA del 26/12 (fonti: ESPN, Lega Volley Femminile, Corriere dello Sport/Tuttosport, LBA/Reggio a Canestro); confermati orari e TV di LBA, SuperLega e A1 femminile del 27/12, EuroCup ed Eurolega del 29-30/12 (API EuroLeague) e quarti di Coppa Italia SuperLega del 29-30/12.",
+  "notes": "Dati presi soprattutto dai calendari ufficiali: API LBA, API EuroLeague/EuroCup, legavolley.it, legavolleyfemminile.it, CEV. Le 4 gare LBA del 12/12 e Chieri-Scandicci (A1F, 12/12 20:45) erano in corso alla generazione: result null. Il budget di ricerca web si è esaurito durante il lavoro, per cui alcune verifiche (canali TV di Champions volley e Mondiale per club) non sono state completate. Lacune: (1) NBA Natale: orari convertiti da ET (+6h); canali italiani non pubblicati per partita (in stagione l'NBA è su Sky Sport/NOW), tv vuota. Altre partite NBA con italiani (Fontecchio, Miami Heat) non incluse perché poco rilevanti. (2) Champions League volley: tv vuota; la pagina broadcaster CEV indica per l'Italia sia DAZN sia Sky senza dettaglio per partita. Fase a gironi femminile: nel periodo solo la 3ª giornata (16-17/12); maschile: 2ª giornata (5-7/1). CEV Cup/Challenge Cup (Piacenza, Modena) escluse. (3) Mondiale per club maschile (Polonia, 15-20/12): Corriere dello Sport indicava 10-15/12, ma Lega Volley e Tuttosport (più recenti) danno 15-20/12, e si sono usate queste date; tv non verificata; semifinale di Perugia senza orario (15:00 o 18:30). Il Mondiale per club femminile 2026 non è stato trovato/verificato; Cuneo-Conegliano di A1 (1ª ritorno) è rinviata al 20/01/2027. (4) Coppa Italia SuperLega 2026/27: calendario non ancora definito dalla Lega. (5) Superlega/A1: per gli italiani nelle squadre la Lega elenca anche streaming esteri, omessi; inclusi solo DAZN, VBTV, Rai. (6) Nessuna partita delle Nazionali di basket o volley nel periodo. (7) EuroCup: incluse tutte le gare delle 6 italiane; TV Sky/NOW come da accordo di esclusiva (le italiane sono in diretta su Sky e NOW), senza canale specifico per partita. Aggiornamento 26/12/2026: risultati e resoconti delle partite NBA di Natale (fonte ESPN; Golden State-Denver delle 04:30 era ancora in corso al momento dell'aggiornamento, risultato da inserire); aggiunti i quarti di Coppa Italia SuperLega (29-30/12) con orari e TV ufficiali della Lega; verificati orari e sedi di LBA (13ª giornata), SuperLega e A1 femminile del 26-27/12 ed EuroCup del 29/12. Aggiornamento 27/12/2026: risultati e resoconti di Golden State-Denver (NBA), A1 femminile, SuperLega e LBA del 26/12 (fonti: ESPN, Lega Volley Femminile, Corriere dello Sport/Tuttosport, LBA/Reggio a Canestro); confermati orari e TV di LBA, SuperLega e A1 femminile del 27/12, EuroCup ed Eurolega del 29-30/12 (API EuroLeague) e quarti di Coppa Italia SuperLega del 29-30/12. Aggiornamento 28/12/2026: risultati e resoconti di LBA (13ª giornata, domenica 27/12: fonti LBA), A1 femminile e SuperLega del 27/12 (Corriere dello Sport, Lega Volley Femminile); Reggio Emilia-BC Roma (14ª LBA) anticipata a sabato 2/1 ore 20:00 (LBA); confermati orari di EuroCup ed Eurolega del 29-30/12 (API EuroLeague) e orari/TV dei quarti di Coppa Italia SuperLega (Volley News, Corriere dello Sport); canali Sky specifici per EuroCup/Eurolega del 29-30/12 non ancora pubblicati, resta 'Sky Sport'.",
   "newCompetitions": [
     {
       "id": "eurocup",
@@ -3445,9 +3445,14 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25457"
+        },
+        {
+          "label": "LBA – BC Roma piega in rimonta Cantù",
+          "url": "https://www.legabasket.it/news/140503/highlights-bc-roma-cantu"
         }
       ],
-      "result": null
+      "result": "94-89",
+      "recap": "La BC Roma rimonta e batte Cantù 94-89 nel lunch match del Palazzetto. Sotto 43-56 all'intervallo dopo un secondo quarto da 18-33, i giallorossi ribaltano la partita con un secondo tempo da 51-33, trascinati da Niccolò Mannion (22 punti, 4/9 da tre, 6 assist) ed Erik Stevenson (18); nel finale pesano anche Kelly Olynyk (15) e Giovanni Emejuru. A Cantù non bastano i 21 punti di Liam Udom e i 19 di Mike Smith."
     },
     {
       "sportId": "basket",
@@ -3474,9 +3479,14 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25463"
+        },
+        {
+          "label": "LBA – Napoli sbanca Udine",
+          "url": "https://www.legabasket.it/news/140504/highlights-udine-napoli"
         }
       ],
-      "result": null
+      "result": "85-97",
+      "recap": "Napoli espugna Udine 97-85. Dopo un primo tempo in perfetto equilibrio (48-48), il terzo quarto da 21-8 decide la partita: i campani allungano con Jahmi'us Ramsey, top scorer con 29 punti, e con i contributi di Markel Brown (15), Andrej Jakimovski (13) e Marco Spissu (11 punti e 8 assist). A Udine non bastano i 24 punti di Andrea Calzavara."
     },
     {
       "sportId": "volley",
@@ -3507,9 +3517,18 @@
         {
           "label": "Lega Volley Femminile – match center",
           "url": "https://www.legavolleyfemminile.it/match-center/748092/"
+        },
+        {
+          "label": "Corriere dello Sport – Scandicci si prende il derby al tie break",
+          "url": "https://www.corrieredellosport.it/news/volley/volley-femminile/volley-a1-femminile/2026/12/27-153545425/scandicci_si_prende_il_derby_al_tie_break"
+        },
+        {
+          "label": "Corriere dello Sport – Orefice non è più l'allenatore di Firenze",
+          "url": "https://www.corrieredellosport.it/news/volley/volley-femminile/volley-a1-femminile/2026/12/27-153551350/alessandro_orefice_non_pi_l_allenatore_di_firenze"
         }
       ],
-      "result": null
+      "result": "2-3",
+      "recap": "Scandicci vince al tie-break il derby toscano con Il Bisonte Firenze (25-20, 22-25, 15-25, 26-24, 14-16): è il ventesimo successo consecutivo nella sfida e l'undicesimo in campionato, che porta la Savino Del Bene a 33 punti. Firenze vince il quarto set ai vantaggi e nel quinto rimonta fino al 14-14, ma Aleksić e Van Ryk chiudono. MVP la canadese Van Ryk con 28 punti, 20 per Aleksić e 11 per Caterina Bosetti. A fine gara Il Bisonte, terzultimo con 11 punti, ha sollevato dall'incarico l'allenatore Alessandro Orefice."
     },
     {
       "sportId": "basket",
@@ -3540,9 +3559,18 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25459"
+        },
+        {
+          "label": "LBA – Hall decisivo, Milano batte la Maxima Roma",
+          "url": "https://www.legabasket.it/news/140505/highlights-milano-maxima-roma"
+        },
+        {
+          "label": "LBA – Milano qualificata alla Final Eight 2027",
+          "url": "https://www.legabasket.it/news/140413/milano-final-eight-2027"
         }
       ],
-      "result": null
+      "result": "97-96",
+      "recap": "L'Olimpia Milano vince in volata il big match con la Maxima Roma, 97-96 davanti a 9.784 spettatori, e si qualifica aritmeticamente per le Final Eight di Coppa Italia 2027. Partita a strappi: Milano chiude il primo quarto 26-12, Roma risponde con un secondo quarto da 38-21 e va al riposo avanti 50-47; il tap-in di John Brown che avrebbe dato la vittoria ai capitolini arriva a tempo scaduto. Decisivo Devon Hall con 24 punti, 13 per Giampaolo Ricci; a Roma non bastano i 24 di Aaron Holiday."
     },
     {
       "sportId": "basket",
@@ -3569,9 +3597,14 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25460"
+        },
+        {
+          "label": "LBA – Trieste torna alla vittoria contro Trento",
+          "url": "https://www.legabasket.it/news/140506/highlights-trieste-trento"
         }
       ],
-      "result": null
+      "result": "85-78",
+      "recap": "Trieste torna alla vittoria battendo Trento 85-78. Avanti 27-19 dopo il primo quarto, i giuliani subiscono il ritorno della Dolomiti Energia (66-66 a fine terzo periodo) ma chiudono con un ultimo quarto da 19-12. Top scorer Sean McDermott con 23 punti, bene Michele Ruzzier (16) e Colbey Ross (15 punti, 7 assist); per Trento 17 di Charles Brown e 16 di Quincy Olivari."
     },
     {
       "sportId": "volley",
@@ -3598,9 +3631,14 @@
         {
           "label": "Lega Volley Femminile – match center",
           "url": "https://www.legavolleyfemminile.it/match-center/748089/"
+        },
+        {
+          "label": "Corriere dello Sport – Brescia lotta ma Vallefoglia vince in tre set",
+          "url": "https://www.corrieredellosport.it/news/volley/volley-femminile/volley-a1-femminile/2026/12/27-153551220/brescia_lotta_ma_vallefoglia_vince_in_tre_set"
         }
       ],
-      "result": null
+      "result": "3-0",
+      "recap": "Vallefoglia batte Brescia 3-0 (25-23, 25-23, 25-15) al Pala Megabox. Le Leonesse di Matteo Solforati, in difficile posizione di classifica, restano avanti a lungo nei primi due set ma li cedono entrambi 25-23; nel terzo le padrone di casa dilagano. MVP Sonia Candi (9 punti con il 72% in attacco), 14 per Frantti e 13 per Kochurina; per Brescia 12 punti di Mihaljevic."
     },
     {
       "sportId": "basket",
@@ -3627,9 +3665,14 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25462"
+        },
+        {
+          "label": "LBA – Treviso si impone a Varese con un super Macura",
+          "url": "https://www.legabasket.it/news/140507/highlights-varese-treviso"
         }
       ],
-      "result": null
+      "result": "88-92",
+      "recap": "Treviso sbanca Varese 92-88. La Openjobmetis parte forte (30-17 nel primo quarto), ma la Nutribullet rimonta con un parziale di 51-35 tra secondo e terzo periodo e tiene nel finale. Trascinatore JP Macura con 27 punti, con Chico Carter (19) e Alessandro Cappelletti (17 punti e 13 assist); a Varese non bastano i 19 di Hunter Hale e i 15 dell'ex Davide Alviti."
     },
     {
       "sportId": "volley",
@@ -3664,9 +3707,14 @@
         {
           "label": "Lega Pallavolo Serie A – calendario SuperLega",
           "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
+        },
+        {
+          "label": "Corriere dello Sport – Il derby è di Milano, Monza si arrende in tre set",
+          "url": "https://www.corrieredellosport.it/news/volley/superlega/2026/12/27-153551328/il_derby_di_milano_monza_si_arrende_in_tre_set"
         }
       ],
-      "result": null
+      "result": "3-0",
+      "recap": "L'Allianz Milano vince il derby lombardo con Monza 3-0 (25-23, 25-18, 25-16) in poco più di un'ora e un quarto. Dopo un primo set a lungo inseguito, la squadra di Falasca, con Simone Porro in regia e Francesco Sani in attacco, domina al servizio e a muro (10 punti per fondamentale contro 2 e 2) e in ricezione (62% di positività contro il 30%). Tre punti di ossigeno per Milano dopo un girone d'andata avaro di soddisfazioni; Monza ora va a Perugia per i quarti di Coppa Italia del 30 dicembre."
     },
     {
       "sportId": "volley",
@@ -3693,9 +3741,14 @@
         {
           "label": "Lega Volley Femminile – match center",
           "url": "https://www.legavolleyfemminile.it/match-center/748087/"
+        },
+        {
+          "label": "Corriere dello Sport – Derby spettacolo: la spunta Chieri su Cuneo",
+          "url": "https://www.corrieredellosport.it/news/volley/volley-femminile/volley-a1-femminile/2026/12/27-153550671/derby_spettacolo_la_spunta_chieri_su_cuneo"
         }
       ],
-      "result": null
+      "result": "3-2",
+      "recap": "Chieri vince al tie-break un derby piemontese spettacolare contro Cuneo: 3-2 (25-11, 25-27, 25-11, 28-30, 19-17) dopo oltre due ore di gioco. Dominati primo e terzo set, le padrone di casa si fanno sorprendere due volte ai vantaggi, con Cuneo che nel quarto annulla quattro palle match, e nel quinto si salvano quando le ospiti erano a un passo dalla vittoria. MVP Reagan Cooper (25 punti), 22 per Eggleston; a Cuneo non bastano i 29 di Grafort. Duecentesima presenza in biancoblù per Ilaria Spirito."
     },
     {
       "sportId": "basket",
@@ -3722,9 +3775,14 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25461"
+        },
+        {
+          "label": "LBA – Reggio Emilia vince all'overtime a Scafati",
+          "url": "https://www.legabasket.it/news/140508/highlights-scafati-reggio-emilia"
         }
       ],
-      "result": null
+      "result": "104-106",
+      "recap": "Reggio Emilia vince a Scafati 106-104 dopo un tempo supplementare. Sotto 38-49 all'intervallo, i padroni di casa rimontano con un terzo quarto da 28-19 e impattano 92-92 alla fine dei regolamentari; nell'overtime decidono Troy Caupain (21 punti) e Riccardo Rossato (14), mentre Rodney McGruder, top scorer con 31 punti, sbaglia nel finale l'appoggio che sarebbe valso il secondo supplementare. Per Reggio anche 20 punti di Derek Ogbeide, per Scafati 20 a testa di Alessandro Lever e Mustapha Amzil."
     },
     {
       "sportId": "basket",
@@ -3898,11 +3956,15 @@
           "free": true
         }
       ],
-      "description": "Quarti di finale di Coppa Italia SuperLega in gara secca: Piacenza ospita Modena. Le vincenti vanno alla Final Four di febbraio.",
+      "description": "Quarti di finale di Coppa Italia SuperLega in gara secca: Piacenza ospita Modena. Le vincenti vanno alla Final Four di Roma (6-7 febbraio 2027).",
       "sources": [
         {
           "label": "Lega Pallavolo Serie A – Coppa Italia SuperLega, quarti",
           "url": "https://www.legavolley.it/calendario/?campionato=1015"
+        },
+        {
+          "label": "Volley News – quarti di Coppa Italia, date e TV",
+          "url": "https://www.volleynews.it/quarti-coppa-italia-definito-il-tabellone-date-e-dove-vedere-le-partite-in-tv/"
         }
       ],
       "result": null
@@ -4001,7 +4063,7 @@
           "free": false
         }
       ],
-      "description": "Quarti di finale di Coppa Italia SuperLega in gara secca: Perugia ospita Monza. Le vincenti vanno alla Final Four di febbraio.",
+      "description": "Quarti di finale di Coppa Italia SuperLega in gara secca: Perugia ospita Monza. Le vincenti vanno alla Final Four di Roma (6-7 febbraio 2027).",
       "sources": [
         {
           "label": "Lega Pallavolo Serie A – Coppa Italia SuperLega, quarti",
@@ -4010,6 +4072,10 @@
         {
           "label": "Corriere dello Sport – SuperLega, 1ª giornata di ritorno",
           "url": "https://www.corrieredellosport.it/news/volley/superlega/2026/12/26-153530062/perugia_sbanca_cisterna_piacenza_batte_trento_ed_terza"
+        },
+        {
+          "label": "Volley News – quarti di Coppa Italia, date e TV",
+          "url": "https://www.volleynews.it/quarti-coppa-italia-definito-il-tabellone-date-e-dove-vedere-le-partite-in-tv/"
         }
       ],
       "result": null,
@@ -4072,11 +4138,15 @@
           "free": false
         }
       ],
-      "description": "Quarti di finale di Coppa Italia SuperLega in gara secca: Lube Civitanova ospita Cisterna. Le vincenti vanno alla Final Four di febbraio.",
+      "description": "Quarti di finale di Coppa Italia SuperLega in gara secca: Lube Civitanova ospita Cisterna. Le vincenti vanno alla Final Four di Roma (6-7 febbraio 2027).",
       "sources": [
         {
           "label": "Lega Pallavolo Serie A – Coppa Italia SuperLega, quarti",
           "url": "https://www.legavolley.it/calendario/?campionato=1015"
+        },
+        {
+          "label": "Volley News – quarti di Coppa Italia, date e TV",
+          "url": "https://www.volleynews.it/quarti-coppa-italia-definito-il-tabellone-date-e-dove-vedere-le-partite-in-tv/"
         }
       ],
       "result": null
@@ -4105,11 +4175,15 @@
           "free": true
         }
       ],
-      "description": "Quarti di finale di Coppa Italia SuperLega in gara secca: Trento ospita Verona. Le vincenti vanno alla Final Four di febbraio.",
+      "description": "Quarti di finale di Coppa Italia SuperLega in gara secca: Trento ospita Verona. Le vincenti vanno alla Final Four di Roma (6-7 febbraio 2027).",
       "sources": [
         {
           "label": "Lega Pallavolo Serie A – Coppa Italia SuperLega, quarti",
           "url": "https://www.legavolley.it/calendario/?campionato=1015"
+        },
+        {
+          "label": "Volley News – quarti di Coppa Italia, date e TV",
+          "url": "https://www.volleynews.it/quarti-coppa-italia-definito-il-tabellone-date-e-dove-vedere-le-partite-in-tv/"
         }
       ],
       "result": null
@@ -4168,6 +4242,43 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25465"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "basket",
+      "competitionId": "lba",
+      "date": "2027-01-02",
+      "time": "20:00",
+      "title": "Reggio Emilia – BC Roma",
+      "home": "Reggio Emilia",
+      "away": "BC Roma",
+      "phase": "14ª giornata",
+      "venue": "PalaBigi, Reggio nell'Emilia",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "LBA TV",
+          "free": false
+        },
+        {
+          "name": "Sky Sport Basket",
+          "free": false
+        }
+      ],
+      "description": "14ª giornata della Serie A di basket, anticipata a sabato 2 gennaio: Reggio Emilia ospita BC Roma (PalaBigi, Reggio nell'Emilia). Partita scelta per la diretta su Sky Sport Basket.",
+      "sources": [
+        {
+          "label": "Lega Basket Serie A",
+          "url": "https://www.legabasket.it/game/25470"
+        },
+        {
+          "label": "LBA – Reggio Emilia-BC Roma anticipata a sabato 2 gennaio",
+          "url": "https://www.legabasket.it/news/140557/reggio-emilia-bc-roma-2-gennaio"
         }
       ],
       "result": null
@@ -4511,39 +4622,6 @@
         {
           "label": "Lega Pallavolo Serie A – calendario SuperLega",
           "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "basket",
-      "competitionId": "lba",
-      "date": "2027-01-03",
-      "time": "19:30",
-      "title": "Reggio Emilia – BC Roma",
-      "home": "Reggio Emilia",
-      "away": "BC Roma",
-      "phase": "14ª giornata",
-      "venue": "PalaBigi, Reggio nell'Emilia",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [
-        {
-          "name": "LBA TV",
-          "free": false
-        },
-        {
-          "name": "Sky Sport Basket",
-          "free": false
-        }
-      ],
-      "description": "14ª giornata della Serie A di basket: Reggio Emilia ospita BC Roma (PalaBigi, Reggio nell'Emilia). Partita scelta per la diretta su Sky Sport Basket.",
-      "sources": [
-        {
-          "label": "Lega Basket Serie A",
-          "url": "https://www.legabasket.it/game/25470"
         }
       ],
       "result": null

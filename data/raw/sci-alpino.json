@@ -1310,7 +1310,7 @@
           "free": false
         }
       ],
-      "description": "Gigante femminile a Gosau (Dachstein West): 1ª manche alle 10:00, 2ª manche alle 13:00. In chiaro su Rai Sport (streaming su RaiPlay), in abbonamento su Eurosport/discovery+ e DAZN.",
+      "description": "Gigante femminile a Gosau (Dachstein West): 1ª manche alle 10:00, 2ª manche alle 13:00. Undici azzurre al via; pettorali: Della Mea 10, Zenere 11, Goggia 16, Bassino 26, Pirovano 31, Trocker 34, Mathiou 37, Ghisalberti 38, Pazzaglia 41, Collomb 52, Mondinelli 71. In chiaro su Rai Sport (streaming su RaiPlay), in abbonamento su Eurosport/discovery+, HBO Max e DAZN.",
       "sources": [
         {
           "label": "FIS – Gosau",
@@ -1323,6 +1323,14 @@
         {
           "label": "Sky Sport – i convocati per Bormio e Gosau",
           "url": "https://sport.sky.it/altri-sport/sci/2026/12/24/sci-coppa-del-mondo-convocati-bormio-gosau-news-oggi"
+        },
+        {
+          "label": "OA Sport – startlist gigante Gosau, pettorali delle italiane",
+          "url": "https://www.oasport.it/2026/12/startlist-gigante-gosau-2026-orario-tv-programma-streaming-pettorali-delle-italiane/"
+        },
+        {
+          "label": "Rai Sport – palinsesto del 28/12/2026",
+          "url": "https://www.raiplay.it/palinsesto/app/rai-sport/28-12-2026.json"
         }
       ],
       "result": null
@@ -1338,10 +1346,11 @@
       "phase": "Bormio",
       "venue": "Pista Stelvio, Bormio (Italia)",
       "athletes": [
-        "Giovanni Franzoni",
         "Dominik Paris",
+        "Giovanni Franzoni",
         "Mattia Casse",
-        "Florian Schieder"
+        "Florian Schieder",
+        "Christof Innerhofer"
       ],
       "italians": true,
       "italyNational": false,
@@ -1360,7 +1369,7 @@
           "free": false
         }
       ],
-      "description": "La discesa della Stelvio, tra le più dure del calendario, tradizionale appuntamento tra Natale e Capodanno; prove cronometrate il 26 e 27 dicembre (senza diretta TV). Dominik Paris, sette vittorie in carriera a Bormio, arriva dal successo nella discesa della Val Gardena; Giovanni Franzoni, alle prese con i postumi della botta alla coscia di Beaver Creek, è stato terzo nella prima prova del 26, disputata su un tracciato dimezzato per il caldo; il 27 la seconda prova sull'intero percorso. In chiaro su Rai 2 (streaming su RaiPlay).",
+      "description": "La discesa della Stelvio, tra le più dure del calendario, tradizionale appuntamento tra Natale e Capodanno, al via alle 11:30. Dominik Paris, sette vittorie in carriera a Bormio, arriva dal successo nella discesa della Val Gardena; Giovanni Franzoni, alle prese con i postumi della botta alla coscia di Beaver Creek, è stato terzo nella prima prova e 14° nella seconda, vinta da Alexis Monney (9° Mattia Casse). Pettorali azzurri: Casse 3, Schieder 11, Franzoni 12, Paris 13, Alliod 20, Innerhofer 22, Molteni 38, Abbruzzese 44. In chiaro su Rai 2 dalle 11:15, poi su Rai Sport (streaming su RaiPlay).",
       "sources": [
         {
           "label": "FIS – Bormio",
@@ -1385,6 +1394,18 @@
         {
           "label": "Sky Sport – i convocati per Bormio e Gosau",
           "url": "https://sport.sky.it/altri-sport/sci/2026/12/24/sci-coppa-del-mondo-convocati-bormio-gosau-news-oggi"
+        },
+        {
+          "label": "FIS – start list discesa Bormio",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131838"
+        },
+        {
+          "label": "OA Sport – seconda prova discesa Bormio, risultati",
+          "url": "https://www.oasport.it/2026/12/seconda-prova-discesa-bormio-risultati-e-classifica-attenzione-agli-asterischi/amp/"
+        },
+        {
+          "label": "Rai 2 – palinsesto del 28/12/2026",
+          "url": "https://www.raiplay.it/palinsesto/app/rai-2/28-12-2026.json"
         }
       ],
       "result": null,
@@ -1436,6 +1457,10 @@
         {
           "label": "Sky Sport – i convocati per Bormio e Gosau",
           "url": "https://sport.sky.it/altri-sport/sci/2026/12/24/sci-coppa-del-mondo-convocati-bormio-gosau-news-oggi"
+        },
+        {
+          "label": "Rai Sport – palinsesto del 29/12/2026",
+          "url": "https://www.raiplay.it/palinsesto/app/rai-sport/29-12-2026.json"
         }
       ],
       "result": null
@@ -1486,6 +1511,10 @@
         {
           "label": "Sky Sport – i convocati per Bormio e Gosau",
           "url": "https://sport.sky.it/altri-sport/sci/2026/12/24/sci-coppa-del-mondo-convocati-bormio-gosau-news-oggi"
+        },
+        {
+          "label": "Rai 2 – palinsesto del 29/12/2026",
+          "url": "https://www.raiplay.it/palinsesto/app/rai-2/29-12-2026.json"
         }
       ],
       "result": null

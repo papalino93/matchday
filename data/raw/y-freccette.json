@@ -594,9 +594,14 @@
         {
           "label": "Sky Sports – ordine di gioco del 27 dicembre",
           "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
+        },
+        {
+          "label": "Sky Sports – Littler avanza, storia per Greaves e nove frecce di Schindler",
+          "url": "https://www.skysports.com/darts/news/13627847/world-darts-championship-luke-littler-reaches-fourth-round-after-beau-greaves-historic-win-and-martin-schindlers-nine-darter"
         }
       ],
-      "result": null
+      "result": "Wattimena–Gawlas 4-2 · Dekker–Doets 4-1 · Cross–Rydz 4-0 · Schindler–Ratajski 4-2 · Greaves–Drayton 4-2 · Littler–S. Williams 4-2",
+      "recap": "Beau Greaves fa la storia: rimonta Jack Drayton da 1-2 e vince 4-2 con media 98,97, prima donna di sempre negli ottavi del Mondiale; ora trova Rob Cross, che ha travolto 4-0 Callan Rydz con media 102,18. Il campione in carica Luke Littler perde il primo set ma batte 4-2 Scott Williams (media 102,13, 14 punteggi massimi) e sfiderà Cor Dekker, 4-1 a Kevin Doets. Martin Schindler supera 4-2 Krzysztof Ratajski firmando nel quinto set il primo nove frecce del torneo; Jermaine Wattimena batte 4-2 Adam Gawlas."
     },
     {
       "sportId": "freccette",
@@ -694,7 +699,7 @@
           "free": false
         }
       ],
-      "description": "Ottavi di finale al meglio dei 7 set, due sessioni (13:30 e 20:00 italiane). Ultima giornata gratuita su DAZN.",
+      "description": "Ottavi di finale al meglio dei 7 set, due sessioni (13:30 e 20:00 italiane); i primi due ottavi si giocano già la sera del 29. Ordine di gioco non ancora pubblicato. Già definiti Littler–Dekker e Greaves–Cross (prima donna di sempre agli ottavi); Wattimena attende la vincente di Humphries–Edhouse, Schindler quella di Self–Gilding. Ultima giornata gratuita su DAZN (con registrazione).",
       "sources": [
         {
           "label": "Wikipedia – 2027 PDC World Darts Championship",
@@ -703,6 +708,10 @@
         {
           "label": "Flashscore – Mondiali PDC 2027, programma",
           "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-2027-schedule-results-and-where-to-watch/hr1VmLzo/"
+        },
+        {
+          "label": "Sky Sports – risultati del 27 dicembre",
+          "url": "https://www.skysports.com/darts/news/13627847/world-darts-championship-luke-littler-reaches-fourth-round-after-beau-greaves-historic-win-and-martin-schindlers-nine-darter"
         }
       ],
       "result": null

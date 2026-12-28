@@ -1703,8 +1703,17 @@
       "italians": true,
       "italyNational": false,
       "tier": 2,
-      "tv": [],
-      "description": "Apertura della 75ª Tournée maschile: serie di prova alle 15:00, gara alle 16:30; qualificazione il 28 dicembre alle 17:45.",
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "RaiPlay",
+          "free": true
+        }
+      ],
+      "description": "Apertura della 75ª Tournée maschile: serie di prova alle 15:00, gara alle 16:30 in diretta su Rai Sport (streaming su RaiPlay); qualificazione il 28 dicembre alle 17:45. Convocati azzurri non ancora comunicati.",
       "sources": [
         {
           "label": "Vierschanzentournee – Oberstdorf",
@@ -1713,6 +1722,10 @@
         {
           "label": "FIS – calendario salto 2026/27",
           "url": "https://www.fis-ski.com/DB/ski-jumping/calendar-results.html?sectorcode=JP&seasoncode=2027&categorycode=WC"
+        },
+        {
+          "label": "Rai Sport – palinsesto del 29/12/2026",
+          "url": "https://www.raiplay.it/palinsesto/app/rai-sport/29-12-2026.json"
         }
       ],
       "result": null
