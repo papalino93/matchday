@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-12T21:00:00+01:00",
-  "notes": "Dati presi soprattutto dai calendari ufficiali: API LBA, API EuroLeague/EuroCup, legavolley.it, legavolleyfemminile.it, CEV. Le 4 gare LBA del 12/12 e Chieri-Scandicci (A1F, 12/12 20:45) erano in corso alla generazione: result null. Il budget di ricerca web si è esaurito durante il lavoro, per cui alcune verifiche (canali TV di Champions volley e Mondiale per club) non sono state completate. Lacune: (1) NBA Natale: orari convertiti da ET (+6h); canali italiani non pubblicati per partita (in stagione l'NBA è su Sky Sport/NOW), tv vuota. Altre partite NBA con italiani (Fontecchio, Miami Heat) non incluse perché poco rilevanti. (2) Champions League volley: tv vuota; la pagina broadcaster CEV indica per l'Italia sia DAZN sia Sky senza dettaglio per partita. Fase a gironi femminile: nel periodo solo la 3ª giornata (16-17/12); maschile: 2ª giornata (5-7/1). CEV Cup/Challenge Cup (Piacenza, Modena) escluse. (3) Mondiale per club maschile (Polonia, 15-20/12): Corriere dello Sport indicava 10-15/12, ma Lega Volley e Tuttosport (più recenti) danno 15-20/12, e si sono usate queste date; tv non verificata; semifinale di Perugia senza orario (15:00 o 18:30). Il Mondiale per club femminile 2026 non è stato trovato/verificato; Cuneo-Conegliano di A1 (1ª ritorno) è rinviata al 20/01/2027. (4) Coppa Italia SuperLega 2026/27: calendario non ancora definito dalla Lega. (5) Superlega/A1: per gli italiani nelle squadre la Lega elenca anche streaming esteri, omessi; inclusi solo DAZN, VBTV, Rai. (6) Nessuna partita delle Nazionali di basket o volley nel periodo. (7) EuroCup: incluse tutte le gare delle 6 italiane; TV Sky/NOW come da accordo di esclusiva (le italiane sono in diretta su Sky e NOW), senza canale specifico per partita. Aggiornamento 26/12/2026: risultati e resoconti delle partite NBA di Natale (fonte ESPN; Golden State-Denver delle 04:30 era ancora in corso al momento dell'aggiornamento, risultato da inserire); aggiunti i quarti di Coppa Italia SuperLega (29-30/12) con orari e TV ufficiali della Lega; verificati orari e sedi di LBA (13ª giornata), SuperLega e A1 femminile del 26-27/12 ed EuroCup del 29/12. Aggiornamento 27/12/2026: risultati e resoconti di Golden State-Denver (NBA), A1 femminile, SuperLega e LBA del 26/12 (fonti: ESPN, Lega Volley Femminile, Corriere dello Sport/Tuttosport, LBA/Reggio a Canestro); confermati orari e TV di LBA, SuperLega e A1 femminile del 27/12, EuroCup ed Eurolega del 29-30/12 (API EuroLeague) e quarti di Coppa Italia SuperLega del 29-30/12. Aggiornamento 28/12/2026: risultati e resoconti di LBA (13ª giornata, domenica 27/12: fonti LBA), A1 femminile e SuperLega del 27/12 (Corriere dello Sport, Lega Volley Femminile); Reggio Emilia-BC Roma (14ª LBA) anticipata a sabato 2/1 ore 20:00 (LBA); confermati orari di EuroCup ed Eurolega del 29-30/12 (API EuroLeague) e orari/TV dei quarti di Coppa Italia SuperLega (Volley News, Corriere dello Sport); canali Sky specifici per EuroCup/Eurolega del 29-30/12 non ancora pubblicati, resta 'Sky Sport'.",
+  "notes": "Dati presi soprattutto dai calendari ufficiali: API LBA, API EuroLeague/EuroCup, legavolley.it, legavolleyfemminile.it, CEV. Le 4 gare LBA del 12/12 e Chieri-Scandicci (A1F, 12/12 20:45) erano in corso alla generazione: result null. Il budget di ricerca web si è esaurito durante il lavoro, per cui alcune verifiche (canali TV di Champions volley e Mondiale per club) non sono state completate. Lacune: (1) NBA Natale: orari convertiti da ET (+6h); canali italiani non pubblicati per partita (in stagione l'NBA è su Sky Sport/NOW), tv vuota. Altre partite NBA con italiani (Fontecchio, Miami Heat) non incluse perché poco rilevanti. (2) Champions League volley: tv vuota; la pagina broadcaster CEV indica per l'Italia sia DAZN sia Sky senza dettaglio per partita. Fase a gironi femminile: nel periodo solo la 3ª giornata (16-17/12); maschile: 2ª giornata (5-7/1). CEV Cup/Challenge Cup (Piacenza, Modena) escluse. (3) Mondiale per club maschile (Polonia, 15-20/12): Corriere dello Sport indicava 10-15/12, ma Lega Volley e Tuttosport (più recenti) danno 15-20/12, e si sono usate queste date; tv non verificata; semifinale di Perugia senza orario (15:00 o 18:30). Il Mondiale per club femminile 2026 non è stato trovato/verificato; Cuneo-Conegliano di A1 (1ª ritorno) è rinviata al 20/01/2027. (4) Coppa Italia SuperLega 2026/27: calendario non ancora definito dalla Lega. (5) Superlega/A1: per gli italiani nelle squadre la Lega elenca anche streaming esteri, omessi; inclusi solo DAZN, VBTV, Rai. (6) Nessuna partita delle Nazionali di basket o volley nel periodo. (7) EuroCup: incluse tutte le gare delle 6 italiane; TV Sky/NOW come da accordo di esclusiva (le italiane sono in diretta su Sky e NOW), senza canale specifico per partita. Aggiornamento 26/12/2026: risultati e resoconti delle partite NBA di Natale (fonte ESPN; Golden State-Denver delle 04:30 era ancora in corso al momento dell'aggiornamento, risultato da inserire); aggiunti i quarti di Coppa Italia SuperLega (29-30/12) con orari e TV ufficiali della Lega; verificati orari e sedi di LBA (13ª giornata), SuperLega e A1 femminile del 26-27/12 ed EuroCup del 29/12. Aggiornamento 27/12/2026: risultati e resoconti di Golden State-Denver (NBA), A1 femminile, SuperLega e LBA del 26/12 (fonti: ESPN, Lega Volley Femminile, Corriere dello Sport/Tuttosport, LBA/Reggio a Canestro); confermati orari e TV di LBA, SuperLega e A1 femminile del 27/12, EuroCup ed Eurolega del 29-30/12 (API EuroLeague) e quarti di Coppa Italia SuperLega del 29-30/12. Aggiornamento 28/12/2026: risultati e resoconti di LBA (13ª giornata, domenica 27/12: fonti LBA), A1 femminile e SuperLega del 27/12 (Corriere dello Sport, Lega Volley Femminile); Reggio Emilia-BC Roma (14ª LBA) anticipata a sabato 2/1 ore 20:00 (LBA); confermati orari di EuroCup ed Eurolega del 29-30/12 (API EuroLeague) e orari/TV dei quarti di Coppa Italia SuperLega (Volley News, Corriere dello Sport); canali Sky specifici per EuroCup/Eurolega del 29-30/12 non ancora pubblicati, resta 'Sky Sport'. Aggiornamento 29/12/2026: verificato che tutte le gare del 26-27/12 hanno risultato e resoconto (nessuna gara di basket/volley nel file il 28/12); canali Sky specifici per EuroCup ed Eurolega del 29-30/12 dal palinsesto pubblicato da Sportando (Rostock-Tortona indicata solo come canale 252); confermati orari/sedi di EuroCup ed Eurolega (API EuroLeague), quarti di Coppa Italia SuperLega (Lega Volley), LBA 14ª giornata (LBA) e SuperLega del 2-3/1; 'hot' di Perugia (40 vittorie di fila, Corriere dello Sport) confermato; aggiunto 'hot' su Milano (8 vittorie consecutive in Eurolega, record del club, fonte Olimpia Milano).",
   "newCompetitions": [
     {
       "id": "eurocup",
@@ -3800,7 +3800,7 @@
       "tier": null,
       "tv": [
         {
-          "name": "Sky Sport",
+          "name": "Sky Sport Basket",
           "free": false
         },
         {
@@ -3815,8 +3815,8 @@
           "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
         },
         {
-          "label": "Sky Sport – EuroCup 2026-27, le squadre",
-          "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+          "label": "Sportando – EuroLeague ed EuroCup su Sky e NOW, programma del 29 e 30 dicembre",
+          "url": "https://sportando.basketball/euroleague-ed-eurocup-su-sky-e-now-il-programma-del-29-e-30-dicembre/"
         }
       ],
       "result": null
@@ -3837,7 +3837,7 @@
       "tier": null,
       "tv": [
         {
-          "name": "Sky Sport",
+          "name": "Sky Sport Mix",
           "free": false
         },
         {
@@ -3852,8 +3852,8 @@
           "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
         },
         {
-          "label": "Sky Sport – EuroCup 2026-27, le squadre",
-          "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+          "label": "Sportando – EuroLeague ed EuroCup su Sky e NOW, programma del 29 e 30 dicembre",
+          "url": "https://sportando.basketball/euroleague-ed-eurocup-su-sky-e-now-il-programma-del-29-e-30-dicembre/"
         }
       ],
       "result": null
@@ -3874,7 +3874,7 @@
       "tier": null,
       "tv": [
         {
-          "name": "Sky Sport",
+          "name": "Sky Sport 252",
           "free": false
         },
         {
@@ -3889,8 +3889,8 @@
           "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
         },
         {
-          "label": "Sky Sport – EuroCup 2026-27, le squadre",
-          "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+          "label": "Sportando – EuroLeague ed EuroCup su Sky e NOW, programma del 29 e 30 dicembre",
+          "url": "https://sportando.basketball/euroleague-ed-eurocup-su-sky-e-now-il-programma-del-29-e-30-dicembre/"
         }
       ],
       "result": null
@@ -3911,7 +3911,7 @@
       "tier": null,
       "tv": [
         {
-          "name": "Sky Sport",
+          "name": "Sky Sport Arena",
           "free": false
         },
         {
@@ -3926,8 +3926,8 @@
           "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
         },
         {
-          "label": "Sky Sport – EuroCup 2026-27, le squadre",
-          "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+          "label": "Sportando – EuroLeague ed EuroCup su Sky e NOW, programma del 29 e 30 dicembre",
+          "url": "https://sportando.basketball/euroleague-ed-eurocup-su-sky-e-now-il-programma-del-29-e-30-dicembre/"
         }
       ],
       "result": null
@@ -3985,7 +3985,7 @@
       "tier": null,
       "tv": [
         {
-          "name": "Sky Sport",
+          "name": "Sky Sport Mix",
           "free": false
         },
         {
@@ -4000,8 +4000,8 @@
           "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
         },
         {
-          "label": "Sky Sport – EuroCup 2026-27, le squadre",
-          "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+          "label": "Sportando – EuroLeague ed EuroCup su Sky e NOW, programma del 29 e 30 dicembre",
+          "url": "https://sportando.basketball/euroleague-ed-eurocup-su-sky-e-now-il-programma-del-29-e-30-dicembre/"
         }
       ],
       "result": null
@@ -4022,7 +4022,7 @@
       "tier": null,
       "tv": [
         {
-          "name": "Sky Sport",
+          "name": "Sky Sport Max",
           "free": false
         },
         {
@@ -4037,8 +4037,8 @@
           "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
         },
         {
-          "label": "Sky Sport – EuroCup 2026-27, le squadre",
-          "url": "https://sport.sky.it/basket/eurolega/2026/06/12/eurocup-basket-2026-2027-squadre"
+          "label": "Sportando – EuroLeague ed EuroCup su Sky e NOW, programma del 29 e 30 dicembre",
+          "url": "https://sportando.basketball/euroleague-ed-eurocup-su-sky-e-now-il-programma-del-29-e-30-dicembre/"
         }
       ],
       "result": null
@@ -4066,16 +4066,12 @@
       "description": "Quarti di finale di Coppa Italia SuperLega in gara secca: Perugia ospita Monza. Le vincenti vanno alla Final Four di Roma (6-7 febbraio 2027).",
       "sources": [
         {
-          "label": "Lega Pallavolo Serie A – Coppa Italia SuperLega, quarti",
-          "url": "https://www.legavolley.it/calendario/?campionato=1015"
+          "label": "Lega Volley – al via i quarti di Coppa Italia",
+          "url": "https://www.legavolley.it/2026/al-via-i-quarti-di-finale-del-monte-coppa-italia-final-four-di-roma-nel-mirino/"
         },
         {
           "label": "Corriere dello Sport – SuperLega, 1ª giornata di ritorno",
           "url": "https://www.corrieredellosport.it/news/volley/superlega/2026/12/26-153530062/perugia_sbanca_cisterna_piacenza_batte_trento_ed_terza"
-        },
-        {
-          "label": "Volley News – quarti di Coppa Italia, date e TV",
-          "url": "https://www.volleynews.it/quarti-coppa-italia-definito-il-tabellone-date-e-dove-vedere-le-partite-in-tv/"
         }
       ],
       "result": null,
@@ -4097,7 +4093,11 @@
       "tier": null,
       "tv": [
         {
-          "name": "Sky Sport",
+          "name": "Sky Sport Uno",
+          "free": false
+        },
+        {
+          "name": "Sky Sport Basket",
           "free": false
         },
         {
@@ -4105,18 +4105,19 @@
           "free": false
         }
       ],
-      "description": "Derby italiano di Eurolega alla 20ª giornata di regular season: la Virtus Bologna riceve l'Olimpia Milano alla Unipol Hall.",
+      "description": "Derby italiano di Eurolega alla 20ª giornata di regular season: la Virtus Bologna riceve l'Olimpia Milano alla Unipol Hall. Milano arriva con 8 vittorie consecutive in Eurolega, la striscia più lunga della sua storia nella competizione, ma non ha mai vinto a Bologna in una gara internazionale (0-5); assente Leandro Bolmaro.",
       "sources": [
         {
-          "label": "Sky Sport – calendario Eurolega 2026-27 di Milano e Virtus",
-          "url": "https://sport.sky.it/basket/eurolega/eurolega-2026-2027-calendario-milano-virtus-bologna"
+          "label": "Sportando – EuroLeague ed EuroCup su Sky e NOW, programma del 29 e 30 dicembre",
+          "url": "https://sportando.basketball/euroleague-ed-eurocup-su-sky-e-now-il-programma-del-29-e-30-dicembre/"
         },
         {
-          "label": "EuroLeague – dati ufficiali partite 2026-27",
-          "url": "https://api-live.euroleague.net/v2/competitions/E/seasons/E2026/games"
+          "label": "Olimpia Milano – Bologna-Milano, quel che c'è da sapere sul Derby d'Italia",
+          "url": "https://olimpiamilano.com/bologna-milano-quel-che-ce-da-sapere-sul-derby-ditalia"
         }
       ],
-      "result": null
+      "result": null,
+      "hot": "Milano cerca la 9ª vittoria di fila in Eurolega"
     },
     {
       "sportId": "volley",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T09:00:00+01:00",
+  "generatedAt": "2026-12-29T07:00:00+01:00",
   "notes": "Orari in ora italiana; per Yanqing e Chongqing convertiti dall'ora locale (UTC+8), per Sigulda dal programma provvisorio in ora locale lettone (UTC+2, -1h). Combinata nordica: 'time' = inizio del primo segmento, l'orario del fondo è in descrizione. Lacune: orari non ancora pubblicati per Engelberg (salto), Ljubno, Klingenthal, Cortina bob/skeleton (solo date 18-20/12, nessun dettaglio per specialità), Europei speed skating di Heerenveen e Assoluti di figura di Rho; Stavanger con solo orario indicativo d'inizio giornata. Canali TV verificati solo per le gare di questo weekend (OA Sport); per biathlon da gennaio sono indicati i titolari dei diritti della stagione (Eurosport via Discovery+/HBO Max/DAZN) secondo OA Sport, senza palinsesto specifico; per Tour de Ski, 4 trampolini, combinata, slittino, bob dopo il 13/12 i palinsesti italiani non sono ancora pubblicati (tv vuoto). Risultati del 12/12 inseriti solo per la Finale Grand Prix (verificati su ISU); gli altri risultati di oggi non sono stati verificati. Presenza italiana per salto, slittino e speed skating assunta dalla partecipazione regolare della squadra in Coppa, non verificata gara per gara. Short track: nessuna gara internazionale nel periodo (Europei a Dresda 15-17/1) e Assoluti 2026/27 non trovati. Biathlon: le date IBU per Pokljuka sono 2-3/1 (il sito dell'organizzatore cita anche l'1/1). Aggiornamento 26/12/2026: nessun evento del 24-25/12 da completare. Orari della Tournée a Oberstdorf (28-29/12) confermati (qualificazioni e gare come da programma dell'organizzatore); canali TV italiani della Tournée non ancora annunciati (tv vuota). Azzurre convocate per Oberstdorf: Malsiner, Zanitzer, Ambrosi (OA Sport); convocati maschili non pubblicati. Orari biathlon di Pokljuka e Ruhpolding verificati sul datacenter IBU. Il 30/12 c'è l'esibizione Biathlon auf Schalke (World Team Challenge), non inserita perché fuori Coppa del Mondo.",
   "newCompetitions": [
     {
@@ -1685,9 +1685,18 @@
         {
           "label": "OA Sport – le convocate dell'Italia per la Tournée",
           "url": "https://www.oasport.it/2026/12/salto-con-gli-sci-le-convocate-dellitalia-per-tournee-dei-quattro-trampolini/"
+        },
+        {
+          "label": "FIS – risultati gara femminile Oberstdorf",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=7829"
+        },
+        {
+          "label": "FIS – qualificazione femminile Oberstdorf",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=7827"
         }
       ],
-      "result": null
+      "result": "1ª Kvandal · 21ª Malsiner",
+      "recap": "Eirin Maria Kvandal vince la prima gara della storia del Torneo dei 4 trampolini femminile con 294,8 punti, davanti a Nika Prevc (291,2), che con il miglior salto della serie finale risale dal terzo al secondo posto, e a Nozomi Maruyama (288,6). Jessica Malsiner chiude 21ª a pari merito con Yuka Seto, a un passo dalla serie finale riservata alle prime 20. Martina Zanitzer (32ª) e Martina Ambrosi (33ª) non avevano superato la qualificazione, che ammetteva le prime 30."
     },
     {
       "sportId": "salto",
@@ -1700,7 +1709,7 @@
       "phase": "Torneo dei 4 trampolini – Oberstdorf",
       "venue": "Schattenbergschanze, Oberstdorf (Germania)",
       "athletes": [],
-      "italians": true,
+      "italians": false,
       "italyNational": false,
       "tier": 2,
       "tv": [
@@ -1713,7 +1722,7 @@
           "free": true
         }
       ],
-      "description": "Apertura della 75ª Tournée maschile: serie di prova alle 15:00, gara alle 16:30 in diretta su Rai Sport (streaming su RaiPlay); qualificazione il 28 dicembre alle 17:45. Convocati azzurri non ancora comunicati.",
+      "description": "Apertura della 75ª Tournée maschile: serie di prova alle 15:00, gara alle 16:30 in diretta su Rai Sport (streaming su RaiPlay). Nessun italiano al via: nessun azzurro era iscritto alla qualificazione del 28 dicembre, vinta da Marius Lindvik davanti a Kacper Tomasiak e Ren Nikaido.",
       "sources": [
         {
           "label": "Vierschanzentournee – Oberstdorf",
@@ -1726,6 +1735,10 @@
         {
           "label": "Rai Sport – palinsesto del 29/12/2026",
           "url": "https://www.raiplay.it/palinsesto/app/rai-sport/29-12-2026.json"
+        },
+        {
+          "label": "FIS – qualificazione maschile Oberstdorf",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=7828"
         }
       ],
       "result": null
@@ -1740,12 +1753,16 @@
       "away": null,
       "phase": "Torneo dei 4 trampolini – Garmisch-Partenkirchen",
       "venue": "Große Olympiaschanze, Garmisch-Partenkirchen (Germania)",
-      "athletes": [],
+      "athletes": [
+        "Jessica Malsiner",
+        "Martina Zanitzer",
+        "Martina Ambrosi"
+      ],
       "italians": true,
       "italyNational": false,
       "tier": 2,
       "tv": [],
-      "description": "Seconda tappa della Tournée femminile a San Silvestro; qualificazione alle 12:15.",
+      "description": "Seconda tappa della Tournée femminile a San Silvestro; qualificazione alle 12:15, gara alle 14:00. Per l'Italia Jessica Malsiner, Martina Zanitzer e Martina Ambrosi; a Oberstdorf, vinta da Eirin Maria Kvandal, Malsiner è stata 21ª.",
       "sources": [
         {
           "label": "Vierschanzentournee – Garmisch-Partenkirchen",
@@ -1754,6 +1771,10 @@
         {
           "label": "FIS – calendario salto 2026/27",
           "url": "https://www.fis-ski.com/DB/ski-jumping/calendar-results.html?sectorcode=JP&seasoncode=2027&categorycode=WC"
+        },
+        {
+          "label": "OA Sport – le convocate dell'Italia per la Tournée",
+          "url": "https://www.oasport.it/2026/12/salto-con-gli-sci-le-convocate-dellitalia-per-tournee-dei-quattro-trampolini/"
         }
       ],
       "result": null
@@ -1772,8 +1793,13 @@
       "italians": true,
       "italyNational": false,
       "tier": 2,
-      "tv": [],
-      "description": "Il Tour de Ski parte per la prima volta dalla Francia: sprint in classico, qualificazioni alle 11:45 e finali maschili alle 14:15.",
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        }
+      ],
+      "description": "Il Tour de Ski parte per la prima volta dalla Francia: sprint in classico, qualificazioni alle 11:45 e finali alle 14:15, in diretta su Rai Sport. L'Italia schiera 18 azzurri: Barp, Graz, Mocellini, Carollo, Daprà, Ghio, Pinzani, Negroni, Pozzi e Ticcò tra gli uomini; Ganz, Monsorno, De Martin Pinter, Cassol, Cena, Nadine e Beatrice Laurent e Gismondi tra le donne.",
       "sources": [
         {
           "label": "FIS – Tour de Ski, Les Rousses",
@@ -1782,6 +1808,14 @@
         {
           "label": "SVT – guida Tour de Ski 2026/27",
           "url": "https://www.svt.se/sport/langdskidor/guide-tour-de-ski-20262027"
+        },
+        {
+          "label": "Fondoitalia – i 18 convocati dell'Italia per il Tour de Ski",
+          "url": "https://www.fondoitalia.it/2026/12/24/sci-di-fondo-tour-de-ski-2026-27-i-convocati-dellitalia-18-azzurri-tre-i-debutti/"
+        },
+        {
+          "label": "Rai Sport – palinsesto dell'1/1/2027",
+          "url": "https://www.raiplay.it/palinsesto/app/rai-sport/01-01-2027.json"
         }
       ],
       "result": null
@@ -1800,8 +1834,17 @@
       "italians": true,
       "italyNational": false,
       "tier": 2,
-      "tv": [],
-      "description": "Il tradizionale salto di Capodanno, seconda tappa della Tournée maschile.",
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "RaiPlay",
+          "free": true
+        }
+      ],
+      "description": "Il tradizionale salto di Capodanno, seconda tappa della Tournée maschile, alle 16:30 in diretta su Rai Sport (streaming su RaiPlay). Nessun azzurro era al via nella tappa di apertura di Oberstdorf.",
       "sources": [
         {
           "label": "Vierschanzentournee – Garmisch-Partenkirchen",
@@ -1810,6 +1853,10 @@
         {
           "label": "FIS – calendario salto 2026/27",
           "url": "https://www.fis-ski.com/DB/ski-jumping/calendar-results.html?sectorcode=JP&seasoncode=2027&categorycode=WC"
+        },
+        {
+          "label": "Rai Sport – palinsesto dell'1/1/2027",
+          "url": "https://www.raiplay.it/palinsesto/app/rai-sport/01-01-2027.json"
         }
       ],
       "result": null

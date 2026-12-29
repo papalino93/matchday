@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T05:30:00+01:00",
+  "generatedAt": "2026-12-29T07:00:00+01:00",
   "notes": "Lacune: (1) Pallanuoto: calendario Serie A1 2026-27 e date della Champions League (fase successiva ai gironi) non reperiti su fonti verificabili, nessun evento inserito. (2) Scherma: calendario FIE 2026-27 non verificato; le prime prove di Coppa del Mondo del 2027 risultano dal 15 gennaio (fioretto), quindi fuori periodo; nessun evento inserito. (3) Nuoto: Mondiali in vasca corta (Pechino, 1-6 dicembre) e Assoluti invernali già conclusi, Europei vasca corta 2026 non previsti/non trovati: nessun evento. (4) Tennis: Sinner operato al ginocchio il 24/11, salta l'inizio stagione; canali TV italiani per United Cup, Brisbane e Hong Kong 2027 non confermati (nel 2026 United Cup su SuperTennis). Date di Brisbane e Hong Kong '3-10 gennaio' come comunicate dagli organizzatori (tabellone principale presumibilmente dal 4). (5) Ciclocross: orari élite (13:40 donne, 15:10 uomini) dai programmi UCI; TV dal palinsesto Rai Sport (26/12): in diretta élite donne a Gavere e Namur, élite uomini a Besançon; streaming in abbonamento (Eurosport 1, discovery+, HBO Max, DAZN) verificato solo per Gavere. (6) Europei di cross: TV italiana non confermata (streaming gratuito Eurovision Sport). (7) Campaccio: gara élite il 6 gennaio (confermata da OA Sport), orari non pubblicati. BOclassic: Battocletti e Crippa confermati. (8) Rugby: TV per singola partita non verificata, indicati i detentori dei diritti (URC: Sky Sport/NOW; Challenge Cup: DAZN); Champions Cup senza squadre italiane, non inserita. (9) NFL: diritti TV italiani per le partite di Natale non verificati. Dakar: sportId 'rally-raid' proposto (non presente in lista). Premier Padel Finals: presenza italiana non verificata (posta a false).",
   "newCompetitions": [
     {
@@ -935,6 +935,50 @@
         {
           "label": "Sky Sport – Musetti in semifinale",
           "url": "https://sport.sky.it/tennis/2026/12/27/musetti-medvedev-six-kings-slam-risultato"
+        },
+        {
+          "label": "Sky Sport – Musetti in finale, Alcaraz battuto in due set",
+          "url": "https://sport.sky.it/tennis/2026/12/28/musetti-alcaraz-six-kings-slam-risultato"
+        },
+        {
+          "label": "Il Fatto Quotidiano – Musetti batte Alcaraz",
+          "url": "https://www.ilfattoquotidiano.it/2026/12/28/six-kings-slam-2026-musetti-batte-alcaraz-conquista-finale-montepremi-quanto-guadagna/8614826/"
+        }
+      ],
+      "result": "Musetti–Alcaraz 6-4 7-5 · Djokovic–Zverev 6-3 6-4",
+      "recap": "Lorenzo Musetti batte Carlos Alcaraz 6-4 7-5 in circa un'ora e mezza e vola in finale: un break nel terzo game del primo set e uno nell'undicesimo del secondo, prima di chiudere al servizio, senza concedere palle break e perdendo appena dieci punti al servizio. È la prima vittoria dell'azzurro sullo spagnolo dalla finale di Amburgo 2022, anche se in esibizione. Mercoledì 30 in finale trova Novak Djokovic, che ha superato Alexander Zverev 6-3 6-4."
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "six-kings-slam",
+      "date": "2026-12-30",
+      "time": "19:00",
+      "title": "Six Kings Slam – finale Musetti–Djokovic",
+      "home": null,
+      "away": null,
+      "phase": "Finale",
+      "venue": "ANB Arena, Riad (Arabia Saudita)",
+      "athletes": [
+        "Lorenzo Musetti"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Netflix",
+          "free": false
+        }
+      ],
+      "description": "Dopo Medvedev e Alcaraz, Lorenzo Musetti sfida in finale Novak Djokovic, che ha battuto Zverev 6-3 6-4. Il serbo conduce 10-1 nei precedenti ufficiali: l'unico successo dell'azzurro è a Monte-Carlo 2023. Non prima delle 19:00, dopo la finale per il 3° posto Alcaraz–Zverev delle 17:30; al vincitore 6 milioni di dollari. In esclusiva su Netflix, nessuna diretta TV.",
+      "sources": [
+        {
+          "label": "OA Sport – finale Six Kings Slam, orario e TV",
+          "url": "https://www.oasport.it/2026/12/quando-si-gioca-la-finale-del-six-kings-slam-2026-orario-tv-programma-streaming/"
+        },
+        {
+          "label": "Corriere dello Sport – Musetti-Djokovic, orario e TV",
+          "url": "https://www.corrieredellosport.it/news/tennis/2026/12/28-153564502/musetti-djokovic_six_kings_slam_orario_quando_si_gioca_e_dove_vederla_in_tv"
         }
       ],
       "result": null
@@ -1039,7 +1083,7 @@
           "free": true
         }
       ],
-      "description": "Unica tappa francese della Coppa del Mondo, nel turno infrasettimanale tra Natale e Capodanno. Sara Casasola, seconda a Namur dopo cinque vittorie di fila, guida la classifica con 245 punti, 63 più di Lucinda Brand. Élite donne alle 13:40 (in differita su Rai Sport nella notte), élite uomini alle 15:10 in diretta su Rai Sport (ora italiana).",
+      "description": "Unica tappa francese della Coppa del Mondo, nel turno infrasettimanale tra Natale e Capodanno. Sara Casasola, seconda a Namur dopo cinque vittorie di fila, guida la classifica con 245 punti, 63 più di Lucinda Brand. Élite donne alle 13:40 (su Rai Sport dalle 14:10), élite uomini alle 15:10 in diretta su Rai Sport (ora italiana).",
       "sources": [
         {
           "label": "UCI – calendario Coppa del Mondo ciclocross 2026-27",
