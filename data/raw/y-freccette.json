@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:00:00+01:00",
+  "generatedAt": "2026-12-30T07:00:00+01:00",
   "notes": "Fonti: Wikipedia (programma per sessione del Mondiale 2026/27, risultati) e Flashscore per le date dei turni; calendario 2027 da Sky Sports (articolo 'Darts 2027 schedule and dates') e PDC (25/09/2026). Mondiale 2026/27: primo turno 11–19 dicembre (non 11, 14, 15, 18), secondo turno 20–23, pausa 24–26, terzo turno 27–29, quarto turno 29–30, quarti 1/1, semifinali 2/1, finale 3/1. Sessioni alle 12:30 e 19:00 GMT = 13:30 e 20:00 italiane; per ogni giorno l'orario è quello della prima sessione. Risultati solo per l'11 e il 12 dicembre (13 dicembre in corso). Nessun italiano nel tabellone da 128 giocatori (verificato sull'elenco qualificati di Wikipedia). TV: il Mondiale è in esclusiva su DAZN in Italia (Corriere dello Sport, Tuttosport); sessioni fino al 30 dicembre gratis con registrazione, dall'1 gennaio solo abbonati. Nessuna fonte affidabile sui diritti italiani 2027 per Premier League e altri major (in passato su DAZN): tv vuoto. Orari 2027 non ancora pubblicati: time null. Premier League 2027: 10 giocatori, nomi non ancora annunciati (di solito dopo il Mondiale). Coppie della World Cup 2027 non note: italians false. Non inclusi: Mondiale 2027/28 (dicembre 2027, date non ufficiali), tornei European Tour e Players Championship, North American Premier League. Aggiornamento 23/12/2026: risultati delle sessioni 13-22 dicembre (partite principali) da PDC, Sky Sports e tabellone Wikipedia; programma del 23/12 confermato. Aggiornamento 26/12/2026: ordine di gioco del 29/12 (Wikipedia); nessuna sessione giocata dal 24 al 26 dicembre (pausa natalizia). Calendario 2027 riverificato su Sky Sports, invariato. Date del Mondiale 2027/28 ancora non annunciate (Sky Sports: 'December TBC'); diritti TV italiani 2027 di Premier League e major ancora non comunicati.",
   "newCompetitions": [],
   "events": [
@@ -686,9 +686,18 @@
         {
           "label": "Sky Sports – risultati del 28 e programma del 29 dicembre",
           "url": "https://www.skysports.com/darts/news/13628094/world-darts-championship-daryl-gurney-stuns-gian-van-veen-as-luke-humphries-and-ross-smith-win-in-third-round"
+        },
+        {
+          "label": "Sky Sports – Cross elimina Greaves, Littler ai quarti",
+          "url": "https://www.skysports.com/darts/news/13628352/world-darts-championship-rob-cross-ends-beau-greaves-historic-run-and-sets-up-luke-littler-quarter-final-at-alexandra-palace"
+        },
+        {
+          "label": "Sky Sports – Bunting, Chisnall e Crabtree agli ottavi",
+          "url": "https://www.skysports.com/darts/news/13628301/world-darts-championship-stephen-bunting-dominates-raymond-van-barneveld-as-dave-chisnall-and-cam-crabtree-both-win"
         }
       ],
-      "result": null
+      "result": "Crabtree–Leung 4-2 · Chisnall–Hopp 4-2 · Bunting–Van Barneveld 4-1 · Joyce–Van Gerwen 4-2 · Cross–Greaves 4-2 · Littler–Dekker 4-1",
+      "recap": "Finisce agli ottavi la corsa storica di Beau Greaves: Rob Cross vince i primi dieci leg e chiude 4-2 con 103,48 di media, dopo la reazione dell'inglese che si era presa quarto e quinto set. Il campione in carica Luke Littler batte 4-1 Cor Dekker con nove 180 e 103,46 di media e ai quarti del 1° gennaio sfiderà proprio Cross. Esce Michael van Gerwen, battuto 4-2 da Ryan Joyce e fuori dalla top 16 mondiale; nel pomeriggio avanti Stephen Bunting (4-1 a Van Barneveld), Dave Chisnall e Cam Crabtree."
     },
     {
       "sportId": "freccette",
@@ -712,23 +721,19 @@
           "free": false
         }
       ],
-      "description": "Gli altri sei ottavi di finale (al meglio dei 7 set), in due sessioni alle 13:30 e alle 20:00 italiane; ordine di gioco non ancora pubblicato. Già definiti Gurney–Anderson, Humphries–Wattimena e Gilding–Schindler; Ross Smith attende la vincente di Bunting–Van Barneveld, Alan Soutar un avversario che uscirà dalle partite del 29. Ultima giornata gratuita su DAZN (con registrazione).",
+      "description": "Gli ultimi sei ottavi di finale (al meglio dei 7 set). Alle 13:30 Soutar–Crabtree, Gilding–Schindler e Gurney–Anderson; alle 20:00 Ross Smith–Bunting, Humphries–Wattimena e Joyce–Chisnall. Già ai quarti Luke Littler e Rob Cross, che si sfideranno il 1° gennaio. Ultima giornata gratuita su DAZN (con registrazione).",
       "sources": [
         {
           "label": "Wikipedia – 2027 PDC World Darts Championship",
           "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
         },
         {
-          "label": "Flashscore – Mondiali PDC 2027, programma",
-          "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-2027-schedule-results-and-where-to-watch/hr1VmLzo/"
+          "label": "Sky Sports – ordine di gioco del 30 dicembre",
+          "url": "https://www.skysports.com/darts/news/13628352/world-darts-championship-rob-cross-ends-beau-greaves-historic-run-and-sets-up-luke-littler-quarter-final-at-alexandra-palace"
         },
         {
-          "label": "Sky Sports – risultati del 27 dicembre",
-          "url": "https://www.skysports.com/darts/news/13627847/world-darts-championship-luke-littler-reaches-fourth-round-after-beau-greaves-historic-win-and-martin-schindlers-nine-darter"
-        },
-        {
-          "label": "Sky Sports – risultati del 28 dicembre",
-          "url": "https://www.skysports.com/darts/news/13628094/world-darts-championship-daryl-gurney-stuns-gian-van-veen-as-luke-humphries-and-ross-smith-win-in-third-round"
+          "label": "Sky Sports – programma del Mondiale",
+          "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
         }
       ],
       "result": null
@@ -755,7 +760,7 @@
           "free": false
         }
       ],
-      "description": "Quarti di finale al meglio dei 9 set: due partite nel pomeriggio (13:30) e due in serata (20:00).",
+      "description": "Quarti di finale al meglio dei 9 set: due partite nel pomeriggio (13:30) e due in serata (20:00). Già definita la sfida tra il campione in carica Luke Littler e Rob Cross; le altre tre escono dagli ottavi del 30 dicembre. Il 31 dicembre non si gioca.",
       "sources": [
         {
           "label": "Wikipedia – 2027 PDC World Darts Championship",
@@ -764,6 +769,10 @@
         {
           "label": "Flashscore – Mondiali PDC 2027, programma",
           "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-2027-schedule-results-and-where-to-watch/hr1VmLzo/"
+        },
+        {
+          "label": "Sky Sports – Littler e Cross ai quarti",
+          "url": "https://www.skysports.com/darts/news/13628352/world-darts-championship-rob-cross-ends-beau-greaves-historic-run-and-sets-up-luke-littler-quarter-final-at-alexandra-palace"
         }
       ],
       "result": null

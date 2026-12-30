@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:00:00+01:00",
+  "generatedAt": "2026-12-30T07:00:00+01:00",
   "notes": "Orari in ora italiana; per Yanqing e Chongqing convertiti dall'ora locale (UTC+8), per Sigulda dal programma provvisorio in ora locale lettone (UTC+2, -1h). Combinata nordica: 'time' = inizio del primo segmento, l'orario del fondo è in descrizione. Lacune: orari non ancora pubblicati per Engelberg (salto), Ljubno, Klingenthal, Cortina bob/skeleton (solo date 18-20/12, nessun dettaglio per specialità), Europei speed skating di Heerenveen e Assoluti di figura di Rho; Stavanger con solo orario indicativo d'inizio giornata. Canali TV verificati solo per le gare di questo weekend (OA Sport); per biathlon da gennaio sono indicati i titolari dei diritti della stagione (Eurosport via Discovery+/HBO Max/DAZN) secondo OA Sport, senza palinsesto specifico; per Tour de Ski, 4 trampolini, combinata, slittino, bob dopo il 13/12 i palinsesti italiani non sono ancora pubblicati (tv vuoto). Risultati del 12/12 inseriti solo per la Finale Grand Prix (verificati su ISU); gli altri risultati di oggi non sono stati verificati. Presenza italiana per salto, slittino e speed skating assunta dalla partecipazione regolare della squadra in Coppa, non verificata gara per gara. Short track: nessuna gara internazionale nel periodo (Europei a Dresda 15-17/1) e Assoluti 2026/27 non trovati. Biathlon: le date IBU per Pokljuka sono 2-3/1 (il sito dell'organizzatore cita anche l'1/1). Aggiornamento 26/12/2026: nessun evento del 24-25/12 da completare. Orari della Tournée a Oberstdorf (28-29/12) confermati (qualificazioni e gare come da programma dell'organizzatore); canali TV italiani della Tournée non ancora annunciati (tv vuota). Azzurre convocate per Oberstdorf: Malsiner, Zanitzer, Ambrosi (OA Sport); convocati maschili non pubblicati. Orari biathlon di Pokljuka e Ruhpolding verificati sul datacenter IBU. Il 30/12 c'è l'esibizione Biathlon auf Schalke (World Team Challenge), non inserita perché fuori Coppa del Mondo.",
   "newCompetitions": [
     {
@@ -1739,9 +1739,18 @@
         {
           "label": "FIS – qualificazione maschile Oberstdorf",
           "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=7828"
+        },
+        {
+          "label": "FIS – risultati gara maschile Oberstdorf",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=7830"
+        },
+        {
+          "label": "OA Sport – Lindvik fa il vuoto a Oberstdorf",
+          "url": "https://www.oasport.it/2026/12/tournee-4-trampolini-marius-lindvik-fa-il-vuoto-a-oberstdorf-domen-prevc-lunico-a-limitare-i-danni/"
         }
       ],
-      "result": null
+      "result": "1° Lindvik",
+      "recap": "Marius Lindvik apre la 75ª Tournée con un successo netto a Oberstdorf: 308,4 punti con salti di 135 e 137 metri, 13,9 più di Domen Prevc, detentore dell'Aquila d'Oro, e 28,4 più dell'austriaco Stephan Embacher. Per il norvegese, campione olimpico 2022, è la terza vittoria di fila dopo la doppietta di Engelberg e la 13ª in carriera in Coppa del Mondo. Quarto Gregor Deschwanden, quinto Ryoyu Kobayashi. Nessun italiano al via."
     },
     {
       "sportId": "salto",
@@ -1799,7 +1808,7 @@
           "free": true
         }
       ],
-      "description": "Il Tour de Ski parte per la prima volta dalla Francia: sprint in classico, qualificazioni alle 11:45 e finali alle 14:15, in diretta su Rai Sport. L'Italia schiera 18 azzurri: Barp, Graz, Mocellini, Carollo, Daprà, Ghio, Pinzani, Negroni, Pozzi e Ticcò tra gli uomini; Ganz, Monsorno, De Martin Pinter, Cassol, Cena, Nadine e Beatrice Laurent e Gismondi tra le donne.",
+      "description": "Il Tour de Ski parte per la prima volta dalla Francia: sprint in classico, qualificazioni alle 11:45, finali alle 14:15 in diretta su Rai Sport. L'Italia schiera 18 azzurri: Barp, Graz, Mocellini, Carollo, Daprà, Ghio, Pinzani, Negroni, Pozzi e Ticcò tra gli uomini; Ganz, Monsorno, De Martin Pinter, Cassol, Cena, Nadine e Beatrice Laurent e Gismondi tra le donne.",
       "sources": [
         {
           "label": "FIS – Tour de Ski, Les Rousses",
@@ -1844,7 +1853,7 @@
           "free": true
         }
       ],
-      "description": "Il tradizionale salto di Capodanno, seconda tappa della Tournée maschile, alle 16:30 in diretta su Rai Sport (streaming su RaiPlay). Nessun azzurro era al via nella tappa di apertura di Oberstdorf.",
+      "description": "Il tradizionale salto di Capodanno, seconda tappa della Tournée maschile, alle 16:30 in diretta su Rai Sport (streaming su RaiPlay). A Oberstdorf ha vinto Marius Lindvik con 13,9 punti su Domen Prevc; nessun azzurro era al via nella tappa di apertura.",
       "sources": [
         {
           "label": "Vierschanzentournee – Garmisch-Partenkirchen",
@@ -1857,6 +1866,10 @@
         {
           "label": "Rai Sport – palinsesto dell'1/1/2027",
           "url": "https://www.raiplay.it/palinsesto/app/rai-sport/01-01-2027.json"
+        },
+        {
+          "label": "OA Sport – classifica Tournée dopo Oberstdorf",
+          "url": "https://www.oasport.it/2026/12/classifica-tournee-4-trampolini-dopo-la-tappa-di-oberstdorf-lindvik-va-subito-in-fuga/"
         }
       ],
       "result": null
@@ -1875,8 +1888,13 @@
       "italians": true,
       "italyNational": false,
       "tier": 2,
-      "tv": [],
-      "description": "Seconda tappa del Tour: 20 km mass start a tecnica classica per le donne.",
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        }
+      ],
+      "description": "Seconda tappa del Tour: 20 km mass start a tecnica classica per le donne, alle 10:25 in diretta su Rai Sport.",
       "sources": [
         {
           "label": "FIS – Tour de Ski, Les Rousses",
@@ -1885,6 +1903,10 @@
         {
           "label": "SVT – guida Tour de Ski 2026/27",
           "url": "https://www.svt.se/sport/langdskidor/guide-tour-de-ski-20262027"
+        },
+        {
+          "label": "Rai Sport – palinsesto del 2/1/2027",
+          "url": "https://www.raiplay.it/palinsesto/app/rai-sport/02-01-2027.json"
         }
       ],
       "result": null
@@ -1923,7 +1945,7 @@
           "free": false
         }
       ],
-      "description": "Prima gara del 2027: la nuova tappa di Capodanno a Pokljuka apre il girone di ritorno della Coppa del Mondo con la sprint maschile.",
+      "description": "Prima gara del 2027: la nuova tappa di Capodanno a Pokljuka apre il girone di ritorno della Coppa del Mondo con la sprint maschile. Convocati azzurri: Tommaso Giacomel, Nicola Romanin, Elia Zeni, Didier Bionaz, Christoph Pircher e Patrick Braunhofer.",
       "sources": [
         {
           "label": "leinetal24 – Biathlon Weltcup Pokljuka",
@@ -1932,6 +1954,10 @@
         {
           "label": "IBU – calendario Coppa del Mondo",
           "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "OA Sport – i convocati dell'Italia per Pokljuka",
+          "url": "https://www.oasport.it/2026/12/biathlon-torna-la-coppa-del-mondo-i-convocati-dellitalia-per-pokljuka-vittozzi-guida-gli-azzurri/"
         }
       ],
       "result": null
@@ -1970,7 +1996,7 @@
           "free": false
         }
       ],
-      "description": "Sprint femminile della tappa slovena di inizio anno, inserita nel calendario 2026/27 come nuovo appuntamento di Capodanno.",
+      "description": "Sprint femminile della tappa slovena di inizio anno, inserita nel calendario 2026/27 come nuovo appuntamento di Capodanno. Convocate azzurre: Lisa Vittozzi, Hannah Auchentaller, Samuela Comola, Martina Trabucchi, Fabiana Carpella e Linda Zingerle.",
       "sources": [
         {
           "label": "leinetal24 – Biathlon Weltcup Pokljuka",
@@ -1979,6 +2005,10 @@
         {
           "label": "IBU – calendario Coppa del Mondo",
           "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "OA Sport – i convocati dell'Italia per Pokljuka",
+          "url": "https://www.oasport.it/2026/12/biathlon-torna-la-coppa-del-mondo-i-convocati-dellitalia-per-pokljuka-vittozzi-guida-gli-azzurri/"
         }
       ],
       "result": null
@@ -1997,8 +2027,13 @@
       "italians": true,
       "italyNational": false,
       "tier": 2,
-      "tv": [],
-      "description": "Seconda tappa del Tour: 20 km mass start a tecnica classica per gli uomini.",
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        }
+      ],
+      "description": "Seconda tappa del Tour: 20 km mass start a tecnica classica per gli uomini, alle 14:15 (diretta su Rai Sport dalle 14:10).",
       "sources": [
         {
           "label": "FIS – Tour de Ski, Les Rousses",
@@ -2007,6 +2042,10 @@
         {
           "label": "SVT – guida Tour de Ski 2026/27",
           "url": "https://www.svt.se/sport/langdskidor/guide-tour-de-ski-20262027"
+        },
+        {
+          "label": "Rai Sport – palinsesto del 2/1/2027",
+          "url": "https://www.raiplay.it/palinsesto/app/rai-sport/02-01-2027.json"
         }
       ],
       "result": null

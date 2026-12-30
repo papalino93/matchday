@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:00:00+01:00",
+  "generatedAt": "2026-12-30T07:00:00+01:00",
   "notes": "Lacune: (1) Pallanuoto: calendario Serie A1 2026-27 e date della Champions League (fase successiva ai gironi) non reperiti su fonti verificabili, nessun evento inserito. (2) Scherma: calendario FIE 2026-27 non verificato; le prime prove di Coppa del Mondo del 2027 risultano dal 15 gennaio (fioretto), quindi fuori periodo; nessun evento inserito. (3) Nuoto: Mondiali in vasca corta (Pechino, 1-6 dicembre) e Assoluti invernali già conclusi, Europei vasca corta 2026 non previsti/non trovati: nessun evento. (4) Tennis: Sinner operato al ginocchio il 24/11, salta l'inizio stagione; canali TV italiani per United Cup, Brisbane e Hong Kong 2027 non confermati (nel 2026 United Cup su SuperTennis). Date di Brisbane e Hong Kong '3-10 gennaio' come comunicate dagli organizzatori (tabellone principale presumibilmente dal 4). (5) Ciclocross: orari élite (13:40 donne, 15:10 uomini) dai programmi UCI; TV dal palinsesto Rai Sport (26/12): in diretta élite donne a Gavere e Namur, élite uomini a Besançon; streaming in abbonamento (Eurosport 1, discovery+, HBO Max, DAZN) verificato solo per Gavere. (6) Europei di cross: TV italiana non confermata (streaming gratuito Eurovision Sport). (7) Campaccio: gara élite il 6 gennaio (confermata da OA Sport), orari non pubblicati. BOclassic: Battocletti e Crippa confermati. (8) Rugby: TV per singola partita non verificata, indicati i detentori dei diritti (URC: Sky Sport/NOW; Challenge Cup: DAZN); Champions Cup senza squadre italiane, non inserita. (9) NFL: diritti TV italiani per le partite di Natale non verificati. Dakar: sportId 'rally-raid' proposto (non presente in lista). Premier Padel Finals: presenza italiana non verificata (posta a false).",
   "newCompetitions": [
     {
@@ -905,7 +905,7 @@
       "home": null,
       "away": null,
       "phase": "Semifinale",
-      "venue": "The Venue, Riad (Arabia Saudita)",
+      "venue": "ANB Arena, Riad (Arabia Saudita)",
       "athletes": [
         "Lorenzo Musetti"
       ],
@@ -979,6 +979,10 @@
         {
           "label": "Corriere dello Sport – Musetti-Djokovic, orario e TV",
           "url": "https://www.corrieredellosport.it/news/tennis/2026/12/28-153564502/musetti-djokovic_six_kings_slam_orario_quando_si_gioca_e_dove_vederla_in_tv"
+        },
+        {
+          "label": "Sky Sport – Six Kings Slam 2026, tabellone e calendario",
+          "url": "https://sport.sky.it/tennis/2026/12/27/six-kings-slam-2026-tabellone-calendario-gare"
         }
       ],
       "result": null
@@ -1104,12 +1108,24 @@
         {
           "label": "Sky Sport – classifica di Coppa dopo Namur",
           "url": "https://sport.sky.it/ciclismo/2026/12/27/ciclocross-sara-casasola-namur-risultato-ogg"
+        },
+        {
+          "label": "OA Sport – Casasola sfiora la top 5, assolo di Bäckstedt",
+          "url": "https://www.oasport.it/2026/12/ciclocross-sara-casasola-sfiora-la-top-5-a-besancon-assolo-di-backstedt-nel-fango-francese/"
+        },
+        {
+          "label": "OA Sport – primo successo di Del Grosso a Besançon",
+          "url": "https://www.oasport.it/2026/12/acuto-di-del-grosso-a-besancon-vittoria-e-leadership-nella-classifica-generale-in-coppa-del-mondo/"
+        },
+        {
+          "label": "OA Sport – Viezzi vince tra gli Under 23",
+          "url": "https://www.oasport.it/2026/12/ciclocross-meraviglia-viezzi-a-besancon-lazzurro-trionfa-nella-categoria-u23-in-coppa-del-mondo/"
         }
       ],
-      "result": null,
+      "result": "Donne: 1ª Bäckstedt, 6ª Casasola · Uomini: 1° Del Grosso",
       "endTime": "16:10",
       "endNote": "Élite uomini alle 15:10 + 60' da regolamento UCI (in Coppa 2025-26 sono durate tra 56' e 63')",
-      "hot": "Casasola leader di Coppa, +63 su Brand"
+      "recap": "Zoe Bäckstedt domina nel fango di Besançon e vince in 47'47\" con 34\" su Lucinda Brand, seconda allo sprint su Lison Desprez. Sara Casasola, attardata in avvio da due cadute e un problema tecnico, rimonta fino al sesto posto a 1'32\" e resta leader della Coppa del Mondo con 265 punti, 53 più di Brand. Tra gli uomini, senza Van der Poel e Van Aert, primo successo in Coppa per Tibor Del Grosso, davanti a Vanthourenhout (+6\") e Wyseure (+18\"), che passa in testa alla generale; doppiato l'unico azzurro, Simone Zecchini. Tra gli Under 23 vince Stefano Viezzi."
     },
     {
       "sportId": "atletica",
@@ -1177,8 +1193,13 @@
       "italians": true,
       "italyNational": true,
       "tier": null,
-      "tv": [],
-      "description": "Esordio azzurro alla United Cup: Cocciaretto contro Tauson, Cobolli contro Rune, poi il doppio misto. Solo la prima del girone va ai quarti (più la miglior seconda).",
+      "tv": [
+        {
+          "name": "SuperTennis",
+          "free": true
+        }
+      ],
+      "description": "Esordio azzurro alla United Cup dalle 03:00 italiane: Cocciaretto contro Tauson, Cobolli contro Rune, poi il doppio misto se necessario. Solo la prima del girone va ai quarti (più la miglior seconda). In diretta e in chiaro su SuperTennis (canale 64 del digitale terrestre, 212 di Sky).",
       "sources": [
         {
           "label": "United Cup – calendario 2027",
@@ -1187,6 +1208,10 @@
         {
           "label": "Tennis Up To Date – gironi 2027",
           "url": "https://tennisuptodate.com/tennis-news/united-cup-2027-groups-confirmed-as-coco-gauff-holger-rune-and-emma-raducanu-headline-star-studded-field"
+        },
+        {
+          "label": "OA Sport – quando gioca l'Italia alla United Cup, orari e TV",
+          "url": "https://www.oasport.it/2026/12/quando-gioca-litalia-alla-united-cup-2027-orari-avversari-tv-streaming/"
         }
       ],
       "result": null
@@ -1224,6 +1249,10 @@
         {
           "label": "Sky Sport – URC su Sky fino al 2029",
           "url": "https://sport.sky.it/rugby/2026/09/21/united-rugby-championship-2026-2029-su-sky"
+        },
+        {
+          "label": "RugbyPass – Zebre v Glasgow",
+          "url": "https://www.rugbypass.com/live/zebre-vs-glasgow/"
         }
       ],
       "result": null
@@ -1282,8 +1311,13 @@
       "italians": true,
       "italyNational": true,
       "tier": null,
-      "tv": [],
-      "description": "Seconda sfida del girone per l'Italia: Cocciaretto contro Mboko e Cobolli contro Auger-Aliassime, poi il misto. Probabilmente decisiva per il primo posto.",
+      "tv": [
+        {
+          "name": "SuperTennis",
+          "free": true
+        }
+      ],
+      "description": "Seconda sfida del girone per l'Italia, non prima delle 10:00 italiane: Cocciaretto contro Mboko e Cobolli contro Auger-Aliassime, poi il misto se necessario. In diretta e in chiaro su SuperTennis.",
       "sources": [
         {
           "label": "United Cup – calendario 2027",
@@ -1292,6 +1326,10 @@
         {
           "label": "United Cup – formato e date 2027",
           "url": "https://www.unitedcup.com/en/about/overview"
+        },
+        {
+          "label": "OA Sport – quando gioca l'Italia alla United Cup, orari e TV",
+          "url": "https://www.oasport.it/2026/12/quando-gioca-litalia-alla-united-cup-2027-orari-avversari-tv-streaming/"
         }
       ],
       "result": null
@@ -1362,12 +1400,14 @@
       "away": null,
       "phase": "Zonhoven",
       "venue": "Zonhoven (Belgio)",
-      "athletes": [],
+      "athletes": [
+        "Sara Casasola"
+      ],
       "italians": true,
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Nona prova di Coppa del Mondo nella sabbia della 'Kuil' di Zonhoven, ultima gara del periodo natalizio. Élite donne alle 13:40, élite uomini alle 15:10 (ora italiana).",
+      "description": "Nona prova di Coppa del Mondo nella sabbia della 'Kuil' di Zonhoven, ultima gara del periodo natalizio. Sara Casasola, sesta a Besançon, guida la classifica con 265 punti, 53 più di Lucinda Brand, a quattro prove dalla fine. Élite donne alle 13:40, élite uomini alle 15:10 (ora italiana).",
       "sources": [
         {
           "label": "UCI – calendario Coppa del Mondo ciclocross 2026-27",
@@ -1380,11 +1420,16 @@
         {
           "label": "Regolamento UCI ciclocross, art. 5.1.048 (durate delle gare)",
           "url": "https://www.belgiancycling.be/app/uploads/2026/06/05-F-UCIKBWB-260701-reglement-cyclocross-2026-2027.pdf"
+        },
+        {
+          "label": "OA Sport – classifica di Coppa dopo Besançon",
+          "url": "https://www.oasport.it/2026/12/sara-casasola-in-testa-alla-coppa-del-mondo-di-ciclocross-brand-rosicchia-punti-la-nuova-classifica/"
         }
       ],
       "result": null,
       "endTime": "16:10",
-      "endNote": "Élite uomini alle 15:10 + 60' da regolamento UCI (in Coppa 2025-26 sono durate tra 56' e 63')"
+      "endNote": "Élite uomini alle 15:10 + 60' da regolamento UCI (in Coppa 2025-26 sono durate tra 56' e 63')",
+      "hot": "Casasola leader di Coppa, +53 su Brand"
     },
     {
       "sportId": "tennis",

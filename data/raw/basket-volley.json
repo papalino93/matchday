@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-12T21:00:00+01:00",
-  "notes": "Dati presi soprattutto dai calendari ufficiali: API LBA, API EuroLeague/EuroCup, legavolley.it, legavolleyfemminile.it, CEV. Le 4 gare LBA del 12/12 e Chieri-Scandicci (A1F, 12/12 20:45) erano in corso alla generazione: result null. Il budget di ricerca web si è esaurito durante il lavoro, per cui alcune verifiche (canali TV di Champions volley e Mondiale per club) non sono state completate. Lacune: (1) NBA Natale: orari convertiti da ET (+6h); canali italiani non pubblicati per partita (in stagione l'NBA è su Sky Sport/NOW), tv vuota. Altre partite NBA con italiani (Fontecchio, Miami Heat) non incluse perché poco rilevanti. (2) Champions League volley: tv vuota; la pagina broadcaster CEV indica per l'Italia sia DAZN sia Sky senza dettaglio per partita. Fase a gironi femminile: nel periodo solo la 3ª giornata (16-17/12); maschile: 2ª giornata (5-7/1). CEV Cup/Challenge Cup (Piacenza, Modena) escluse. (3) Mondiale per club maschile (Polonia, 15-20/12): Corriere dello Sport indicava 10-15/12, ma Lega Volley e Tuttosport (più recenti) danno 15-20/12, e si sono usate queste date; tv non verificata; semifinale di Perugia senza orario (15:00 o 18:30). Il Mondiale per club femminile 2026 non è stato trovato/verificato; Cuneo-Conegliano di A1 (1ª ritorno) è rinviata al 20/01/2027. (4) Coppa Italia SuperLega 2026/27: calendario non ancora definito dalla Lega. (5) Superlega/A1: per gli italiani nelle squadre la Lega elenca anche streaming esteri, omessi; inclusi solo DAZN, VBTV, Rai. (6) Nessuna partita delle Nazionali di basket o volley nel periodo. (7) EuroCup: incluse tutte le gare delle 6 italiane; TV Sky/NOW come da accordo di esclusiva (le italiane sono in diretta su Sky e NOW), senza canale specifico per partita. Aggiornamento 26/12/2026: risultati e resoconti delle partite NBA di Natale (fonte ESPN; Golden State-Denver delle 04:30 era ancora in corso al momento dell'aggiornamento, risultato da inserire); aggiunti i quarti di Coppa Italia SuperLega (29-30/12) con orari e TV ufficiali della Lega; verificati orari e sedi di LBA (13ª giornata), SuperLega e A1 femminile del 26-27/12 ed EuroCup del 29/12. Aggiornamento 27/12/2026: risultati e resoconti di Golden State-Denver (NBA), A1 femminile, SuperLega e LBA del 26/12 (fonti: ESPN, Lega Volley Femminile, Corriere dello Sport/Tuttosport, LBA/Reggio a Canestro); confermati orari e TV di LBA, SuperLega e A1 femminile del 27/12, EuroCup ed Eurolega del 29-30/12 (API EuroLeague) e quarti di Coppa Italia SuperLega del 29-30/12. Aggiornamento 28/12/2026: risultati e resoconti di LBA (13ª giornata, domenica 27/12: fonti LBA), A1 femminile e SuperLega del 27/12 (Corriere dello Sport, Lega Volley Femminile); Reggio Emilia-BC Roma (14ª LBA) anticipata a sabato 2/1 ore 20:00 (LBA); confermati orari di EuroCup ed Eurolega del 29-30/12 (API EuroLeague) e orari/TV dei quarti di Coppa Italia SuperLega (Volley News, Corriere dello Sport); canali Sky specifici per EuroCup/Eurolega del 29-30/12 non ancora pubblicati, resta 'Sky Sport'. Aggiornamento 29/12/2026: verificato che tutte le gare del 26-27/12 hanno risultato e resoconto (nessuna gara di basket/volley nel file il 28/12); canali Sky specifici per EuroCup ed Eurolega del 29-30/12 dal palinsesto pubblicato da Sportando (Rostock-Tortona indicata solo come canale 252); confermati orari/sedi di EuroCup ed Eurolega (API EuroLeague), quarti di Coppa Italia SuperLega (Lega Volley), LBA 14ª giornata (LBA) e SuperLega del 2-3/1; 'hot' di Perugia (40 vittorie di fila, Corriere dello Sport) confermato; aggiunto 'hot' su Milano (8 vittorie consecutive in Eurolega, record del club, fonte Olimpia Milano).",
+  "notes": "Dati presi soprattutto dai calendari ufficiali: API LBA, API EuroLeague/EuroCup, legavolley.it, legavolleyfemminile.it, CEV. Le 4 gare LBA del 12/12 e Chieri-Scandicci (A1F, 12/12 20:45) erano in corso alla generazione: result null. Il budget di ricerca web si è esaurito durante il lavoro, per cui alcune verifiche (canali TV di Champions volley e Mondiale per club) non sono state completate. Lacune: (1) NBA Natale: orari convertiti da ET (+6h); canali italiani non pubblicati per partita (in stagione l'NBA è su Sky Sport/NOW), tv vuota. Altre partite NBA con italiani (Fontecchio, Miami Heat) non incluse perché poco rilevanti. (2) Champions League volley: tv vuota; la pagina broadcaster CEV indica per l'Italia sia DAZN sia Sky senza dettaglio per partita. Fase a gironi femminile: nel periodo solo la 3ª giornata (16-17/12); maschile: 2ª giornata (5-7/1). CEV Cup/Challenge Cup (Piacenza, Modena) escluse. (3) Mondiale per club maschile (Polonia, 15-20/12): Corriere dello Sport indicava 10-15/12, ma Lega Volley e Tuttosport (più recenti) danno 15-20/12, e si sono usate queste date; tv non verificata; semifinale di Perugia senza orario (15:00 o 18:30). Il Mondiale per club femminile 2026 non è stato trovato/verificato; Cuneo-Conegliano di A1 (1ª ritorno) è rinviata al 20/01/2027. (4) Coppa Italia SuperLega 2026/27: calendario non ancora definito dalla Lega. (5) Superlega/A1: per gli italiani nelle squadre la Lega elenca anche streaming esteri, omessi; inclusi solo DAZN, VBTV, Rai. (6) Nessuna partita delle Nazionali di basket o volley nel periodo. (7) EuroCup: incluse tutte le gare delle 6 italiane; TV Sky/NOW come da accordo di esclusiva (le italiane sono in diretta su Sky e NOW), senza canale specifico per partita. Aggiornamento 26/12/2026: risultati e resoconti delle partite NBA di Natale (fonte ESPN; Golden State-Denver delle 04:30 era ancora in corso al momento dell'aggiornamento, risultato da inserire); aggiunti i quarti di Coppa Italia SuperLega (29-30/12) con orari e TV ufficiali della Lega; verificati orari e sedi di LBA (13ª giornata), SuperLega e A1 femminile del 26-27/12 ed EuroCup del 29/12. Aggiornamento 27/12/2026: risultati e resoconti di Golden State-Denver (NBA), A1 femminile, SuperLega e LBA del 26/12 (fonti: ESPN, Lega Volley Femminile, Corriere dello Sport/Tuttosport, LBA/Reggio a Canestro); confermati orari e TV di LBA, SuperLega e A1 femminile del 27/12, EuroCup ed Eurolega del 29-30/12 (API EuroLeague) e quarti di Coppa Italia SuperLega del 29-30/12. Aggiornamento 28/12/2026: risultati e resoconti di LBA (13ª giornata, domenica 27/12: fonti LBA), A1 femminile e SuperLega del 27/12 (Corriere dello Sport, Lega Volley Femminile); Reggio Emilia-BC Roma (14ª LBA) anticipata a sabato 2/1 ore 20:00 (LBA); confermati orari di EuroCup ed Eurolega del 29-30/12 (API EuroLeague) e orari/TV dei quarti di Coppa Italia SuperLega (Volley News, Corriere dello Sport); canali Sky specifici per EuroCup/Eurolega del 29-30/12 non ancora pubblicati, resta 'Sky Sport'. Aggiornamento 29/12/2026: verificato che tutte le gare del 26-27/12 hanno risultato e resoconto (nessuna gara di basket/volley nel file il 28/12); canali Sky specifici per EuroCup ed Eurolega del 29-30/12 dal palinsesto pubblicato da Sportando (Rostock-Tortona indicata solo come canale 252); confermati orari/sedi di EuroCup ed Eurolega (API EuroLeague), quarti di Coppa Italia SuperLega (Lega Volley), LBA 14ª giornata (LBA) e SuperLega del 2-3/1; 'hot' di Perugia (40 vittorie di fila, Corriere dello Sport) confermato; aggiunto 'hot' su Milano (8 vittorie consecutive in Eurolega, record del club, fonte Olimpia Milano). Aggiornamento 30/12/2026: risultati e resoconti di EuroCup del 29/12 (Buducnost-Trento, Venezia-Tenerife, Rostock-Tortona, Maxima Roma-Siauliai: API e tabellini ufficiali EuroLeague) e del quarto di Coppa Italia SuperLega Piacenza-Modena 1-3 (Volley News, Gas Sales Piacenza): Modena è la prima semifinalista della Final Four di Roma, abbinamento della semifinale non verificato; confermati orari/sedi/TV di EuroCup ed Eurolega del 30/12 (API EuroLeague), quarti di Coppa Italia del 30/12 (Lega Volley, Tuttosport), LBA 14ª giornata (LBA) e SuperLega del 2-3/1 (Perugia24, 365Scores); 'hot' di Perugia e Milano ancora validi (Milano 8 vittorie consecutive in Eurolega, API EuroLeague). Nessuna gara di A1 femminile il 2-3/1.",
   "newCompetitions": [
     {
       "id": "eurocup",
@@ -3815,11 +3815,12 @@
           "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
         },
         {
-          "label": "Sportando – EuroLeague ed EuroCup su Sky e NOW, programma del 29 e 30 dicembre",
-          "url": "https://sportando.basketball/euroleague-ed-eurocup-su-sky-e-now-il-programma-del-29-e-30-dicembre/"
+          "label": "EuroLeague Basketball – Buducnost-Trento, tabellino",
+          "url": "https://www.euroleaguebasketball.com/en/games/2026-27/buducnost-voli-podgorica-dolomiti-energia-trento/u2026/187"
         }
       ],
-      "result": null
+      "result": "99-80",
+      "recap": "Trento cade a Podgorica 99-80 nella 12ª giornata di EuroCup. I bianconeri chiudono il primo tempo avanti 43-38, ma subiscono un terzo quarto da 24-12 e un ultimo periodo da 37-25. Non bastano i 22 punti di Isaiah Bigelow, i 15 di Jordan Bayehe e i 14 di Quincy Olivari; per Buducnost 18 di Axel Bouteille. Trento scende a 6 vittorie e 6 sconfitte nel gruppo C."
     },
     {
       "sportId": "basket",
@@ -3852,11 +3853,12 @@
           "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
         },
         {
-          "label": "Sportando – EuroLeague ed EuroCup su Sky e NOW, programma del 29 e 30 dicembre",
-          "url": "https://sportando.basketball/euroleague-ed-eurocup-su-sky-e-now-il-programma-del-29-e-30-dicembre/"
+          "label": "EuroLeague Basketball – Venezia-Tenerife, tabellino",
+          "url": "https://www.euroleaguebasketball.com/en/games/2026-27/umana-reyer-venice-la-laguna-tenerife/u2026/181"
         }
       ],
-      "result": null
+      "result": "83-79",
+      "recap": "La Reyer batte 83-79 al Taliercio la capolista del gruppo B Tenerife e sale a 8 vittorie e 4 sconfitte. Partita sempre in equilibrio: 38-38 all'intervallo, ospiti avanti 58-57 dopo tre quarti, poi l'ultimo periodo vinto 26-21 da Venezia. Kyle Wiltjer miglior marcatore con 20 punti, 16 per Glynn Watson e 11 con 5 assist per Leonardo Candi; a Tenerife (10-2) non bastano i 22 di TJ Bamba."
     },
     {
       "sportId": "basket",
@@ -3889,11 +3891,12 @@
           "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
         },
         {
-          "label": "Sportando – EuroLeague ed EuroCup su Sky e NOW, programma del 29 e 30 dicembre",
-          "url": "https://sportando.basketball/euroleague-ed-eurocup-su-sky-e-now-il-programma-del-29-e-30-dicembre/"
+          "label": "EuroLeague Basketball – Rostock-Tortona, tabellino",
+          "url": "https://www.euroleaguebasketball.com/en/games/2026-27/rostock-seawolves-baglietto-derthona-tortona/u2026/180"
         }
       ],
-      "result": null
+      "result": "58-86",
+      "recap": "Tortona domina a Rostock e vince 86-58, salendo a 5 vittorie e 7 sconfitte nel gruppo A. I piemontesi partono 25-16 nel primo quarto e vanno all'intervallo sul 47-27, senza più voltarsi indietro. Cinque giocatori in doppia cifra: Prentiss Hubb 18 punti, Christian Vital e Dante Maddox Jr 17, Amar Alibegovic 15 e Dominik Olejniczak 10."
     },
     {
       "sportId": "basket",
@@ -3926,11 +3929,12 @@
           "url": "https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games"
         },
         {
-          "label": "Sportando – EuroLeague ed EuroCup su Sky e NOW, programma del 29 e 30 dicembre",
-          "url": "https://sportando.basketball/euroleague-ed-eurocup-su-sky-e-now-il-programma-del-29-e-30-dicembre/"
+          "label": "EuroLeague Basketball – Maxima Roma-Siauliai, tabellino",
+          "url": "https://www.euroleaguebasketball.com/en/games/2026-27/maxima-roma-siauliai-basketball/u2026/182"
         }
       ],
-      "result": null
+      "result": "124-87",
+      "recap": "Maxima Roma travolge Siauliai 124-87 al Palazzetto dello Sport e torna al 50% nel gruppo B (6 vittorie e 6 sconfitte). Già 69-39 all'intervallo, i romani chiudono con 19 triple su 32 tentativi. Aaron Holiday miglior marcatore con 33 punti (7/8 da tre) in 24 minuti, 20 per Daron Russell e 11 con 7 assist per Xavier Moon."
     },
     {
       "sportId": "volley",
@@ -3959,15 +3963,16 @@
       "description": "Quarti di finale di Coppa Italia SuperLega in gara secca: Piacenza ospita Modena. Le vincenti vanno alla Final Four di Roma (6-7 febbraio 2027).",
       "sources": [
         {
-          "label": "Lega Pallavolo Serie A – Coppa Italia SuperLega, quarti",
-          "url": "https://www.legavolley.it/calendario/?campionato=1015"
+          "label": "Volley News – Coppa Italia, Modena è la prima semifinalista",
+          "url": "https://www.volleynews.it/coppa-italia-modena-e-la-prima-semifinalista-piacenza-si-arrende-al-palabancasport-1-3/"
         },
         {
-          "label": "Volley News – quarti di Coppa Italia, date e TV",
-          "url": "https://www.volleynews.it/quarti-coppa-italia-definito-il-tabellone-date-e-dove-vedere-le-partite-in-tv/"
+          "label": "Gas Sales Piacenza – Biancorossi ko, Modena alla Final Four",
+          "url": "https://www.gassalespiacenza.it/2026/12/29/biancorossi-ko-modena-alla-final-four-di-coppa-italia/"
         }
       ],
-      "result": null
+      "result": "1-3",
+      "recap": "Modena espugna il PalabancaSport 3-1 (25-19, 22-25, 28-26, 25-23 per gli emiliani) ed è la prima semifinalista della Coppa Italia, alla Final Four di Roma del 6-7 febbraio. Piacenza, avanti 23-21 sia nel terzo sia nel quarto set, non riesce a chiudere e nel terzo spreca due palle set. MVP Mati con 16 punti e 7 muri, 17 a testa per Luca Porro e Mujanovic; a Piacenza non bastano i 16 di Gutierrez e i 14 di Bovolenta."
     },
     {
       "sportId": "basket",

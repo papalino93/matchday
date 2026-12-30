@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:00:00+01:00",
+  "generatedAt": "2026-12-30T07:00:00+01:00",
   "notes": "Date, orari e programma verificati sui calendari ufficiali FIS (event-details) al 12/12/2026; orari convertiti in ora italiana (Beaver Creek/Breckenridge/Copper -8h, Ruka -1h, Secret Garden -7h, Lac-Beauport -6h). Per le gare a due manche 'time' è la 1ª manche, la 2ª è in 'description'. TV sci alpino: per il 12-13/12 canali da OA Sport; dalle gare successive la Rai trasmette tutta la Coppa del Mondo (ripartizione Rai 2/Rai Sport decisa gara per gara, non ancora nota) ed Eurosport/discovery+ in streaming a pagamento. TV snowboard/freestyle dopo il 13/12 non ancora annunciata (tv vuota). Discesa femminile di Beaver Creek del 12/12 in corso al momento della raccolta: risultato non inserito. Slopestyle freeski Breckenridge 12/12 in corso: risultato non inserito. Val Gardena: aggiunta una discesa il 17/12 in recupero di quella annullata a Beaver Creek il 3/12. Ski cross di Arosa (14-15/12) annullato e quindi escluso. Kranjska Gora maschile: FIS indica 2-3 gennaio (Sky Sport riportava il 7). Atleti italiani attesi desunti da start list/risultati FIS di questa stagione; per i Big Air di Kreischberg presenza italiana probabile ma atleti non indicati. Gli orari dei paralleli di snowboard si riferiscono alla fase finale. Le gare di gobbe/aerials non vedono azzurri di vertice. Aggiornamento 23/12/2026: risultati 13-22 dicembre da FIS, FISI, OA Sport e altre fonti. Annullati per neve e nebbia superG (18/12) e discesa (19/12) maschili in Val Gardena, superG femminile di St. Moritz del 19/12 e gigante femminile di St. Moritz del 20/12: recuperi non ancora fissati dalla FIS. Ski cross di San Candido anticipato di un giorno (gare il 18 e 19/12). Superg di St. Moritz del 18/12 interrotto dopo il pettorale 31 ma omologato. Aggiornamento 26/12/2026: confermati sulla FIS gli orari di Bormio (discesa 28/12 e superG 29/12 alle 11:30, prove 26-27/12 alle 11:30 senza TV) e Gosau (28-29/12, manche alle 10:00 e 13:00); TV da OA Sport: Bormio su Rai 2, Gosau su Rai Sport, entrambe anche su Eurosport/discovery+ e DAZN. Kranjska Gora maschile (2-3/1) confermata dopo il controllo neve. I salti di Lac-Beauport previsti il 9-10/1 sono stati spostati dalla FIS al 22-23/1 (ora in y-invernali). Recuperi di superG e discesa della Val Gardena e del secondo superG di St. Moritz non ancora fissati dalla FIS; il gigante di Tremblant del 5/12 sarà recuperato a Plan de Corones il 20/1 (in y-invernali).",
   "newCompetitions": [
     {
@@ -1477,9 +1477,18 @@
         {
           "label": "FIS – start list slalom Gosau",
           "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid=131609"
+        },
+        {
+          "label": "OA Sport – Shiffrin fa 111 a Gosau, Della Mea in top 5",
+          "url": "https://www.oasport.it/2026/12/mikaela-shiffrin-si-sblocca-e-fa-111-nello-slalom-di-gosau-splendida-della-mea-in-top5/"
+        },
+        {
+          "label": "Sky Sport – slalom Gosau, vince Shiffrin: Della Mea 5ª",
+          "url": "https://sport.sky.it/altri-sport/sci/2026/12/29/coppa-mondo-sci-slalom-femminile-gosau-risultato-oggi"
         }
       ],
-      "result": null
+      "result": "1ª Shiffrin · 5ª Della Mea",
+      "recap": "Mikaela Shiffrin torna al successo e vince lo slalom di Gosau in 1'50\"69, rimontando dal secondo posto della prima manche, guidata da Anna Swenn Larsson: è la sua vittoria numero 111 in Coppa del Mondo, la 77ª in slalom. Seconda Paula Moltzan a 0\"66, terza Zrinka Ljutic a 0\"73. Splendida Lara Della Mea, quinta a 1\"15 risalendo di cinque posizioni: è il suo primo piazzamento tra le prime cinque in Coppa. Anna Trocker recupera dieci posti e chiude 13ª, Marta Rossetti è 23ª; Lara Colturi, sesta, resta in testa alla classifica di slalom e alla generale."
     },
     {
       "sportId": "sci-alpino",
@@ -1536,9 +1545,18 @@
         {
           "label": "Rai Sport – palinsesto del 29/12/2026",
           "url": "https://www.raiplay.it/palinsesto/app/rai-sport/29-12-2026.json"
+        },
+        {
+          "label": "OA Sport – Haaser regola tre svizzeri, Franzoni in top 10",
+          "url": "https://www.oasport.it/2026/12/haaser-regola-tre-svizzeri-nel-superg-di-bormio-franzoni-in-top10/"
+        },
+        {
+          "label": "Sky Sport – Bormio, vince Haaser. Franzoni 8° e Casse 10°",
+          "url": "https://sport.sky.it/altri-sport/sci/2026/12/29/coppa-mondo-sci-superg-maschile-bormio-risultato-oggi"
         }
       ],
-      "result": null
+      "result": "1° Haaser · 8° Franzoni · 10° Casse",
+      "recap": "Raphael Haaser vince il superG della Stelvio in 1'27\"65 e, dopo Beaver Creek, si conferma in testa alla classifica di specialità con 200 punti. Secondo Stefan Rogentin a 0\"33, terzi a pari merito a 0\"35 Marco Odermatt e Lenz Hächler, al primo podio in Coppa. Giovanni Franzoni, il più veloce al primo intermedio, chiude ottavo a 0\"96, Mattia Casse decimo a 1\"13. Lontani gli altri azzurri: Innerhofer 31°, Abbruzzese 34°, Paris 35°, Perathoner 40°, Bosca 42°; fuori Alliod. Nella generale Odermatt è a 112 punti da Lucas Pinheiro Braathen."
     },
     {
       "sportId": "sci-alpino",
@@ -1567,7 +1585,7 @@
           "free": false
         }
       ],
-      "description": "Il 2027 maschile si apre con il gigante di Kranjska Gora: 1ª manche alle 10:00, 2ª manche alle 13:00. Il controllo neve della FIS ha dato esito positivo, ma il meteo complica la preparazione della pista Podkoren.",
+      "description": "Il 2027 maschile si apre con il gigante di Kranjska Gora: 1ª manche alle 10:00 in chiaro su Rai 2, 2ª manche alle 13:00 su Rai Sport. Il controllo neve della FIS ha dato esito positivo, ma il meteo complica la preparazione della pista Podkoren.",
       "sources": [
         {
           "label": "FIS – Kranjska Gora maschile",
@@ -1576,6 +1594,14 @@
         {
           "label": "OA Sport – Kranjska Gora, via libera della FIS",
           "url": "https://www.oasport.it/2026/12/sci-alpino-semaforo-verde-della-fis-per-kranjska-gora-ma-sara-una-corsa-contro-il-tempo/"
+        },
+        {
+          "label": "Rai 2 – palinsesto del 2/1/2027",
+          "url": "https://www.raiplay.it/palinsesto/app/rai-2/02-01-2027.json"
+        },
+        {
+          "label": "Rai Sport – palinsesto del 2/1/2027",
+          "url": "https://www.raiplay.it/palinsesto/app/rai-sport/02-01-2027.json"
         }
       ],
       "result": null
