@@ -1771,7 +1771,7 @@
       "italyNational": false,
       "tier": 2,
       "tv": [],
-      "description": "Seconda tappa della Tournée femminile a San Silvestro; qualificazione alle 12:15, gara alle 14:00. Per l'Italia Jessica Malsiner, Martina Zanitzer e Martina Ambrosi; a Oberstdorf, vinta da Eirin Maria Kvandal, Malsiner è stata 21ª.",
+      "description": "Seconda tappa della Tournée femminile a San Silvestro; qualificazione alle 12:15, gara alle 14:00. In qualificazione per l'Italia Jessica Malsiner, Martina Zanitzer e Martina Ambrosi; a Oberstdorf, vinta da Eirin Maria Kvandal, Malsiner è stata 21ª. Nessuna diretta in chiaro sui canali Rai.",
       "sources": [
         {
           "label": "Vierschanzentournee – Garmisch-Partenkirchen",
@@ -1784,6 +1784,10 @@
         {
           "label": "OA Sport – le convocate dell'Italia per la Tournée",
           "url": "https://www.oasport.it/2026/12/salto-con-gli-sci-le-convocate-dellitalia-per-tournee-dei-quattro-trampolini/"
+        },
+        {
+          "label": "FIS – lista di partenza della qualificazione femminile di Garmisch",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=7831"
         }
       ],
       "result": null
@@ -1840,7 +1844,7 @@
       "phase": "Torneo dei 4 trampolini – Garmisch-Partenkirchen",
       "venue": "Große Olympiaschanze, Garmisch-Partenkirchen (Germania)",
       "athletes": [],
-      "italians": true,
+      "italians": false,
       "italyNational": false,
       "tier": 2,
       "tv": [
@@ -1853,7 +1857,7 @@
           "free": true
         }
       ],
-      "description": "Il tradizionale salto di Capodanno, seconda tappa della Tournée maschile, alle 16:30 in diretta su Rai Sport (streaming su RaiPlay). A Oberstdorf ha vinto Marius Lindvik con 13,9 punti su Domen Prevc; nessun azzurro era al via nella tappa di apertura.",
+      "description": "Il tradizionale salto di Capodanno, seconda tappa della Tournée maschile, alle 16:30 in diretta su Rai Sport (streaming su RaiPlay); qualificazione il 31 dicembre alle 16:30. A Oberstdorf ha vinto Marius Lindvik con 13,9 punti su Domen Prevc. Nessun azzurro al via: non ci sono italiani nella lista di partenza della qualificazione.",
       "sources": [
         {
           "label": "Vierschanzentournee – Garmisch-Partenkirchen",
@@ -1870,6 +1874,10 @@
         {
           "label": "OA Sport – classifica Tournée dopo Oberstdorf",
           "url": "https://www.oasport.it/2026/12/classifica-tournee-4-trampolini-dopo-la-tappa-di-oberstdorf-lindvik-va-subito-in-fuga/"
+        },
+        {
+          "label": "FIS – lista di partenza della qualificazione maschile di Garmisch",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=7832"
         }
       ],
       "result": null
@@ -2138,7 +2146,7 @@
       "italyNational": false,
       "tier": 2,
       "tv": [],
-      "description": "Inseguimento in tecnica libera che chiude il trittico francese del Tour.",
+      "description": "Inseguimento in tecnica libera che chiude il trittico francese del Tour: partenza alle 13:20, su Rai Sport in differita alle 14:10 (dopo la seconda manche dello slalom di Kranjska Gora).",
       "sources": [
         {
           "label": "FIS – Tour de Ski, Les Rousses",
@@ -2147,6 +2155,10 @@
         {
           "label": "SVT – guida Tour de Ski 2026/27",
           "url": "https://www.svt.se/sport/langdskidor/guide-tour-de-ski-20262027"
+        },
+        {
+          "label": "Rai Sport – palinsesto del 03/01/2027",
+          "url": "https://www.raiplay.it/palinsesto/app/rai-sport/03-01-2027.json"
         }
       ],
       "result": null
@@ -2210,8 +2222,13 @@
       "italians": true,
       "italyNational": false,
       "tier": 2,
-      "tv": [],
-      "description": "Inseguimento maschile in tecnica libera, ultima tappa francese prima del giorno di riposo.",
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        }
+      ],
+      "description": "Inseguimento maschile in tecnica libera, ultima tappa francese prima del giorno di riposo: partenza alle 15:30 in diretta su Rai Sport.",
       "sources": [
         {
           "label": "FIS – Tour de Ski, Les Rousses",
@@ -2220,6 +2237,10 @@
         {
           "label": "SVT – guida Tour de Ski 2026/27",
           "url": "https://www.svt.se/sport/langdskidor/guide-tour-de-ski-20262027"
+        },
+        {
+          "label": "Rai Sport – palinsesto del 03/01/2027",
+          "url": "https://www.raiplay.it/palinsesto/app/rai-sport/03-01-2027.json"
         }
       ],
       "result": null
@@ -2238,8 +2259,17 @@
       "italians": true,
       "italyNational": false,
       "tier": 2,
-      "tv": [],
-      "description": "Terza tappa della Tournée maschile sul trampolino del Bergisel.",
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "RaiPlay",
+          "free": true
+        }
+      ],
+      "description": "Terza tappa della Tournée maschile sul trampolino del Bergisel, alle 16:30 in diretta su Rai Sport (streaming su RaiPlay).",
       "sources": [
         {
           "label": "Vierschanzentournee – Innsbruck",
@@ -2248,6 +2278,10 @@
         {
           "label": "FIS – calendario salto 2026/27",
           "url": "https://www.fis-ski.com/DB/ski-jumping/calendar-results.html?sectorcode=JP&seasoncode=2027&categorycode=WC"
+        },
+        {
+          "label": "Rai Sport – palinsesto del 03/01/2027",
+          "url": "https://www.raiplay.it/palinsesto/app/rai-sport/03-01-2027.json"
         }
       ],
       "result": null

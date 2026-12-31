@@ -983,9 +983,18 @@
         {
           "label": "Sky Sport – Six Kings Slam 2026, tabellone e calendario",
           "url": "https://sport.sky.it/tennis/2026/12/27/six-kings-slam-2026-tabellone-calendario-gare"
+        },
+        {
+          "label": "Tennis Majors – Musetti batte Djokovic in finale",
+          "url": "https://www.tennismajors.com/atp/6-million-on-a-tie-break-musetti-overcomes-his-double-faults-to-beat-djokovic-in-the-six-kings-slam-final-868610.html"
+        },
+        {
+          "label": "Tennis Now – Musetti campione del Six Kings Slam",
+          "url": "https://tennisnow.com/thriller-musetti-edges-djokovic-for-six-kings-slam-crown-and-6-million-check/"
         }
       ],
-      "result": null
+      "result": "Musetti b. Djokovic 6-2 5-7 7-6(4)",
+      "recap": "Lorenzo Musetti vince il Six Kings Slam di Riad battendo Novak Djokovic 6-2 5-7 7-6(4) in 2 ore e 52 minuti e si prende i 6 milioni di dollari del vincitore. Dominato il primo set, l'azzurro ha servito per il titolo sul 5-4 del secondo ma ha perso il game a zero con due doppi falli; nel terzo ha recuperato subito lo 0-2 e ha deciso il tie-break. Ripescato all'ultimo al posto di De Minaur, aveva eliminato Medvedev e Alcaraz. Nella finale per il 3° posto Alcaraz ha battuto Zverev 6-3 6-1."
     },
     {
       "sportId": "ciclismo",
@@ -1154,7 +1163,7 @@
           "free": true
         }
       ],
-      "description": "52ª BOclassic nel centro di Bolzano: 10 km élite maschile alle 12:50 e 5 km élite femminile alle 13:30, in diretta su Rai Sport. Nadia Battocletti, vincitrice nel 2023, 2024 e 2025, cerca un poker mai riuscito a nessuna; Yeman Crippa è alla sua undicesima BOclassic, mai fuori dal podio nelle ultime quattro edizioni ma senza vittorie.",
+      "description": "52ª BOclassic nel centro di Bolzano: 10 km élite maschile alle 12:50 e 5 km élite femminile alle 13:30, in diretta su Rai Sport (finestra 12:45-14:00) e RaiPlay. Nadia Battocletti, vincitrice nel 2023, 2024 e 2025, cerca un poker mai riuscito a nessuna; Yeman Crippa è alla sua undicesima BOclassic, mai fuori dal podio nelle ultime quattro edizioni ma senza vittorie. Al via anche Micol Majori e Chiara Munaretto.",
       "sources": [
         {
           "label": "BOclassic – programma 2026",
@@ -1171,6 +1180,10 @@
         {
           "label": "Rai Sport – palinsesto del 31/12/2026",
           "url": "https://www.raiplay.it/palinsesto/app/rai-sport/31-12-2026.json"
+        },
+        {
+          "label": "Bio Correndo – gli iscritti alla BOclassic 2026",
+          "url": "https://www.biocorrendo.it/2026/12/gli-iscritti-alla-boclassic-del-31.html"
         }
       ],
       "result": null,
@@ -1199,7 +1212,7 @@
           "free": true
         }
       ],
-      "description": "Esordio azzurro alla United Cup dalle 03:00 italiane: Cocciaretto contro Tauson, Cobolli contro Rune, poi il doppio misto se necessario. Solo la prima del girone va ai quarti (più la miglior seconda). In diretta e in chiaro su SuperTennis (canale 64 del digitale terrestre, 212 di Sky).",
+      "description": "Esordio azzurro alla United Cup dalle 03:00 italiane: Cocciaretto contro Tauson, Cobolli contro Rune, poi il doppio misto (Moratelli/Romano) se necessario. Solo la prima del girone va ai quarti (più la miglior seconda). Squadra azzurra (capitano Stefano Cobolli): Flavio Cobolli, Andrea Pellegrino e Filippo Romano; Elisabetta Cocciaretto, Nuria Brancaccio e Angelica Moratelli. In diretta e in chiaro su SuperTennis (canale 64 del digitale terrestre, 212 di Sky).",
       "sources": [
         {
           "label": "United Cup – calendario 2027",
@@ -1212,6 +1225,10 @@
         {
           "label": "OA Sport – quando gioca l'Italia alla United Cup, orari e TV",
           "url": "https://www.oasport.it/2026/12/quando-gioca-litalia-alla-united-cup-2027-orari-avversari-tv-streaming/"
+        },
+        {
+          "label": "Il Tennis Italiano – United Cup 2027, la squadra e il programma",
+          "url": "https://www.tennisitaliano.it/united-cup-2027-il-programma-dellitalia-si-parte-il-2-gennaio-contro-la-danimarca/"
         }
       ],
       "result": null
@@ -1232,7 +1249,7 @@
       "tier": null,
       "tv": [
         {
-          "name": "Sky Sport",
+          "name": "Sky Sport Arena",
           "free": false
         },
         {
@@ -1240,7 +1257,7 @@
           "free": false
         }
       ],
-      "description": "Prima partita del 2027 per le Zebre, che ospitano a Parma i Glasgow Warriors.",
+      "description": "Prima partita del 2027 per le Zebre, ultime in classifica con 3 punti, che ospitano a Parma i Glasgow Warriors capolisti (30 punti). In diretta su Sky Sport Arena (canale 204) e in streaming su NOW.",
       "sources": [
         {
           "label": "Planet Rugby – calendario URC 2026-27",
@@ -1253,6 +1270,14 @@
         {
           "label": "RugbyPass – Zebre v Glasgow",
           "url": "https://www.rugbypass.com/live/zebre-vs-glasgow/"
+        },
+        {
+          "label": "OnRugby – Zebre-Glasgow, dove vederla",
+          "url": "https://www.onrugby.it/2026/12/30/urc-dove-e-quando-si-vede-zebre-glasgow-warriors-in-diretta-tv-e-streaming/"
+        },
+        {
+          "label": "OA Sport – presentazione della 9ª giornata",
+          "url": "https://www.oasport.it/2026/12/rugby-treviso-a-edimburgo-per-continuare-a-correre-zebre-con-glasgow-per-la-gloria/amp/"
         }
       ],
       "result": null
@@ -1273,7 +1298,7 @@
       "tier": null,
       "tv": [
         {
-          "name": "Sky Sport",
+          "name": "Sky Sport Arena",
           "free": false
         },
         {
@@ -1281,7 +1306,7 @@
           "free": false
         }
       ],
-      "description": "Trasferta scozzese per Benetton nel primo turno URC del nuovo anno.",
+      "description": "Trasferta scozzese per il Benetton, nono con 22 punti a uno dal Munster ottavo, in corsa per i playoff; l'Edinburgh è quarto. In diretta su Sky Sport Arena e in streaming su NOW.",
       "sources": [
         {
           "label": "RugbyPass – Edinburgh v Benetton",
@@ -1290,6 +1315,14 @@
         {
           "label": "Planet Rugby – calendario URC 2026-27",
           "url": "https://www.planetrugby.com/news/full-2026-27-united-rugby-championship-fixtures-confirmed-as-munster-and-glasgow-warriors-set-for-blockbuster-opening-round-clash"
+        },
+        {
+          "label": "Sportface – URC su Sky e NOW, 2 gennaio",
+          "url": "https://news.sportface.it/rugby/united-rugby-championship-sky-now-zebre-benetton-2-gennaio-2027/2834975"
+        },
+        {
+          "label": "OA Sport – presentazione della 9ª giornata",
+          "url": "https://www.oasport.it/2026/12/rugby-treviso-a-edimburgo-per-continuare-a-correre-zebre-con-glasgow-per-la-gloria/amp/"
         }
       ],
       "result": null
@@ -1317,7 +1350,7 @@
           "free": true
         }
       ],
-      "description": "Seconda sfida del girone per l'Italia, non prima delle 10:00 italiane: Cocciaretto contro Mboko e Cobolli contro Auger-Aliassime, poi il misto se necessario. In diretta e in chiaro su SuperTennis.",
+      "description": "Seconda sfida del girone per l'Italia, non prima delle 10:00 italiane: Cocciaretto contro Mboko e Cobolli contro Auger-Aliassime, poi il misto se necessario (per il Canada Dabrowski/Harper). Squadra azzurra (capitano Stefano Cobolli): Flavio Cobolli, Andrea Pellegrino e Filippo Romano; Elisabetta Cocciaretto, Nuria Brancaccio e Angelica Moratelli. In diretta e in chiaro su SuperTennis.",
       "sources": [
         {
           "label": "United Cup – calendario 2027",
@@ -1330,6 +1363,10 @@
         {
           "label": "OA Sport – quando gioca l'Italia alla United Cup, orari e TV",
           "url": "https://www.oasport.it/2026/12/quando-gioca-litalia-alla-united-cup-2027-orari-avversari-tv-streaming/"
+        },
+        {
+          "label": "Il Tennis Italiano – United Cup 2027, la squadra e il programma",
+          "url": "https://www.tennisitaliano.it/united-cup-2027-il-programma-dellitalia-si-parte-il-2-gennaio-contro-la-danimarca/"
         }
       ],
       "result": null
@@ -1407,7 +1444,7 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Nona prova di Coppa del Mondo nella sabbia della 'Kuil' di Zonhoven, ultima gara del periodo natalizio. Sara Casasola, sesta a Besançon, guida la classifica con 265 punti, 53 più di Lucinda Brand, a quattro prove dalla fine. Élite donne alle 13:40, élite uomini alle 15:10 (ora italiana).",
+      "description": "Nona prova di Coppa del Mondo nella sabbia della 'Kuil' di Zonhoven, ultima gara del periodo natalizio. Sara Casasola, sesta a Besançon, guida la classifica con 265 punti, 53 più di Lucinda Brand, a quattro prove dalla fine. Élite donne alle 13:40, élite uomini alle 15:10 (ora italiana); su Rai Sport solo in differita, alle 21:00 la gara femminile e alle 22:20 quella maschile.",
       "sources": [
         {
           "label": "UCI – calendario Coppa del Mondo ciclocross 2026-27",
@@ -1418,12 +1455,12 @@
           "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/zonhoven-4"
         },
         {
-          "label": "Regolamento UCI ciclocross, art. 5.1.048 (durate delle gare)",
-          "url": "https://www.belgiancycling.be/app/uploads/2026/06/05-F-UCIKBWB-260701-reglement-cyclocross-2026-2027.pdf"
-        },
-        {
           "label": "OA Sport – classifica di Coppa dopo Besançon",
           "url": "https://www.oasport.it/2026/12/sara-casasola-in-testa-alla-coppa-del-mondo-di-ciclocross-brand-rosicchia-punti-la-nuova-classifica/"
+        },
+        {
+          "label": "Rai Sport – palinsesto del 03/01/2027",
+          "url": "https://www.raiplay.it/palinsesto/app/rai-sport/03-01-2027.json"
         }
       ],
       "result": null,

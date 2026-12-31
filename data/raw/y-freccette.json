@@ -734,9 +734,18 @@
         {
           "label": "Sky Sports – programma del Mondiale",
           "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
+        },
+        {
+          "label": "Sky Sports – Humphries ai quarti, Joyce batte Chisnall",
+          "url": "https://www.skysports.com/darts/news/13628630/world-darts-championship-luke-humphries-cruises-through-to-quarter-finals-as-ryan-joyce-holds-off-epic-dave-chisnall-comeback"
+        },
+        {
+          "label": "Darts Planet TV – riepilogo del 30 dicembre",
+          "url": "https://dartsplanet.tv/2026-27-pdc-world-darts-championship-day-17-recap/"
         }
       ],
-      "result": null
+      "result": "Humphries–Wattimena 4-1 · Gilding–Schindler 4-3 · Anderson–Gurney 4-0 · Ross Smith–Bunting 4-2 · Joyce–Chisnall 4-3 · Soutar–Crabtree 4-3",
+      "recap": "Definiti i quarti di finale: Luke Humphries batte 4-1 Jermaine Wattimena con 101 di media e sfiderà Andrew Gilding, che supera 4-3 Martin Schindler dopo aver mancato cinque frecce per il match nel sesto set. Gary Anderson travolge 4-0 Daryl Gurney e trova Ross Smith, al primo quarto mondiale dopo il 4-2 a Stephen Bunting. Ryan Joyce, avanti 3-0, resiste alla rimonta di Dave Chisnall e vince 4-3; Alan Soutar risale da 1-3 e batte 4-3 Cam Crabtree."
     },
     {
       "sportId": "freccette",
@@ -760,19 +769,19 @@
           "free": false
         }
       ],
-      "description": "Quarti di finale al meglio dei 9 set: due partite nel pomeriggio (13:30) e due in serata (20:00). Già definita la sfida tra il campione in carica Luke Littler e Rob Cross; le altre tre escono dagli ottavi del 30 dicembre. Il 31 dicembre non si gioca.",
+      "description": "Quarti di finale al meglio dei 9 set. Alle 13:30 Alan Soutar–Ryan Joyce e Gary Anderson–Ross Smith; alle 20:00 Luke Humphries–Andrew Gilding e la sfida più attesa, il campione in carica Luke Littler contro Rob Cross.",
       "sources": [
         {
           "label": "Wikipedia – 2027 PDC World Darts Championship",
           "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
         },
         {
-          "label": "Flashscore – Mondiali PDC 2027, programma",
-          "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-2027-schedule-results-and-where-to-watch/hr1VmLzo/"
-        },
-        {
           "label": "Sky Sports – Littler e Cross ai quarti",
           "url": "https://www.skysports.com/darts/news/13628352/world-darts-championship-rob-cross-ends-beau-greaves-historic-run-and-sets-up-luke-littler-quarter-final-at-alexandra-palace"
+        },
+        {
+          "label": "Sky Sports – ordine di gioco dei quarti",
+          "url": "https://www.skysports.com/darts/news/13628630/world-darts-championship-luke-humphries-cruises-through-to-quarter-finals-as-ryan-joyce-holds-off-epic-dave-chisnall-comeback"
         }
       ],
       "result": null

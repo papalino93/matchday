@@ -836,9 +836,18 @@
         {
           "label": "Napoli Magazine – programmazione Sky 18ª e 19ª giornata",
           "url": "https://www.napolimagazine.com/calcio/articolo/premier-league-la-18esima-e-la-19esima-giornata-live-su-sky-e-in-streaming-su-now-la-programmazione-28-12-2026"
+        },
+        {
+          "label": "ESPN – Coventry-Brentford 1-3",
+          "url": "https://www.espn.com/soccer/match/_/gameId/401878730"
+        },
+        {
+          "label": "ESPN – classifica Premier League",
+          "url": "https://www.espn.com/soccer/standings/_/league/eng.1"
         }
       ],
-      "result": null
+      "result": "1-3",
+      "recap": "Il Brentford vince 3-1 a Coventry e sale al sesto posto con 29 punti. Jaidon Anthony apre al 5' su assist di Igor Thiago, Jack Rudoni pareggia al 27', poi Thiago su rigore riporta avanti le Bees allo scadere del primo tempo; il Coventry resta in dieci al 66' per il secondo giallo a Frank Onyeka e Fábio Carvalho chiude all'87'. Michael Kayode gioca tutta la partita da titolare (ammonito all'83'). Il Coventry è 17° con 16 punti."
     },
     {
       "sportId": "calcio",
@@ -892,9 +901,18 @@
         {
           "label": "Napoli Magazine – programmazione Sky 18ª e 19ª giornata",
           "url": "https://www.napolimagazine.com/calcio/articolo/premier-league-la-18esima-e-la-19esima-giornata-live-su-sky-e-in-streaming-su-now-la-programmazione-28-12-2026"
+        },
+        {
+          "label": "ESPN – Crystal Palace-Bournemouth 0-2",
+          "url": "https://www.espn.com/soccer/match/_/gameId/401879193"
+        },
+        {
+          "label": "ESPN – classifica Premier League",
+          "url": "https://www.espn.com/soccer/standings/_/league/eng.1"
         }
       ],
-      "result": null
+      "result": "0-2",
+      "recap": "Il Bournemouth passa 2-0 a Selhurst Park: David Brooks, entrato dalla panchina, sblocca al 72' e Justin Kluivert chiude su rigore al 92'. I Cherries salgono a 26 punti, decimi, mentre il Crystal Palace resta penultimo a quota 13. Michele Di Gregorio resta in panchina (in porta Djordje Petrovic); Honest Ahanor non era tra i convocati del Palace."
     },
     {
       "sportId": "calcio",
@@ -947,9 +965,18 @@
         {
           "label": "Napoli Magazine – programmazione Sky 18ª e 19ª giornata",
           "url": "https://www.napolimagazine.com/calcio/articolo/premier-league-la-18esima-e-la-19esima-giornata-live-su-sky-e-in-streaming-su-now-la-programmazione-28-12-2026"
+        },
+        {
+          "label": "ESPN – Fulham-Arsenal 1-2",
+          "url": "https://www.espn.com/soccer/match/_/gameId/401879191"
+        },
+        {
+          "label": "ESPN – classifica Premier League",
+          "url": "https://www.espn.com/soccer/standings/_/league/eng.1"
         }
       ],
-      "result": null
+      "result": "1-2",
+      "recap": "L'Arsenal capolista rimonta a Craven Cottage: Calvin Bassey porta avanti il Fulham al 12' su azione d'angolo, Piero Hincapié pareggia al 20' su assist di Noni Madueke e Christos Tzolis firma il 2-1 al 41' in contropiede, servito da Kai Havertz. I Gunners salgono a 41 punti, sei in più del Manchester City; il Fulham resta 18° a 13. Riccardo Calafiori in panchina per tutta la gara."
     },
     {
       "sportId": "calcio",
@@ -991,9 +1018,18 @@
         {
           "label": "Napoli Magazine – programmazione Sky 18ª e 19ª giornata",
           "url": "https://www.napolimagazine.com/calcio/articolo/premier-league-la-18esima-e-la-19esima-giornata-live-su-sky-e-in-streaming-su-now-la-programmazione-28-12-2026"
+        },
+        {
+          "label": "ESPN – Manchester United-Sunderland 2-0",
+          "url": "https://www.espn.com/soccer/match/_/gameId/401879188"
+        },
+        {
+          "label": "ESPN – classifica Premier League",
+          "url": "https://www.espn.com/soccer/standings/_/league/eng.1"
         }
       ],
-      "result": null,
+      "result": "2-0",
+      "recap": "Il Manchester United batte 2-0 il Sunderland a Old Trafford: Marcus Rashford segna dopo due minuti su assist di Bryan Mbeumo, Bruno Fernandes si fa parare un rigore da Robin Roefs al 25' ma raddoppia al 67' su servizio di Rashford. Lo United aggancia il Sunderland a 17 punti: sono 15° e 16°. Nessun italiano in campo.",
       "description": "Anche in Diretta Gol su Sky Sport Calcio."
     },
     {
@@ -1043,9 +1079,18 @@
         {
           "label": "Napoli Magazine – programmazione Sky 18ª e 19ª giornata",
           "url": "https://www.napolimagazine.com/calcio/articolo/premier-league-la-18esima-e-la-19esima-giornata-live-su-sky-e-in-streaming-su-now-la-programmazione-28-12-2026"
+        },
+        {
+          "label": "ESPN – Newcastle-Nottingham Forest 2-2",
+          "url": "https://www.espn.com/soccer/match/_/gameId/401879187"
+        },
+        {
+          "label": "ESPN – classifica Premier League",
+          "url": "https://www.espn.com/soccer/standings/_/league/eng.1"
         }
       ],
-      "result": null
+      "result": "2-2",
+      "recap": "Harvey Barnes segna due volte nei primi 20 minuti (il secondo di testa su sponda di Malick Thiaw), poi il Nottingham Forest rimonta nella ripresa con Liam Delap al 49' e Morgan Gibbs-White al 62'. Nel recupero espulso Dan Burn per condotta violenta. Il Newcastle è nono con 26 punti, il Forest 13° a 19. Nicolò Savona non era tra i convocati."
     },
     {
       "sportId": "calcio",
@@ -1096,9 +1141,18 @@
         {
           "label": "Napoli Magazine – programmazione Sky 18ª e 19ª giornata",
           "url": "https://www.napolimagazine.com/calcio/articolo/premier-league-la-18esima-e-la-19esima-giornata-live-su-sky-e-in-streaming-su-now-la-programmazione-28-12-2026"
+        },
+        {
+          "label": "ESPN – Aston Villa-Liverpool 2-5",
+          "url": "https://www.espn.com/soccer/match/_/gameId/401879194"
+        },
+        {
+          "label": "ESPN – classifica Premier League",
+          "url": "https://www.espn.com/soccer/standings/_/league/eng.1"
         }
       ],
-      "result": null
+      "result": "2-5",
+      "recap": "Il Liverpool ribalta l'Aston Villa da 0-2 e vince 5-2, con un gol di Federico Chiesa. Pau Torres (21') e John McGinn su rigore (26') portano avanti i padroni di casa, in dieci dal 40' per il rosso a Tyrone Mings; Trey Nyoni accorcia nel recupero del primo tempo, Mac Allister pareggia al 62' e Chiesa, entrato al 69', firma il 3-2 al 71' sugli sviluppi di un angolo. Chiudono Koumas e Wirtz. Liverpool quarto a 33 punti; nel finale in campo anche Matteo Ruggeri (Villa, dall'81') e Giovanni Leoni."
     },
     {
       "sportId": "calcio",
@@ -1147,9 +1201,18 @@
         {
           "label": "Napoli Magazine – programmazione Sky 18ª e 19ª giornata",
           "url": "https://www.napolimagazine.com/calcio/articolo/premier-league-la-18esima-e-la-19esima-giornata-live-su-sky-e-in-streaming-su-now-la-programmazione-28-12-2026"
+        },
+        {
+          "label": "ESPN – Ipswich-Chelsea 0-4",
+          "url": "https://www.espn.com/soccer/match/_/gameId/401879189"
+        },
+        {
+          "label": "ESPN – classifica Premier League",
+          "url": "https://www.espn.com/soccer/standings/_/league/eng.1"
         }
       ],
-      "result": null
+      "result": "0-4",
+      "recap": "Il Chelsea dilaga a Portman Road: doppietta di Moisés Caicedo, di testa al 37' e poi al 50', entrambi sugli sviluppi di calci d'angolo, quindi Morgan Rogers al 78' e João Pedro di testa all'83'. I Blues salgono a 29 punti, settimi, l'Ipswich resta ultimo a 13. Marco Palestra non era tra i convocati."
     },
     {
       "sportId": "calcio",

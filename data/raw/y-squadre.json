@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-26T08:00:00+01:00",
-  "notes": "Aggiornamento del 26/12/2026 (giro del sabato). Novità: LBA 16ª-18ª giornata con date e orari ufficiali (schede legabasket.it; dalla 19ª orari non ancora fissati, data = domenica del turno); Eurolega: orari di Milano e Virtus ricontrollati sull'API ufficiale EuroLeague (corrette 9 gare in trasferta il cui orario era stato indicato in ora locale); EuroCup: aggiunta l'ultima giornata di regular season (12-13/1) delle sei italiane e le date dei playoff (ottavi dal 2/2, quarti dal 9/3, semifinali dal 31/3, finale 21, 27 e 30/4); SuperLega 15ª-18ª con orari e TV ufficiali Lega Volley (19ª-22ª: data del turno, orari da definire); A1 femminile 19ª-26ª ricostruita dai match center ufficiali (corretti diversi abbinamenti casa/trasferta presi da Wikipedia; orari ufficiali fino alla 22ª, poi da confermare); Champions League volley: orari CEV della 4ª giornata femminile e 3ª maschile (le giornate successive non risultano ancora sul sito CEV, date da Wikipedia); Coppa Italia femminile: Final Four 13-14/2 all'Inalpi Arena di Torino con semifinali Vero Volley Milano-Novara e Conegliano-Scandicci (i quarti di Coppa Italia SuperLega del 29-30/12 sono nel file basket-volley); VNL 2027: settimane e gironi dell'Italia maschile e femminile e date delle Finals (sedi delle Finals non annunciate); qualificazioni EuroBasket femminile: le tre gare di febbraio dell'Italia (gruppo K, 3-0), sedi e orari da annunciare. Nomi squadre volley allineati al file basket-volley ('Vero Volley Milano' per la squadra femminile, 'Allianz Milano' e 'Lube Civitanova' per i maschi). Lacune che restano: orari LBA dalla 19ª, playoff LBA e SuperLega/A1F, tabellone e orari Final Eight di Coppa Italia basket (17-21/2 a Torino) e Final Four SuperLega (6-7/2, sede non annunciata), sede e orario di Italia-Bosnia e Turchia-Italia di basket, date di NBA Finals 2027, canali TV del Sei Nazioni 2027 (Sky aveva i diritti solo per il 2026), calendario partite dei Mondiali di volley 2027, orari delle gare di URC e dei Mondiali di rugby in Australia. Stagioni 2027-28 (LBA, Eurolega, SuperLega, A1F, URC, Champions Cup) e test match di rugby 2027: calendari non pubblicati. Dati precedenti (12/12): BASKET – LBA: tutte le 15 giornate del girone di ritorno (16ª-30ª) dal PDF ufficiale del calendario; data = domenica del turno (24ª fissata sabato 27/3), orari/anticipi non ancora pubblicati e canali TV per singola gara non noti (Sky trasmette due partite per turno). Final Eight Coppa Italia 17-21/2 a Torino: partecipanti decise dopo la 15ª giornata del 10/1. Playoff e finali scudetto LBA: date NON pubblicate (dipendono dal cammino europeo). Eurolega: tutte le gare di Olimpia Milano e Virtus Bologna dalla 22ª alla 38ª con orari del calendario ufficiale di luglio (possibili variazioni); play-in 20 e 23/4, playoff 27/4-12/5, Final Four ad Abu Dhabi 28-30/5 (fonti concordi sulle date ufficiali, una guida non ufficiale indicava 21-23/5). Canali TV Eurolega non indicati (Sky trasmette parte delle gare). NBA: All-Star Weekend Phoenix 19-21/2, fine regular season 11/4, play-in dal 13/4, playoff dal 17/4; date delle NBA Finals 2027 NON ancora annunciate (solo \"giugno\"). Nazionale: Italia-Bosnia 26/2 e Turchia-Italia 1/3 (sede e orari da annunciare), Italia in lotta con la Lituania per il 3° posto del girone J; Mondiali FIBA in Qatar 27/8-12/9, qualificazione azzurra non ancora certa. Aggiunto EuroBasket femminile 16-27/6 (Italia ancora in qualificazione). VOLLEY: SuperLega giornate 15ª-22ª (fine regular season 28/2) e A1 femminile 19ª-26ª (fine 14/3), coerenti con il sito della Lega per le giornate già giocate; nomi squadre: 'Monza' = Vero Volley Monza, 'Milano' = Allianz Milano, 'Piacenza' = Gas Sales Bluenergy, Orari non pubblicati. Champions League: tutte le gare delle italiane nella fase a gironi da gennaio (maschile fino al 17/2, femminile fino al 3/2); date di playoff, quarti e Final Four/Super Finals 2027 NON disponibili. Playoff scudetto SuperLega e A1F: date non pubblicate. Mondiali volley 2027: femminili USA/Canada 20/8-5/9 (Italia girone A con Belgio, Colombia, Porto Rico), maschili Polonia 9-26/9 (Italia girone B con Canada, Rep. Ceca, Estonia); calendario partite non ancora pubblicato. Nessun Europeo di volley nel 2027. RUGBY: Sei Nazioni 2027 completo con orari convertiti in ora italiana; Sei Nazioni femminile con le 5 gare dell'Italia (sedi italiane non ancora annunciate) e l'ultima partita; canali TV del Sei Nazioni 2027 non confermati (nel 2026 in diretta su Sky). Mondiale 2027 in Australia: gare dell'Italia (girone B: Sudafrica 3/10, Romania 11/10, Georgia 17/10) senza orari; orari di ottavi, quarti, semifinali e finale convertiti da ora australiana (finale 13/11 ore 10:00 italiane). Champions Cup: solo finale 22/5 a Lione (nessuna italiana in gara; date dei turni a eliminazione non disponibili); Challenge Cup (con Benetton e Zebre) non inserita per mancanza di date verificate. URC: tutte le gare di Benetton e Zebre dalla 10ª alla 18ª giornata (orari non ancora noti), quarti 29/5, semifinali 5/6, finale 19/6; diritti TV Sky fino al 2029. ALTRI SPORT: Mondiali di pallamano maschili in Germania (Italia nel girone B a Stoccarda, orari locali = italiani), Mondiali femminili in Ungheria dal 30/11 (Italia non qualificata); Europei di hockey su prato a Londra 28/7-8/8 con Italia maschile e femminile (orari delle gare azzurre indicati senza fuso orario: inseriti in descrizione, time null); Mondiali di pallanuoto a Budapest 26/6-9/7 (possibile sovrapposizione con il file degli sport acquatici). Mondiali di hockey su ghiaccio 2027 esclusi: Italia non partecipante. Stagioni 2027-28 (LBA, Eurolega, SuperLega, A1F, URC, Champions Cup) e test match di rugby di luglio/novembre 2027: calendari non pubblicati.",
+  "notes": "Aggiornamento del 26/12/2026 (giro del sabato). Novità: LBA 16ª-18ª giornata con date e orari ufficiali (schede legabasket.it; dalla 19ª orari non ancora fissati, data = domenica del turno); Eurolega: orari di Milano e Virtus ricontrollati sull'API ufficiale EuroLeague (corrette 9 gare in trasferta il cui orario era stato indicato in ora locale); EuroCup: aggiunta l'ultima giornata di regular season (12-13/1) delle sei italiane e le date dei playoff (ottavi dal 2/2, quarti dal 9/3, semifinali dal 31/3, finale 21, 27 e 30/4); SuperLega 15ª-18ª con orari e TV ufficiali Lega Volley (19ª-22ª: data del turno, orari da definire); A1 femminile 19ª-26ª ricostruita dai match center ufficiali (corretti diversi abbinamenti casa/trasferta presi da Wikipedia; orari ufficiali fino alla 22ª, poi da confermare); Champions League volley: orari CEV della 4ª giornata femminile e 3ª maschile (le giornate successive non risultano ancora sul sito CEV, date da Wikipedia); Coppa Italia femminile: Final Four 13-14/2 all'Inalpi Arena di Torino con semifinali Vero Volley Milano-Novara e Conegliano-Scandicci (i quarti di Coppa Italia SuperLega del 29-30/12 sono nel file basket-volley); VNL 2027: settimane e gironi dell'Italia maschile e femminile e date delle Finals (sedi delle Finals non annunciate); qualificazioni EuroBasket femminile: le tre gare di febbraio dell'Italia (gruppo K, 3-0), sedi e orari da annunciare. Nomi squadre volley allineati al file basket-volley ('Vero Volley Milano' per la squadra femminile, 'Allianz Milano' e 'Lube Civitanova' per i maschi). Lacune che restano: orari LBA dalla 19ª, playoff LBA e SuperLega/A1F, tabellone e orari Final Eight di Coppa Italia basket (17-21/2 a Torino) e Final Four SuperLega (6-7/2, sede non annunciata), sede e orario di Italia-Bosnia e Turchia-Italia di basket, date di NBA Finals 2027, canali TV del Sei Nazioni 2027 (Sky aveva i diritti solo per il 2026), calendario partite dei Mondiali di volley 2027, orari delle gare di URC e dei Mondiali di rugby in Australia. Stagioni 2027-28 (LBA, Eurolega, SuperLega, A1F, URC, Champions Cup) e test match di rugby 2027: calendari non pubblicati. Dati precedenti (12/12): BASKET – LBA: tutte le 15 giornate del girone di ritorno (16ª-30ª) dal PDF ufficiale del calendario; data = domenica del turno (24ª fissata sabato 27/3), orari/anticipi non ancora pubblicati e canali TV per singola gara non noti (Sky trasmette due partite per turno). Final Eight Coppa Italia 17-21/2 a Torino: partecipanti decise dopo la 15ª giornata del 10/1. Playoff e finali scudetto LBA: date NON pubblicate (dipendono dal cammino europeo). Eurolega: tutte le gare di Olimpia Milano e Virtus Bologna dalla 22ª alla 38ª con orari del calendario ufficiale di luglio (possibili variazioni); play-in 20 e 23/4, playoff 27/4-12/5, Final Four ad Abu Dhabi 28-30/5 (fonti concordi sulle date ufficiali, una guida non ufficiale indicava 21-23/5). Canali TV Eurolega non indicati (Sky trasmette parte delle gare). NBA: All-Star Weekend Phoenix 19-21/2, fine regular season 11/4, play-in dal 13/4, playoff dal 17/4; date delle NBA Finals 2027 NON ancora annunciate (solo \"giugno\"). Nazionale: Italia-Bosnia 26/2 e Turchia-Italia 1/3 (sede e orari da annunciare), Italia in lotta con la Lituania per il 3° posto del girone J; Mondiali FIBA in Qatar 27/8-12/9, qualificazione azzurra non ancora certa. Aggiunto EuroBasket femminile 16-27/6 (Italia ancora in qualificazione). VOLLEY: SuperLega giornate 15ª-22ª (fine regular season 28/2) e A1 femminile 19ª-26ª (fine 14/3), coerenti con il sito della Lega per le giornate già giocate; nomi squadre: 'Monza' = Vero Volley Monza, 'Milano' = Allianz Milano, 'Piacenza' = Gas Sales Bluenergy, Orari non pubblicati. Champions League: tutte le gare delle italiane nella fase a gironi da gennaio (maschile fino al 17/2, femminile fino al 3/2); date di playoff, quarti e Final Four/Super Finals 2027 NON disponibili. Playoff scudetto SuperLega e A1F: date non pubblicate. Mondiali volley 2027: femminili USA/Canada 20/8-5/9 (Italia girone A con Belgio, Colombia, Porto Rico), maschili Polonia 9-26/9 (Italia girone B con Canada, Rep. Ceca, Estonia); calendario partite non ancora pubblicato. Nessun Europeo di volley nel 2027. RUGBY: Sei Nazioni 2027 completo con orari convertiti in ora italiana; Sei Nazioni femminile con le 5 gare dell'Italia (sedi italiane non ancora annunciate) e l'ultima partita; canali TV del Sei Nazioni 2027 non confermati (nel 2026 in diretta su Sky). Mondiale 2027 in Australia: gare dell'Italia (girone B: Sudafrica 3/10, Romania 11/10, Georgia 17/10) senza orari; orari di ottavi, quarti, semifinali e finale convertiti da ora australiana (finale 13/11 ore 10:00 italiane). Champions Cup: solo finale 22/5 a Lione (nessuna italiana in gara; date dei turni a eliminazione non disponibili); Challenge Cup (con Benetton e Zebre) non inserita per mancanza di date verificate. URC: tutte le gare di Benetton e Zebre dalla 10ª alla 18ª giornata (orari non ancora noti), quarti 29/5, semifinali 5/6, finale 19/6; diritti TV Sky fino al 2029. ALTRI SPORT: Mondiali di pallamano maschili in Germania (Italia nel girone B a Stoccarda, orari locali = italiani), Mondiali femminili in Ungheria dal 30/11 (Italia non qualificata); Europei di hockey su prato a Londra 28/7-8/8 con Italia maschile e femminile (orari delle gare azzurre indicati senza fuso orario: inseriti in descrizione, time null); Mondiali di pallanuoto a Budapest 26/6-9/7 (possibile sovrapposizione con il file degli sport acquatici). Mondiali di hockey su ghiaccio 2027 esclusi: Italia non partecipante. Stagioni 2027-28 (LBA, Eurolega, SuperLega, A1F, URC, Champions Cup) e test match di rugby di luglio/novembre 2027: calendari non pubblicati. Aggiornamento 31/12/2026 (solo Final Four di Coppa Italia SuperLega): definite le semifinali Perugia-Modena (15:30) e Lube-Trento (18:00) del 6/2 e la finale del 7/2 (15:00) al Palazzo dello Sport di Roma, con TV Rai Sport/Rai 2 e VBTV (Lega Volley).",
   "newCompetitions": [
     {
       "id": "coppa-italia-basket",
@@ -3956,24 +3956,76 @@
       "sportId": "volley",
       "competitionId": "coppa-italia-volley",
       "date": "2027-02-06",
-      "time": null,
-      "timeTbd": true,
+      "time": "15:30",
+      "timeTbd": false,
       "dateApprox": false,
-      "title": "Coppa Italia SuperLega: semifinali",
-      "home": null,
-      "away": null,
-      "phase": "Final Four · semifinali",
-      "venue": null,
+      "title": "Perugia – Modena",
+      "home": "Perugia",
+      "away": "Modena",
+      "phase": "Final Four · semifinale",
+      "venue": "Palazzo dello Sport, Roma",
       "athletes": [],
       "italians": true,
       "italyNational": false,
       "tier": null,
-      "tv": [],
-      "description": "Le due semifinali della Final Four di Coppa Italia maschile, dopo i quarti del 30 dicembre. Sede e orari da annunciare.",
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "Prima semifinale della Final Four di Coppa Italia SuperLega al Palazzo dello Sport di Roma: Perugia, che ai quarti ha battuto Monza 3-0, contro Modena, vittoriosa 3-1 a Piacenza.",
       "sources": [
         {
-          "label": "Wikipedia – Coppa Italia 2026-2027 maschile",
-          "url": "https://it.wikipedia.org/wiki/Coppa_Italia_2026-2027_(pallavolo_maschile)"
+          "label": "Lega Volley – Coppa Italia, definite le semifinali della Final Four",
+          "url": "https://www.legavolley.it/2026/del-monte-coppa-italia-verso-la-final-four-definite-le-semifinali/"
+        },
+        {
+          "label": "Lega Volley – Coppa Italia SuperLega, risultati dei quarti e semifinali",
+          "url": "https://www.legavolley.it/2026/gara-unica-qua-30-12-2026-del-monte-coppa-italia-superlega-stagione-2026-risultati-2/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "volley",
+      "competitionId": "coppa-italia-volley",
+      "date": "2027-02-06",
+      "time": "18:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Lube Civitanova – Trento",
+      "home": "Lube Civitanova",
+      "away": "Trento",
+      "phase": "Final Four · semifinale",
+      "venue": "Palazzo dello Sport, Roma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        },
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "Seconda semifinale della Final Four di Coppa Italia SuperLega al Palazzo dello Sport di Roma: la Lube, che ai quarti ha battuto Cisterna 3-0, contro Trento, che ha eliminato 3-1 Verona, detentrice del trofeo.",
+      "sources": [
+        {
+          "label": "Lega Volley – Coppa Italia, definite le semifinali della Final Four",
+          "url": "https://www.legavolley.it/2026/del-monte-coppa-italia-verso-la-final-four-definite-le-semifinali/"
+        },
+        {
+          "label": "Lega Volley – Coppa Italia SuperLega, risultati dei quarti e semifinali",
+          "url": "https://www.legavolley.it/2026/gara-unica-qua-30-12-2026-del-monte-coppa-italia-superlega-stagione-2026-risultati-2/"
         }
       ],
       "result": null
@@ -4367,24 +4419,37 @@
       "sportId": "volley",
       "competitionId": "coppa-italia-volley",
       "date": "2027-02-07",
-      "time": null,
-      "timeTbd": true,
+      "time": "15:00",
+      "timeTbd": false,
       "dateApprox": false,
       "title": "Coppa Italia SuperLega: finale",
       "home": null,
       "away": null,
       "phase": "Final Four · finale",
-      "venue": null,
+      "venue": "Palazzo dello Sport, Roma",
       "athletes": [],
       "italians": true,
       "italyNational": false,
       "tier": 2,
-      "tv": [],
-      "description": "Finale della Coppa Italia di SuperLega. Sede e orario da annunciare.",
+      "tv": [
+        {
+          "name": "Rai 2",
+          "free": true
+        },
+        {
+          "name": "VBTV",
+          "free": false
+        }
+      ],
+      "description": "Finale della Coppa Italia di SuperLega al Palazzo dello Sport di Roma tra le vincenti delle semifinali Perugia–Modena e Lube Civitanova–Trento. Diretta in chiaro su Rai 2.",
       "sources": [
         {
-          "label": "Wikipedia – Coppa Italia 2026-2027 maschile",
-          "url": "https://it.wikipedia.org/wiki/Coppa_Italia_2026-2027_(pallavolo_maschile)"
+          "label": "Lega Volley – Coppa Italia, definite le semifinali della Final Four",
+          "url": "https://www.legavolley.it/2026/del-monte-coppa-italia-verso-la-final-four-definite-le-semifinali/"
+        },
+        {
+          "label": "Lega Volley – Coppa Italia SuperLega, risultati dei quarti e semifinali",
+          "url": "https://www.legavolley.it/2026/gara-unica-qua-30-12-2026-del-monte-coppa-italia-superlega-stagione-2026-risultati-2/"
         }
       ],
       "result": null
