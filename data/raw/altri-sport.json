@@ -1184,10 +1184,18 @@
         {
           "label": "Bio Correndo – gli iscritti alla BOclassic 2026",
           "url": "https://www.biocorrendo.it/2026/12/gli-iscritti-alla-boclassic-del-31.html"
+        },
+        {
+          "label": "ANSA – Battocletti cala il poker alla BOclassic",
+          "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/31/atletica-battocletti-cala-il-poker-e-vince-la-sua-quarta-boclassic_2fdf3c3a-80eb-4272-90fe-2efd44da062a.html"
+        },
+        {
+          "label": "The Running Club – BOclassic 2026, risultati",
+          "url": "https://www.therunningclub.it/2026/12/31/boclassic-2026-battocletti-crippa-guerra-risultati/"
         }
       ],
-      "result": null,
-      "hot": "Battocletti a caccia del 4° successo di fila"
+      "result": "Donne: 1ª Battocletti, 4ª Majori · Uomini: 1° Degefa, 2° Guerra, 5° Crippa",
+      "recap": "Nadia Battocletti entra nella storia della BOclassic: è la prima donna a vincerla quattro volte di fila, chiudendo i 5 km in 15'39\" dopo aver ripreso in volata l'etiope Adanu Nenko, seconda a un secondo, davanti a Dahdi Dube (+5\"); quarta Micol Majori. Nei 10 km vince l'etiope Keranso Degefa in 28'55\" in uno sprint a tre: secondo un ottimo Francesco Guerra, terzo il keniano Amos Serem, tutti racchiusi in un secondo. Yeman Crippa, nel gruppo di testa, cade sul pavé bagnato, rimonta e chiude quinto."
     },
     {
       "sportId": "tennis",
@@ -1383,17 +1391,23 @@
       "venue": "Queensland Tennis Centre, Brisbane",
       "athletes": [
         "Jasmine Paolini",
-        "Matteo Arnaldi"
+        "Matteo Arnaldi",
+        "Sara Errani",
+        "Andrea Vavassori"
       ],
       "italians": true,
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Torneo combinato di apertura stagione verso gli Australian Open: nel femminile Rybakina, Andreeva, Sabalenka e Swiatek, nel maschile Zverev, Medvedev e Fritz. Al via Paolini e Arnaldi.",
+      "description": "Torneo combinato di apertura stagione verso gli Australian Open: nel femminile Rybakina, Andreeva, Sabalenka e Swiatek, nel maschile Zverev, Medvedev e Fritz. Al via Paolini e Arnaldi (testa di serie n. 8 nel singolare maschile); in doppio Andrea Vavassori con Marcelo Arévalo (n. 1) ed Errani/Paolini (n. 3). Tabellone e ordine di gioco non ancora pubblicati.",
       "sources": [
         {
           "label": "Tennis Tour Talk – campo partecipanti Brisbane 2027",
           "url": "https://tennistourtalk.com/139782/brisbane-international-2027-full-field-announced"
+        },
+        {
+          "label": "Wikipedia – 2027 Brisbane International (teste di serie)",
+          "url": "https://en.wikipedia.org/wiki/2027_Brisbane_International"
         }
       ],
       "result": null,
@@ -1444,7 +1458,7 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Nona prova di Coppa del Mondo nella sabbia della 'Kuil' di Zonhoven, ultima gara del periodo natalizio. Sara Casasola, sesta a Besançon, guida la classifica con 265 punti, 53 più di Lucinda Brand, a quattro prove dalla fine. Élite donne alle 13:40, élite uomini alle 15:10 (ora italiana); su Rai Sport solo in differita, alle 21:00 la gara femminile e alle 22:20 quella maschile.",
+      "description": "Nona prova di Coppa del Mondo nella sabbia della 'Kuil' di Zonhoven, ultima gara del periodo natalizio. Sara Casasola, sesta a Besançon, guida la classifica con 265 punti, 53 più di Lucinda Brand, a quattro prove dalla fine. Élite donne alle 13:40, élite uomini alle 15:10 (ora italiana); su Rai Sport uno spazio di 30 minuti alle 14:10 dedicato alla gara femminile e le differite integrali alle 21:00 (donne) e alle 22:20 (uomini).",
       "sources": [
         {
           "label": "UCI – calendario Coppa del Mondo ciclocross 2026-27",

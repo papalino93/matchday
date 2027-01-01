@@ -790,7 +790,7 @@
       "sportId": "freccette",
       "competitionId": "mondiali-freccette",
       "date": "2027-01-02",
-      "time": "20:00",
+      "time": "20:30",
       "timeTbd": false,
       "dateApprox": false,
       "title": "Mondiali PDC · Semifinali",
@@ -808,7 +808,7 @@
           "free": false
         }
       ],
-      "description": "Le due semifinali al meglio degli 11 set nella sessione serale (20:00 italiane).",
+      "description": "Le due semifinali al meglio degli 11 set nella sessione serale, dalle 20:30 italiane (19:30 a Londra). In campo i vincitori dei quarti del 1° gennaio (Soutar–Joyce, Anderson–Ross Smith, Humphries–Gilding e Littler–Cross): abbinamenti e ordine di gioco si definiscono dopo i quarti.",
       "sources": [
         {
           "label": "Wikipedia – 2027 PDC World Darts Championship",
@@ -817,6 +817,10 @@
         {
           "label": "Flashscore – Mondiali PDC 2027, programma",
           "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-2027-schedule-results-and-where-to-watch/hr1VmLzo/"
+        },
+        {
+          "label": "Sky Sports – programma e orari del Mondiale",
+          "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
         }
       ],
       "result": null
@@ -825,7 +829,7 @@
       "sportId": "freccette",
       "competitionId": "mondiali-freccette",
       "date": "2027-01-03",
-      "time": "20:00",
+      "time": "21:00",
       "timeTbd": false,
       "dateApprox": false,
       "title": "Mondiali PDC · Finale",
@@ -843,7 +847,7 @@
           "free": false
         }
       ],
-      "description": "Finale al meglio dei 13 set, per la prima volta nella Great Hall: in palio il titolo mondiale e un milione di sterline. Luke Littler cerca il terzo titolo consecutivo.",
+      "description": "Finale al meglio dei 13 set, dalle 21:00 italiane (20:00 a Londra), per la prima volta nella Great Hall: in palio il titolo mondiale e un milione di sterline. Luke Littler cerca il terzo titolo consecutivo.",
       "sources": [
         {
           "label": "Wikipedia – 2027 PDC World Darts Championship",
@@ -852,6 +856,10 @@
         {
           "label": "Flashscore – Mondiali PDC 2027, programma",
           "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-2027-schedule-results-and-where-to-watch/hr1VmLzo/"
+        },
+        {
+          "label": "Sky Sports – programma e orari del Mondiale",
+          "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
         }
       ],
       "result": null

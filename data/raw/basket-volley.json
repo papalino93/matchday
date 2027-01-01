@@ -4346,7 +4346,7 @@
           "free": false
         }
       ],
-      "description": "2ª giornata di ritorno (13ª) di SuperLega: Perugia ospita Allianz Milano.",
+      "description": "2ª giornata di ritorno (13ª) di SuperLega al sabato sera: Perugia, campione del mondo per club e prima in classifica, ospita Allianz Milano con una serie aperta di 41 vittorie consecutive in tutte le competizioni, l'ultima il 3-0 a Monza nei quarti di Coppa Italia.",
       "sources": [
         {
           "label": "Lega Pallavolo Serie A – calendario SuperLega",
@@ -4359,6 +4359,10 @@
         {
           "label": "Corriere dello Sport – Perugia alla 40ª vittoria consecutiva",
           "url": "https://www.corrieredellosport.it/news/volley/superlega/2026/12/26-153530062/perugia_sbanca_cisterna_piacenza_batte_trento_ed_terza"
+        },
+        {
+          "label": "Perugia24 – il programma della 13ª giornata",
+          "url": "https://www.perugia24.net/news/gare-prossimo-turno-superlega-volley-maschile-sabato-2-gennaio-20-30-sir-perugia-milano-79802"
         }
       ],
       "result": null,

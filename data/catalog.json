@@ -3849,6 +3849,20 @@
    "italian": true
   },
   {
+   "id": "sara-errani",
+   "kind": "athlete",
+   "name": "Sara Errani",
+   "sportId": "tennis",
+   "italian": true
+  },
+  {
+   "id": "andrea-vavassori",
+   "kind": "athlete",
+   "name": "Andrea Vavassori",
+   "sportId": "tennis",
+   "italian": true
+  },
+  {
    "id": "matteo-berrettini",
    "kind": "athlete",
    "name": "Matteo Berrettini",

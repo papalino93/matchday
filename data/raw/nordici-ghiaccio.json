@@ -1788,9 +1788,18 @@
         {
           "label": "FIS – lista di partenza della qualificazione femminile di Garmisch",
           "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=7831"
+        },
+        {
+          "label": "Berkutschi – Strøm vince a Garmisch, Prevc in testa alla Tournée",
+          "url": "https://berkutschi.com/de/front/news/12594-stroem-gewinnt-regenkrimi-in-garmisch-partenkirchen-prevc-uebernimmt-tournee-fuehrung-scharfenberg-sensationell-dritte"
+        },
+        {
+          "label": "Fondoitalia – Strøm vince a Garmisch, azzurre fuori in qualificazione",
+          "url": "https://www.fondoitalia.it/2026/12/31/salto-con-gli-sci-tournee-dei-quattro-trampolini-anna-odine-strom-vince-lindividual-large-hill-hs142-di-garmisch-partenkirchen-azzurre-fuori-in-qualificazione/"
         }
       ],
-      "result": null
+      "result": "1ª Strøm · azzurre fuori in qualificazione",
+      "recap": "Anna Odine Strøm vince sotto pioggia e vento la seconda tappa della Tournée femminile con 268,7 punti (135 e 128 metri), rimontando Nika Prevc, prima dopo la prima serie e seconda a 3,5 punti: la slovena passa comunque in testa alla classifica della Tournée, con 12,9 punti su Nozomi Maruyama. Terza, al primo podio in Coppa del Mondo, la tedesca Anna-Fay Scharfenberg. Nessuna azzurra in gara: Jessica Malsiner (32ª), Martina Ambrosi (37ª) e Martina Zanitzer (39ª) sono state eliminate in qualificazione."
     },
     {
       "sportId": "sci-fondo",
@@ -1922,8 +1931,8 @@
     {
       "sportId": "biathlon",
       "competitionId": "cdm-biathlon",
-      "date": "2027-01-02",
-      "time": "11:25",
+      "date": "2027-01-03",
+      "time": "11:35",
       "title": "Sprint maschile 10 km",
       "home": null,
       "away": null,
@@ -1953,7 +1962,7 @@
           "free": false
         }
       ],
-      "description": "Prima gara del 2027: la nuova tappa di Capodanno a Pokljuka apre il girone di ritorno della Coppa del Mondo con la sprint maschile. Convocati azzurri: Tommaso Giacomel, Nicola Romanin, Elia Zeni, Didier Bionaz, Christoph Pircher e Patrick Braunhofer.",
+      "description": "La nuova tappa di Capodanno a Pokljuka apre il girone di ritorno della Coppa del Mondo: la sprint maschile, prevista sabato, è stata spostata a domenica per la forte nevicata annunciata, con le staffette anticipate al 2 gennaio. Convocati azzurri: Tommaso Giacomel, Nicola Romanin, Elia Zeni, Didier Bionaz, Christoph Pircher e Patrick Braunhofer.",
       "sources": [
         {
           "label": "leinetal24 – Biathlon Weltcup Pokljuka",
@@ -1966,6 +1975,10 @@
         {
           "label": "OA Sport – i convocati dell'Italia per Pokljuka",
           "url": "https://www.oasport.it/2026/12/biathlon-torna-la-coppa-del-mondo-i-convocati-dellitalia-per-pokljuka-vittozzi-guida-gli-azzurri/"
+        },
+        {
+          "label": "NeveItalia – Pokljuka, staffette al sabato e sprint alla domenica",
+          "url": "https://www.neveitalia.it/sport/biathlon/news/tanta-neve-in-arrivo-a-pokljuka-cambia-il-programma-di-avvio-2027-staffette-sabato-le-sprint-posticipate-di-24-ore"
         }
       ],
       "result": null
@@ -1973,8 +1986,8 @@
     {
       "sportId": "biathlon",
       "competitionId": "cdm-biathlon",
-      "date": "2027-01-02",
-      "time": "14:10",
+      "date": "2027-01-03",
+      "time": "14:15",
       "title": "Sprint femminile 7,5 km",
       "home": null,
       "away": null,
@@ -2004,7 +2017,7 @@
           "free": false
         }
       ],
-      "description": "Sprint femminile della tappa slovena di inizio anno, inserita nel calendario 2026/27 come nuovo appuntamento di Capodanno. Convocate azzurre: Lisa Vittozzi, Hannah Auchentaller, Samuela Comola, Martina Trabucchi, Fabiana Carpella e Linda Zingerle.",
+      "description": "Sprint femminile della tappa slovena di inizio anno, spostata da sabato a domenica per la forte nevicata prevista (staffette anticipate al 2 gennaio). Convocate azzurre: Lisa Vittozzi, Hannah Auchentaller, Samuela Comola, Martina Trabucchi, Fabiana Carpella e Linda Zingerle.",
       "sources": [
         {
           "label": "leinetal24 – Biathlon Weltcup Pokljuka",
@@ -2017,6 +2030,10 @@
         {
           "label": "OA Sport – i convocati dell'Italia per Pokljuka",
           "url": "https://www.oasport.it/2026/12/biathlon-torna-la-coppa-del-mondo-i-convocati-dellitalia-per-pokljuka-vittozzi-guida-gli-azzurri/"
+        },
+        {
+          "label": "NeveItalia – Pokljuka, staffette al sabato e sprint alla domenica",
+          "url": "https://www.neveitalia.it/sport/biathlon/news/tanta-neve-in-arrivo-a-pokljuka-cambia-il-programma-di-avvio-2027-staffette-sabato-le-sprint-posticipate-di-24-ore"
         }
       ],
       "result": null
@@ -2073,7 +2090,7 @@
       "italyNational": false,
       "tier": 2,
       "tv": [],
-      "description": "Terza tappa della Tournée femminile sul Bergisel; qualificazione alle 13:30.",
+      "description": "Terza tappa della Tournée femminile sul Bergisel; qualificazione alle 13:30, gara alle 15:30. Dopo Garmisch guida Nika Prevc con 12,9 punti su Nozomi Maruyama e 13,3 su Frida Westman; a Garmisch le tre azzurre (Malsiner, Ambrosi, Zanitzer) erano uscite in qualificazione.",
       "sources": [
         {
           "label": "Vierschanzentournee – Innsbruck",
@@ -2082,6 +2099,10 @@
         {
           "label": "FIS – calendario salto 2026/27",
           "url": "https://www.fis-ski.com/DB/ski-jumping/calendar-results.html?sectorcode=JP&seasoncode=2027&categorycode=WC"
+        },
+        {
+          "label": "Berkutschi – classifica Tournée femminile dopo Garmisch",
+          "url": "https://berkutschi.com/de/front/news/12594-stroem-gewinnt-regenkrimi-in-garmisch-partenkirchen-prevc-uebernimmt-tournee-fuehrung-scharfenberg-sensationell-dritte"
         }
       ],
       "result": null
@@ -2089,8 +2110,8 @@
     {
       "sportId": "biathlon",
       "competitionId": "cdm-biathlon",
-      "date": "2027-01-03",
-      "time": "11:35",
+      "date": "2027-01-02",
+      "time": "11:25",
       "title": "Staffetta maschile 4x7,5 km",
       "home": null,
       "away": null,
@@ -2118,7 +2139,7 @@
           "free": false
         }
       ],
-      "description": "Staffetta maschile sulle piste di Pokljuka, prima prova a squadre del 2027.",
+      "description": "Staffetta maschile sulle piste di Pokljuka, prima gara del 2027: anticipata da domenica a sabato per la forte nevicata prevista, con le sprint spostate al 3 gennaio.",
       "sources": [
         {
           "label": "leinetal24 – Biathlon Weltcup Pokljuka",
@@ -2127,6 +2148,10 @@
         {
           "label": "IBU – calendario Coppa del Mondo",
           "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "NeveItalia – Pokljuka, staffette al sabato e sprint alla domenica",
+          "url": "https://www.neveitalia.it/sport/biathlon/news/tanta-neve-in-arrivo-a-pokljuka-cambia-il-programma-di-avvio-2027-staffette-sabato-le-sprint-posticipate-di-24-ore"
         }
       ],
       "result": null
@@ -2146,7 +2171,7 @@
       "italyNational": false,
       "tier": 2,
       "tv": [],
-      "description": "Inseguimento in tecnica libera che chiude il trittico francese del Tour: partenza alle 13:20, su Rai Sport in differita alle 14:10 (dopo la seconda manche dello slalom di Kranjska Gora).",
+      "description": "Inseguimento in tecnica libera che chiude il trittico francese del Tour: partenza alle 13:20, su Rai Sport in differita alle 14:40 (dopo la seconda manche dello slalom di Kranjska Gora e uno spazio sul ciclocross di Zonhoven).",
       "sources": [
         {
           "label": "FIS – Tour de Ski, Les Rousses",
@@ -2166,8 +2191,8 @@
     {
       "sportId": "biathlon",
       "competitionId": "cdm-biathlon",
-      "date": "2027-01-03",
-      "time": "14:15",
+      "date": "2027-01-02",
+      "time": "14:10",
       "title": "Staffetta femminile 4x6 km",
       "home": null,
       "away": null,
@@ -2195,7 +2220,7 @@
           "free": false
         }
       ],
-      "description": "Staffetta femminile che chiude il weekend di Pokljuka.",
+      "description": "Staffetta femminile a Pokljuka, anticipata da domenica a sabato per la forte nevicata prevista (le sprint si corrono il 3 gennaio).",
       "sources": [
         {
           "label": "leinetal24 – Biathlon Weltcup Pokljuka",
@@ -2204,6 +2229,10 @@
         {
           "label": "IBU – calendario Coppa del Mondo",
           "url": "https://www.biathlonworld.com/calendar"
+        },
+        {
+          "label": "NeveItalia – Pokljuka, staffette al sabato e sprint alla domenica",
+          "url": "https://www.neveitalia.it/sport/biathlon/news/tanta-neve-in-arrivo-a-pokljuka-cambia-il-programma-di-avvio-2027-staffette-sabato-le-sprint-posticipate-di-24-ore"
         }
       ],
       "result": null
@@ -2269,7 +2298,7 @@
           "free": true
         }
       ],
-      "description": "Terza tappa della Tournée maschile sul trampolino del Bergisel, alle 16:30 in diretta su Rai Sport (streaming su RaiPlay).",
+      "description": "Terza tappa della Tournée maschile sul trampolino del Bergisel, alle 16:30 in diretta su Rai Sport (streaming su RaiPlay); qualificazione sabato 2 gennaio alle 17:45. Finora nessun azzurro al via nella Tournée maschile (assenti a Oberstdorf e Garmisch); la lista di partenza di Innsbruck non è ancora pubblicata.",
       "sources": [
         {
           "label": "Vierschanzentournee – Innsbruck",
