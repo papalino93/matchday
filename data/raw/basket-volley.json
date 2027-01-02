@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-12T21:00:00+01:00",
-  "notes": "Dati presi soprattutto dai calendari ufficiali: API LBA, API EuroLeague/EuroCup, legavolley.it, legavolleyfemminile.it, CEV. Le 4 gare LBA del 12/12 e Chieri-Scandicci (A1F, 12/12 20:45) erano in corso alla generazione: result null. Il budget di ricerca web si è esaurito durante il lavoro, per cui alcune verifiche (canali TV di Champions volley e Mondiale per club) non sono state completate. Lacune: (1) NBA Natale: orari convertiti da ET (+6h); canali italiani non pubblicati per partita (in stagione l'NBA è su Sky Sport/NOW), tv vuota. Altre partite NBA con italiani (Fontecchio, Miami Heat) non incluse perché poco rilevanti. (2) Champions League volley: tv vuota; la pagina broadcaster CEV indica per l'Italia sia DAZN sia Sky senza dettaglio per partita. Fase a gironi femminile: nel periodo solo la 3ª giornata (16-17/12); maschile: 2ª giornata (5-7/1). CEV Cup/Challenge Cup (Piacenza, Modena) escluse. (3) Mondiale per club maschile (Polonia, 15-20/12): Corriere dello Sport indicava 10-15/12, ma Lega Volley e Tuttosport (più recenti) danno 15-20/12, e si sono usate queste date; tv non verificata; semifinale di Perugia senza orario (15:00 o 18:30). Il Mondiale per club femminile 2026 non è stato trovato/verificato; Cuneo-Conegliano di A1 (1ª ritorno) è rinviata al 20/01/2027. (4) Coppa Italia SuperLega 2026/27: calendario non ancora definito dalla Lega. (5) Superlega/A1: per gli italiani nelle squadre la Lega elenca anche streaming esteri, omessi; inclusi solo DAZN, VBTV, Rai. (6) Nessuna partita delle Nazionali di basket o volley nel periodo. (7) EuroCup: incluse tutte le gare delle 6 italiane; TV Sky/NOW come da accordo di esclusiva (le italiane sono in diretta su Sky e NOW), senza canale specifico per partita. Aggiornamento 26/12/2026: risultati e resoconti delle partite NBA di Natale (fonte ESPN; Golden State-Denver delle 04:30 era ancora in corso al momento dell'aggiornamento, risultato da inserire); aggiunti i quarti di Coppa Italia SuperLega (29-30/12) con orari e TV ufficiali della Lega; verificati orari e sedi di LBA (13ª giornata), SuperLega e A1 femminile del 26-27/12 ed EuroCup del 29/12. Aggiornamento 27/12/2026: risultati e resoconti di Golden State-Denver (NBA), A1 femminile, SuperLega e LBA del 26/12 (fonti: ESPN, Lega Volley Femminile, Corriere dello Sport/Tuttosport, LBA/Reggio a Canestro); confermati orari e TV di LBA, SuperLega e A1 femminile del 27/12, EuroCup ed Eurolega del 29-30/12 (API EuroLeague) e quarti di Coppa Italia SuperLega del 29-30/12. Aggiornamento 28/12/2026: risultati e resoconti di LBA (13ª giornata, domenica 27/12: fonti LBA), A1 femminile e SuperLega del 27/12 (Corriere dello Sport, Lega Volley Femminile); Reggio Emilia-BC Roma (14ª LBA) anticipata a sabato 2/1 ore 20:00 (LBA); confermati orari di EuroCup ed Eurolega del 29-30/12 (API EuroLeague) e orari/TV dei quarti di Coppa Italia SuperLega (Volley News, Corriere dello Sport); canali Sky specifici per EuroCup/Eurolega del 29-30/12 non ancora pubblicati, resta 'Sky Sport'. Aggiornamento 29/12/2026: verificato che tutte le gare del 26-27/12 hanno risultato e resoconto (nessuna gara di basket/volley nel file il 28/12); canali Sky specifici per EuroCup ed Eurolega del 29-30/12 dal palinsesto pubblicato da Sportando (Rostock-Tortona indicata solo come canale 252); confermati orari/sedi di EuroCup ed Eurolega (API EuroLeague), quarti di Coppa Italia SuperLega (Lega Volley), LBA 14ª giornata (LBA) e SuperLega del 2-3/1; 'hot' di Perugia (40 vittorie di fila, Corriere dello Sport) confermato; aggiunto 'hot' su Milano (8 vittorie consecutive in Eurolega, record del club, fonte Olimpia Milano). Aggiornamento 30/12/2026: risultati e resoconti di EuroCup del 29/12 (Buducnost-Trento, Venezia-Tenerife, Rostock-Tortona, Maxima Roma-Siauliai: API e tabellini ufficiali EuroLeague) e del quarto di Coppa Italia SuperLega Piacenza-Modena 1-3 (Volley News, Gas Sales Piacenza): Modena è la prima semifinalista della Final Four di Roma, abbinamento della semifinale non verificato; confermati orari/sedi/TV di EuroCup ed Eurolega del 30/12 (API EuroLeague), quarti di Coppa Italia del 30/12 (Lega Volley, Tuttosport), LBA 14ª giornata (LBA) e SuperLega del 2-3/1 (Perugia24, 365Scores); 'hot' di Perugia e Milano ancora validi (Milano 8 vittorie consecutive in Eurolega, API EuroLeague). Nessuna gara di A1 femminile il 2-3/1. Aggiornamento 31/12/2026: risultati e resoconti di EuroCup del 30/12 (Bosna-BC Roma 79-80, Napoli-Neptunas 82-73: API e tabellini ufficiali EuroLeague), Eurolega Virtus-Milano 84-100 (tabellino EuroLeague, Olimpia Milano: nona vittoria di fila) e quarti di Coppa Italia SuperLega del 30/12 (Perugia-Monza 3-0, Lube-Cisterna 3-0, Trento-Verona 3-1: Lega Volley); semifinali della Final Four di Roma Perugia-Modena e Lube-Trento (6/2). Tolti gli 'hot' delle gare concluse; aggiunti 'hot' su Perugia-Milano (2/1, 42ª vittoria di fila: 40ª il 26/12 per Corriere dello Sport, poi la vittoria del 30/12) e Milano-Hapoel (7/1, 10ª di fila in Eurolega). Confermati orari/TV di LBA 14ª giornata (schede legabasket.it) e orari di SuperLega del 2-3/1 (Lega Volley); nessuna gara di A1 femminile né NBA nel file il 31/12-3/1.",
+  "notes": "Dati presi soprattutto dai calendari ufficiali: API LBA, API EuroLeague/EuroCup, legavolley.it, legavolleyfemminile.it, CEV. Le 4 gare LBA del 12/12 e Chieri-Scandicci (A1F, 12/12 20:45) erano in corso alla generazione: result null. Il budget di ricerca web si è esaurito durante il lavoro, per cui alcune verifiche (canali TV di Champions volley e Mondiale per club) non sono state completate. Lacune: (1) NBA Natale: orari convertiti da ET (+6h); canali italiani non pubblicati per partita (in stagione l'NBA è su Sky Sport/NOW), tv vuota. Altre partite NBA con italiani (Fontecchio, Miami Heat) non incluse perché poco rilevanti. (2) Champions League volley: tv vuota; la pagina broadcaster CEV indica per l'Italia sia DAZN sia Sky senza dettaglio per partita. Fase a gironi femminile: nel periodo solo la 3ª giornata (16-17/12); maschile: 2ª giornata (5-7/1). CEV Cup/Challenge Cup (Piacenza, Modena) escluse. (3) Mondiale per club maschile (Polonia, 15-20/12): Corriere dello Sport indicava 10-15/12, ma Lega Volley e Tuttosport (più recenti) danno 15-20/12, e si sono usate queste date; tv non verificata; semifinale di Perugia senza orario (15:00 o 18:30). Il Mondiale per club femminile 2026 non è stato trovato/verificato; Cuneo-Conegliano di A1 (1ª ritorno) è rinviata al 20/01/2027. (4) Coppa Italia SuperLega 2026/27: calendario non ancora definito dalla Lega. (5) Superlega/A1: per gli italiani nelle squadre la Lega elenca anche streaming esteri, omessi; inclusi solo DAZN, VBTV, Rai. (6) Nessuna partita delle Nazionali di basket o volley nel periodo. (7) EuroCup: incluse tutte le gare delle 6 italiane; TV Sky/NOW come da accordo di esclusiva (le italiane sono in diretta su Sky e NOW), senza canale specifico per partita. Aggiornamento 26/12/2026: risultati e resoconti delle partite NBA di Natale (fonte ESPN; Golden State-Denver delle 04:30 era ancora in corso al momento dell'aggiornamento, risultato da inserire); aggiunti i quarti di Coppa Italia SuperLega (29-30/12) con orari e TV ufficiali della Lega; verificati orari e sedi di LBA (13ª giornata), SuperLega e A1 femminile del 26-27/12 ed EuroCup del 29/12. Aggiornamento 27/12/2026: risultati e resoconti di Golden State-Denver (NBA), A1 femminile, SuperLega e LBA del 26/12 (fonti: ESPN, Lega Volley Femminile, Corriere dello Sport/Tuttosport, LBA/Reggio a Canestro); confermati orari e TV di LBA, SuperLega e A1 femminile del 27/12, EuroCup ed Eurolega del 29-30/12 (API EuroLeague) e quarti di Coppa Italia SuperLega del 29-30/12. Aggiornamento 28/12/2026: risultati e resoconti di LBA (13ª giornata, domenica 27/12: fonti LBA), A1 femminile e SuperLega del 27/12 (Corriere dello Sport, Lega Volley Femminile); Reggio Emilia-BC Roma (14ª LBA) anticipata a sabato 2/1 ore 20:00 (LBA); confermati orari di EuroCup ed Eurolega del 29-30/12 (API EuroLeague) e orari/TV dei quarti di Coppa Italia SuperLega (Volley News, Corriere dello Sport); canali Sky specifici per EuroCup/Eurolega del 29-30/12 non ancora pubblicati, resta 'Sky Sport'. Aggiornamento 29/12/2026: verificato che tutte le gare del 26-27/12 hanno risultato e resoconto (nessuna gara di basket/volley nel file il 28/12); canali Sky specifici per EuroCup ed Eurolega del 29-30/12 dal palinsesto pubblicato da Sportando (Rostock-Tortona indicata solo come canale 252); confermati orari/sedi di EuroCup ed Eurolega (API EuroLeague), quarti di Coppa Italia SuperLega (Lega Volley), LBA 14ª giornata (LBA) e SuperLega del 2-3/1; 'hot' di Perugia (40 vittorie di fila, Corriere dello Sport) confermato; aggiunto 'hot' su Milano (8 vittorie consecutive in Eurolega, record del club, fonte Olimpia Milano). Aggiornamento 30/12/2026: risultati e resoconti di EuroCup del 29/12 (Buducnost-Trento, Venezia-Tenerife, Rostock-Tortona, Maxima Roma-Siauliai: API e tabellini ufficiali EuroLeague) e del quarto di Coppa Italia SuperLega Piacenza-Modena 1-3 (Volley News, Gas Sales Piacenza): Modena è la prima semifinalista della Final Four di Roma, abbinamento della semifinale non verificato; confermati orari/sedi/TV di EuroCup ed Eurolega del 30/12 (API EuroLeague), quarti di Coppa Italia del 30/12 (Lega Volley, Tuttosport), LBA 14ª giornata (LBA) e SuperLega del 2-3/1 (Perugia24, 365Scores); 'hot' di Perugia e Milano ancora validi (Milano 8 vittorie consecutive in Eurolega, API EuroLeague). Nessuna gara di A1 femminile il 2-3/1. Aggiornamento 31/12/2026: risultati e resoconti di EuroCup del 30/12 (Bosna-BC Roma 79-80, Napoli-Neptunas 82-73: API e tabellini ufficiali EuroLeague), Eurolega Virtus-Milano 84-100 (tabellino EuroLeague, Olimpia Milano: nona vittoria di fila) e quarti di Coppa Italia SuperLega del 30/12 (Perugia-Monza 3-0, Lube-Cisterna 3-0, Trento-Verona 3-1: Lega Volley); semifinali della Final Four di Roma Perugia-Modena e Lube-Trento (6/2). Tolti gli 'hot' delle gare concluse; aggiunti 'hot' su Perugia-Milano (2/1, 42ª vittoria di fila: 40ª il 26/12 per Corriere dello Sport, poi la vittoria del 30/12) e Milano-Hapoel (7/1, 10ª di fila in Eurolega). Confermati orari/TV di LBA 14ª giornata (schede legabasket.it) e orari di SuperLega del 2-3/1 (Lega Volley); nessuna gara di A1 femminile né NBA nel file il 31/12-3/1. Aggiornamento 02/01/2027 (giro del sabato, mattina presto): nessuna gara di basket/volley del file tra il 31/12 e l'1/1, tutte le gare giocate fino al 30/12 hanno risultato e resoconto. Riconfermati sulle schede ufficiali legabasket.it orari e TV della 14ª (2-3/1) e 15ª giornata LBA (9-10/1): aggiunto Sky Sport Uno per Napoli-Virtus (3/1, anche Sky Sport Basket e Cielo); riconfermati dalla Lega Volley orari e TV della 13ª giornata di SuperLega (2-3/1); Perugia-Milano: 'hot' (42ª vittoria di fila) ancora valido, Perugia imbattuta e capolista con 33 punti (Lega Volley, OA Sport). Confermati con le API EuroLeague gli orari di EuroCup (5-6/1) ed Eurolega (7-8/1), con i match center CEV gli orari della 2ª giornata di Champions League maschile (5-7/1) e con i match center della Lega Volley Femminile quelli di A1 femminile (5-10/1). Nessun rinvio. Canali Sky specifici per EuroCup/Eurolega/Champions volley della prossima settimana non ancora pubblicati.",
   "newCompetitions": [
     {
       "id": "eurocup",
@@ -4223,6 +4223,10 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25464"
+        },
+        {
+          "label": "OA Sport – presentazione della 14ª giornata di Serie A",
+          "url": "https://www.oasport.it/2027/01/basket-derby-lombardo-tra-olimpia-milano-e-varese-in-serie-a-sfida-dalta-classifica-tra-virtus-bologna-e-napoli/"
         }
       ],
       "result": null
@@ -4252,6 +4256,10 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25465"
+        },
+        {
+          "label": "OA Sport – presentazione della 14ª giornata di Serie A",
+          "url": "https://www.oasport.it/2027/01/basket-derby-lombardo-tra-olimpia-milano-e-varese-in-serie-a-sfida-dalta-classifica-tra-virtus-bologna-e-napoli/"
         }
       ],
       "result": null
@@ -4289,6 +4297,10 @@
         {
           "label": "LBA – Reggio Emilia-BC Roma anticipata a sabato 2 gennaio",
           "url": "https://www.legabasket.it/news/140557/reggio-emilia-bc-roma-2-gennaio"
+        },
+        {
+          "label": "OA Sport – presentazione della 14ª giornata di Serie A",
+          "url": "https://www.oasport.it/2027/01/basket-derby-lombardo-tra-olimpia-milano-e-varese-in-serie-a-sfida-dalta-classifica-tra-virtus-bologna-e-napoli/"
         }
       ],
       "result": null
@@ -4318,6 +4330,10 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25469"
+        },
+        {
+          "label": "OA Sport – presentazione della 14ª giornata di Serie A",
+          "url": "https://www.oasport.it/2027/01/basket-derby-lombardo-tra-olimpia-milano-e-varese-in-serie-a-sfida-dalta-classifica-tra-virtus-bologna-e-napoli/"
         }
       ],
       "result": null
@@ -4363,6 +4379,10 @@
         {
           "label": "Perugia24 – il programma della 13ª giornata",
           "url": "https://www.perugia24.net/news/gare-prossimo-turno-superlega-volley-maschile-sabato-2-gennaio-20-30-sir-perugia-milano-79802"
+        },
+        {
+          "label": "Lega Volley – SuperLega, il programma della 13ª giornata",
+          "url": "https://www.legavolley.it/2027/superlega-perugia-e-milano-aprono-il-13-turno-di-regular-season/"
         }
       ],
       "result": null,
@@ -4388,6 +4408,10 @@
           "free": false
         },
         {
+          "name": "Sky Sport Uno",
+          "free": false
+        },
+        {
           "name": "Sky Sport Basket",
           "free": false
         },
@@ -4401,6 +4425,10 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25468"
+        },
+        {
+          "label": "OA Sport – presentazione della 14ª giornata di Serie A",
+          "url": "https://www.oasport.it/2027/01/basket-derby-lombardo-tra-olimpia-milano-e-varese-in-serie-a-sfida-dalta-classifica-tra-virtus-bologna-e-napoli/"
         }
       ],
       "result": null
@@ -4430,6 +4458,10 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25466"
+        },
+        {
+          "label": "OA Sport – presentazione della 14ª giornata di Serie A",
+          "url": "https://www.oasport.it/2027/01/basket-derby-lombardo-tra-olimpia-milano-e-varese-in-serie-a-sfida-dalta-classifica-tra-virtus-bologna-e-napoli/"
         }
       ],
       "result": null
@@ -4463,6 +4495,10 @@
         {
           "label": "Lega Pallavolo Serie A – calendario SuperLega",
           "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
+        },
+        {
+          "label": "Lega Volley – SuperLega, il programma della 13ª giornata",
+          "url": "https://www.legavolley.it/2027/superlega-perugia-e-milano-aprono-il-13-turno-di-regular-season/"
         }
       ],
       "result": null
@@ -4492,6 +4528,10 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25471"
+        },
+        {
+          "label": "OA Sport – presentazione della 14ª giornata di Serie A",
+          "url": "https://www.oasport.it/2027/01/basket-derby-lombardo-tra-olimpia-milano-e-varese-in-serie-a-sfida-dalta-classifica-tra-virtus-bologna-e-napoli/"
         }
       ],
       "result": null
@@ -4521,6 +4561,10 @@
         {
           "label": "Lega Basket Serie A",
           "url": "https://www.legabasket.it/game/25467"
+        },
+        {
+          "label": "OA Sport – presentazione della 14ª giornata di Serie A",
+          "url": "https://www.oasport.it/2027/01/basket-derby-lombardo-tra-olimpia-milano-e-varese-in-serie-a-sfida-dalta-classifica-tra-virtus-bologna-e-napoli/"
         }
       ],
       "result": null
@@ -4550,6 +4594,10 @@
         {
           "label": "Lega Pallavolo Serie A – calendario SuperLega",
           "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
+        },
+        {
+          "label": "Lega Volley – SuperLega, il programma della 13ª giornata",
+          "url": "https://www.legavolley.it/2027/superlega-perugia-e-milano-aprono-il-13-turno-di-regular-season/"
         }
       ],
       "result": null
@@ -4579,6 +4627,10 @@
         {
           "label": "Lega Pallavolo Serie A – calendario SuperLega",
           "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
+        },
+        {
+          "label": "Lega Volley – SuperLega, il programma della 13ª giornata",
+          "url": "https://www.legavolley.it/2027/superlega-perugia-e-milano-aprono-il-13-turno-di-regular-season/"
         }
       ],
       "result": null
@@ -4612,6 +4664,10 @@
         {
           "label": "Lega Pallavolo Serie A – calendario SuperLega",
           "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
+        },
+        {
+          "label": "Lega Volley – SuperLega, il programma della 13ª giornata",
+          "url": "https://www.legavolley.it/2027/superlega-perugia-e-milano-aprono-il-13-turno-di-regular-season/"
         }
       ],
       "result": null
@@ -4645,6 +4701,10 @@
         {
           "label": "Lega Pallavolo Serie A – calendario SuperLega",
           "url": "https://www.legavolley.it/calendario/?Anno=2026&IdCampionato=999&IdFase=2&IdSquadra=0"
+        },
+        {
+          "label": "Lega Volley – SuperLega, il programma della 13ª giornata",
+          "url": "https://www.legavolley.it/2027/superlega-perugia-e-milano-aprono-il-13-turno-di-regular-season/"
         }
       ],
       "result": null

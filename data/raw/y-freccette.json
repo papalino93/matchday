@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T07:00:00+01:00",
-  "notes": "Fonti: Wikipedia (programma per sessione del Mondiale 2026/27, risultati) e Flashscore per le date dei turni; calendario 2027 da Sky Sports (articolo 'Darts 2027 schedule and dates') e PDC (25/09/2026). Mondiale 2026/27: primo turno 11–19 dicembre (non 11, 14, 15, 18), secondo turno 20–23, pausa 24–26, terzo turno 27–29, quarto turno 29–30, quarti 1/1, semifinali 2/1, finale 3/1. Sessioni alle 12:30 e 19:00 GMT = 13:30 e 20:00 italiane; per ogni giorno l'orario è quello della prima sessione. Risultati solo per l'11 e il 12 dicembre (13 dicembre in corso). Nessun italiano nel tabellone da 128 giocatori (verificato sull'elenco qualificati di Wikipedia). TV: il Mondiale è in esclusiva su DAZN in Italia (Corriere dello Sport, Tuttosport); sessioni fino al 30 dicembre gratis con registrazione, dall'1 gennaio solo abbonati. Nessuna fonte affidabile sui diritti italiani 2027 per Premier League e altri major (in passato su DAZN): tv vuoto. Orari 2027 non ancora pubblicati: time null. Premier League 2027: 10 giocatori, nomi non ancora annunciati (di solito dopo il Mondiale). Coppie della World Cup 2027 non note: italians false. Non inclusi: Mondiale 2027/28 (dicembre 2027, date non ufficiali), tornei European Tour e Players Championship, North American Premier League. Aggiornamento 23/12/2026: risultati delle sessioni 13-22 dicembre (partite principali) da PDC, Sky Sports e tabellone Wikipedia; programma del 23/12 confermato. Aggiornamento 26/12/2026: ordine di gioco del 29/12 (Wikipedia); nessuna sessione giocata dal 24 al 26 dicembre (pausa natalizia). Calendario 2027 riverificato su Sky Sports, invariato. Date del Mondiale 2027/28 ancora non annunciate (Sky Sports: 'December TBC'); diritti TV italiani 2027 di Premier League e major ancora non comunicati.",
+  "generatedAt": "2027-01-02T07:00:00+01:00",
+  "notes": "Fonti: Wikipedia (programma per sessione del Mondiale 2026/27, risultati) e Flashscore per le date dei turni; calendario 2027 da Sky Sports (articolo 'Darts 2027 schedule and dates') e PDC (25/09/2026). Mondiale 2026/27: primo turno 11–19 dicembre (non 11, 14, 15, 18), secondo turno 20–23, pausa 24–26, terzo turno 27–29, quarto turno 29–30, quarti 1/1, semifinali 2/1, finale 3/1. Sessioni alle 12:30 e 19:00 GMT = 13:30 e 20:00 italiane; per ogni giorno l'orario è quello della prima sessione. Risultati solo per l'11 e il 12 dicembre (13 dicembre in corso). Nessun italiano nel tabellone da 128 giocatori (verificato sull'elenco qualificati di Wikipedia). TV: il Mondiale è in esclusiva su DAZN in Italia (Corriere dello Sport, Tuttosport); sessioni fino al 30 dicembre gratis con registrazione, dall'1 gennaio solo abbonati. Nessuna fonte affidabile sui diritti italiani 2027 per Premier League e altri major (in passato su DAZN): tv vuoto. Orari 2027 non ancora pubblicati: time null. Premier League 2027: 10 giocatori, nomi non ancora annunciati (di solito dopo il Mondiale). Coppie della World Cup 2027 non note: italians false. Non inclusi: Mondiale 2027/28 (dicembre 2027, date non ufficiali), tornei European Tour e Players Championship, North American Premier League. Aggiornamento 23/12/2026: risultati delle sessioni 13-22 dicembre (partite principali) da PDC, Sky Sports e tabellone Wikipedia; programma del 23/12 confermato. Aggiornamento 26/12/2026: ordine di gioco del 29/12 (Wikipedia); nessuna sessione giocata dal 24 al 26 dicembre (pausa natalizia). Calendario 2027 riverificato su Sky Sports, invariato. Date del Mondiale 2027/28 ancora non annunciate (Sky Sports: 'December TBC'); diritti TV italiani 2027 di Premier League e major ancora non comunicati. Aggiornamento 02/01/2027: risultati e resoconto dei quarti dell'1/1 (Sky Sports, Flashscore); semifinali del 2/1 dalle 20:30 italiane (Smith–Joyce, poi Littler–Humphries), finale il 3/1 alle 21:00. Nomi della Premier League 2027 non ancora annunciati; date del Mondiale 2027/28 non ancora annunciate (sede Alexandra Palace confermata fino al 2031); calendario 2027 dei major invariato.",
   "newCompetitions": [],
   "events": [
     {
@@ -772,19 +772,20 @@
       "description": "Quarti di finale al meglio dei 9 set. Alle 13:30 Alan Soutar–Ryan Joyce e Gary Anderson–Ross Smith; alle 20:00 Luke Humphries–Andrew Gilding e la sfida più attesa, il campione in carica Luke Littler contro Rob Cross.",
       "sources": [
         {
-          "label": "Wikipedia – 2027 PDC World Darts Championship",
-          "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+          "label": "Sky Sports – Littler batte Cross, semifinale con Humphries",
+          "url": "https://www.skysports.com/darts/news/13629113/world-darts-championship-luke-littler-books-luke-humphries-semi-final-after-beating-rob-cross-in-alexandra-palace-thriller"
         },
         {
-          "label": "Sky Sports – Littler e Cross ai quarti",
-          "url": "https://www.skysports.com/darts/news/13628352/world-darts-championship-rob-cross-ends-beau-greaves-historic-run-and-sets-up-luke-littler-quarter-final-at-alexandra-palace"
+          "label": "Flashscore – Smith elimina Anderson, Joyce batte Soutar",
+          "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-smith-knocks-out-anderson-to-set-up-alexandra-palace-semi-final-with-joyce/hQwFH7Lc/"
         },
         {
-          "label": "Sky Sports – ordine di gioco dei quarti",
-          "url": "https://www.skysports.com/darts/news/13628630/world-darts-championship-luke-humphries-cruises-through-to-quarter-finals-as-ryan-joyce-holds-off-epic-dave-chisnall-comeback"
+          "label": "Sky Sports – programma e risultati del Mondiale",
+          "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
         }
       ],
-      "result": null
+      "result": "Joyce–Soutar 5-1 · Ross Smith–Anderson 5-2 · Humphries–Gilding 5-1 · Littler–Cross 5-3",
+      "recap": "Il campione in carica Luke Littler batte 5-3 Rob Cross con 105,97 di media e 13 180, chiudendo sul doppio 3 dopo che Cross era risalito sul 4-3, e in semifinale trova Luke Humphries, che travolge 5-1 Andrew Gilding con 17 massimi. Prima semifinale mondiale per Ross Smith, 5-2 a Gary Anderson con un 152 nel settimo set, e per Ryan Joyce, che supera 5-1 Alan Soutar."
     },
     {
       "sportId": "freccette",
@@ -808,19 +809,19 @@
           "free": false
         }
       ],
-      "description": "Le due semifinali al meglio degli 11 set nella sessione serale, dalle 20:30 italiane (19:30 a Londra). In campo i vincitori dei quarti del 1° gennaio (Soutar–Joyce, Anderson–Ross Smith, Humphries–Gilding e Littler–Cross): abbinamenti e ordine di gioco si definiscono dopo i quarti.",
+      "description": "Le due semifinali al meglio degli 11 set, dalle 20:30 italiane (19:30 a Londra): prima Ross Smith–Ryan Joyce, entrambi alla prima semifinale mondiale, poi il derby inglese tra il campione in carica Luke Littler e Luke Humphries, campione del mondo 2024. Su DAZN solo per abbonati.",
       "sources": [
         {
-          "label": "Wikipedia – 2027 PDC World Darts Championship",
-          "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
-        },
-        {
-          "label": "Flashscore – Mondiali PDC 2027, programma",
-          "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-2027-schedule-results-and-where-to-watch/hr1VmLzo/"
-        },
-        {
-          "label": "Sky Sports – programma e orari del Mondiale",
+          "label": "Sky Sports – programma e ordine di gioco del Mondiale",
           "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
+        },
+        {
+          "label": "Sky Sports – Littler–Humphries in semifinale",
+          "url": "https://www.skysports.com/darts/news/13629113/world-darts-championship-luke-littler-books-luke-humphries-semi-final-after-beating-rob-cross-in-alexandra-palace-thriller"
+        },
+        {
+          "label": "Darts Planet TV – quarti e semifinali",
+          "url": "https://dartsplanet.tv/2027-pdc-world-darts-championship-quarter-finals-live/"
         }
       ],
       "result": null
@@ -847,19 +848,15 @@
           "free": false
         }
       ],
-      "description": "Finale al meglio dei 13 set, dalle 21:00 italiane (20:00 a Londra), per la prima volta nella Great Hall: in palio il titolo mondiale e un milione di sterline. Luke Littler cerca il terzo titolo consecutivo.",
+      "description": "Finale al meglio dei 13 set, dalle 21:00 italiane (20:00 a Londra), per la prima volta nella Great Hall: in palio il titolo mondiale e un milione di sterline. Di fronte le vincenti delle semifinali Ross Smith–Ryan Joyce e Luke Littler–Luke Humphries; Littler cerca il terzo titolo consecutivo. Su DAZN solo per abbonati.",
       "sources": [
+        {
+          "label": "Sky Sports – programma e ordine di gioco del Mondiale",
+          "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
+        },
         {
           "label": "Wikipedia – 2027 PDC World Darts Championship",
           "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
-        },
-        {
-          "label": "Flashscore – Mondiali PDC 2027, programma",
-          "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-world-darts-championship-2027-schedule-results-and-where-to-watch/hr1VmLzo/"
-        },
-        {
-          "label": "Sky Sports – programma e orari del Mondiale",
-          "url": "https://www.skysports.com/darts/news/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
         }
       ],
       "result": null

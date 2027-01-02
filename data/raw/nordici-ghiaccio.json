@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T07:00:00+01:00",
+  "generatedAt": "2027-01-02T07:00:00+01:00",
   "notes": "Orari in ora italiana; per Yanqing e Chongqing convertiti dall'ora locale (UTC+8), per Sigulda dal programma provvisorio in ora locale lettone (UTC+2, -1h). Combinata nordica: 'time' = inizio del primo segmento, l'orario del fondo è in descrizione. Lacune: orari non ancora pubblicati per Engelberg (salto), Ljubno, Klingenthal, Cortina bob/skeleton (solo date 18-20/12, nessun dettaglio per specialità), Europei speed skating di Heerenveen e Assoluti di figura di Rho; Stavanger con solo orario indicativo d'inizio giornata. Canali TV verificati solo per le gare di questo weekend (OA Sport); per biathlon da gennaio sono indicati i titolari dei diritti della stagione (Eurosport via Discovery+/HBO Max/DAZN) secondo OA Sport, senza palinsesto specifico; per Tour de Ski, 4 trampolini, combinata, slittino, bob dopo il 13/12 i palinsesti italiani non sono ancora pubblicati (tv vuoto). Risultati del 12/12 inseriti solo per la Finale Grand Prix (verificati su ISU); gli altri risultati di oggi non sono stati verificati. Presenza italiana per salto, slittino e speed skating assunta dalla partecipazione regolare della squadra in Coppa, non verificata gara per gara. Short track: nessuna gara internazionale nel periodo (Europei a Dresda 15-17/1) e Assoluti 2026/27 non trovati. Biathlon: le date IBU per Pokljuka sono 2-3/1 (il sito dell'organizzatore cita anche l'1/1). Aggiornamento 26/12/2026: nessun evento del 24-25/12 da completare. Orari della Tournée a Oberstdorf (28-29/12) confermati (qualificazioni e gare come da programma dell'organizzatore); canali TV italiani della Tournée non ancora annunciati (tv vuota). Azzurre convocate per Oberstdorf: Malsiner, Zanitzer, Ambrosi (OA Sport); convocati maschili non pubblicati. Orari biathlon di Pokljuka e Ruhpolding verificati sul datacenter IBU. Il 30/12 c'è l'esibizione Biathlon auf Schalke (World Team Challenge), non inserita perché fuori Coppa del Mondo.",
   "newCompetitions": [
     {
@@ -1805,23 +1805,25 @@
       "sportId": "sci-fondo",
       "competitionId": "tour-de-ski",
       "date": "2027-01-01",
-      "time": "11:45",
+      "time": "08:30",
       "title": "Sprint a tecnica classica (tappa 1)",
       "home": null,
       "away": null,
       "phase": "Tour de Ski – Les Rousses",
       "venue": "Stade nordique des Tuffes, Prémanon – Les Rousses (Francia)",
-      "athletes": [],
+      "athletes": [
+        "Elia Barp",
+        "Davide Graz",
+        "Simone Mocellini",
+        "Iris De Martin Pinter",
+        "Caterina Ganz",
+        "Federica Cassol"
+      ],
       "italians": true,
       "italyNational": false,
       "tier": 2,
-      "tv": [
-        {
-          "name": "Rai Sport",
-          "free": true
-        }
-      ],
-      "description": "Il Tour de Ski parte per la prima volta dalla Francia: sprint in classico, qualificazioni alle 11:45, finali alle 14:15 in diretta su Rai Sport. L'Italia schiera 18 azzurri: Barp, Graz, Mocellini, Carollo, Daprà, Ghio, Pinzani, Negroni, Pozzi e Ticcò tra gli uomini; Ganz, Monsorno, De Martin Pinter, Cassol, Cena, Nadine e Beatrice Laurent e Gismondi tra le donne.",
+      "tv": [],
+      "description": "Il Tour de Ski parte per la prima volta dalla Francia con la sprint in classico: qualificazioni anticipate alle 8:30 e batterie dalle 10:00 (finale maschile alle 11:41), con Rai Sport in differita dalle 14:15. L'Italia schiera 18 azzurri: Barp, Graz, Mocellini, Carollo, Daprà, Ghio, Pinzani, Negroni, Pozzi e Ticcò tra gli uomini; Ganz, Monsorno, De Martin Pinter, Cassol, Cena, Nadine e Beatrice Laurent e Gismondi tra le donne.",
       "sources": [
         {
           "label": "FIS – Tour de Ski, Les Rousses",
@@ -1838,15 +1840,32 @@
         {
           "label": "Rai Sport – palinsesto dell'1/1/2027",
           "url": "https://www.raiplay.it/palinsesto/app/rai-sport/01-01-2027.json"
+        },
+        {
+          "label": "FIS – risultati sprint maschile Les Rousses",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52112"
+        },
+        {
+          "label": "FIS – risultati sprint femminile Les Rousses",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=CC&raceid=52113"
+        },
+        {
+          "label": "Fondoitalia – Klæbo vince, quinto Barp",
+          "url": "https://www.fondoitalia.it/2027/01/01/sci-di-fondo-tour-de-ski-johannes-hosflot-klaebo-vince-la-sprint-in-tecnica-classica-di-les-rousses-quinto-elia-barp/"
+        },
+        {
+          "label": "Fondoitalia – doppietta svedese, quinta De Martin Pinter",
+          "url": "https://www.fondoitalia.it/2027/01/01/tour-de-ski-sprint-les-rousses-dahlqvist-de-martin-pinter/"
         }
       ],
-      "result": null
+      "result": "Donne: 1ª Dahlqvist, 5ª De Martin Pinter · Uomini: 1° Klæbo, 5° Barp",
+      "recap": "Il Tour de Ski si apre tra neve e vento a Les Rousses con il successo di Johannes Høsflot Klæbo su Erik Valnes e Jules Chappaz; quinto Elia Barp, ripescato in finale come lucky loser, con Davide Graz 9°, Simone Mocellini 12° e Martino Carollo 15°. Tra le donne doppietta svedese: Maja Dahlqvist batte Linn Svahn per 0,15 e Kristin Austgulen Fosnæs è terza. Iris De Martin Pinter chiude quinta, Caterina Ganz 7ª e Federica Cassol, la più veloce in qualificazione, 8ª al miglior risultato in carriera."
     },
     {
       "sportId": "salto",
       "competitionId": "cdm-salto",
       "date": "2027-01-01",
-      "time": "16:30",
+      "time": "15:15",
       "title": "Torneo dei 4 trampolini maschile – Garmisch-Partenkirchen",
       "home": null,
       "away": null,
@@ -1866,7 +1885,7 @@
           "free": true
         }
       ],
-      "description": "Il tradizionale salto di Capodanno, seconda tappa della Tournée maschile, alle 16:30 in diretta su Rai Sport (streaming su RaiPlay); qualificazione il 31 dicembre alle 16:30. A Oberstdorf ha vinto Marius Lindvik con 13,9 punti su Domen Prevc. Nessun azzurro al via: non ci sono italiani nella lista di partenza della qualificazione.",
+      "description": "Il tradizionale salto di Capodanno, seconda tappa della Tournée maschile: per il vento la gara è stata anticipata alle 15:15 (prima serie con la formula KO), con Rai Sport in onda dalle 16:30 (streaming su RaiPlay). Nessun azzurro al via: non ci sono italiani nella lista di partenza della qualificazione.",
       "sources": [
         {
           "label": "Vierschanzentournee – Garmisch-Partenkirchen",
@@ -1887,9 +1906,18 @@
         {
           "label": "FIS – lista di partenza della qualificazione maschile di Garmisch",
           "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=7832"
+        },
+        {
+          "label": "FIS – risultati Garmisch-Partenkirchen maschile",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=7835"
+        },
+        {
+          "label": "Berkutschi – Deschwanden vince, finale annullata per vento",
+          "url": "https://berkutschi.com/de/front/news/12606-deschwanden-gewinnt-neujahrsspringen-finale-wegen-wind-abgesagt-lindvik-baut-tournee-fuehrung-aus-wellinger-siebter"
         }
       ],
-      "result": null
+      "result": "1° Deschwanden · nessun italiano al via",
+      "recap": "Il vento condiziona il salto di Capodanno, anticipato alle 15:15: dopo lunghe interruzioni la seconda serie viene annullata e vale la sola prima manche. Vince lo svizzero Gregor Deschwanden (136 m, 151,5 punti), al secondo successo in Coppa del Mondo, davanti a Jan Hörl, autore del salto più lungo (143 m), e a Marius Lindvik, che allunga in testa alla Tournée: 26,1 punti su Deschwanden, 28,8 su Stephan Embacher e 29,6 su Domen Prevc, solo 25° in gara. Nessun italiano al via."
     },
     {
       "sportId": "sci-fondo",
@@ -1979,6 +2007,10 @@
         {
           "label": "NeveItalia – Pokljuka, staffette al sabato e sprint alla domenica",
           "url": "https://www.neveitalia.it/sport/biathlon/news/tanta-neve-in-arrivo-a-pokljuka-cambia-il-programma-di-avvio-2027-staffette-sabato-le-sprint-posticipate-di-24-ore"
+        },
+        {
+          "label": "Fondoitalia – Pokljuka, staffette prima delle sprint",
+          "url": "https://www.fondoitalia.it/2026/12/31/biathlon-coppa-del-mondo-cambia-il-programma-a-pokljuka-le-staffette-precederanno-le-sprint/"
         }
       ],
       "result": null
@@ -2034,6 +2066,10 @@
         {
           "label": "NeveItalia – Pokljuka, staffette al sabato e sprint alla domenica",
           "url": "https://www.neveitalia.it/sport/biathlon/news/tanta-neve-in-arrivo-a-pokljuka-cambia-il-programma-di-avvio-2027-staffette-sabato-le-sprint-posticipate-di-24-ore"
+        },
+        {
+          "label": "Fondoitalia – Pokljuka, staffette prima delle sprint",
+          "url": "https://www.fondoitalia.it/2026/12/31/biathlon-coppa-del-mondo-cambia-il-programma-a-pokljuka-le-staffette-precederanno-le-sprint/"
         }
       ],
       "result": null
@@ -2085,12 +2121,16 @@
       "away": null,
       "phase": "Torneo dei 4 trampolini – Innsbruck",
       "venue": "Bergisel, Innsbruck (Austria)",
-      "athletes": [],
+      "athletes": [
+        "Jessica Malsiner",
+        "Martina Zanitzer",
+        "Martina Ambrosi"
+      ],
       "italians": true,
       "italyNational": false,
       "tier": 2,
       "tv": [],
-      "description": "Terza tappa della Tournée femminile sul Bergisel; qualificazione alle 13:30, gara alle 15:30. Dopo Garmisch guida Nika Prevc con 12,9 punti su Nozomi Maruyama e 13,3 su Frida Westman; a Garmisch le tre azzurre (Malsiner, Ambrosi, Zanitzer) erano uscite in qualificazione.",
+      "description": "Terza tappa della Tournée femminile sul Bergisel; qualificazione alle 13:30, gara alle 15:30. In qualificazione per l'Italia Jessica Malsiner, Martina Zanitzer e Martina Ambrosi, eliminate tutte e tre in qualificazione a Garmisch. Dopo Garmisch guida Nika Prevc con 12,9 punti su Nozomi Maruyama e 13,3 su Frida Westman. Nessuna diretta sui canali Rai.",
       "sources": [
         {
           "label": "Vierschanzentournee – Innsbruck",
@@ -2103,6 +2143,10 @@
         {
           "label": "Berkutschi – classifica Tournée femminile dopo Garmisch",
           "url": "https://berkutschi.com/de/front/news/12594-stroem-gewinnt-regenkrimi-in-garmisch-partenkirchen-prevc-uebernimmt-tournee-fuehrung-scharfenberg-sensationell-dritte"
+        },
+        {
+          "label": "FIS – lista di partenza qualificazione femminile di Innsbruck",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=7836"
         }
       ],
       "result": null
@@ -2117,7 +2161,12 @@
       "away": null,
       "phase": "Pokljuka",
       "venue": "Pokljuka (Slovenia)",
-      "athletes": [],
+      "athletes": [
+        "Tommaso Giacomel",
+        "Nicola Romanin",
+        "Elia Zeni",
+        "Christoph Pircher"
+      ],
       "italians": true,
       "italyNational": false,
       "tier": null,
@@ -2139,7 +2188,7 @@
           "free": false
         }
       ],
-      "description": "Staffetta maschile sulle piste di Pokljuka, prima gara del 2027: anticipata da domenica a sabato per la forte nevicata prevista, con le sprint spostate al 3 gennaio.",
+      "description": "Staffetta maschile sulle piste di Pokljuka, prima gara del 2027, alle 11:25: anticipata da domenica a sabato per la forte nevicata prevista, con le sprint spostate al 3 gennaio. L'Italia schiera Tommaso Giacomel, Nicola Romanin, Elia Zeni e Christoph Pircher.",
       "sources": [
         {
           "label": "leinetal24 – Biathlon Weltcup Pokljuka",
@@ -2152,6 +2201,14 @@
         {
           "label": "NeveItalia – Pokljuka, staffette al sabato e sprint alla domenica",
           "url": "https://www.neveitalia.it/sport/biathlon/news/tanta-neve-in-arrivo-a-pokljuka-cambia-il-programma-di-avvio-2027-staffette-sabato-le-sprint-posticipate-di-24-ore"
+        },
+        {
+          "label": "Fondoitalia – le formazioni delle staffette di Pokljuka",
+          "url": "https://www.fondoitalia.it/2027/01/01/biathlon-coppa-del-mondo-la-francia-e-la-norvegia-mettono-nel-mirino-le-staffette-di-pokljuka-litalia-cerca-la-sorpresa/"
+        },
+        {
+          "label": "Fondoitalia – Pokljuka, staffette prima delle sprint",
+          "url": "https://www.fondoitalia.it/2026/12/31/biathlon-coppa-del-mondo-cambia-il-programma-a-pokljuka-le-staffette-precederanno-le-sprint/"
         }
       ],
       "result": null
@@ -2198,7 +2255,12 @@
       "away": null,
       "phase": "Pokljuka",
       "venue": "Pokljuka (Slovenia)",
-      "athletes": [],
+      "athletes": [
+        "Lisa Vittozzi",
+        "Hannah Auchentaller",
+        "Samuela Comola",
+        "Martina Trabucchi"
+      ],
       "italians": true,
       "italyNational": false,
       "tier": null,
@@ -2220,7 +2282,7 @@
           "free": false
         }
       ],
-      "description": "Staffetta femminile a Pokljuka, anticipata da domenica a sabato per la forte nevicata prevista (le sprint si corrono il 3 gennaio).",
+      "description": "Staffetta femminile a Pokljuka alle 14:10, anticipata da domenica a sabato per la forte nevicata prevista (le sprint si corrono il 3 gennaio). L'Italia schiera Lisa Vittozzi, Hannah Auchentaller, Samuela Comola e Martina Trabucchi.",
       "sources": [
         {
           "label": "leinetal24 – Biathlon Weltcup Pokljuka",
@@ -2233,6 +2295,14 @@
         {
           "label": "NeveItalia – Pokljuka, staffette al sabato e sprint alla domenica",
           "url": "https://www.neveitalia.it/sport/biathlon/news/tanta-neve-in-arrivo-a-pokljuka-cambia-il-programma-di-avvio-2027-staffette-sabato-le-sprint-posticipate-di-24-ore"
+        },
+        {
+          "label": "Fondoitalia – le formazioni delle staffette di Pokljuka",
+          "url": "https://www.fondoitalia.it/2027/01/01/biathlon-coppa-del-mondo-la-francia-e-la-norvegia-mettono-nel-mirino-le-staffette-di-pokljuka-litalia-cerca-la-sorpresa/"
+        },
+        {
+          "label": "Fondoitalia – Pokljuka, staffette prima delle sprint",
+          "url": "https://www.fondoitalia.it/2026/12/31/biathlon-coppa-del-mondo-cambia-il-programma-a-pokljuka-le-staffette-precederanno-le-sprint/"
         }
       ],
       "result": null
@@ -2285,7 +2355,7 @@
       "phase": "Torneo dei 4 trampolini – Innsbruck",
       "venue": "Bergisel, Innsbruck (Austria)",
       "athletes": [],
-      "italians": true,
+      "italians": false,
       "italyNational": false,
       "tier": 2,
       "tv": [
@@ -2298,7 +2368,7 @@
           "free": true
         }
       ],
-      "description": "Terza tappa della Tournée maschile sul trampolino del Bergisel, alle 16:30 in diretta su Rai Sport (streaming su RaiPlay); qualificazione sabato 2 gennaio alle 17:45. Finora nessun azzurro al via nella Tournée maschile (assenti a Oberstdorf e Garmisch); la lista di partenza di Innsbruck non è ancora pubblicata.",
+      "description": "Terza tappa della Tournée maschile sul trampolino del Bergisel, alle 16:30 in diretta su Rai Sport (streaming su RaiPlay), 2ª serie dalle 17:30; qualificazione sabato 2 gennaio alle 17:45. Dopo Garmisch guida Marius Lindvik con 26,1 punti su Gregor Deschwanden e 28,8 su Stephan Embacher. Nessun azzurro al via: non ci sono italiani nella lista di partenza della qualificazione.",
       "sources": [
         {
           "label": "Vierschanzentournee – Innsbruck",
@@ -2311,6 +2381,14 @@
         {
           "label": "Rai Sport – palinsesto del 03/01/2027",
           "url": "https://www.raiplay.it/palinsesto/app/rai-sport/03-01-2027.json"
+        },
+        {
+          "label": "FIS – lista di partenza qualificazione maschile di Innsbruck",
+          "url": "https://www.fis-ski.com/DB/general/results.html?sectorcode=JP&raceid=7837"
+        },
+        {
+          "label": "Berkutschi – classifica Tournée dopo Garmisch",
+          "url": "https://berkutschi.com/de/front/news/12606-deschwanden-gewinnt-neujahrsspringen-finale-wegen-wind-abgesagt-lindvik-baut-tournee-fuehrung-aus-wellinger-siebter"
         }
       ],
       "result": null
@@ -2329,8 +2407,13 @@
       "italians": true,
       "italyNational": false,
       "tier": 2,
-      "tv": [],
-      "description": "Il Tour torna a Oberstdorf per la prima volta dal 2022/23 con la mass start in classico.",
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        }
+      ],
+      "description": "Il Tour torna a Oberstdorf per la prima volta dal 2022/23 con la mass start in classico: partenza alle 13:15 in diretta su Rai Sport.",
       "sources": [
         {
           "label": "FIS – Tour de Ski, Oberstdorf",
@@ -2339,6 +2422,10 @@
         {
           "label": "SVT – guida Tour de Ski 2026/27",
           "url": "https://www.svt.se/sport/langdskidor/guide-tour-de-ski-20262027"
+        },
+        {
+          "label": "Rai Sport – palinsesto del 05/01/2027",
+          "url": "https://www.raiplay.it/palinsesto/app/rai-sport/05-01-2027.json"
         }
       ],
       "result": null
@@ -2385,8 +2472,13 @@
       "italians": true,
       "italyNational": false,
       "tier": 2,
-      "tv": [],
-      "description": "Mass start femminile in tecnica classica, quarta tappa del Tour de Ski.",
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        }
+      ],
+      "description": "Mass start femminile in tecnica classica, quarta tappa del Tour de Ski: partenza alle 15:40 in diretta su Rai Sport.",
       "sources": [
         {
           "label": "FIS – Tour de Ski, Oberstdorf",
@@ -2395,6 +2487,10 @@
         {
           "label": "SVT – guida Tour de Ski 2026/27",
           "url": "https://www.svt.se/sport/langdskidor/guide-tour-de-ski-20262027"
+        },
+        {
+          "label": "Rai Sport – palinsesto del 05/01/2027",
+          "url": "https://www.raiplay.it/palinsesto/app/rai-sport/05-01-2027.json"
         }
       ],
       "result": null
@@ -2414,7 +2510,7 @@
       "italyNational": false,
       "tier": 2,
       "tv": [],
-      "description": "Seconda heat mass start della stagione, inserita nel Tour de Ski.",
+      "description": "Seconda heat mass start della stagione, inserita nel Tour de Ski: partenza alle 13:00, su Rai Sport in differita alle 21:30.",
       "sources": [
         {
           "label": "FIS – Tour de Ski, Oberstdorf",
@@ -2423,6 +2519,10 @@
         {
           "label": "SVT – guida Tour de Ski 2026/27",
           "url": "https://www.svt.se/sport/langdskidor/guide-tour-de-ski-20262027"
+        },
+        {
+          "label": "Rai Sport – palinsesto del 06/01/2027",
+          "url": "https://www.raiplay.it/palinsesto/app/rai-sport/06-01-2027.json"
         }
       ],
       "result": null
@@ -2486,8 +2586,13 @@
       "italians": true,
       "italyNational": false,
       "tier": 2,
-      "tv": [],
-      "description": "Heat mass start maschile a Oberstdorf, ultima tappa tedesca prima del trasferimento in Val di Fiemme.",
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        }
+      ],
+      "description": "Heat mass start maschile a Oberstdorf, ultima tappa tedesca prima del trasferimento in Val di Fiemme: alle 15:30 in diretta su Rai Sport.",
       "sources": [
         {
           "label": "FIS – Tour de Ski, Oberstdorf",
@@ -2496,6 +2601,10 @@
         {
           "label": "SVT – guida Tour de Ski 2026/27",
           "url": "https://www.svt.se/sport/langdskidor/guide-tour-de-ski-20262027"
+        },
+        {
+          "label": "Rai Sport – palinsesto del 06/01/2027",
+          "url": "https://www.raiplay.it/palinsesto/app/rai-sport/06-01-2027.json"
         }
       ],
       "result": null
@@ -2514,8 +2623,13 @@
       "italians": true,
       "italyNational": false,
       "tier": 2,
-      "tv": [],
-      "description": "Finale dell'Epifania che assegna il Torneo dei 4 trampolini maschile.",
+      "tv": [
+        {
+          "name": "Rai Sport",
+          "free": true
+        }
+      ],
+      "description": "Finale dell'Epifania che assegna il Torneo dei 4 trampolini maschile, alle 16:30 in diretta su Rai Sport.",
       "sources": [
         {
           "label": "Vierschanzentournee – Bischofshofen",
@@ -2524,6 +2638,10 @@
         {
           "label": "FIS – calendario salto 2026/27",
           "url": "https://www.fis-ski.com/DB/ski-jumping/calendar-results.html?sectorcode=JP&seasoncode=2027&categorycode=WC"
+        },
+        {
+          "label": "Rai Sport – palinsesto del 06/01/2027",
+          "url": "https://www.raiplay.it/palinsesto/app/rai-sport/06-01-2027.json"
         }
       ],
       "result": null

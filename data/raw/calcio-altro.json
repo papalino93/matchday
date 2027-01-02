@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-12T21:00:00+01:00",
-  "notes": "Primavera 1: date, orari e canali dal C.U. Lega Serie A n.44 (2/10/2026) e C.U. n.69 (Inter-Verona alle 10:45); incluse tutte le gare 14ª-19ª giornata dal 12/12 al 10/01 (i posticipi della 19ª, tra cui Fiorentina-Inter, sono lunedì 11/01 e restano fuori periodo). 'Canale 60' = Sportitalia in chiaro sul DTT; 'Primavera TV' = canale streaming Sportitalia (app/sito, gratuito: non verificato per la stagione 2026/27); stadi indicati solo dove verificati. Risultati inseriti solo per le gare già giocate il 12/12. Serie A Women: in periodo solo la 9ª giornata (12-13/12), poi sosta natalizia fino al 16-17/01; DAZN in modalità freemium (gratis con registrazione) tranne la gara Rai. Aggiunti anche il 2° turno di Coppa Italia Women (20/12, canale TV non comunicato) e la Supercoppa Women Roma-Juventus (10/01, Taranto). Coppe europee: Champions League (MD6 8-9/12, MD7 19-20/01), Europa League (MD6 10/12, MD7 21/01) e Youth League (MD6 8-9/12, playoff a febbraio) non hanno partite nel periodo; solo la 6ª giornata di Conference League (17/12, 18 gare tutte alle 21:00): inclusa Atalanta-Mjällby (unica italiana) e tre big match; per questi il canale non è stato verificato singolarmente. Nazionali: nessuna partita della Nazionale maschile o femminile nel periodo (playoff femminile con la Finlandia giocato il 5/12). Non coperte: Coppa Italia Primavera, Primavera 1 Women.",
+  "notes": "Primavera 1: date, orari e canali dal C.U. Lega Serie A n.44 (2/10/2026) e C.U. n.69 (Inter-Verona alle 10:45); incluse tutte le gare 14ª-19ª giornata dal 12/12 al 10/01 (i posticipi della 19ª, tra cui Fiorentina-Inter, sono lunedì 11/01 e restano fuori periodo). 'Canale 60' = Sportitalia in chiaro sul DTT; 'Primavera TV' = canale streaming Sportitalia (app/sito, gratuito: non verificato per la stagione 2026/27); stadi indicati solo dove verificati. Risultati inseriti solo per le gare già giocate il 12/12. Serie A Women: in periodo solo la 9ª giornata (12-13/12), poi sosta natalizia fino al 16-17/01; DAZN in modalità freemium (gratis con registrazione) tranne la gara Rai. Aggiunti anche il 2° turno di Coppa Italia Women (20/12, canale TV non comunicato) e la Supercoppa Women Roma-Juventus (10/01, Taranto). Coppe europee: Champions League (MD6 8-9/12, MD7 19-20/01), Europa League (MD6 10/12, MD7 21/01) e Youth League (MD6 8-9/12, playoff a febbraio) non hanno partite nel periodo; solo la 6ª giornata di Conference League (17/12, 18 gare tutte alle 21:00): inclusa Atalanta-Mjällby (unica italiana) e tre big match; per questi il canale non è stato verificato singolarmente. Nazionali: nessuna partita della Nazionale maschile o femminile nel periodo (playoff femminile con la Finlandia giocato il 5/12). Non coperte: Coppa Italia Primavera, Primavera 1 Women. Verifica del 02/01/2027: date, orari e canali delle gare Primavera 1 dal 2 al 10/01 confermati dal calendario ufficiale Lega (dati legaseriea.it), nessun rinvio.",
   "newCompetitions": [
     {
       "id": "coppa-italia-femminile",
@@ -1851,6 +1851,10 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale Primavera 1 2026/27 (date, orari, campi e TV)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -1884,6 +1888,10 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale Primavera 1 2026/27 (date, orari, campi e TV)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -1917,6 +1925,10 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale Primavera 1 2026/27 (date, orari, campi e TV)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -1950,6 +1962,10 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale Primavera 1 2026/27 (date, orari, campi e TV)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -1983,6 +1999,10 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale Primavera 1 2026/27 (date, orari, campi e TV)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -2016,6 +2036,10 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale Primavera 1 2026/27 (date, orari, campi e TV)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -2049,6 +2073,10 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale Primavera 1 2026/27 (date, orari, campi e TV)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -2082,6 +2110,10 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale Primavera 1 2026/27 (date, orari, campi e TV)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -2115,6 +2147,10 @@
         {
           "label": "ACF Fiorentina – Calendario Primavera",
           "url": "https://www.acffiorentina.com/it/calendar/youth"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale Primavera 1 2026/27 (date, orari, campi e TV)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -2148,6 +2184,10 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale Primavera 1 2026/27 (date, orari, campi e TV)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -2181,6 +2221,10 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale Primavera 1 2026/27 (date, orari, campi e TV)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -2214,6 +2258,10 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale Primavera 1 2026/27 (date, orari, campi e TV)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -2247,6 +2295,10 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale Primavera 1 2026/27 (date, orari, campi e TV)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -2280,6 +2332,10 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale Primavera 1 2026/27 (date, orari, campi e TV)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -2313,6 +2369,10 @@
         {
           "label": "ACF Fiorentina – Calendario Primavera",
           "url": "https://www.acffiorentina.com/it/calendar/youth"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale Primavera 1 2026/27 (date, orari, campi e TV)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -2346,6 +2406,10 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale Primavera 1 2026/27 (date, orari, campi e TV)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -2379,6 +2443,10 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale Primavera 1 2026/27 (date, orari, campi e TV)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -2412,6 +2480,10 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale Primavera 1 2026/27 (date, orari, campi e TV)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -2445,6 +2517,10 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale Primavera 1 2026/27 (date, orari, campi e TV)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -2478,6 +2554,10 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale Primavera 1 2026/27 (date, orari, campi e TV)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -2511,6 +2591,10 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale Primavera 1 2026/27 (date, orari, campi e TV)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -2544,6 +2628,10 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale Primavera 1 2026/27 (date, orari, campi e TV)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -2577,6 +2665,10 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale Primavera 1 2026/27 (date, orari, campi e TV)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -2610,6 +2702,10 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale Primavera 1 2026/27 (date, orari, campi e TV)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -2643,6 +2739,10 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale Primavera 1 2026/27 (date, orari, campi e TV)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -2676,6 +2776,10 @@
         {
           "label": "TMW – Calendario Primavera 1 2026/27",
           "url": "https://www.tuttomercatoweb.com/calendario_classifica/primavera/2026-2027"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale Primavera 1 2026/27 (date, orari, campi e TV)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null

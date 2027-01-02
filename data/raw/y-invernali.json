@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T09:00:00+01:00",
-  "notes": "Raccolta al 12/12/2026 per il periodo 11/01/2027-12/12/2027, solo sport invernali. FIS (sci alpino, fondo, salto, combinata nordica, snowboard, freestyle/freeski): date e orari presi gara per gara dalle pagine ufficiali FIS event-details della stagione 2026-27, compresi i Mondiali di sci alpino di Crans-Montana (1-14 febbraio), i Mondiali di sci nordico di Falun (24 febbraio-7 marzo) e i Mondiali di snowboard/freestyle/freeski del Montafon (6-21 marzo). Gli orari sono convertiti in ora italiana dal fuso della sede indicato dalla FIS. Per le gare a due manche 'time' è la 1ª manche e la 2ª è nella descrizione; per snowboard e freestyle 'time' è l'orario di inizio gara indicato dalla FIS (di solito la fase finale). Esclusi prove cronometrate, qualificazioni e prologhi. Le gare di salto, combinata e tutte quelle di Falun non hanno ancora un orario FIS: time null, timeTbd true. Gare maschili e femminili con stesso giorno, disciplina e orario sono unite in un solo evento. La tappa di freestyle di Almaty (26-28 febbraio) risulta annullata dalla FIS ed è esclusa. Il calendario FIS 2027-28 non è ancora pubblicato (database FIS stagione 2028 vuoto), quindi mancano le gare da ottobre a dicembre 2027. TV: per la Coppa del Mondo di sci alpino è indicata la copertura Rai 2/Rai Sport più Eurosport/discovery+, come per il resto della stagione 2026-27; la ripartizione gara per gara non è nota. Per tutte le altre gare e per i Mondiali i canali non sono ancora annunciati (tv vuota). Atleti italiani: per sci alpino, snowboard e freestyle sono ricavati dalle start list di inizio stagione; per fondo, biathlon, salto e combinata non sono indicati. Biathlon: le date gara per gara (Anterselva, Nové Město, Mondiali di Otepää 10-21 febbraio, Oberhof, Östersund, Oslo) vengono dalla pagina Wikipedia della Coppa del Mondo 2026-27, confrontata con le finestre ufficiali IBU; gli orari IBU non erano consultabili (API non accessibile). Slittino, bob, skeleton, pattinaggio di velocità, short track, pattinaggio di figura, hockey e curling: date da Wikipedia (le pagine ufficiali FIL/IBSF/ISU/IIHF non erano leggibili o non avevano il calendario completo). Per queste tappe di Coppa del Mondo c'è un evento al primo giorno; per i campionati un evento di inizio e uno di chiusura quando il programma giornaliero non è pubblicato. Le sedi dei Mondiali di slittino (Innsbruck, 1-7 febbraio) e dei Mondiali di bob (Lillehammer, 15-28 febbraio) sono riportate con data indicativa (dateApprox). Hockey: Mondiali élite in Germania dal 13 al 30 maggio, senza l'Italia, che gioca la Divisione I A a Tallinn (1-7 maggio, calendario partite non pubblicato). La partecipazione della Russia, riammessa dal TAS, è contestata da diverse federazioni. Curling: inserite tutte le partite del round robin dell'Italia ai Mondiali maschili di Saint John e i playoff. Lacune: Mondiali femminili di curling 2027 ed Europei di curling 2027 (dati non trovati); tappe di short track World Tour 2027 (calendario non trovato); Europei di pattinaggio di velocità 2027 (sede e date non trovate); programmi orari dettagliati di biathlon, slittino, bob, pattinaggio; Grand Prix di pattinaggio di figura e Coppe del Mondo della stagione 2027-28. Budget di ricerca web esaurito durante la raccolta: alcune verifiche secondarie non sono state possibili. Aggiornamento 26/12/2026 (finestra fino al 26/12/2027): ricontrollati tutti gli eventi FIS su event-details (nessun calendario FIS 2027-28 ancora pubblicato: database stagione 2028 vuoto). Aggiunti: secondo gigante femminile di Plan de Corones il 20/1 (recupero di Tremblant); salti di Lac-Beauport spostati dal 9-10/1 al 22-23/1; Europei di short track di Dresda (15-17/1) e tappe World Tour di Danzica (5-7/2) e Tilburg (12-14/2) dal calendario ISU; tappe di Coppa del Mondo di slittino di dicembre 2027 (Whistler, Park City, Lake Placid) dal calendario quadriennale FIL; gare di Coppa del Mondo di biathlon da fine novembre a dicembre 2027 (Östersund, Kontiolahti, Otepää) con le date del datacenter IBU, orari non ancora pubblicati. Corretti: orari di tutte le gare di biathlon gennaio-marzo 2027 (Coppa del Mondo e Mondiali di Otepää) dal datacenter IBU, dividendo le gare doppie maschili/femminili con orari diversi; combinata nordica di Otepää del 17/1 ora gara a eliminazione (4,5 km); orari dell'halfpipe di Calgary (fuso -8h). Recuperi ancora non fissati dalla FIS: superG e discesa maschili della Val Gardena, secondo superG femminile di St. Moritz. Lacune invariate: calendari FIS, IBSF e ISU (Grand Prix) 2027-28, orari di salto, combinata e Mondiali di Falun.",
+  "generatedAt": "2027-01-02T07:00:00+01:00",
+  "notes": "Raccolta al 12/12/2026 per il periodo 11/01/2027-12/12/2027, solo sport invernali. FIS (sci alpino, fondo, salto, combinata nordica, snowboard, freestyle/freeski): date e orari presi gara per gara dalle pagine ufficiali FIS event-details della stagione 2026-27, compresi i Mondiali di sci alpino di Crans-Montana (1-14 febbraio), i Mondiali di sci nordico di Falun (24 febbraio-7 marzo) e i Mondiali di snowboard/freestyle/freeski del Montafon (6-21 marzo). Gli orari sono convertiti in ora italiana dal fuso della sede indicato dalla FIS. Per le gare a due manche 'time' è la 1ª manche e la 2ª è nella descrizione; per snowboard e freestyle 'time' è l'orario di inizio gara indicato dalla FIS (di solito la fase finale). Esclusi prove cronometrate, qualificazioni e prologhi. Le gare di salto e combinata di Coppa del Mondo non hanno ancora un orario FIS: time null, timeTbd true. Gare maschili e femminili con stesso giorno, disciplina e orario sono unite in un solo evento. La tappa di freestyle di Almaty (26-28 febbraio) risulta annullata dalla FIS ed è esclusa. Il calendario FIS 2027-28 non è ancora pubblicato (database FIS stagione 2028 vuoto), quindi mancano le gare da ottobre a dicembre 2027. TV: per la Coppa del Mondo di sci alpino è indicata la copertura Rai 2/Rai Sport più Eurosport/discovery+, come per il resto della stagione 2026-27; la ripartizione gara per gara non è nota. Per tutte le altre gare e per i Mondiali i canali non sono ancora annunciati (tv vuota). Atleti italiani: per sci alpino, snowboard e freestyle sono ricavati dalle start list di inizio stagione; per fondo, biathlon, salto e combinata non sono indicati. Biathlon: le date gara per gara (Anterselva, Nové Město, Mondiali di Otepää 10-21 febbraio, Oberhof, Östersund, Oslo) vengono dalla pagina Wikipedia della Coppa del Mondo 2026-27, confrontata con le finestre ufficiali IBU; gli orari IBU non erano consultabili (API non accessibile). Slittino, bob, skeleton, pattinaggio di velocità, short track, pattinaggio di figura, hockey e curling: date da Wikipedia (le pagine ufficiali FIL/IBSF/ISU/IIHF non erano leggibili o non avevano il calendario completo). Per queste tappe di Coppa del Mondo c'è un evento al primo giorno; per i campionati un evento di inizio e uno di chiusura quando il programma giornaliero non è pubblicato. Le sedi dei Mondiali di slittino (Innsbruck, 1-7 febbraio) e dei Mondiali di bob (Lillehammer, 15-28 febbraio) sono riportate con data indicativa (dateApprox). Hockey: Mondiali élite in Germania dal 13 al 30 maggio, senza l'Italia, che gioca la Divisione I A a Tallinn (1-7 maggio, calendario partite non pubblicato). La partecipazione della Russia, riammessa dal TAS, è contestata da diverse federazioni. Curling: inserite tutte le partite del round robin dell'Italia ai Mondiali maschili di Saint John e i playoff. Lacune: Mondiali femminili di curling 2027 ed Europei di curling 2027 (dati non trovati); tappe di short track World Tour 2027 (calendario non trovato); Europei di pattinaggio di velocità 2027 (sede e date non trovate); programmi orari dettagliati di biathlon, slittino, bob, pattinaggio; Grand Prix di pattinaggio di figura e Coppe del Mondo della stagione 2027-28. Budget di ricerca web esaurito durante la raccolta: alcune verifiche secondarie non sono state possibili. Aggiornamento 26/12/2026 (finestra fino al 26/12/2027): ricontrollati tutti gli eventi FIS su event-details (nessun calendario FIS 2027-28 ancora pubblicato: database stagione 2028 vuoto). Aggiunti: secondo gigante femminile di Plan de Corones il 20/1 (recupero di Tremblant); salti di Lac-Beauport spostati dal 9-10/1 al 22-23/1; Europei di short track di Dresda (15-17/1) e tappe World Tour di Danzica (5-7/2) e Tilburg (12-14/2) dal calendario ISU; tappe di Coppa del Mondo di slittino di dicembre 2027 (Whistler, Park City, Lake Placid) dal calendario quadriennale FIL; gare di Coppa del Mondo di biathlon da fine novembre a dicembre 2027 (Östersund, Kontiolahti, Otepää) con le date del datacenter IBU, orari non ancora pubblicati. Corretti: orari di tutte le gare di biathlon gennaio-marzo 2027 (Coppa del Mondo e Mondiali di Otepää) dal datacenter IBU, dividendo le gare doppie maschili/femminili con orari diversi; combinata nordica di Otepää del 17/1 ora gara a eliminazione (4,5 km); orari dell'halfpipe di Calgary (fuso -8h). Lacune invariate: calendari FIS, IBSF e ISU (Grand Prix) 2027-28, orari di salto, combinata e Mondiali di Falun. Aggiornamento 02/01/2027 (finestra fino al 02/01/2028): aggiunti i recuperi ufficializzati dalla FIS del superG maschile di Copper Mountain (Wengen, 14/1) e della discesa maschile della Val Gardena (Saalbach, 26/2); orari di tutte le gare dei Mondiali di sci nordico di Falun dal calendario ufficiale del comitato organizzatore (la FIS non li riporta ancora), con la 10 km classica divisa in maschile (13:15) e femminile (15:45). Non inseriti: recupero del superG maschile della Val Gardena a Kvitfjell il 5/3 (annunciato dalla federazione norvegese, non ancora ufficiale FIS) e recuperi femminili di St. Moritz (superG e gigante) e del secondo gigante di Tremblant (ancora da fissare). Calendari FIS 2027-28 (database stagione 2028 vuoto), IBSF 2027-28 e Grand Prix ISU 2027-28 non ancora pubblicati: mancano quindi le gare da fine ottobre 2027 al 2 gennaio 2028 di sci alpino, fondo, salto, combinata, snowboard, freestyle, bob, skeleton e pattinaggio; orari di salto e combinata di Coppa del Mondo e programma dei Mondiali di slittino di Innsbruck ancora non pubblicati.",
   "newCompetitions": [
     {
       "id": "cdm-freestyle",
@@ -40,6 +40,50 @@
     }
   ],
   "events": [
+    {
+      "sportId": "sci-alpino",
+      "competitionId": "cdm-sci",
+      "date": "2027-01-14",
+      "time": "12:30",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Supergigante maschile",
+      "home": null,
+      "away": null,
+      "phase": "Wengen",
+      "venue": "Pista Lauberhorn, Wengen (Svizzera)",
+      "athletes": [
+        "Giovanni Franzoni",
+        "Mattia Casse",
+        "Guglielmo Bosca",
+        "Dominik Paris"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [
+        {
+          "name": "Rai 2 / Rai Sport",
+          "free": true
+        },
+        {
+          "name": "Eurosport / discovery+",
+          "free": false
+        }
+      ],
+      "description": "Supergigante di recupero di quello cancellato a Copper Mountain il 28 novembre, aggiunto dalla FIS al programma del Lauberhorn: partenza alle 12:30. Il giorno dopo si corre il superG in calendario.",
+      "sources": [
+        {
+          "label": "FIS – Wengen",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62946&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – definiti due recuperi di Coppa del Mondo",
+          "url": "https://www.oasport.it/2026/12/sci-alpino-definiti-due-recuperi-di-coppa-del-mondo-weekend-infinito-in-un-grande-tempio/"
+        }
+      ],
+      "result": null
+    },
     {
       "sportId": "biathlon",
       "competitionId": "cdm-biathlon",
@@ -5563,8 +5607,8 @@
       "sportId": "sci-fondo",
       "competitionId": "mondiali-sci-fondo",
       "date": "2027-02-25",
-      "time": null,
-      "timeTbd": true,
+      "time": "11:45",
+      "timeTbd": false,
       "dateApprox": false,
       "title": "Sprint tecnica libera maschile e femminile",
       "home": null,
@@ -5576,37 +5620,15 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara: Sprint tecnica libera maschile e femminile. Qualificazioni e finali nella stessa giornata; orari non ancora pubblicati dalla FIS.",
+      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Sprint a tecnica libera: qualificazioni (prologo) alle 11:45, finali alle 14:15.",
       "sources": [
         {
           "label": "FIS – Falun (Mondiali)",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63107&seasoncode=2027"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "salto",
-      "competitionId": "mondiali-salto",
-      "date": "2027-02-25",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Gara a squadre – trampolino normale femminile",
-      "home": null,
-      "away": null,
-      "phase": "Falun",
-      "venue": "Lugnet, Falun (Svezia)",
-      "athletes": [],
-      "italians": false,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara: Gara a squadre – trampolino normale femminile. Orario non ancora pubblicato dalla FIS.",
-      "sources": [
+        },
         {
-          "label": "FIS – Falun (Mondiali)",
-          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63108&seasoncode=2027"
+          "label": "Falun 2027 – calendario ufficiale delle gare",
+          "url": "https://www.falun2027.com/en/calendar/"
         }
       ],
       "result": null
@@ -5615,8 +5637,8 @@
       "sportId": "combinata-nordica",
       "competitionId": "mondiali-combinata-nordica",
       "date": "2027-02-25",
-      "time": null,
-      "timeTbd": true,
+      "time": "13:15",
+      "timeTbd": false,
       "dateApprox": false,
       "title": "Gundersen trampolino normale/5 km femminile",
       "home": null,
@@ -5628,11 +5650,45 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara: Gundersen trampolino normale/5 km femminile. Orario non ancora pubblicato dalla FIS.",
+      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gundersen femminile: salto dal trampolino normale alle 13:15 (serie di qualificazione alle 12:00), 5 km di fondo alle 16:30.",
       "sources": [
         {
           "label": "FIS – Falun (Mondiali)",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63109&seasoncode=2027"
+        },
+        {
+          "label": "Falun 2027 – calendario ufficiale delle gare",
+          "url": "https://www.falun2027.com/en/calendar/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "salto",
+      "competitionId": "mondiali-salto",
+      "date": "2027-02-25",
+      "time": "17:05",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gara a squadre – trampolino normale femminile",
+      "home": null,
+      "away": null,
+      "phase": "Falun",
+      "venue": "Lugnet, Falun (Svezia)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara a squadre femminile dal trampolino normale alle 17:05 (serie di qualificazione alle 15:45).",
+      "sources": [
+        {
+          "label": "FIS – Falun (Mondiali)",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63108&seasoncode=2027"
+        },
+        {
+          "label": "Falun 2027 – calendario ufficiale delle gare",
+          "url": "https://www.falun2027.com/en/calendar/"
         }
       ],
       "result": null
@@ -5695,27 +5751,45 @@
       "result": null
     },
     {
-      "sportId": "salto",
-      "competitionId": "mondiali-salto",
+      "sportId": "sci-alpino",
+      "competitionId": "cdm-sci",
       "date": "2027-02-26",
-      "time": null,
-      "timeTbd": true,
+      "time": "11:30",
+      "timeTbd": false,
       "dateApprox": false,
-      "title": "Individuale trampolino normale femminile",
+      "title": "Discesa libera maschile",
       "home": null,
       "away": null,
-      "phase": "Falun",
-      "venue": "Lugnet, Falun (Svezia)",
-      "athletes": [],
+      "phase": "Saalbach",
+      "venue": "Saalbach-Hinterglemm (Austria)",
+      "athletes": [
+        "Giovanni Franzoni",
+        "Dominik Paris",
+        "Mattia Casse",
+        "Florian Schieder"
+      ],
       "italians": true,
       "italyNational": false,
       "tier": null,
-      "tv": [],
-      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara: Individuale trampolino normale femminile. Orario non ancora pubblicato dalla FIS.",
+      "tv": [
+        {
+          "name": "Rai 2 / Rai Sport",
+          "free": true
+        },
+        {
+          "name": "Eurosport / discovery+",
+          "free": false
+        }
+      ],
+      "description": "Discesa di recupero di quella cancellata in Val Gardena il 19 dicembre (a sua volta recupero della gara di Beaver Creek): partenza alle 11:30, prima di un'altra discesa il 27 e del superG il 28.",
       "sources": [
         {
-          "label": "FIS – Falun (Mondiali)",
-          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63108&seasoncode=2027"
+          "label": "FIS – Saalbach",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62951&seasoncode=2027"
+        },
+        {
+          "label": "OA Sport – definiti due recuperi di Coppa del Mondo",
+          "url": "https://www.oasport.it/2026/12/sci-alpino-definiti-due-recuperi-di-coppa-del-mondo-weekend-infinito-in-un-grande-tempio/"
         }
       ],
       "result": null
@@ -5724,8 +5798,8 @@
       "sportId": "combinata-nordica",
       "competitionId": "mondiali-combinata-nordica",
       "date": "2027-02-26",
-      "time": null,
-      "timeTbd": true,
+      "time": "12:00",
+      "timeTbd": false,
       "dateApprox": false,
       "title": "Gara a squadre mista (trampolino normale/15 km)",
       "home": null,
@@ -5737,11 +5811,45 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara: Gara a squadre mista (trampolino normale/15 km). Orario non ancora pubblicato dalla FIS.",
+      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara a squadre mista: salto dal trampolino normale alle 12:00 (serie di qualificazione alle 11:00), frazioni di fondo (5+2,5+2,5+5 km) alle 14:45.",
       "sources": [
         {
           "label": "FIS – Falun (Mondiali)",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63109&seasoncode=2027"
+        },
+        {
+          "label": "Falun 2027 – calendario ufficiale delle gare",
+          "url": "https://www.falun2027.com/en/calendar/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "salto",
+      "competitionId": "mondiali-salto",
+      "date": "2027-02-26",
+      "time": "17:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Individuale trampolino normale femminile",
+      "home": null,
+      "away": null,
+      "phase": "Falun",
+      "venue": "Lugnet, Falun (Svezia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara individuale femminile dal trampolino normale alle 17:00, qualificazione alle 15:30.",
+      "sources": [
+        {
+          "label": "FIS – Falun (Mondiali)",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63108&seasoncode=2027"
+        },
+        {
+          "label": "Falun 2027 – calendario ufficiale delle gare",
+          "url": "https://www.falun2027.com/en/calendar/"
         }
       ],
       "result": null
@@ -5858,6 +5966,36 @@
       "result": null
     },
     {
+      "sportId": "combinata-nordica",
+      "competitionId": "mondiali-combinata-nordica",
+      "date": "2027-02-27",
+      "time": "12:45",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Compact trampolino normale/7,5 km maschile",
+      "home": null,
+      "away": null,
+      "phase": "Falun",
+      "venue": "Lugnet, Falun (Svezia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Compact maschile: salto dal trampolino normale alle 12:45 (serie di qualificazione alle 11:00), 7,5 km di fondo alle 15:30.",
+      "sources": [
+        {
+          "label": "FIS – Falun (Mondiali)",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63109&seasoncode=2027"
+        },
+        {
+          "label": "Falun 2027 – calendario ufficiale delle gare",
+          "url": "https://www.falun2027.com/en/calendar/"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "snowboard",
       "competitionId": "cdm-snowboard",
       "date": "2027-02-27",
@@ -5888,6 +6026,66 @@
         {
           "label": "FIS – Krynica",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=62765&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-fondo",
+      "competitionId": "mondiali-sci-fondo",
+      "date": "2027-02-27",
+      "time": "14:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Skiathlon 20 km maschile",
+      "home": null,
+      "away": null,
+      "phase": "Falun",
+      "venue": "Lugnet, Falun (Svezia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Skiathlon maschile (10 km in classico + 10 km in libera), partenza alle 14:00.",
+      "sources": [
+        {
+          "label": "FIS – Falun (Mondiali)",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63107&seasoncode=2027"
+        },
+        {
+          "label": "Falun 2027 – calendario ufficiale delle gare",
+          "url": "https://www.falun2027.com/en/calendar/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "salto",
+      "competitionId": "mondiali-salto",
+      "date": "2027-02-27",
+      "time": "16:30",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gara a squadre mista – trampolino normale",
+      "home": null,
+      "away": null,
+      "phase": "Falun",
+      "venue": "Lugnet, Falun (Svezia)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara a squadre mista dal trampolino normale alle 16:30 (serie di qualificazione alle 15:15).",
+      "sources": [
+        {
+          "label": "FIS – Falun (Mondiali)",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63108&seasoncode=2027"
+        },
+        {
+          "label": "Falun 2027 – calendario ufficiale delle gare",
+          "url": "https://www.falun2027.com/en/calendar/"
         }
       ],
       "result": null
@@ -5942,84 +6140,6 @@
         {
           "label": "FIS – Aspen",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=62873&seasoncode=2027"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "sci-fondo",
-      "competitionId": "mondiali-sci-fondo",
-      "date": "2027-02-27",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Skiathlon 20 km maschile",
-      "home": null,
-      "away": null,
-      "phase": "Falun",
-      "venue": "Lugnet, Falun (Svezia)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara: Skiathlon 20 km maschile. Orario non ancora pubblicato dalla FIS.",
-      "sources": [
-        {
-          "label": "FIS – Falun (Mondiali)",
-          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63107&seasoncode=2027"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "salto",
-      "competitionId": "mondiali-salto",
-      "date": "2027-02-27",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Gara a squadre mista – trampolino normale",
-      "home": null,
-      "away": null,
-      "phase": "Falun",
-      "venue": "Lugnet, Falun (Svezia)",
-      "athletes": [],
-      "italians": false,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara: Gara a squadre mista – trampolino normale. Orario non ancora pubblicato dalla FIS.",
-      "sources": [
-        {
-          "label": "FIS – Falun (Mondiali)",
-          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63108&seasoncode=2027"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "combinata-nordica",
-      "competitionId": "mondiali-combinata-nordica",
-      "date": "2027-02-27",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Compact trampolino normale/7,5 km maschile",
-      "home": null,
-      "away": null,
-      "phase": "Falun",
-      "venue": "Lugnet, Falun (Svezia)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara: Compact trampolino normale/7,5 km maschile. Orario non ancora pubblicato dalla FIS.",
-      "sources": [
-        {
-          "label": "FIS – Falun (Mondiali)",
-          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63109&seasoncode=2027"
         }
       ],
       "result": null
@@ -6105,6 +6225,36 @@
       "result": null
     },
     {
+      "sportId": "combinata-nordica",
+      "competitionId": "mondiali-combinata-nordica",
+      "date": "2027-02-28",
+      "time": "12:45",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Team sprint (trampolino normale/2x4,5 km) femminile",
+      "home": null,
+      "away": null,
+      "phase": "Falun",
+      "venue": "Lugnet, Falun (Svezia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Team sprint femminile: salto dal trampolino normale alle 12:45 (serie di qualificazione alle 11:00), fondo alle 15:30.",
+      "sources": [
+        {
+          "label": "FIS – Falun (Mondiali)",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63109&seasoncode=2027"
+        },
+        {
+          "label": "Falun 2027 – calendario ufficiale delle gare",
+          "url": "https://www.falun2027.com/en/calendar/"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "snowboard",
       "competitionId": "cdm-snowboard",
       "date": "2027-02-28",
@@ -6135,6 +6285,66 @@
         {
           "label": "FIS – Krynica",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=SB&eventid=62765&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-fondo",
+      "competitionId": "mondiali-sci-fondo",
+      "date": "2027-02-28",
+      "time": "14:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Skiathlon 20 km femminile",
+      "home": null,
+      "away": null,
+      "phase": "Falun",
+      "venue": "Lugnet, Falun (Svezia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Skiathlon femminile (10 km in classico + 10 km in libera), partenza alle 14:00.",
+      "sources": [
+        {
+          "label": "FIS – Falun (Mondiali)",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63107&seasoncode=2027"
+        },
+        {
+          "label": "Falun 2027 – calendario ufficiale delle gare",
+          "url": "https://www.falun2027.com/en/calendar/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "salto",
+      "competitionId": "mondiali-salto",
+      "date": "2027-02-28",
+      "time": "16:45",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Individuale trampolino normale maschile",
+      "home": null,
+      "away": null,
+      "phase": "Falun",
+      "venue": "Lugnet, Falun (Svezia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara individuale maschile dal trampolino normale alle 16:45, qualificazione alle 15:15.",
+      "sources": [
+        {
+          "label": "FIS – Falun (Mondiali)",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63108&seasoncode=2027"
+        },
+        {
+          "label": "Falun 2027 – calendario ufficiale delle gare",
+          "url": "https://www.falun2027.com/en/calendar/"
         }
       ],
       "result": null
@@ -6195,84 +6405,6 @@
       "result": null
     },
     {
-      "sportId": "sci-fondo",
-      "competitionId": "mondiali-sci-fondo",
-      "date": "2027-02-28",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Skiathlon 20 km femminile",
-      "home": null,
-      "away": null,
-      "phase": "Falun",
-      "venue": "Lugnet, Falun (Svezia)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara: Skiathlon 20 km femminile. Orario non ancora pubblicato dalla FIS.",
-      "sources": [
-        {
-          "label": "FIS – Falun (Mondiali)",
-          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63107&seasoncode=2027"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "salto",
-      "competitionId": "mondiali-salto",
-      "date": "2027-02-28",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Individuale trampolino normale maschile",
-      "home": null,
-      "away": null,
-      "phase": "Falun",
-      "venue": "Lugnet, Falun (Svezia)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara: Individuale trampolino normale maschile. Orario non ancora pubblicato dalla FIS.",
-      "sources": [
-        {
-          "label": "FIS – Falun (Mondiali)",
-          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63108&seasoncode=2027"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "combinata-nordica",
-      "competitionId": "mondiali-combinata-nordica",
-      "date": "2027-02-28",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Team sprint (trampolino normale/2x4,5 km) femminile",
-      "home": null,
-      "away": null,
-      "phase": "Falun",
-      "venue": "Lugnet, Falun (Svezia)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara: Team sprint (trampolino normale/2x4,5 km) femminile. Orario non ancora pubblicato dalla FIS.",
-      "sources": [
-        {
-          "label": "FIS – Falun (Mondiali)",
-          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63109&seasoncode=2027"
-        }
-      ],
-      "result": null
-    },
-    {
       "sportId": "bob",
       "competitionId": "mondiali-bob",
       "date": "2027-02-28",
@@ -6328,10 +6460,10 @@
       "sportId": "sci-fondo",
       "competitionId": "mondiali-sci-fondo",
       "date": "2027-03-02",
-      "time": null,
-      "timeTbd": true,
+      "time": "13:15",
+      "timeTbd": false,
       "dateApprox": false,
-      "title": "10 km individuale tecnica classica maschile e femminile",
+      "title": "10 km individuale tecnica classica maschile",
       "home": null,
       "away": null,
       "phase": "Falun",
@@ -6341,11 +6473,15 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara: 10 km individuale tecnica classica maschile e femminile. Orario non ancora pubblicato dalla FIS.",
+      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. 10 km maschile a tecnica classica con partenza a intervalli, alle 13:15.",
       "sources": [
         {
           "label": "FIS – Falun (Mondiali)",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63107&seasoncode=2027"
+        },
+        {
+          "label": "Falun 2027 – calendario ufficiale delle gare",
+          "url": "https://www.falun2027.com/en/calendar/"
         }
       ],
       "result": null
@@ -6353,11 +6489,11 @@
     {
       "sportId": "sci-fondo",
       "competitionId": "mondiali-sci-fondo",
-      "date": "2027-03-03",
-      "time": null,
-      "timeTbd": true,
+      "date": "2027-03-02",
+      "time": "15:45",
+      "timeTbd": false,
       "dateApprox": false,
-      "title": "Team sprint tecnica classica maschile e femminile",
+      "title": "10 km individuale tecnica classica femminile",
       "home": null,
       "away": null,
       "phase": "Falun",
@@ -6367,11 +6503,15 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara: Team sprint tecnica classica maschile e femminile. Orario non ancora pubblicato dalla FIS.",
+      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. 10 km femminile a tecnica classica con partenza a intervalli, alle 15:45.",
       "sources": [
         {
           "label": "FIS – Falun (Mondiali)",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63107&seasoncode=2027"
+        },
+        {
+          "label": "Falun 2027 – calendario ufficiale delle gare",
+          "url": "https://www.falun2027.com/en/calendar/"
         }
       ],
       "result": null
@@ -6380,8 +6520,8 @@
       "sportId": "combinata-nordica",
       "competitionId": "mondiali-combinata-nordica",
       "date": "2027-03-03",
-      "time": null,
-      "timeTbd": true,
+      "time": "11:00",
+      "timeTbd": false,
       "dateApprox": false,
       "title": "Compact trampolino grande/5 km femminile",
       "home": null,
@@ -6393,11 +6533,105 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara: Compact trampolino grande/5 km femminile. Orario non ancora pubblicato dalla FIS.",
+      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara individuale femminile dal trampolino grande: salto alle 11:00, 5 km di fondo alle 15:45.",
       "sources": [
         {
           "label": "FIS – Falun (Mondiali)",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63109&seasoncode=2027"
+        },
+        {
+          "label": "Falun 2027 – calendario ufficiale delle gare",
+          "url": "https://www.falun2027.com/en/calendar/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-fondo",
+      "competitionId": "mondiali-sci-fondo",
+      "date": "2027-03-03",
+      "time": "12:15",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Team sprint tecnica classica maschile e femminile",
+      "home": null,
+      "away": null,
+      "phase": "Falun",
+      "venue": "Lugnet, Falun (Svezia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Team sprint a tecnica classica: semifinali alle 12:15, finali alle 14:15.",
+      "sources": [
+        {
+          "label": "FIS – Falun (Mondiali)",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63107&seasoncode=2027"
+        },
+        {
+          "label": "Falun 2027 – calendario ufficiale delle gare",
+          "url": "https://www.falun2027.com/en/calendar/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "combinata-nordica",
+      "competitionId": "mondiali-combinata-nordica",
+      "date": "2027-03-04",
+      "time": "12:15",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Team sprint (trampolino grande/2x7,5 km) maschile",
+      "home": null,
+      "away": null,
+      "phase": "Falun",
+      "venue": "Lugnet, Falun (Svezia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Team sprint maschile: salto dal trampolino grande alle 12:15 (prova alle 10:00), fondo (7,5+7,5 km) alle 16:00.",
+      "sources": [
+        {
+          "label": "FIS – Falun (Mondiali)",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63109&seasoncode=2027"
+        },
+        {
+          "label": "Falun 2027 – calendario ufficiale delle gare",
+          "url": "https://www.falun2027.com/en/calendar/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-fondo",
+      "competitionId": "mondiali-sci-fondo",
+      "date": "2027-03-04",
+      "time": "13:15",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Staffetta 4x7,5 km maschile",
+      "home": null,
+      "away": null,
+      "phase": "Falun",
+      "venue": "Lugnet, Falun (Svezia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Staffetta maschile 4x7,5 km, partenza alle 13:15.",
+      "sources": [
+        {
+          "label": "FIS – Falun (Mondiali)",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63107&seasoncode=2027"
+        },
+        {
+          "label": "Falun 2027 – calendario ufficiale delle gare",
+          "url": "https://www.falun2027.com/en/calendar/"
         }
       ],
       "result": null
@@ -6437,37 +6671,11 @@
       "result": null
     },
     {
-      "sportId": "sci-fondo",
-      "competitionId": "mondiali-sci-fondo",
-      "date": "2027-03-04",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Staffetta 4x7,5 km maschile",
-      "home": null,
-      "away": null,
-      "phase": "Falun",
-      "venue": "Lugnet, Falun (Svezia)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara: Staffetta 4x7,5 km maschile. Orario non ancora pubblicato dalla FIS.",
-      "sources": [
-        {
-          "label": "FIS – Falun (Mondiali)",
-          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63107&seasoncode=2027"
-        }
-      ],
-      "result": null
-    },
-    {
       "sportId": "salto",
       "competitionId": "mondiali-salto",
       "date": "2027-03-04",
-      "time": null,
-      "timeTbd": true,
+      "time": "17:00",
+      "timeTbd": false,
       "dateApprox": false,
       "title": "Gara a squadre – trampolino grande maschile",
       "home": null,
@@ -6479,37 +6687,15 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara: Gara a squadre – trampolino grande maschile. Orario non ancora pubblicato dalla FIS.",
+      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara a squadre maschile dal trampolino grande alle 17:00 (serie di prova alle 15:30).",
       "sources": [
         {
           "label": "FIS – Falun (Mondiali)",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63108&seasoncode=2027"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "combinata-nordica",
-      "competitionId": "mondiali-combinata-nordica",
-      "date": "2027-03-04",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Team sprint (trampolino grande/2x7,5 km) maschile",
-      "home": null,
-      "away": null,
-      "phase": "Falun",
-      "venue": "Lugnet, Falun (Svezia)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara: Team sprint (trampolino grande/2x7,5 km) maschile. Orario non ancora pubblicato dalla FIS.",
-      "sources": [
+        },
         {
-          "label": "FIS – Falun (Mondiali)",
-          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63109&seasoncode=2027"
+          "label": "Falun 2027 – calendario ufficiale delle gare",
+          "url": "https://www.falun2027.com/en/calendar/"
         }
       ],
       "result": null
@@ -6635,8 +6821,8 @@
       "sportId": "sci-fondo",
       "competitionId": "mondiali-sci-fondo",
       "date": "2027-03-05",
-      "time": null,
-      "timeTbd": true,
+      "time": "15:30",
+      "timeTbd": false,
       "dateApprox": false,
       "title": "Staffetta 4x7,5 km femminile",
       "home": null,
@@ -6648,11 +6834,15 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara: Staffetta 4x7,5 km femminile. Orario non ancora pubblicato dalla FIS.",
+      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Staffetta femminile 4x7,5 km, partenza alle 15:30.",
       "sources": [
         {
           "label": "FIS – Falun (Mondiali)",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63107&seasoncode=2027"
+        },
+        {
+          "label": "Falun 2027 – calendario ufficiale delle gare",
+          "url": "https://www.falun2027.com/en/calendar/"
         }
       ],
       "result": null
@@ -6661,8 +6851,8 @@
       "sportId": "salto",
       "competitionId": "mondiali-salto",
       "date": "2027-03-05",
-      "time": null,
-      "timeTbd": true,
+      "time": "17:15",
+      "timeTbd": false,
       "dateApprox": false,
       "title": "Individuale trampolino grande femminile",
       "home": null,
@@ -6674,11 +6864,15 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara: Individuale trampolino grande femminile. Orario non ancora pubblicato dalla FIS.",
+      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara individuale femminile dal trampolino grande alle 17:15, qualificazione alle 15:45.",
       "sources": [
         {
           "label": "FIS – Falun (Mondiali)",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63108&seasoncode=2027"
+        },
+        {
+          "label": "Falun 2027 – calendario ufficiale delle gare",
+          "url": "https://www.falun2027.com/en/calendar/"
         }
       ],
       "result": null
@@ -6751,6 +6945,36 @@
       "result": null
     },
     {
+      "sportId": "combinata-nordica",
+      "competitionId": "mondiali-combinata-nordica",
+      "date": "2027-03-06",
+      "time": "10:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Gundersen trampolino grande/10 km maschile",
+      "home": null,
+      "away": null,
+      "phase": "Falun",
+      "venue": "Lugnet, Falun (Svezia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gundersen maschile: salto dal trampolino grande alle 10:00 (prova alle 9:00), 10 km di fondo alle 15:00.",
+      "sources": [
+        {
+          "label": "FIS – Falun (Mondiali)",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63109&seasoncode=2027"
+        },
+        {
+          "label": "Falun 2027 – calendario ufficiale delle gare",
+          "url": "https://www.falun2027.com/en/calendar/"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "sci-alpino",
       "competitionId": "cdm-sci",
       "date": "2027-03-06",
@@ -6812,6 +7036,36 @@
         {
           "label": "FIS – Shahdag",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=FS&eventid=62878&seasoncode=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "sci-fondo",
+      "competitionId": "mondiali-sci-fondo",
+      "date": "2027-03-06",
+      "time": "11:30",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "50 km mass start tecnica libera maschile",
+      "home": null,
+      "away": null,
+      "phase": "Falun",
+      "venue": "Lugnet, Falun (Svezia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. 50 km maschile a tecnica libera con partenza in linea alle 11:30.",
+      "sources": [
+        {
+          "label": "FIS – Falun (Mondiali)",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63107&seasoncode=2027"
+        },
+        {
+          "label": "Falun 2027 – calendario ufficiale delle gare",
+          "url": "https://www.falun2027.com/en/calendar/"
         }
       ],
       "result": null
@@ -6916,37 +7170,11 @@
       "result": null
     },
     {
-      "sportId": "sci-fondo",
-      "competitionId": "mondiali-sci-fondo",
-      "date": "2027-03-06",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "50 km mass start tecnica libera maschile",
-      "home": null,
-      "away": null,
-      "phase": "Falun",
-      "venue": "Lugnet, Falun (Svezia)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara: 50 km mass start tecnica libera maschile. Orario non ancora pubblicato dalla FIS.",
-      "sources": [
-        {
-          "label": "FIS – Falun (Mondiali)",
-          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63107&seasoncode=2027"
-        }
-      ],
-      "result": null
-    },
-    {
       "sportId": "salto",
       "competitionId": "mondiali-salto",
       "date": "2027-03-06",
-      "time": null,
-      "timeTbd": true,
+      "time": "17:00",
+      "timeTbd": false,
       "dateApprox": false,
       "title": "Individuale trampolino grande maschile",
       "home": null,
@@ -6958,37 +7186,15 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara: Individuale trampolino grande maschile. Orario non ancora pubblicato dalla FIS.",
+      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara individuale maschile dal trampolino grande alle 17:00, qualificazione alle 15:30.",
       "sources": [
         {
           "label": "FIS – Falun (Mondiali)",
           "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63108&seasoncode=2027"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "combinata-nordica",
-      "competitionId": "mondiali-combinata-nordica",
-      "date": "2027-03-06",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "Gundersen trampolino grande/10 km maschile",
-      "home": null,
-      "away": null,
-      "phase": "Falun",
-      "venue": "Lugnet, Falun (Svezia)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara: Gundersen trampolino grande/10 km maschile. Orario non ancora pubblicato dalla FIS.",
-      "sources": [
+        },
         {
-          "label": "FIS – Falun (Mondiali)",
-          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63109&seasoncode=2027"
+          "label": "Falun 2027 – calendario ufficiale delle gare",
+          "url": "https://www.falun2027.com/en/calendar/"
         }
       ],
       "result": null
@@ -7190,6 +7396,36 @@
       "result": null
     },
     {
+      "sportId": "sci-fondo",
+      "competitionId": "mondiali-sci-fondo",
+      "date": "2027-03-07",
+      "time": "13:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "50 km mass start tecnica libera femminile",
+      "home": null,
+      "away": null,
+      "phase": "Falun",
+      "venue": "Lugnet, Falun (Svezia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. 50 km femminile a tecnica libera con partenza in linea alle 13:00, ultima gara dei Mondiali.",
+      "sources": [
+        {
+          "label": "FIS – Falun (Mondiali)",
+          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63107&seasoncode=2027"
+        },
+        {
+          "label": "Falun 2027 – calendario ufficiale delle gare",
+          "url": "https://www.falun2027.com/en/calendar/"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "snowboard",
       "competitionId": "mondiali-snowboard",
       "date": "2027-03-07",
@@ -7254,32 +7490,6 @@
         {
           "label": "IBU – datacenter, programma gare",
           "url": "https://www.biathlonresults.com/"
-        }
-      ],
-      "result": null
-    },
-    {
-      "sportId": "sci-fondo",
-      "competitionId": "mondiali-sci-fondo",
-      "date": "2027-03-07",
-      "time": null,
-      "timeTbd": true,
-      "dateApprox": false,
-      "title": "50 km mass start tecnica libera femminile",
-      "home": null,
-      "away": null,
-      "phase": "Falun",
-      "venue": "Lugnet, Falun (Svezia)",
-      "athletes": [],
-      "italians": true,
-      "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Mondiali di sci nordico di Falun 2027: si assegnano le medaglie iridate. Gara: 50 km mass start tecnica libera femminile. Orario non ancora pubblicato dalla FIS.",
-      "sources": [
-        {
-          "label": "FIS – Falun (Mondiali)",
-          "url": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63107&seasoncode=2027"
         }
       ],
       "result": null

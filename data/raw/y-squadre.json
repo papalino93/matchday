@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T08:00:00+01:00",
-  "notes": "Aggiornamento del 26/12/2026 (giro del sabato). Novità: LBA 16ª-18ª giornata con date e orari ufficiali (schede legabasket.it; dalla 19ª orari non ancora fissati, data = domenica del turno); Eurolega: orari di Milano e Virtus ricontrollati sull'API ufficiale EuroLeague (corrette 9 gare in trasferta il cui orario era stato indicato in ora locale); EuroCup: aggiunta l'ultima giornata di regular season (12-13/1) delle sei italiane e le date dei playoff (ottavi dal 2/2, quarti dal 9/3, semifinali dal 31/3, finale 21, 27 e 30/4); SuperLega 15ª-18ª con orari e TV ufficiali Lega Volley (19ª-22ª: data del turno, orari da definire); A1 femminile 19ª-26ª ricostruita dai match center ufficiali (corretti diversi abbinamenti casa/trasferta presi da Wikipedia; orari ufficiali fino alla 22ª, poi da confermare); Champions League volley: orari CEV della 4ª giornata femminile e 3ª maschile (le giornate successive non risultano ancora sul sito CEV, date da Wikipedia); Coppa Italia femminile: Final Four 13-14/2 all'Inalpi Arena di Torino con semifinali Vero Volley Milano-Novara e Conegliano-Scandicci (i quarti di Coppa Italia SuperLega del 29-30/12 sono nel file basket-volley); VNL 2027: settimane e gironi dell'Italia maschile e femminile e date delle Finals (sedi delle Finals non annunciate); qualificazioni EuroBasket femminile: le tre gare di febbraio dell'Italia (gruppo K, 3-0), sedi e orari da annunciare. Nomi squadre volley allineati al file basket-volley ('Vero Volley Milano' per la squadra femminile, 'Allianz Milano' e 'Lube Civitanova' per i maschi). Lacune che restano: orari LBA dalla 19ª, playoff LBA e SuperLega/A1F, tabellone e orari Final Eight di Coppa Italia basket (17-21/2 a Torino) e Final Four SuperLega (6-7/2, sede non annunciata), sede e orario di Italia-Bosnia e Turchia-Italia di basket, date di NBA Finals 2027, canali TV del Sei Nazioni 2027 (Sky aveva i diritti solo per il 2026), calendario partite dei Mondiali di volley 2027, orari delle gare di URC e dei Mondiali di rugby in Australia. Stagioni 2027-28 (LBA, Eurolega, SuperLega, A1F, URC, Champions Cup) e test match di rugby 2027: calendari non pubblicati. Dati precedenti (12/12): BASKET – LBA: tutte le 15 giornate del girone di ritorno (16ª-30ª) dal PDF ufficiale del calendario; data = domenica del turno (24ª fissata sabato 27/3), orari/anticipi non ancora pubblicati e canali TV per singola gara non noti (Sky trasmette due partite per turno). Final Eight Coppa Italia 17-21/2 a Torino: partecipanti decise dopo la 15ª giornata del 10/1. Playoff e finali scudetto LBA: date NON pubblicate (dipendono dal cammino europeo). Eurolega: tutte le gare di Olimpia Milano e Virtus Bologna dalla 22ª alla 38ª con orari del calendario ufficiale di luglio (possibili variazioni); play-in 20 e 23/4, playoff 27/4-12/5, Final Four ad Abu Dhabi 28-30/5 (fonti concordi sulle date ufficiali, una guida non ufficiale indicava 21-23/5). Canali TV Eurolega non indicati (Sky trasmette parte delle gare). NBA: All-Star Weekend Phoenix 19-21/2, fine regular season 11/4, play-in dal 13/4, playoff dal 17/4; date delle NBA Finals 2027 NON ancora annunciate (solo \"giugno\"). Nazionale: Italia-Bosnia 26/2 e Turchia-Italia 1/3 (sede e orari da annunciare), Italia in lotta con la Lituania per il 3° posto del girone J; Mondiali FIBA in Qatar 27/8-12/9, qualificazione azzurra non ancora certa. Aggiunto EuroBasket femminile 16-27/6 (Italia ancora in qualificazione). VOLLEY: SuperLega giornate 15ª-22ª (fine regular season 28/2) e A1 femminile 19ª-26ª (fine 14/3), coerenti con il sito della Lega per le giornate già giocate; nomi squadre: 'Monza' = Vero Volley Monza, 'Milano' = Allianz Milano, 'Piacenza' = Gas Sales Bluenergy, Orari non pubblicati. Champions League: tutte le gare delle italiane nella fase a gironi da gennaio (maschile fino al 17/2, femminile fino al 3/2); date di playoff, quarti e Final Four/Super Finals 2027 NON disponibili. Playoff scudetto SuperLega e A1F: date non pubblicate. Mondiali volley 2027: femminili USA/Canada 20/8-5/9 (Italia girone A con Belgio, Colombia, Porto Rico), maschili Polonia 9-26/9 (Italia girone B con Canada, Rep. Ceca, Estonia); calendario partite non ancora pubblicato. Nessun Europeo di volley nel 2027. RUGBY: Sei Nazioni 2027 completo con orari convertiti in ora italiana; Sei Nazioni femminile con le 5 gare dell'Italia (sedi italiane non ancora annunciate) e l'ultima partita; canali TV del Sei Nazioni 2027 non confermati (nel 2026 in diretta su Sky). Mondiale 2027 in Australia: gare dell'Italia (girone B: Sudafrica 3/10, Romania 11/10, Georgia 17/10) senza orari; orari di ottavi, quarti, semifinali e finale convertiti da ora australiana (finale 13/11 ore 10:00 italiane). Champions Cup: solo finale 22/5 a Lione (nessuna italiana in gara; date dei turni a eliminazione non disponibili); Challenge Cup (con Benetton e Zebre) non inserita per mancanza di date verificate. URC: tutte le gare di Benetton e Zebre dalla 10ª alla 18ª giornata (orari non ancora noti), quarti 29/5, semifinali 5/6, finale 19/6; diritti TV Sky fino al 2029. ALTRI SPORT: Mondiali di pallamano maschili in Germania (Italia nel girone B a Stoccarda, orari locali = italiani), Mondiali femminili in Ungheria dal 30/11 (Italia non qualificata); Europei di hockey su prato a Londra 28/7-8/8 con Italia maschile e femminile (orari delle gare azzurre indicati senza fuso orario: inseriti in descrizione, time null); Mondiali di pallanuoto a Budapest 26/6-9/7 (possibile sovrapposizione con il file degli sport acquatici). Mondiali di hockey su ghiaccio 2027 esclusi: Italia non partecipante. Stagioni 2027-28 (LBA, Eurolega, SuperLega, A1F, URC, Champions Cup) e test match di rugby di luglio/novembre 2027: calendari non pubblicati. Aggiornamento 31/12/2026 (solo Final Four di Coppa Italia SuperLega): definite le semifinali Perugia-Modena (15:30) e Lube-Trento (18:00) del 6/2 e la finale del 7/2 (15:00) al Palazzo dello Sport di Roma, con TV Rai Sport/Rai 2 e VBTV (Lega Volley).",
+  "generatedAt": "2027-01-02T07:00:00+01:00",
+  "notes": "Aggiornamento del 02/01/2027 (giro del sabato). Novità: LBA 16ª-18ª riconfermate sulle schede legabasket.it, aggiunta Sky Sport Basket sulle 6 gare che la Lega indica in diretta Sky (Milano-Napoli, Venezia-BC Roma, Virtus-Milano, Napoli-Tortona, Maxima Roma-Virtus, Cantù-Verona) e Maxima Roma-Virtus spostata al PalaEur; dalla 19ª giornata le schede LBA riportano ancora solo la data del turno (orari non fissati). A1 femminile: date dalla 10ª alla 13ª di ritorno confermate dai match center ufficiali (tolto dateApprox; gli orari restano da confermare). Champions League volley: orari CEV della 4ª giornata maschile e 5ª femminile (26-28/1; Turan-Scandicci alle 16 italiane); 5ª e 6ª maschile e 6ª femminile non ancora sul sito CEV. Basket femminile: sedi e orari FIBA delle tre gare di febbraio (Slovenia-Italia a Maribor 18:00, Italia-Austria e Italia-Lettonia a Schio 19:00). VNL femminile: Finals a Bangkok (Huamark Indoor Stadium). Pallamano: aggiunte le 4 gare 2027 della nazionale maschile nelle qualificazioni agli Europei 2028 (Italia-Germania 11/3 a Bolzano, Germania-Italia 13/3 a Kiel, Slovacchia-Italia 5-6/5, Italia-Belgio 9/5) e il playoff mondiale femminile con la Romania (7-8/4 e 10-11/4). Verificati senza modifiche: tutte le gare di Milano e Virtus in Eurolega (22ª-38ª) ed EuroCup 14ª (API EuroLeague), SuperLega 15ª-18ª, Final Four di Coppa Italia SuperLega, Mondiali di pallamano (Italia a Stoccarda). Lacune che restano: orari LBA dalla 19ª; tabellone e orari della Final Eight di Coppa Italia basket (17-21/2, Torino: partecipanti decise dopo la 15ª giornata del 10/1; Milano e Varese già qualificate); orari di SuperLega dalla 19ª (sito della Lega non consultabile in automatico) e orari di A1F dalla 10ª di ritorno; sede e orario di Italia-Bosnia (26/2) e Turchia-Italia (1/3), ancora non indicati da FIBA; orari delle semifinali di Coppa Italia femminile (13/2); canali TV del Sei Nazioni 2027 (nessun annuncio trovato); orari URC dalla 10ª giornata; calendario partite dei Mondiali di volley 2027; date di playoff EuroCup/LBA/SuperLega/A1F; stagioni 2027-28. La World Cup di pallanuoto (Division I, Istanbul 11-16/1) è nel file y-qualifiche-la28. || Note precedenti (26/12/2026 e 31/12/2026): Aggiornamento del 26/12/2026 (giro del sabato). Novità: LBA 16ª-18ª giornata con date e orari ufficiali (schede legabasket.it; dalla 19ª orari non ancora fissati, data = domenica del turno); Eurolega: orari di Milano e Virtus ricontrollati sull'API ufficiale EuroLeague (corrette 9 gare in trasferta il cui orario era stato indicato in ora locale); EuroCup: aggiunta l'ultima giornata di regular season (12-13/1) delle sei italiane e le date dei playoff (ottavi dal 2/2, quarti dal 9/3, semifinali dal 31/3, finale 21, 27 e 30/4); SuperLega 15ª-18ª con orari e TV ufficiali Lega Volley (19ª-22ª: data del turno, orari da definire); A1 femminile 19ª-26ª ricostruita dai match center ufficiali (corretti diversi abbinamenti casa/trasferta presi da Wikipedia; orari ufficiali fino alla 22ª, poi da confermare); Champions League volley: orari CEV della 4ª giornata femminile e 3ª maschile (le giornate successive non risultano ancora sul sito CEV, date da Wikipedia); Coppa Italia femminile: Final Four 13-14/2 all'Inalpi Arena di Torino con semifinali Vero Volley Milano-Novara e Conegliano-Scandicci (i quarti di Coppa Italia SuperLega del 29-30/12 sono nel file basket-volley); VNL 2027: settimane e gironi dell'Italia maschile e femminile e date delle Finals (sedi delle Finals non annunciate); qualificazioni EuroBasket femminile: le tre gare di febbraio dell'Italia (gruppo K, 3-0), sedi e orari da annunciare. Nomi squadre volley allineati al file basket-volley ('Vero Volley Milano' per la squadra femminile, 'Allianz Milano' e 'Lube Civitanova' per i maschi). Lacune che restano: orari LBA dalla 19ª, playoff LBA e SuperLega/A1F, tabellone e orari Final Eight di Coppa Italia basket (17-21/2 a Torino) e Final Four SuperLega (6-7/2, sede non annunciata), sede e orario di Italia-Bosnia e Turchia-Italia di basket, date di NBA Finals 2027, canali TV del Sei Nazioni 2027 (Sky aveva i diritti solo per il 2026), calendario partite dei Mondiali di volley 2027, orari delle gare di URC e dei Mondiali di rugby in Australia. Stagioni 2027-28 (LBA, Eurolega, SuperLega, A1F, URC, Champions Cup) e test match di rugby 2027: calendari non pubblicati. Dati precedenti (12/12): BASKET – LBA: tutte le 15 giornate del girone di ritorno (16ª-30ª) dal PDF ufficiale del calendario; data = domenica del turno (24ª fissata sabato 27/3), orari/anticipi non ancora pubblicati e canali TV per singola gara non noti (Sky trasmette due partite per turno). Final Eight Coppa Italia 17-21/2 a Torino: partecipanti decise dopo la 15ª giornata del 10/1. Playoff e finali scudetto LBA: date NON pubblicate (dipendono dal cammino europeo). Eurolega: tutte le gare di Olimpia Milano e Virtus Bologna dalla 22ª alla 38ª con orari del calendario ufficiale di luglio (possibili variazioni); play-in 20 e 23/4, playoff 27/4-12/5, Final Four ad Abu Dhabi 28-30/5 (fonti concordi sulle date ufficiali, una guida non ufficiale indicava 21-23/5). Canali TV Eurolega non indicati (Sky trasmette parte delle gare). NBA: All-Star Weekend Phoenix 19-21/2, fine regular season 11/4, play-in dal 13/4, playoff dal 17/4; date delle NBA Finals 2027 NON ancora annunciate (solo \"giugno\"). Nazionale: Italia-Bosnia 26/2 e Turchia-Italia 1/3 (sede e orari da annunciare), Italia in lotta con la Lituania per il 3° posto del girone J; Mondiali FIBA in Qatar 27/8-12/9, qualificazione azzurra non ancora certa. Aggiunto EuroBasket femminile 16-27/6 (Italia ancora in qualificazione). VOLLEY: SuperLega giornate 15ª-22ª (fine regular season 28/2) e A1 femminile 19ª-26ª (fine 14/3), coerenti con il sito della Lega per le giornate già giocate; nomi squadre: 'Monza' = Vero Volley Monza, 'Milano' = Allianz Milano, 'Piacenza' = Gas Sales Bluenergy, Orari non pubblicati. Champions League: tutte le gare delle italiane nella fase a gironi da gennaio (maschile fino al 17/2, femminile fino al 3/2); date di playoff, quarti e Final Four/Super Finals 2027 NON disponibili. Playoff scudetto SuperLega e A1F: date non pubblicate. Mondiali volley 2027: femminili USA/Canada 20/8-5/9 (Italia girone A con Belgio, Colombia, Porto Rico), maschili Polonia 9-26/9 (Italia girone B con Canada, Rep. Ceca, Estonia); calendario partite non ancora pubblicato. Nessun Europeo di volley nel 2027. RUGBY: Sei Nazioni 2027 completo con orari convertiti in ora italiana; Sei Nazioni femminile con le 5 gare dell'Italia (sedi italiane non ancora annunciate) e l'ultima partita; canali TV del Sei Nazioni 2027 non confermati (nel 2026 in diretta su Sky). Mondiale 2027 in Australia: gare dell'Italia (girone B: Sudafrica 3/10, Romania 11/10, Georgia 17/10) senza orari; orari di ottavi, quarti, semifinali e finale convertiti da ora australiana (finale 13/11 ore 10:00 italiane). Champions Cup: solo finale 22/5 a Lione (nessuna italiana in gara; date dei turni a eliminazione non disponibili); Challenge Cup (con Benetton e Zebre) non inserita per mancanza di date verificate. URC: tutte le gare di Benetton e Zebre dalla 10ª alla 18ª giornata (orari non ancora noti), quarti 29/5, semifinali 5/6, finale 19/6; diritti TV Sky fino al 2029. ALTRI SPORT: Mondiali di pallamano maschili in Germania (Italia nel girone B a Stoccarda, orari locali = italiani), Mondiali femminili in Ungheria dal 30/11 (Italia non qualificata); Europei di hockey su prato a Londra 28/7-8/8 con Italia maschile e femminile (orari delle gare azzurre indicati senza fuso orario: inseriti in descrizione, time null); Mondiali di pallanuoto a Budapest 26/6-9/7 (possibile sovrapposizione con il file degli sport acquatici). Mondiali di hockey su ghiaccio 2027 esclusi: Italia non partecipante. Stagioni 2027-28 (LBA, Eurolega, SuperLega, A1F, URC, Champions Cup) e test match di rugby di luglio/novembre 2027: calendari non pubblicati. Aggiornamento 31/12/2026 (solo Final Four di Coppa Italia SuperLega): definite le semifinali Perugia-Modena (15:30) e Lube-Trento (18:00) del 6/2 e la finale del 7/2 (15:00) al Palazzo dello Sport di Roma, con TV Rai Sport/Rai 2 e VBTV (Lega Volley).",
   "newCompetitions": [
     {
       "id": "coppa-italia-basket",
@@ -1157,6 +1157,10 @@
         {
           "name": "LBA TV",
           "free": false
+        },
+        {
+          "name": "Sky Sport Basket",
+          "free": false
         }
       ],
       "description": "16ª giornata di Serie A, girone di ritorno: Reyer Venezia ospita BC Roma. Data e orario ufficializzati dalla Lega.",
@@ -1440,6 +1444,10 @@
       "tv": [
         {
           "name": "LBA TV",
+          "free": false
+        },
+        {
+          "name": "Sky Sport Basket",
           "free": false
         }
       ],
@@ -2153,6 +2161,10 @@
         {
           "name": "LBA TV",
           "free": false
+        },
+        {
+          "name": "Sky Sport Basket",
+          "free": false
         }
       ],
       "description": "17ª giornata di Serie A, girone di ritorno: Napoli ospita Tortona. Data e orario ufficializzati dalla Lega.",
@@ -2470,6 +2482,10 @@
         {
           "name": "LBA TV",
           "free": false
+        },
+        {
+          "name": "Sky Sport Basket",
+          "free": false
         }
       ],
       "description": "17ª giornata di Serie A, girone di ritorno: Virtus Bologna ospita Olimpia Milano. Data e orario ufficializzati dalla Lega.",
@@ -2493,8 +2509,8 @@
       "sportId": "volley",
       "competitionId": "champions-volley",
       "date": "2027-01-26",
-      "time": null,
-      "timeTbd": true,
+      "time": "20:30",
+      "timeTbd": false,
       "dateApprox": false,
       "title": "Lube Civitanova – Maaseik",
       "home": "Lube Civitanova",
@@ -2506,8 +2522,12 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Champions League maschile, girone D. Orario da definire.",
+      "description": "Champions League maschile, girone D.",
       "sources": [
+        {
+          "label": "CEV – match centre",
+          "url": "https://cev.eu/match-centres/2027-european-cups-6/cev-xtb-champions-league-volley-2027-men/clvm-63-lube-jp-myne-civitanova-v-greenyard-maaseik/"
+        },
         {
           "label": "Wikipedia – CEV Champions League 2026-2027 maschile",
           "url": "https://it.wikipedia.org/wiki/CEV_Champions_League_2026-2027_(maschile)"
@@ -2519,8 +2539,8 @@
       "sportId": "volley",
       "competitionId": "champions-volley",
       "date": "2027-01-26",
-      "time": null,
-      "timeTbd": true,
+      "time": "20:00",
+      "timeTbd": false,
       "dateApprox": false,
       "title": "Levallois Paris – Vero Volley Milano",
       "home": "Levallois Paris",
@@ -2532,8 +2552,12 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Champions League femminile, girone C. Orario da definire.",
+      "description": "Champions League femminile, girone C.",
       "sources": [
+        {
+          "label": "CEV – match centre",
+          "url": "https://cev.eu/match-centres/2027-european-cups-7/cev-champions-league-volley-2027-women/clvw-46-levallois-paris-saint-cloud-v-numia-vero-volley-milano/"
+        },
         {
           "label": "Wikipedia – CEV Champions League 2026-2027 femminile",
           "url": "https://it.wikipedia.org/wiki/CEV_Champions_League_2026-2027_(femminile)"
@@ -2545,8 +2569,8 @@
       "sportId": "volley",
       "competitionId": "champions-volley",
       "date": "2027-01-27",
-      "time": null,
-      "timeTbd": true,
+      "time": "20:30",
+      "timeTbd": false,
       "dateApprox": false,
       "title": "Perugia – Montpellier",
       "home": "Perugia",
@@ -2558,8 +2582,12 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Champions League maschile, girone B. Orario da definire.",
+      "description": "Champions League maschile, girone B.",
       "sources": [
+        {
+          "label": "CEV – match centre",
+          "url": "https://cev.eu/match-centres/2027-european-cups-6/cev-xtb-champions-league-volley-2027-men/clvm-39-sir-sicoma-monini-perugia-v-montpellier-hsc-vb/"
+        },
         {
           "label": "Wikipedia – CEV Champions League 2026-2027 maschile",
           "url": "https://it.wikipedia.org/wiki/CEV_Champions_League_2026-2027_(maschile)"
@@ -2571,8 +2599,8 @@
       "sportId": "volley",
       "competitionId": "champions-volley",
       "date": "2027-01-27",
-      "time": null,
-      "timeTbd": true,
+      "time": "20:30",
+      "timeTbd": false,
       "dateApprox": false,
       "title": "Verona – HAOK Mladost",
       "home": "Verona",
@@ -2584,8 +2612,12 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Champions League maschile, girone E. Orario da definire.",
+      "description": "Champions League maschile, girone E.",
       "sources": [
+        {
+          "label": "CEV – match centre",
+          "url": "https://cev.eu/match-centres/2027-european-cups-6/cev-xtb-champions-league-volley-2027-men/clvm-76-rana-verona-v-mladost-zagreb/"
+        },
         {
           "label": "Wikipedia – CEV Champions League 2026-2027 maschile",
           "url": "https://it.wikipedia.org/wiki/CEV_Champions_League_2026-2027_(maschile)"
@@ -2597,8 +2629,8 @@
       "sportId": "volley",
       "competitionId": "champions-volley",
       "date": "2027-01-27",
-      "time": null,
-      "timeTbd": true,
+      "time": "20:30",
+      "timeTbd": false,
       "dateApprox": false,
       "title": "Novara – Conegliano",
       "home": "Novara",
@@ -2610,8 +2642,12 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Champions League femminile, girone B. Derby italiano nel girone B, ritorno della sfida vinta da Novara al tie-break all'andata. Orario da definire.",
+      "description": "Champions League femminile, girone B. Derby italiano nel girone B, ritorno della sfida vinta da Novara al tie-break all'andata.",
       "sources": [
+        {
+          "label": "CEV – match centre",
+          "url": "https://cev.eu/match-centres/2027-european-cups-7/cev-champions-league-volley-2027-women/clvw-33-igor-gorgonzola-novara-v-a-carraro-prosecco-doc-conegliano/"
+        },
         {
           "label": "Wikipedia – CEV Champions League 2026-2027 femminile",
           "url": "https://it.wikipedia.org/wiki/CEV_Champions_League_2026-2027_(femminile)"
@@ -2623,8 +2659,8 @@
       "sportId": "volley",
       "competitionId": "champions-volley",
       "date": "2027-01-27",
-      "time": null,
-      "timeTbd": true,
+      "time": "16:00",
+      "timeTbd": false,
       "dateApprox": false,
       "title": "Turan – Scandicci",
       "home": "Turan",
@@ -2636,8 +2672,12 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Champions League femminile, girone D. Orario da definire.",
+      "description": "Champions League femminile, girone D. Si gioca alle 19 locali di Tovuz (16 in Italia).",
       "sources": [
+        {
+          "label": "CEV – match centre",
+          "url": "https://cev.eu/match-centres/2027-european-cups-7/cev-champions-league-volley-2027-women/clvw-57-turan-tovuz-v-savino-del-bene-scandicci/"
+        },
         {
           "label": "Wikipedia – CEV Champions League 2026-2027 femminile",
           "url": "https://it.wikipedia.org/wiki/CEV_Champions_League_2026-2027_(femminile)"
@@ -2683,8 +2723,8 @@
       "sportId": "volley",
       "competitionId": "champions-volley",
       "date": "2027-01-28",
-      "time": null,
-      "timeTbd": true,
+      "time": "20:30",
+      "timeTbd": false,
       "dateApprox": false,
       "title": "Projekt Varsavia – Trento",
       "home": "Projekt Varsavia",
@@ -2696,8 +2736,12 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Champions League maschile, girone D. Orario da definire.",
+      "description": "Champions League maschile, girone D.",
       "sources": [
+        {
+          "label": "CEV – match centre",
+          "url": "https://cev.eu/match-centres/2027-european-cups-6/cev-xtb-champions-league-volley-2027-men/clvm-64-pge-projekt-warszawa-v-trentino-itas/"
+        },
         {
           "label": "Wikipedia – CEV Champions League 2026-2027 maschile",
           "url": "https://it.wikipedia.org/wiki/CEV_Champions_League_2026-2027_(maschile)"
@@ -3088,7 +3132,7 @@
       "home": "Maxima Roma",
       "away": "Virtus Bologna",
       "phase": "18ª giornata",
-      "venue": "Palazzetto dello Sport, Roma",
+      "venue": "Palazzo dello Sport (PalaEur), Roma",
       "athletes": [],
       "italians": true,
       "italyNational": false,
@@ -3096,6 +3140,10 @@
       "tv": [
         {
           "name": "LBA TV",
+          "free": false
+        },
+        {
+          "name": "Sky Sport Basket",
           "free": false
         }
       ],
@@ -3529,6 +3577,10 @@
       "tv": [
         {
           "name": "LBA TV",
+          "free": false
+        },
+        {
+          "name": "Sky Sport Basket",
           "free": false
         }
       ],
@@ -4539,20 +4591,24 @@
       "sportId": "basket",
       "competitionId": "nazionale-basket",
       "date": "2027-02-10",
-      "time": null,
-      "timeTbd": true,
+      "time": "18:00",
+      "timeTbd": false,
       "title": "Slovenia femminile – Italia femminile",
       "home": "Slovenia femminile",
       "away": "Italia femminile",
       "phase": "Qualificazioni EuroBasket femminile 2027 · 2ª fase, gruppo K",
-      "venue": null,
+      "venue": "Lukna Sports Hall, Maribor",
       "athletes": [],
       "italians": true,
       "italyNational": true,
       "tier": null,
       "tv": [],
-      "description": "Le azzurre, prime a punteggio pieno (3-0) nel gruppo K, aprono la finestra di febbraio in casa della Slovenia, battuta 67-62 a Terni all'andata. Le prime due del girone vanno all'EuroBasket 2027. Sede e orario da annunciare.",
+      "description": "Le azzurre, prime a punteggio pieno (3-0) nel gruppo K, aprono la finestra di febbraio a Maribor contro la Slovenia, battuta 67-62 a Terni all'andata. Le prime due del girone vanno all'EuroBasket 2027.",
       "sources": [
+        {
+          "label": "FIBA – calendario qualificazioni EuroBasket femminile 2027",
+          "url": "https://www.fiba.basketball/en/events/fiba-womens-eurobasket-2027-qualifiers/games"
+        },
         {
           "label": "Wikipedia – qualificazioni EuroBasket femminile 2027 (gruppo K)",
           "url": "https://en.wikipedia.org/wiki/EuroBasket_Women_2027_qualification"
@@ -4775,20 +4831,24 @@
       "sportId": "basket",
       "competitionId": "nazionale-basket",
       "date": "2027-02-13",
-      "time": null,
-      "timeTbd": true,
+      "time": "19:00",
+      "timeTbd": false,
       "title": "Italia femminile – Austria femminile",
       "home": "Italia femminile",
       "away": "Austria femminile",
       "phase": "Qualificazioni EuroBasket femminile 2027 · 2ª fase, gruppo K",
-      "venue": null,
+      "venue": "PalaRomare, Schio",
       "athletes": [],
       "italians": true,
       "italyNational": true,
       "tier": null,
       "tv": [],
-      "description": "Seconda partita della finestra di febbraio per l'Italia, che all'andata aveva vinto 71-49 a Vienna. Sede e orario da annunciare.",
+      "description": "Seconda partita della finestra di febbraio, al PalaRomare di Schio: l'Italia all'andata aveva vinto 71-49 a Vienna.",
       "sources": [
+        {
+          "label": "FIBA – calendario qualificazioni EuroBasket femminile 2027",
+          "url": "https://www.fiba.basketball/en/events/fiba-womens-eurobasket-2027-qualifiers/games"
+        },
         {
           "label": "Wikipedia – qualificazioni EuroBasket femminile 2027 (gruppo K)",
           "url": "https://en.wikipedia.org/wiki/EuroBasket_Women_2027_qualification"
@@ -5301,20 +5361,24 @@
       "sportId": "basket",
       "competitionId": "nazionale-basket",
       "date": "2027-02-16",
-      "time": null,
-      "timeTbd": true,
+      "time": "19:00",
+      "timeTbd": false,
       "title": "Italia femminile – Lettonia femminile",
       "home": "Italia femminile",
       "away": "Lettonia femminile",
       "phase": "Qualificazioni EuroBasket femminile 2027 · 2ª fase, gruppo K",
-      "venue": null,
+      "venue": "PalaRomare, Schio",
       "athletes": [],
       "italians": true,
       "italyNational": true,
       "tier": null,
       "tv": [],
-      "description": "Ultima giornata del gruppo K contro la Lettonia, battuta 72-68 a Riga a novembre. Sede e orario da annunciare.",
+      "description": "Ultima giornata del gruppo K a Schio contro la Lettonia, battuta 72-68 a Riga a novembre.",
       "sources": [
+        {
+          "label": "FIBA – calendario qualificazioni EuroBasket femminile 2027",
+          "url": "https://www.fiba.basketball/en/events/fiba-womens-eurobasket-2027-qualifiers/games"
+        },
         {
           "label": "Wikipedia – qualificazioni EuroBasket femminile 2027 (gruppo K)",
           "url": "https://en.wikipedia.org/wiki/EuroBasket_Women_2027_qualification"
@@ -5871,7 +5935,7 @@
       "date": "2027-02-21",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
+      "dateApprox": false,
       "title": "Chieri – Novara",
       "home": "Chieri",
       "away": "Novara",
@@ -5897,7 +5961,7 @@
       "date": "2027-02-21",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
+      "dateApprox": false,
       "title": "Conegliano – Vero Volley Milano",
       "home": "Conegliano",
       "away": "Vero Volley Milano",
@@ -5923,7 +5987,7 @@
       "date": "2027-02-21",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
+      "dateApprox": false,
       "title": "Vallefoglia – Macerata",
       "home": "Vallefoglia",
       "away": "Macerata",
@@ -5949,7 +6013,7 @@
       "date": "2027-02-21",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
+      "dateApprox": false,
       "title": "Il Bisonte Firenze – Uyba Busto Arsizio",
       "home": "Il Bisonte Firenze",
       "away": "Uyba Busto Arsizio",
@@ -5975,7 +6039,7 @@
       "date": "2027-02-21",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
+      "dateApprox": false,
       "title": "Talmassons – Bergamo",
       "home": "Talmassons",
       "away": "Bergamo",
@@ -6001,7 +6065,7 @@
       "date": "2027-02-21",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
+      "dateApprox": false,
       "title": "Brescia – Scandicci",
       "home": "Brescia",
       "away": "Scandicci",
@@ -6535,7 +6599,7 @@
       "date": "2027-02-28",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
+      "dateApprox": false,
       "title": "Bergamo – Chieri",
       "home": "Bergamo",
       "away": "Chieri",
@@ -6561,7 +6625,7 @@
       "date": "2027-02-28",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
+      "dateApprox": false,
       "title": "Vero Volley Milano – Talmassons",
       "home": "Vero Volley Milano",
       "away": "Talmassons",
@@ -6587,7 +6651,7 @@
       "date": "2027-02-28",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
+      "dateApprox": false,
       "title": "Vallefoglia – Novara",
       "home": "Vallefoglia",
       "away": "Novara",
@@ -6613,7 +6677,7 @@
       "date": "2027-02-28",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
+      "dateApprox": false,
       "title": "Uyba Busto Arsizio – Brescia",
       "home": "Uyba Busto Arsizio",
       "away": "Brescia",
@@ -6639,7 +6703,7 @@
       "date": "2027-02-28",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
+      "dateApprox": false,
       "title": "Scandicci – Cuneo Granda",
       "home": "Scandicci",
       "away": "Cuneo Granda",
@@ -6665,7 +6729,7 @@
       "date": "2027-02-28",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
+      "dateApprox": false,
       "title": "Omag Consolini – Conegliano",
       "home": "Omag Consolini",
       "away": "Conegliano",
@@ -6691,7 +6755,7 @@
       "date": "2027-02-28",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
+      "dateApprox": false,
       "title": "Macerata – Il Bisonte Firenze",
       "home": "Macerata",
       "away": "Il Bisonte Firenze",
@@ -7137,7 +7201,7 @@
       "date": "2027-03-07",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
+      "dateApprox": false,
       "title": "Chieri – Vero Volley Milano",
       "home": "Chieri",
       "away": "Vero Volley Milano",
@@ -7163,7 +7227,7 @@
       "date": "2027-03-07",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
+      "dateApprox": false,
       "title": "Bergamo – Vallefoglia",
       "home": "Bergamo",
       "away": "Vallefoglia",
@@ -7189,7 +7253,7 @@
       "date": "2027-03-07",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
+      "dateApprox": false,
       "title": "Macerata – Uyba Busto Arsizio",
       "home": "Macerata",
       "away": "Uyba Busto Arsizio",
@@ -7215,7 +7279,7 @@
       "date": "2027-03-07",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
+      "dateApprox": false,
       "title": "Talmassons – Omag Consolini",
       "home": "Talmassons",
       "away": "Omag Consolini",
@@ -7241,7 +7305,7 @@
       "date": "2027-03-07",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
+      "dateApprox": false,
       "title": "Novara – Il Bisonte Firenze",
       "home": "Novara",
       "away": "Il Bisonte Firenze",
@@ -7267,7 +7331,7 @@
       "date": "2027-03-07",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
+      "dateApprox": false,
       "title": "Conegliano – Scandicci",
       "home": "Conegliano",
       "away": "Scandicci",
@@ -7805,7 +7869,7 @@
       "date": "2027-03-14",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
+      "dateApprox": false,
       "title": "Omag Consolini – Chieri",
       "home": "Omag Consolini",
       "away": "Chieri",
@@ -7831,7 +7895,7 @@
       "date": "2027-03-14",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
+      "dateApprox": false,
       "title": "Vero Volley Milano – Vallefoglia",
       "home": "Vero Volley Milano",
       "away": "Vallefoglia",
@@ -7857,7 +7921,7 @@
       "date": "2027-03-14",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
+      "dateApprox": false,
       "title": "Cuneo Granda – Uyba Busto Arsizio",
       "home": "Cuneo Granda",
       "away": "Uyba Busto Arsizio",
@@ -7883,7 +7947,7 @@
       "date": "2027-03-14",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
+      "dateApprox": false,
       "title": "Il Bisonte Firenze – Bergamo",
       "home": "Il Bisonte Firenze",
       "away": "Bergamo",
@@ -7909,7 +7973,7 @@
       "date": "2027-03-14",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
+      "dateApprox": false,
       "title": "Novara – Macerata",
       "home": "Novara",
       "away": "Macerata",
@@ -7935,7 +7999,7 @@
       "date": "2027-03-14",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
+      "dateApprox": false,
       "title": "Conegliano – Brescia",
       "home": "Conegliano",
       "away": "Brescia",
@@ -7961,7 +8025,7 @@
       "date": "2027-03-14",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
+      "dateApprox": false,
       "title": "Talmassons – Scandicci",
       "home": "Talmassons",
       "away": "Scandicci",
@@ -11656,17 +11720,21 @@
       "home": null,
       "away": null,
       "phase": "Finals",
-      "venue": null,
+      "venue": "Huamark Indoor Stadium, Bangkok (Thailandia)",
       "athletes": [],
       "italians": false,
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Iniziano le Finals della VNL femminile (21-25 luglio), riservate alle migliori della fase preliminare. Sede da annunciare.",
+      "description": "Iniziano all'Huamark Indoor Stadium di Bangkok le Finals della VNL femminile (21-25 luglio): vi accedono le migliori sette della fase preliminare più la Thailandia, Paese ospitante.",
       "sources": [
         {
           "label": "FIVB – VNL 2027, Paesi ospitanti e gironi",
           "url": "https://www.fivb.com/vnl-2027-host-countries-revealed-and-the-must-see-matchups-set/"
+        },
+        {
+          "label": "OA Sport – Finals VNL femminile 2027 a Bangkok",
+          "url": "https://www.oasport.it/2026/12/volley-femminile-definita-la-sede-delle-finals-di-nations-league-luogo-magico-per-litalia/"
         }
       ],
       "result": null
@@ -11681,17 +11749,21 @@
       "home": null,
       "away": null,
       "phase": "Finale",
-      "venue": null,
+      "venue": "Huamark Indoor Stadium, Bangkok (Thailandia)",
       "athletes": [],
       "italians": false,
       "italyNational": false,
       "tier": 2,
       "tv": [],
-      "description": "Giornata conclusiva delle Finals della VNL femminile, con la finale per il titolo. Sede e finaliste da definire.",
+      "description": "Giornata conclusiva delle Finals della VNL femminile a Bangkok, con la finale per il titolo. Finaliste da definire.",
       "sources": [
         {
           "label": "FIVB – VNL 2027, Paesi ospitanti e gironi",
           "url": "https://www.fivb.com/vnl-2027-host-countries-revealed-and-the-must-see-matchups-set/"
+        },
+        {
+          "label": "OA Sport – Finals VNL femminile 2027 a Bangkok",
+          "url": "https://www.oasport.it/2026/12/volley-femminile-definita-la-sede-delle-finals-di-nations-league-luogo-magico-per-litalia/"
         }
       ],
       "result": null
@@ -12306,6 +12378,178 @@
       ],
       "result": null,
       "laQual": "La campionessa del mondo va a LA 2028; le altre big ai tornei preolimpici"
+    },
+    {
+      "sportId": "pallamano",
+      "competitionId": "europei-pallamano",
+      "date": "2027-03-11",
+      "time": "18:00",
+      "dateApprox": false,
+      "title": "Italia – Germania",
+      "home": "Italia",
+      "away": "Germania",
+      "phase": "Qualificazioni Europei 2028 · gruppo 7, 3ª giornata",
+      "venue": "Sparkasse Arena, Bolzano",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "L'Italia di Bob Hanning, a punteggio pieno dopo le vittorie di novembre su Slovacchia e Belgio, riceve la Germania a Bolzano nelle qualificazioni agli Europei 2028: passano le prime due di ogni girone e le quattro migliori terze.",
+      "sources": [
+        {
+          "label": "OA Sport – Italia-Germania a Bolzano",
+          "url": "https://www.oasport.it/2026/12/pallamano-svelata-la-sede-di-italia-germania-big-match-delle-qualificazioni-agli-europei-2028/"
+        },
+        {
+          "label": "OA Sport – calendario pallamano 2027",
+          "url": "https://www.oasport.it/2026/12/calendario-pallamano-tutti-gli-eventi-del-2027-mondiali-qualificazioni-agli-europei-e-campionati-nazionali/"
+        }
+      ],
+      "result": null,
+      "timeTbd": false
+    },
+    {
+      "sportId": "pallamano",
+      "competitionId": "europei-pallamano",
+      "date": "2027-03-13",
+      "time": "20:30",
+      "dateApprox": false,
+      "title": "Germania – Italia",
+      "home": "Germania",
+      "away": "Italia",
+      "phase": "Qualificazioni Europei 2028 · gruppo 7, 4ª giornata",
+      "venue": "Kiel (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Ritorno in Germania, a Kiel, due giorni dopo la sfida di Bolzano, nel gruppo 7 di qualificazione agli Europei 2028.",
+      "sources": [
+        {
+          "label": "OA Sport – calendario pallamano 2027",
+          "url": "https://www.oasport.it/2026/12/calendario-pallamano-tutti-gli-eventi-del-2027-mondiali-qualificazioni-agli-europei-e-campionati-nazionali/"
+        },
+        {
+          "label": "OA Sport – Italia-Germania a Bolzano",
+          "url": "https://www.oasport.it/2026/12/pallamano-svelata-la-sede-di-italia-germania-big-match-delle-qualificazioni-agli-europei-2028/"
+        }
+      ],
+      "result": null,
+      "timeTbd": false
+    },
+    {
+      "sportId": "pallamano",
+      "competitionId": "europei-pallamano",
+      "date": "2027-05-05",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": true,
+      "title": "Slovacchia – Italia",
+      "home": "Slovacchia",
+      "away": "Italia",
+      "phase": "Qualificazioni Europei 2028 · gruppo 7, 5ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Penultima giornata del gruppo 7 in Slovacchia, in programma tra il 5 e il 6 maggio: data esatta, sede e orario da definire.",
+      "sources": [
+        {
+          "label": "OA Sport – calendario pallamano 2027",
+          "url": "https://www.oasport.it/2026/12/calendario-pallamano-tutti-gli-eventi-del-2027-mondiali-qualificazioni-agli-europei-e-campionati-nazionali/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "pallamano",
+      "competitionId": "europei-pallamano",
+      "date": "2027-05-09",
+      "time": "18:00",
+      "dateApprox": false,
+      "title": "Italia – Belgio",
+      "home": "Italia",
+      "away": "Belgio",
+      "phase": "Qualificazioni Europei 2028 · gruppo 7, 6ª giornata",
+      "venue": null,
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Ultima giornata del gruppo 7 di qualificazione agli Europei 2028 contro il Belgio, battuto 24-20 in trasferta a novembre. Sede da annunciare.",
+      "sources": [
+        {
+          "label": "OA Sport – calendario pallamano 2027",
+          "url": "https://www.oasport.it/2026/12/calendario-pallamano-tutti-gli-eventi-del-2027-mondiali-qualificazioni-agli-europei-e-campionati-nazionali/"
+        }
+      ],
+      "result": null,
+      "timeTbd": false
+    },
+    {
+      "sportId": "pallamano",
+      "competitionId": "mondiali-pallamano",
+      "date": "2027-04-07",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": true,
+      "title": "Romania femminile – Italia femminile",
+      "home": "Romania femminile",
+      "away": "Italia femminile",
+      "phase": "Playoff di qualificazione ai Mondiali 2027 · andata",
+      "venue": "Romania",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Andata del playoff per i Mondiali femminili 2027 (Ungheria, 30 novembre-19 dicembre) in casa della Romania, ottava agli ultimi Europei: si gioca tra il 7 e l'8 aprile, data esatta e orario da definire.",
+      "sources": [
+        {
+          "label": "OA Sport – playoff mondiale femminile con la Romania",
+          "url": "https://www.oasport.it/2026/12/pallamano-italia-femminile-svelata-lavversaria-per-i-playoff-di-qualificazione-ai-mondiali-2027/"
+        },
+        {
+          "label": "OA Sport – calendario pallamano 2027",
+          "url": "https://www.oasport.it/2026/12/calendario-pallamano-tutti-gli-eventi-del-2027-mondiali-qualificazioni-agli-europei-e-campionati-nazionali/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "pallamano",
+      "competitionId": "mondiali-pallamano",
+      "date": "2027-04-10",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": true,
+      "title": "Italia femminile – Romania femminile",
+      "home": "Italia femminile",
+      "away": "Romania femminile",
+      "phase": "Playoff di qualificazione ai Mondiali 2027 · ritorno",
+      "venue": "Italia",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "description": "Ritorno in casa del playoff contro la Romania, tra il 10 e l'11 aprile: chi passa va ai Mondiali femminili in Ungheria. Data esatta, sede e orario da definire.",
+      "sources": [
+        {
+          "label": "OA Sport – playoff mondiale femminile con la Romania",
+          "url": "https://www.oasport.it/2026/12/pallamano-italia-femminile-svelata-lavversaria-per-i-playoff-di-qualificazione-ai-mondiali-2027/"
+        },
+        {
+          "label": "OA Sport – calendario pallamano 2027",
+          "url": "https://www.oasport.it/2026/12/calendario-pallamano-tutti-gli-eventi-del-2027-mondiali-qualificazioni-agli-europei-e-campionati-nazionali/"
+        }
+      ],
+      "result": null
     }
   ]
 }

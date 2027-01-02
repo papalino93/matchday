@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T09:00:00+01:00",
-  "notes": "Periodo 11/01/2027-12/12/2027. F1: calendario ufficiale 24 GP (formula1.com) e orari italiani da Sky Sport (articolo del 9/12/2026), verificati a campione sugli orari UTC di formula1.com (Australia, Canada, Monaco, Las Vegas); le sessioni Sprint Qualifying sono nella descrizione dell'evento Sprint. Las Vegas: qualifiche e gara il sabato e la domenica alle 05:00 italiane (venerdì/sabato sera locali). TV F1: tutte le sessioni su Sky Sport F1 e NOW (diritti Sky fino al 2032); TV8 trasmetterà 'alcuni appuntamenti' in chiaro ma il palinsesto 2027 non è pubblicato (nel 2026 in diretta su TV8 c'erano Monza e le Sprint), quindi TV8 non è indicata sui singoli eventi F1. MotoGP: calendario provvisorio di 22 GP (motogp.com 25/9/2026); Sprint al sabato e gara la domenica, orari 2027 non pubblicati; Sky Sport MotoGP e NOW (diritti fino al 2027), TV8 solo una selezione di gare non ancora specificata. Piloti italiani da Wikipedia (line-up 2027). Superbike: calendario provvisorio di 12 round (1/10/2026); Most 4-6 giugno (crash.net; moto.it riporta 2-4 giugno, incoerente con un weekend); Gara 1 al sabato e Gara 2 la domenica, orari non pubblicati; Sky, NOW e TV8 in chiaro (accordo 2026-2027). Tennis: date di inizio da Tennis Majors (4/12/2026) e calendario ATP; date delle finali ricavate dalla durata dei tornei e dalle settimane del calendario ATP (finale femminile Slam al sabato, maschile la domenica); Toronto, Cincinnati, finale femminile di Roma e Coppa Davis hanno data indicativa (dateApprox). Canali TV del tennis 2027 non verificati: 'tv' lasciato vuoto. Lacune: United Cup 2027 (1-10 gennaio circa) conclusa prima del periodo; città della Final 8 di Billie Jean King Cup 2027 non annunciata; impianto della Final 8 di Coppa Davis a Bologna non ufficiale; calendario Premier Padel 2027 (incluso Italy Major) non reperito, nessun evento padel inserito; WTA Finals e WTA 1000 non combinati esclusi perché fuori ambito richiesto. Aggiornamento 26/12/2026 (finestra fino al 26/12/2027): Coppa Davis 2027 confermata a Bologna (Tennis Majors 29/11/2026); aggiunte le date indicative della Final 8 di Billie Jean King Cup negli Stati Uniti (settimana dal 20 settembre 2027, annuncio del 21/12/2026), con nuova competizione bjk-cup. Nessuna modifica ufficiale ai calendari F1 (24 GP fino ad Abu Dhabi 12/12/2027), MotoGP (provvisorio 22 GP) e Superbike (provvisorio) dopo il 12/12/2026; orari MotoGP/Superbike 2027 e TV del tennis 2027 non ancora pubblicati. Dopo il 12/12/2027 non ci sono altri eventi di queste discipline. Non inclusi: WEC/24 Ore di Le Mans (nessuno sportId adatto in matchday), Dakar 2027 (già in altri-sport.json: 9-23 gennaio, Portogallo-Marocco), United Cup e tornei di inizio gennaio (in altri-sport.json).",
+  "generatedAt": "2027-01-02T07:00:00+01:00",
+  "notes": "Periodo 11/01/2027-12/12/2027. F1: calendario ufficiale 24 GP (formula1.com) e orari italiani da Sky Sport (articolo del 9/12/2026), verificati a campione sugli orari UTC di formula1.com (Australia, Canada, Monaco, Las Vegas); le sessioni Sprint Qualifying sono nella descrizione dell'evento Sprint. Las Vegas: qualifiche e gara il sabato e la domenica alle 05:00 italiane (venerdì/sabato sera locali). TV F1: tutte le sessioni su Sky Sport F1 e NOW (diritti Sky fino al 2032); TV8 trasmetterà 'alcuni appuntamenti' in chiaro ma il palinsesto 2027 non è pubblicato (nel 2026 in diretta su TV8 c'erano Monza e le Sprint), quindi TV8 non è indicata sui singoli eventi F1. MotoGP: calendario provvisorio di 22 GP (motogp.com 25/9/2026); Sprint al sabato e gara la domenica, orari 2027 non pubblicati; Sky Sport MotoGP e NOW (diritti fino al 2027), TV8 solo una selezione di gare non ancora specificata. Piloti italiani da Wikipedia (line-up 2027). Superbike: calendario provvisorio di 12 round (1/10/2026); Most 4-6 giugno (crash.net; moto.it riporta 2-4 giugno, incoerente con un weekend); Gara 1 al sabato e Gara 2 la domenica, orari non pubblicati; Sky, NOW e TV8 in chiaro (accordo 2026-2027). Tennis: date di inizio da Tennis Majors (4/12/2026) e calendario ATP; date delle finali ricavate dalla durata dei tornei e dalle settimane del calendario ATP (finale femminile Slam al sabato, maschile la domenica); Toronto, Cincinnati, finale femminile di Roma e Coppa Davis hanno data indicativa (dateApprox). Canali TV del tennis 2027 non verificati: 'tv' lasciato vuoto. Lacune: United Cup 2027 (1-10 gennaio circa) conclusa prima del periodo; città della Final 8 di Billie Jean King Cup 2027 non annunciata; impianto della Final 8 di Coppa Davis a Bologna non ufficiale; calendario Premier Padel 2027 (incluso Italy Major) non reperito, nessun evento padel inserito; WTA Finals e WTA 1000 non combinati esclusi perché fuori ambito richiesto. Aggiornamento 26/12/2026 (finestra fino al 26/12/2027): Coppa Davis 2027 confermata a Bologna (Tennis Majors 29/11/2026); aggiunte le date indicative della Final 8 di Billie Jean King Cup negli Stati Uniti (settimana dal 20 settembre 2027, annuncio del 21/12/2026), con nuova competizione bjk-cup. Nessuna modifica ufficiale ai calendari F1 (24 GP fino ad Abu Dhabi 12/12/2027), MotoGP (provvisorio 22 GP) e Superbike (provvisorio) dopo il 12/12/2026; orari MotoGP/Superbike 2027 e TV del tennis 2027 non ancora pubblicati. Dopo il 12/12/2027 non ci sono altri eventi di queste discipline. Non inclusi: WEC/24 Ore di Le Mans (nessuno sportId adatto in matchday), Dakar 2027 (già in altri-sport.json: 9-23 gennaio, Portogallo-Marocco), United Cup e tornei di inizio gennaio (in altri-sport.json). Aggiornamento 02/01/2027 (finestra fino al 02/01/2028): Australian Open 17-31 gennaio con orari delle sessioni (dall'1:00 italiana, serale sulla Rod Laver Arena dalle 8:45; TNT Sports) e TV Eurosport/HBO Max (diritti Eurosport fino al 2031; chiaro non annunciato); orari delle finali non ufficiali; aggiunte le semifinali (28 e 29 gennaio). Sinner (operato al ginocchio) e Berrettini (gomito) assenti a Melbourne. BJK Cup: aggiunto Belgio–Italia dei Qualifiers (9-10 aprile, SuperTennis, sede da annunciare); Final 8 negli USA 20-26 settembre confermata da FITP, città ancora da annunciare. F1: nessuna modifica ufficiale al calendario (F1 ha smentito il 29/12 lo scambio Arabia Saudita–Qatar ipotizzato dalla stampa); MotoGP e Superbike ancora provvisori, orari 2027 e palinsesto TV8 non pubblicati. Coppa Davis 2027: date e impianto di Bologna non ancora ufficiali. Nessun evento di queste discipline tra il 13/12/2027 e il 02/01/2028 (United Cup e Dakar 2028 in altri-sport.json).",
   "newCompetitions": [
     {
       "id": "bjk-cup",
@@ -14,10 +14,62 @@
       "sportId": "tennis",
       "competitionId": "slam",
       "date": "2027-01-17",
+      "time": "01:00",
+      "timeTbd": false,
+      "dateApprox": false,
+      "title": "Australian Open · inizio tabellone principale",
+      "home": null,
+      "away": null,
+      "phase": "Melbourne",
+      "venue": "Melbourne Park, Melbourne",
+      "athletes": [
+        "Flavio Cobolli",
+        "Lorenzo Musetti",
+        "Luciano Darderi",
+        "Jasmine Paolini"
+      ],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [
+        {
+          "name": "Eurosport",
+          "free": false
+        },
+        {
+          "name": "HBO Max",
+          "free": false
+        }
+      ],
+      "description": "Primo Slam della stagione sul cemento di Melbourne, fino al 31 gennaio. Si gioca dall'1:00 italiana sui campi esterni (1:30 sugli stadi), sessione serale sulla Rod Laver Arena dalle 8:45. Senza Jannik Sinner, operato al ginocchio, e Matteo Berrettini (gomito): guidano gli azzurri Cobolli, Musetti, Darderi e Paolini. In Italia su Eurosport e HBO Max; diretta in chiaro non annunciata.",
+      "sources": [
+        {
+          "label": "TNT Sports – programma e orari delle sessioni dell'Australian Open 2027",
+          "url": "https://www.tntsports.co.uk/tennis/schedule-start-times-main-draw-2027-night-carlos-alcaraz-elena-rybakina-novak-djokovic-jannik-sinner-aryna-sabalenka-coco-gauff-jessica-pegula_sto23354244/story.shtml"
+        },
+        {
+          "label": "Spettacolo.eu – Australian Open 2027 su Eurosport e HBO Max",
+          "url": "https://www.spettacolo.eu/australian-open-2027-tv-eurosport/"
+        },
+        {
+          "label": "Sky Sport – entry list Australian Open 2027",
+          "url": "https://sport.sky.it/tennis/2026/12/09/australian-open-2027-entry-list"
+        },
+        {
+          "label": "Sky TG24 – Sinner rinuncia agli Australian Open 2027",
+          "url": "https://tg24.sky.it/sport/2026/11/26/sinner-australian-open-2027-forfait"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "slam",
+      "date": "2027-01-28",
       "time": null,
       "timeTbd": true,
       "dateApprox": false,
-      "title": "Australian Open · inizio tabellone principale",
+      "title": "Australian Open · semifinali singolare femminile",
       "home": null,
       "away": null,
       "phase": "Melbourne",
@@ -25,17 +77,65 @@
       "athletes": [],
       "italians": true,
       "italyNational": false,
-      "tier": null,
-      "tv": [],
-      "description": "Primo Slam della stagione sul cemento di Melbourne (Opening Week con le qualificazioni dall'11 gennaio). Il torneo si chiude il 31 gennaio.",
-      "sources": [
+      "tier": 2,
+      "tv": [
         {
-          "label": "Australian Open – date 2027",
-          "url": "https://ausopen.com/node/261931"
+          "name": "Eurosport",
+          "free": false
         },
         {
-          "label": "Melbourne Park – Australian Open 2027",
-          "url": "https://www.melbournepark.com.au/event/australian-open-2027/"
+          "name": "HBO Max",
+          "free": false
+        }
+      ],
+      "description": "Le due semifinali del singolare femminile sulla Rod Laver Arena. Orari non ancora ufficiali; in Italia su Eurosport e HBO Max.",
+      "sources": [
+        {
+          "label": "TNT Sports – programma e orari delle sessioni dell'Australian Open 2027",
+          "url": "https://www.tntsports.co.uk/tennis/schedule-start-times-main-draw-2027-night-carlos-alcaraz-elena-rybakina-novak-djokovic-jannik-sinner-aryna-sabalenka-coco-gauff-jessica-pegula_sto23354244/story.shtml"
+        },
+        {
+          "label": "Spettacolo.eu – Australian Open 2027 su Eurosport e HBO Max",
+          "url": "https://www.spettacolo.eu/australian-open-2027-tv-eurosport/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "slam",
+      "date": "2027-01-29",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Australian Open · semifinali singolare maschile",
+      "home": null,
+      "away": null,
+      "phase": "Melbourne",
+      "venue": "Melbourne Park, Melbourne",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [
+        {
+          "name": "Eurosport",
+          "free": false
+        },
+        {
+          "name": "HBO Max",
+          "free": false
+        }
+      ],
+      "description": "Le due semifinali del singolare maschile sulla Rod Laver Arena. Orari non ancora ufficiali; in Italia su Eurosport e HBO Max.",
+      "sources": [
+        {
+          "label": "TNT Sports – programma e orari delle sessioni dell'Australian Open 2027",
+          "url": "https://www.tntsports.co.uk/tennis/schedule-start-times-main-draw-2027-night-carlos-alcaraz-elena-rybakina-novak-djokovic-jannik-sinner-aryna-sabalenka-coco-gauff-jessica-pegula_sto23354244/story.shtml"
+        },
+        {
+          "label": "Spettacolo.eu – Australian Open 2027 su Eurosport e HBO Max",
+          "url": "https://www.spettacolo.eu/australian-open-2027-tv-eurosport/"
         }
       ],
       "result": null
@@ -56,16 +156,25 @@
       "italians": true,
       "italyNational": false,
       "tier": 3,
-      "tv": [],
-      "description": "Finale del singolare femminile, nel sabato conclusivo del torneo.",
-      "sources": [
+      "tv": [
         {
-          "label": "Australian Open – date 2027",
-          "url": "https://ausopen.com/node/261931"
+          "name": "Eurosport",
+          "free": false
         },
         {
-          "label": "Melbourne Park – Australian Open 2027",
-          "url": "https://www.melbournepark.com.au/event/australian-open-2027/"
+          "name": "HBO Max",
+          "free": false
+        }
+      ],
+      "description": "Finale del singolare femminile, nel sabato conclusivo del torneo. Orario non ancora ufficiale (di solito in serata a Melbourne, al mattino in Italia). In Italia su Eurosport e HBO Max.",
+      "sources": [
+        {
+          "label": "TNT Sports – programma e orari delle sessioni dell'Australian Open 2027",
+          "url": "https://www.tntsports.co.uk/tennis/schedule-start-times-main-draw-2027-night-carlos-alcaraz-elena-rybakina-novak-djokovic-jannik-sinner-aryna-sabalenka-coco-gauff-jessica-pegula_sto23354244/story.shtml"
+        },
+        {
+          "label": "Spettacolo.eu – Australian Open 2027 su Eurosport e HBO Max",
+          "url": "https://www.spettacolo.eu/australian-open-2027-tv-eurosport/"
         }
       ],
       "result": null
@@ -86,16 +195,25 @@
       "italians": true,
       "italyNational": false,
       "tier": 3,
-      "tv": [],
-      "description": "Finale del singolare maschile, ultimo atto del torneo.",
-      "sources": [
+      "tv": [
         {
-          "label": "Australian Open – date 2027",
-          "url": "https://ausopen.com/node/261931"
+          "name": "Eurosport",
+          "free": false
         },
         {
-          "label": "Melbourne Park – Australian Open 2027",
-          "url": "https://www.melbournepark.com.au/event/australian-open-2027/"
+          "name": "HBO Max",
+          "free": false
+        }
+      ],
+      "description": "Finale del singolare maschile, ultimo atto del torneo. Orario non ancora ufficiale (di solito in serata a Melbourne, al mattino in Italia). In Italia su Eurosport e HBO Max.",
+      "sources": [
+        {
+          "label": "TNT Sports – programma e orari delle sessioni dell'Australian Open 2027",
+          "url": "https://www.tntsports.co.uk/tennis/schedule-start-times-main-draw-2027-night-carlos-alcaraz-elena-rybakina-novak-djokovic-jannik-sinner-aryna-sabalenka-coco-gauff-jessica-pegula_sto23354244/story.shtml"
+        },
+        {
+          "label": "Spettacolo.eu – Australian Open 2027 su Eurosport e HBO Max",
+          "url": "https://www.spettacolo.eu/australian-open-2027-tv-eurosport/"
         }
       ],
       "result": null
@@ -4622,10 +4740,80 @@
     {
       "sportId": "tennis",
       "competitionId": "bjk-cup",
+      "date": "2027-04-09",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Belgio – Italia · Qualifiers BJK Cup (1ª giornata)",
+      "home": "Belgio",
+      "away": "Italia",
+      "phase": "Qualificazioni",
+      "venue": "Belgio (sede da annunciare)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": 1,
+      "tv": [
+        {
+          "name": "SuperTennis",
+          "free": true
+        }
+      ],
+      "description": "Turno di qualificazione della Billie Jean King Cup: l'Italia di Tathiana Garbin, prima testa di serie, in trasferta in Belgio; chi vince va alla Final 8 di settembre negli Stati Uniti, chi perde ai play-off di novembre. Il venerdì i primi due singolari. In chiaro su SuperTennis.",
+      "sources": [
+        {
+          "label": "FITP – sorteggio dei Qualifiers di BJK Cup 2027",
+          "url": "https://www.fitp.it/Federazione/News/Attivita-internazionale/BJK-Cup-sorteggio-Qualifiers-2027"
+        },
+        {
+          "label": "Il Messaggero – BJK Cup 2027, l'Italia in trasferta in Belgio",
+          "url": "https://www.ilmessaggero.it/sport/tennis/billie_jean_king_cup_2027_sorteggio_qualificazioni_italia_sfidera_trasferta_belgio-9965110.html"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "bjk-cup",
+      "date": "2027-04-10",
+      "time": null,
+      "timeTbd": true,
+      "dateApprox": false,
+      "title": "Belgio – Italia · Qualifiers BJK Cup (2ª giornata)",
+      "home": "Belgio",
+      "away": "Italia",
+      "phase": "Qualificazioni",
+      "venue": "Belgio (sede da annunciare)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": 1,
+      "tv": [
+        {
+          "name": "SuperTennis",
+          "free": true
+        }
+      ],
+      "description": "Seconda giornata di Belgio–Italia: doppio e due singolari inversi, con in palio il posto alla Final 8 di settembre negli Stati Uniti. In chiaro su SuperTennis.",
+      "sources": [
+        {
+          "label": "FITP – sorteggio dei Qualifiers di BJK Cup 2027",
+          "url": "https://www.fitp.it/Federazione/News/Attivita-internazionale/BJK-Cup-sorteggio-Qualifiers-2027"
+        },
+        {
+          "label": "Il Messaggero – BJK Cup 2027, l'Italia in trasferta in Belgio",
+          "url": "https://www.ilmessaggero.it/sport/tennis/billie_jean_king_cup_2027_sorteggio_qualificazioni_italia_sfidera_trasferta_belgio-9965110.html"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "tennis",
+      "competitionId": "bjk-cup",
       "date": "2027-09-20",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
+      "dateApprox": false,
       "title": "Billie Jean King Cup · Final 8 · inizio",
       "home": null,
       "away": null,
@@ -4636,8 +4824,12 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Fase finale a otto squadre della Billie Jean King Cup, per la prima volta negli Stati Uniti dal 2010 (accordo pluriennale annunciato il 21 dicembre 2026): settimana dal 20 settembre, città da annunciare a inizio 2027. Gli USA sono qualificati di diritto, le altre squadre passano dai qualificatori; la Repubblica Ceca è campione in carica (2026).",
+      "description": "Fase finale a otto squadre della Billie Jean King Cup, dal 20 al 26 settembre, per la prima volta negli Stati Uniti dal 2010 (città da annunciare a inizio 2027). Gli USA sono qualificati di diritto, le altre sette squadre escono dai Qualifiers di aprile, tra cui Belgio–Italia; la Repubblica Ceca è campione in carica (2026).",
       "sources": [
+        {
+          "label": "FITP – sorteggio dei Qualifiers di BJK Cup 2027",
+          "url": "https://www.fitp.it/Federazione/News/Attivita-internazionale/BJK-Cup-sorteggio-Qualifiers-2027"
+        },
         {
           "label": "TSN (AP) – BJK Cup Final 8 negli Stati Uniti dal 2027",
           "url": "https://www.tsn.ca/tennis/article/us-picked-to-host-billie-jean-king-cup-final-eight-under-multi-year-deal-starting-2027/"
@@ -4823,7 +5015,7 @@
       "date": "2027-09-26",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
+      "dateApprox": false,
       "title": "Billie Jean King Cup · Final 8 · finale",
       "home": null,
       "away": null,
@@ -4834,8 +5026,12 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Giornata conclusiva (data indicativa: domenica della settimana della Final 8) della Billie Jean King Cup negli Stati Uniti; date esatte e città non ancora ufficiali.",
+      "description": "Giornata conclusiva della Final 8 di Billie Jean King Cup negli Stati Uniti (20-26 settembre), città non ancora annunciata.",
       "sources": [
+        {
+          "label": "FITP – sorteggio dei Qualifiers di BJK Cup 2027",
+          "url": "https://www.fitp.it/Federazione/News/Attivita-internazionale/BJK-Cup-sorteggio-Qualifiers-2027"
+        },
         {
           "label": "TSN (AP) – BJK Cup Final 8 negli Stati Uniti dal 2027",
           "url": "https://www.tsn.ca/tennis/article/us-picked-to-host-billie-jean-king-cup-final-eight-under-multi-year-deal-starting-2027/"

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T08:00:00+01:00",
-  "notes": "Gare che assegnano posti, quote o punti decisivi per LA 2028, non presenti negli altri file (13 dicembre 2026 - 12 dicembre 2027). Fonti: sistemi di qualificazione ufficiali CIO/LA28 (consultati tramite i siti dei Comitati olimpici nazionali) e siti delle federazioni. Gli eventi già presenti negli altri file sono stati solo segnati con il campo laQual. Lacune (date non ufficiali): Coppa del Mondo di nuoto 2027, Europei 10 m di tiro, tornei preolimpici di basket maschile (14-22 agosto 2027, sedi da definire), Mondiali di beach volley 2027, campionati continentali di rugby a 7, qualificazioni di cricket, Europei di flag football, Finale di Coppa del Mondo di pentathlon, Grand Slam e GP Final di taekwondo, eventi a squadre miste di tennistavolo, Mondiali di staffetta mista di triathlon, qualificazioni continentali di arrampicata, tuffi e nuoto artistico, Europei di surf. Aggiornamento 26/12/2026: aggiunta la Division I della World Cup maschile di pallanuoto a Istanbul (11-16 gennaio, Settebello nel girone A con Serbia, Grecia e Stati Uniti; le prime due alla Final di Atene); il Setterosa, ultimo a Coimbra, è fuori dalla Final.",
+  "generatedAt": "2027-01-02T07:00:00+01:00",
+  "notes": "Gare che assegnano posti, quote o punti decisivi per LA 2028, non presenti negli altri file (13 dicembre 2026 - 12 dicembre 2027). Fonti: sistemi di qualificazione ufficiali CIO/LA28 (consultati tramite i siti dei Comitati olimpici nazionali) e siti delle federazioni. Gli eventi già presenti negli altri file sono stati solo segnati con il campo laQual. Lacune (date non ufficiali): Coppa del Mondo di nuoto 2027, Europei 10 m di tiro, tornei preolimpici di basket maschile (14-22 agosto 2027, sedi da definire), Mondiali di beach volley 2027, campionati continentali di rugby a 7, qualificazioni di cricket, Europei di flag football, Finale di Coppa del Mondo di pentathlon, Grand Slam e GP Final di taekwondo, eventi a squadre miste di tennistavolo, Mondiali di staffetta mista di triathlon, qualificazioni continentali di arrampicata, tuffi e nuoto artistico, Europei di surf. Aggiornamento 26/12/2026: aggiunta la Division I della World Cup maschile di pallanuoto a Istanbul (11-16 gennaio, Settebello nel girone A con Serbia, Grecia e Stati Uniti; le prime due alla Final di Atene); il Setterosa, ultimo a Coimbra, è fuori dalla Final. Aggiornamento 02/01/2027: World Cup di pallanuoto, Division I di Istanbul: inserite le tre partite del Settebello nel girone A con orari ufficiali (calendario World Aquatics/Microplus, ora di Istanbul -2: Italia-Stati Uniti 11/1 12:30, Grecia-Italia 12/1 14:15, Italia-Serbia 13/1 12:30); corretto il criterio di accesso alla Final Eight di Atene: passano le prime sei delle otto squadre (Grecia ospitante compresa), non le prime due del girone (USA Water Polo, OA Sport). TV non ancora annunciata.",
   "newCompetitions": [
     {
       "id": "coppa-mondo-pallanuoto",
@@ -111,11 +111,11 @@
     {
       "sportId": "pallanuoto",
       "competitionId": "coppa-mondo-pallanuoto",
-      "time": null,
-      "timeTbd": true,
-      "home": null,
-      "away": null,
-      "phase": "Division I · girone A",
+      "time": "12:30",
+      "timeTbd": false,
+      "home": "Italia",
+      "away": "Stati Uniti",
+      "phase": "Division I · girone A, 1ª giornata",
       "venue": "Istanbul (Turchia)",
       "athletes": [],
       "italians": true,
@@ -123,6 +123,18 @@
       "tier": null,
       "tv": [],
       "sources": [
+        {
+          "label": "World Aquatics – calendario World Cup 2027 (Microplus)",
+          "url": "https://results.microplustimingservices.com/WorldAquatics/2027/WorldCup/#/calendar?event=ASM%7C1"
+        },
+        {
+          "label": "Swimming World – USA Water Polo, calendario Division I",
+          "url": "https://www.swimmingworldmagazine.com/news/usa-water-polo-announces-roster-for-upcoming-world-cup-tournament/"
+        },
+        {
+          "label": "OA Sport – calendario pallanuoto 2027",
+          "url": "https://www.oasport.it/2026/12/calendario-pallanuoto-tutti-gli-eventi-del-2027-settebello-e-setterosa-a-caccia-del-pass-olimpico/"
+        },
         {
           "label": "OA Sport – sorteggio World Cup 2027 di pallanuoto",
           "url": "https://www.oasport.it/2026/11/pallanuoto-sorteggiati-i-gironi-della-prima-fase-della-world-cup/"
@@ -133,10 +145,94 @@
         }
       ],
       "result": null,
-      "laQual": "Le prime 2 del girone vanno alla Final di Atene, che assegna un pass per LA 2028",
+      "laQual": "In palio 6 posti per la Final Eight di Atene, che assegna un pass per LA 2028",
       "date": "2027-01-11",
-      "title": "World Cup di pallanuoto: Settebello a Istanbul, al via la Division I",
-      "description": "Il Settebello apre a Istanbul (11-16 gennaio) la prima fase della World Cup maschile nel girone A con Serbia, Grecia e Stati Uniti. Calendario e orari delle partite da pubblicare."
+      "title": "Italia – Stati Uniti",
+      "description": "Il Settebello apre a Istanbul la Division I della World Cup maschile (11-16 gennaio) contro gli Stati Uniti; nel girone A anche Serbia e Grecia. Dopo i gironi, seconda fase il 15-16 gennaio: le prime sei delle otto squadre (Grecia, Paese ospitante, comunque qualificata) vanno alla Final Eight di Atene (24-28 febbraio). Si gioca alle 14:30 locali."
+    },
+    {
+      "sportId": "pallanuoto",
+      "competitionId": "coppa-mondo-pallanuoto",
+      "time": "14:15",
+      "timeTbd": false,
+      "home": "Grecia",
+      "away": "Italia",
+      "phase": "Division I · girone A, 2ª giornata",
+      "venue": "Istanbul (Turchia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "sources": [
+        {
+          "label": "World Aquatics – calendario World Cup 2027 (Microplus)",
+          "url": "https://results.microplustimingservices.com/WorldAquatics/2027/WorldCup/#/calendar?event=ASM%7C1"
+        },
+        {
+          "label": "Swimming World – USA Water Polo, calendario Division I",
+          "url": "https://www.swimmingworldmagazine.com/news/usa-water-polo-announces-roster-for-upcoming-world-cup-tournament/"
+        },
+        {
+          "label": "OA Sport – calendario pallanuoto 2027",
+          "url": "https://www.oasport.it/2026/12/calendario-pallanuoto-tutti-gli-eventi-del-2027-settebello-e-setterosa-a-caccia-del-pass-olimpico/"
+        },
+        {
+          "label": "OA Sport – sorteggio World Cup 2027 di pallanuoto",
+          "url": "https://www.oasport.it/2026/11/pallanuoto-sorteggiati-i-gironi-della-prima-fase-della-world-cup/"
+        },
+        {
+          "label": "Swimming World – sedi e date della World Cup 2027",
+          "url": "https://www.swimmingworldmagazine.com/news/coimbra-istanbul-athens-named-2027-water-polo-world-cup-hosts/"
+        }
+      ],
+      "result": null,
+      "laQual": "In palio 6 posti per la Final Eight di Atene, che assegna un pass per LA 2028",
+      "date": "2027-01-12",
+      "title": "Grecia – Italia",
+      "description": "Seconda partita del girone A di Division I a Istanbul per il Settebello, contro la Grecia, che ospiterà la Final Eight di Atene. Si gioca alle 16:15 locali."
+    },
+    {
+      "sportId": "pallanuoto",
+      "competitionId": "coppa-mondo-pallanuoto",
+      "time": "12:30",
+      "timeTbd": false,
+      "home": "Italia",
+      "away": "Serbia",
+      "phase": "Division I · girone A, 3ª giornata",
+      "venue": "Istanbul (Turchia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": true,
+      "tier": null,
+      "tv": [],
+      "sources": [
+        {
+          "label": "World Aquatics – calendario World Cup 2027 (Microplus)",
+          "url": "https://results.microplustimingservices.com/WorldAquatics/2027/WorldCup/#/calendar?event=ASM%7C1"
+        },
+        {
+          "label": "Swimming World – USA Water Polo, calendario Division I",
+          "url": "https://www.swimmingworldmagazine.com/news/usa-water-polo-announces-roster-for-upcoming-world-cup-tournament/"
+        },
+        {
+          "label": "OA Sport – calendario pallanuoto 2027",
+          "url": "https://www.oasport.it/2026/12/calendario-pallanuoto-tutti-gli-eventi-del-2027-settebello-e-setterosa-a-caccia-del-pass-olimpico/"
+        },
+        {
+          "label": "OA Sport – sorteggio World Cup 2027 di pallanuoto",
+          "url": "https://www.oasport.it/2026/11/pallanuoto-sorteggiati-i-gironi-della-prima-fase-della-world-cup/"
+        },
+        {
+          "label": "Swimming World – sedi e date della World Cup 2027",
+          "url": "https://www.swimmingworldmagazine.com/news/coimbra-istanbul-athens-named-2027-water-polo-world-cup-hosts/"
+        }
+      ],
+      "result": null,
+      "laQual": "In palio 6 posti per la Final Eight di Atene, che assegna un pass per LA 2028",
+      "date": "2027-01-13",
+      "title": "Italia – Serbia",
+      "description": "Ultima partita del girone A a Istanbul contro la Serbia: la classifica del girone decide gli incroci della seconda fase (15-16 gennaio) per i posti dal 1° al 4° e dal 5° all'8°. Si gioca alle 14:30 locali."
     },
     {
       "sportId": "pallanuoto",
@@ -145,7 +241,7 @@
       "timeTbd": true,
       "home": null,
       "away": null,
-      "phase": "Division I · girone A",
+      "phase": "Division I · seconda fase",
       "venue": "Istanbul (Turchia)",
       "athletes": [],
       "italians": true,
@@ -153,6 +249,18 @@
       "tier": null,
       "tv": [],
       "sources": [
+        {
+          "label": "World Aquatics – calendario World Cup 2027 (Microplus)",
+          "url": "https://results.microplustimingservices.com/WorldAquatics/2027/WorldCup/#/calendar?event=ASM%7C1"
+        },
+        {
+          "label": "Swimming World – USA Water Polo, calendario Division I",
+          "url": "https://www.swimmingworldmagazine.com/news/usa-water-polo-announces-roster-for-upcoming-world-cup-tournament/"
+        },
+        {
+          "label": "OA Sport – calendario pallanuoto 2027",
+          "url": "https://www.oasport.it/2026/12/calendario-pallanuoto-tutti-gli-eventi-del-2027-settebello-e-setterosa-a-caccia-del-pass-olimpico/"
+        },
         {
           "label": "OA Sport – sorteggio World Cup 2027 di pallanuoto",
           "url": "https://www.oasport.it/2026/11/pallanuoto-sorteggiati-i-gironi-della-prima-fase-della-world-cup/"
@@ -163,10 +271,10 @@
         }
       ],
       "result": null,
-      "laQual": "Le prime 2 del girone vanno alla Final di Atene, che assegna un pass per LA 2028",
+      "laQual": "In palio 6 posti per la Final Eight di Atene, che assegna un pass per LA 2028",
       "date": "2027-01-16",
       "title": "World Cup di pallanuoto: ultima giornata della Division I a Istanbul",
-      "description": "Si chiude a Istanbul la prima fase della World Cup maschile: le prime due di ciascun girone accedono alla Final di Atene (24-28 febbraio)."
+      "description": "Ultima giornata della Division I a Istanbul (seconda fase 15-16 gennaio, gruppi per i posti 1-4 e 5-8): le prime sei accedono alla Final Eight di Atene (24-28 febbraio) insieme alle prime due della Division II. Avversaria e orario del Settebello dipendono dalla classifica del girone A."
     },
     {
       "sportId": "pallanuoto",
@@ -184,7 +292,7 @@
       "italyNational": false,
       "tier": 2,
       "tv": [],
-      "description": "Ad Atene (24-28 febbraio) la Final della World Cup maschile e femminile: è il primo torneo che assegna un pass olimpico per Los Angeles 2028. Il Setterosa, ultimo nel girone di Coimbra, non è in corsa; il Settebello si gioca l'accesso a Istanbul (11-16 gennaio).",
+      "description": "Ad Atene (24-28 febbraio) la Final della World Cup maschile e femminile: è il primo torneo che assegna un pass olimpico per Los Angeles 2028. Il Setterosa, ultimo nel girone di Coimbra, non è in corsa; il Settebello si gioca l'accesso a Istanbul (11-16 gennaio), dove passano le prime sei della Division I.",
       "sources": [
         {
           "label": "Swimming World – sedi e date della World Cup 2027",
@@ -201,6 +309,10 @@
         {
           "label": "OA Sport – sorteggio World Cup 2027 di pallanuoto",
           "url": "https://www.oasport.it/2026/11/pallanuoto-sorteggiati-i-gironi-della-prima-fase-della-world-cup/"
+        },
+        {
+          "label": "OA Sport – calendario pallanuoto 2027",
+          "url": "https://www.oasport.it/2026/12/calendario-pallanuoto-tutti-gli-eventi-del-2027-settebello-e-setterosa-a-caccia-del-pass-olimpico/"
         }
       ],
       "result": null,

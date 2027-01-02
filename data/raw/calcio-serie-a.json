@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-12T21:00:00+01:00",
-  "notes": "Serie A: giornate 15 (dal 12/12) a 19 (fino al 10/01; esclusi Cagliari-Sassuolo e Udinese-Napoli dell'11/01 e Udinese-Frosinone 2-3 dell'11/12, fuori periodo). Orari e ripartizione DAZN/Sky da due fonti concordi (TMW 06/12/2026, Calciodangolo); manca la verifica diretta sul sito legaseriea.it. Tutte le partite sono su DAZN, tre per turno anche su Sky. Como-Bologna (12/12, 20:45) in corso alle 21: risultato non inserito. Stadi da tabella Wikipedia 2026-27 Serie A. Coppa Italia: diritti in esclusiva Mediaset in chiaro, ma il canale specifico (Italia 1/Canale 5) degli ottavi non è stato verificato; Roma-Verona (12/01) e Milan-Monza (13/01) fuori periodo. Supercoppa: finale unica Inter-Lazio 22/12 a San Siro su Mediaset, canale specifico non verificato.",
+  "notes": "Serie A: giornate 15 (dal 12/12) a 19 (fino al 10/01; esclusi Cagliari-Sassuolo e Udinese-Napoli dell'11/01 e Udinese-Frosinone 2-3 dell'11/12, fuori periodo). Orari e ripartizione DAZN/Sky da due fonti concordi (TMW 06/12/2026, Calciodangolo); manca la verifica diretta sul sito legaseriea.it. Tutte le partite sono su DAZN, tre per turno anche su Sky. Como-Bologna (12/12, 20:45) in corso alle 21: risultato non inserito. Stadi da tabella Wikipedia 2026-27 Serie A. Coppa Italia: diritti in esclusiva Mediaset in chiaro, ma il canale specifico (Italia 1/Canale 5) degli ottavi non è stato verificato; Roma-Verona (12/01) e Milan-Monza (13/01) fuori periodo. Supercoppa: finale unica Inter-Lazio 22/12 a San Siro su Mediaset, canale specifico non verificato. Verifica del 02/01/2027: orari e ripartizione DAZN/Sky di 17ª, 18ª e 19ª giornata confermati dal calendario ufficiale della Lega (dati legaseriea.it), nessun rinvio. Lazio capolista a 42 punti, Inter a 37 (Sky Sport, classifica al 21/12/2026).",
   "newCompetitions": [
     {
       "id": "supercoppa-italiana",
@@ -915,6 +915,10 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -948,9 +952,18 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Sky Sport – classifica Serie A alla sosta natalizia",
+          "url": "https://sport.sky.it/calcio/serie-a/2026/12/21/classifica-serie-a-2026-2027-confronto"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
-      "result": null
+      "result": null,
+      "hot": "Lazio capolista con 5 punti sull'Inter"
     },
     {
       "sportId": "calcio",
@@ -985,6 +998,10 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -1018,6 +1035,10 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -1055,6 +1076,10 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -1088,6 +1113,10 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -1121,6 +1150,10 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -1154,6 +1187,10 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -1191,6 +1228,10 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -1224,6 +1265,10 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -1257,6 +1302,10 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -1294,6 +1343,10 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -1331,6 +1384,10 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -1364,6 +1421,10 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -1401,6 +1462,10 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -1434,6 +1499,10 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -1467,6 +1536,10 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -1500,6 +1573,10 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -1533,6 +1610,10 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -1566,6 +1647,10 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -1599,6 +1684,10 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -1632,6 +1721,10 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -1669,6 +1762,10 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -1702,6 +1799,10 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -1735,6 +1836,10 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -1768,6 +1873,10 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -1805,6 +1914,10 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null
@@ -1838,6 +1951,10 @@
         {
           "label": "Calciodangolo – anticipi e posticipi 13ª-19ª giornata",
           "url": "https://calciodangolo.com/serie-a-anticipi-posticipi-13-19-giornata-orari-tv/"
+        },
+        {
+          "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+          "url": "https://www.legaseriea.it/"
         }
       ],
       "result": null

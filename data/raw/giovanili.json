@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T09:00:00+01:00",
-  "notes": "VERIFICA FINALE MONDIALE U17: l'informazione dell'utente è CORRETTA. Domenica 13/12/2026 alle 17:00 italiane (19:00 locali) allo stadio Ahmad Bin Ali di Doha si gioca la finale della FIFA U-17 World Cup Qatar 2026 Italia-Spagna, in diretta su Rai 2 (fonte FIGC; la FIGC archivia la squadra sotto 'Nazionale U18' perché la stagione federale è la 2026/27, ma il torneo è il Mondiale Under 17). Cammino dell'Italia (risultati FIGC, partite fuori periodo e quindi non inserite come eventi): 20/11 Italia-Giamaica 6-0, 23/11 Italia-Costa d'Avorio 2-1, 26/11 Italia-Uzbekistan 3-1 (1ª nel Gruppo E a 9 punti), 30/11 sedicesimi Italia-Tagikistan 3-0, 3/12 ottavi Italia-Belgio 2-0, 7/12 quarti Italia-Brasile 0-0 (3-2 dcr), 10/12 semifinale Italia-Francia 3-0 (Croci, Landi 2). Finale 3° posto Senegal-Francia 13/12 ore 13:30 (TV non indicata). Altre lacune e scelte: Under 21 qualificata direttamente all'Europeo 2027 (Albania-Serbia), canale TV non ancora comunicato; inserita la finale del 3/7 con italians=false perché le finaliste non sono note (quarti 26-27/6 e semifinali 30/6 non inseriti per accoppiamenti ignoti). Under 20: NON qualificata al Mondiale U20 2027 (eliminata ai rigori dalla Danimarca nel playoff dell'8/7/2026); nessuna gara U20 Elite League 2027 pubblicata. Under 19 e Under 17: inserite le fasi decisive di marzo 2027 (orari e stadi da definire) e i primi turni del ciclo 2027-28 (giugno e novembre 2027); l'abbinamento casa/trasferta riflette la scrittura FIGC 'ITALIA-avversaria' in campo neutro/estero. Fasi finali Europeo U19 (Cechia, 18/6-1/7/2027), Europeo U17 (Lettonia, 24/5-6/6/2027) e Mondiale U17 2027 (Qatar) non inserite perché l'Italia non è ancora qualificata. Femminili: inseriti i Round 2 di qualificazione (U19 in Norvegia 18-24/4, U17 in Belgio 28/2-6/3, fonte FIGC 9/12/2026); fasi finali 2027 in Ungheria (U19, 5-18/6) e Finlandia (U17, 9-22/5). Under 16: amichevoli in Portogallo il 16 e 18/12 'alle 12' senza fuso indicato (time=null). Rugby: calendario completo dell'Italia nel Sei Nazioni U20 2027 (orari italiani da RugbyPass, TV non ancora nota); Mondiale U20 2027 non reperito. Basket: Italia qualificata al Mondiale U19 2027 (26/6-4/7, sede non indicata sulla pagina FIBA); Europei U18/U20 2027 e Mondiale U19 femminile non reperiti. Sci: Mondiali juniores alpino (Lake Placid 2-12/3) e fondo juniores/U23 (Otepää 19-24/1) inseriti come inizio/fine con italians=true (partecipazione azzurra abituale, convocati non ancora noti). Atletica: inserite le quattro gare U20/U23 degli Europei di cross di Belgrado del 13/12 con convocati FIDAL; Europei U20/U23 2027 non reperiti. Volley (Mondiali U19/U21 2027), pallanuoto giovanile e nuoto juniores: nessun dato verificato reperito. Nota operativa: il budget di ricerche web della sessione era esaurito; i dati sono stati verificati aprendo direttamente le pagine ufficiali (FIGC, FIBA, FIS, Six Nations, FIDAL). AGGIORNAMENTO 26/12/2026: tutti gli eventi già giocati hanno risultato e recap; nessun evento giovanile nei giorni 26-29/12. Aggiunti: Sei Nazioni U20 giornate 2-5 (con orari), Round 2 femminili U19/U17, Mondiale U19 basket in Repubblica Ceca (sorteggio 27/1/2027, città non ancora indicata da FIBA), Europei U20 di scherma (spostati da Plovdiv a Tbilisi) e Mondiali U20/U17 di Erzurum, Mondiali juniores ISSF (tiro a volo Larnaca, carabina/pistola Zigong), Mondiali U19/U23 di canottaggio (Plovdiv), Mondiali giovanili di tiro con l'arco (Antalya) e arrampicata (Jamshedpur). Lacune: nessuna amichevole Under 21 ufficializzata per marzo 2027; TV dell'Europeo U21 non comunicata; Mondiali volley U19 2027 (Astana per le ragazze, 5-15/8) senza notizie sulla qualificazione azzurra; sedi degli Europei giovanili di basket 2027 non leggibili sulla pagina FIBA Europe.",
+  "generatedAt": "2027-01-02T07:00:00+01:00",
+  "notes": "VERIFICA FINALE MONDIALE U17: l'informazione dell'utente è CORRETTA. Domenica 13/12/2026 alle 17:00 italiane (19:00 locali) allo stadio Ahmad Bin Ali di Doha si gioca la finale della FIFA U-17 World Cup Qatar 2026 Italia-Spagna, in diretta su Rai 2 (fonte FIGC; la FIGC archivia la squadra sotto 'Nazionale U18' perché la stagione federale è la 2026/27, ma il torneo è il Mondiale Under 17). Cammino dell'Italia (risultati FIGC, partite fuori periodo e quindi non inserite come eventi): 20/11 Italia-Giamaica 6-0, 23/11 Italia-Costa d'Avorio 2-1, 26/11 Italia-Uzbekistan 3-1 (1ª nel Gruppo E a 9 punti), 30/11 sedicesimi Italia-Tagikistan 3-0, 3/12 ottavi Italia-Belgio 2-0, 7/12 quarti Italia-Brasile 0-0 (3-2 dcr), 10/12 semifinale Italia-Francia 3-0 (Croci, Landi 2). Finale 3° posto Senegal-Francia 13/12 ore 13:30 (TV non indicata). Altre lacune e scelte: Under 21 qualificata direttamente all'Europeo 2027 (Albania-Serbia), canale TV non ancora comunicato; inserita la finale del 3/7 con italians=false perché le finaliste non sono note (quarti 26-27/6 e semifinali 30/6 non inseriti per accoppiamenti ignoti). Under 20: NON qualificata al Mondiale U20 2027 (eliminata ai rigori dalla Danimarca nel playoff dell'8/7/2026); nessuna gara U20 Elite League 2027 pubblicata. Under 19 e Under 17: inserite le fasi decisive di marzo 2027 (orari e stadi da definire) e i primi turni del ciclo 2027-28 (giugno e novembre 2027); l'abbinamento casa/trasferta riflette la scrittura FIGC 'ITALIA-avversaria' in campo neutro/estero. Fasi finali Europeo U19 (Cechia, 18/6-1/7/2027), Europeo U17 (Lettonia, 24/5-6/6/2027) e Mondiale U17 2027 (Qatar) non inserite perché l'Italia non è ancora qualificata. Femminili: inseriti i Round 2 di qualificazione (U19 in Norvegia 18-24/4, U17 in Belgio 28/2-6/3, fonte FIGC 9/12/2026); fasi finali 2027 in Ungheria (U19, 5-18/6) e Finlandia (U17, 9-22/5). Under 16: amichevoli in Portogallo il 16 e 18/12 'alle 12' senza fuso indicato (time=null). Rugby: calendario completo dell'Italia nel Sei Nazioni U20 2027 (orari italiani da RugbyPass, TV non ancora nota); Mondiale U20 2027 non reperito. Basket: Italia qualificata al Mondiale U19 2027 (26/6-4/7, sede non indicata sulla pagina FIBA); Europei U18/U20 2027 e Mondiale U19 femminile non reperiti. Sci: Mondiali juniores alpino (Lake Placid 2-12/3) e fondo juniores/U23 (Otepää 19-24/1) inseriti come inizio/fine con italians=true (partecipazione azzurra abituale, convocati non ancora noti). Atletica: inserite le quattro gare U20/U23 degli Europei di cross di Belgrado del 13/12 con convocati FIDAL; Europei U20/U23 2027 non reperiti. Volley (Mondiali U19/U21 2027), pallanuoto giovanile e nuoto juniores: nessun dato verificato reperito. Nota operativa: il budget di ricerche web della sessione era esaurito; i dati sono stati verificati aprendo direttamente le pagine ufficiali (FIGC, FIBA, FIS, Six Nations, FIDAL). AGGIORNAMENTO 26/12/2026: tutti gli eventi già giocati hanno risultato e recap; nessun evento giovanile nei giorni 26-29/12. Aggiunti: Sei Nazioni U20 giornate 2-5 (con orari), Round 2 femminili U19/U17, Mondiale U19 basket in Repubblica Ceca (sorteggio 27/1/2027, città non ancora indicata da FIBA), Europei U20 di scherma (spostati da Plovdiv a Tbilisi) e Mondiali U20/U17 di Erzurum, Mondiali juniores ISSF (tiro a volo Larnaca, carabina/pistola Zigong), Mondiali U19/U23 di canottaggio (Plovdiv), Mondiali giovanili di tiro con l'arco (Antalya) e arrampicata (Jamshedpur). Lacune: nessuna amichevole Under 21 ufficializzata per marzo 2027; TV dell'Europeo U21 non comunicata; Mondiali volley U19 2027 (Astana per le ragazze, 5-15/8) senza notizie sulla qualificazione azzurra; sedi degli Europei giovanili di basket 2027 non leggibili sulla pagina FIBA Europe. AGGIORNAMENTO 02/01/2027: Mondiale U19 basket a Pardubice (FIBA). Aggiunti: Coppa del Mondo U20 di spada a Winterthur 7-10/1 (ex Udine+Basilea, convocati non ancora noti), Europei cadetti di judo a Roma (24-27/6), Mondiali cadetti (Chișinău) e juniores (Amman), Europei juniores (Tbilisi) di judo, Mondiali juniores di ritmica (Cluj-Napoca) e artistica (Il Cairo). Verificate su FIS le date dei Mondiali juniores di Otepää (fondo 19-24/1) e Lake Placid (alpino 2-12/3). Lacune: nessuna amichevole Under 21 di marzo 2027 ufficializzata; TV dell'Europeo U21 non comunicata; Mondiali volley U19 2027 (ragazzi in India, ragazze ad Astana 5-15/8) senza conferma della qualificazione azzurra; Europei giovanili di basket 2027 ancora senza sedi verificate.",
   "newCompetitions": [
     {
       "id": "mondiale-u17-calcio",
@@ -102,6 +102,30 @@
       "id": "mondiali-giovanili-arrampicata",
       "name": "Mondiali giovanili di arrampicata",
       "sportId": "arrampicata",
+      "tier": 1
+    },
+    {
+      "id": "cdm-giovanile-scherma",
+      "name": "Coppa del Mondo Under 20 di scherma",
+      "sportId": "scherma",
+      "tier": 1
+    },
+    {
+      "id": "europei-giovanili-judo",
+      "name": "Europei giovanili di judo",
+      "sportId": "judo",
+      "tier": 1
+    },
+    {
+      "id": "mondiali-giovanili-judo",
+      "name": "Mondiali giovanili di judo",
+      "sportId": "judo",
+      "tier": 1
+    },
+    {
+      "id": "mondiali-juniores-ginnastica",
+      "name": "Mondiali juniores di ginnastica",
+      "sportId": "ginnastica",
       "tier": 1
     }
   ],
@@ -476,6 +500,35 @@
       "result": "0-1",
       "timeTbd": true,
       "recap": "L'Under 16 si prende la rivincita nel secondo test con il Portogallo: decide il gol di Mattia Pica al 90'+4, su un campo pesante. Costantino chiude il 2026 soddisfatto per una prova intensa e aggressiva."
+    },
+    {
+      "sportId": "scherma",
+      "competitionId": "cdm-giovanile-scherma",
+      "date": "2027-01-07",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo Under 20 di spada – Winterthur",
+      "home": null,
+      "away": null,
+      "phase": "Winterthur",
+      "venue": "Winterthur (Svizzera)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Doppia tappa di Coppa del Mondo Under 20 di spada dal 7 al 10 gennaio: individuale femminile il 7, maschile il 9, gare a squadre il 10. La FIE l'ha spostata a Winterthur accorpando la prova femminile di Udine e quella maschile di Basilea; convocati azzurri non ancora comunicati.",
+      "sources": [
+        {
+          "label": "FIE – Winterthur World Cup 2027",
+          "url": "https://fie.org/tournaments/2027/137"
+        },
+        {
+          "label": "OA Sport – tappe di scherma spostate fuori dall'UE",
+          "url": "https://www.oasport.it/2026/12/la-scherma-aggira-lo-stop-della-ue-ai-russi-tappe-di-coppa-del-mondo-fuori-dalleuropa-litalia-ci-rimette/"
+        }
+      ],
+      "result": null
     },
     {
       "sportId": "sci-fondo",
@@ -1276,6 +1329,56 @@
       "laQual": "Europeo U21: in palio i 3 posti europei per il torneo olimpico di LA 2028"
     },
     {
+      "sportId": "ginnastica",
+      "competitionId": "mondiali-juniores-ginnastica",
+      "date": "2027-06-23",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali juniores di ginnastica ritmica – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Cluj-Napoca",
+      "venue": "Cluj-Napoca (Romania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Quarta edizione dei Mondiali juniores di ritmica, dal 23 al 27 giugno a Cluj-Napoca.",
+      "sources": [
+        {
+          "label": "World Gymnastics – 4th Rhythmic Gymnastics Junior World Championships",
+          "url": "https://www.gymnastics.sport/site/events/detail.php?id=18073"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "judo",
+      "competitionId": "europei-giovanili-judo",
+      "date": "2027-06-24",
+      "time": null,
+      "timeTbd": true,
+      "title": "Europei cadetti di judo – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Roma",
+      "venue": "Roma",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Europei Under 18 di judo in casa, a Roma, dal 24 al 27 giugno.",
+      "sources": [
+        {
+          "label": "OA Sport – calendario judo 2027",
+          "url": "https://www.oasport.it/2026/12/calendario-judo-tutti-gli-eventi-del-2027-mondiali-europei-ed-una-pioggia-di-grand-slam/"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "basket",
       "competitionId": "mondiale-u19-basket",
       "date": "2027-06-26",
@@ -1284,13 +1387,13 @@
       "home": null,
       "away": null,
       "phase": "1ª giornata",
-      "venue": "Repubblica Ceca (sede da definire)",
+      "venue": "Pardubice (Repubblica Ceca)",
       "athletes": [],
       "italians": true,
       "italyNational": true,
       "tier": 2,
       "tv": [],
-      "description": "Prima giornata della FIBA U19 Basketball World Cup 2027 (26 giugno-4 luglio) organizzata dalla federazione ceca: l'Italia è tra le 16 nazionali qualificate. Il sorteggio dei gironi è in programma il 27 gennaio 2027.",
+      "description": "Prima giornata della FIBA U19 Basketball World Cup 2027 (26 giugno-4 luglio) a Pardubice, in Repubblica Ceca: l'Italia è qualificata come seconda classificata all'Europeo U18 2026. Il sorteggio dei gironi è in programma il 27 gennaio 2027.",
       "sources": [
         {
           "label": "FIBA – U19 Basketball World Cup 2027",
@@ -1343,13 +1446,13 @@
       "home": null,
       "away": null,
       "phase": "Finale",
-      "venue": "Repubblica Ceca (sede da definire)",
+      "venue": "Pardubice (Repubblica Ceca)",
       "athletes": [],
       "italians": true,
       "italyNational": true,
       "tier": 2,
       "tv": [],
-      "description": "Ultima giornata della FIBA U19 Basketball World Cup 2027 con la finale per il titolo; Italia tra le 16 partecipanti.",
+      "description": "Ultima giornata della FIBA U19 Basketball World Cup 2027 a Pardubice con la finale per il titolo; Italia tra le 16 partecipanti.",
       "sources": [
         {
           "label": "FIBA – U19 Basketball World Cup 2027",
@@ -1422,6 +1525,56 @@
       "result": null
     },
     {
+      "sportId": "judo",
+      "competitionId": "mondiali-giovanili-judo",
+      "date": "2027-08-19",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali cadetti di judo – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Chișinău",
+      "venue": "Chișinău (Moldavia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali Under 18 di judo dal 19 al 22 agosto a Chișinău.",
+      "sources": [
+        {
+          "label": "OA Sport – calendario judo 2027",
+          "url": "https://www.oasport.it/2026/12/calendario-judo-tutti-gli-eventi-del-2027-mondiali-europei-ed-una-pioggia-di-grand-slam/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "judo",
+      "competitionId": "europei-giovanili-judo",
+      "date": "2027-09-02",
+      "time": null,
+      "timeTbd": true,
+      "title": "Europei juniores di judo – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Tbilisi",
+      "venue": "Tbilisi (Georgia)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Europei Under 21 di judo dal 2 al 5 settembre a Tbilisi.",
+      "sources": [
+        {
+          "label": "OA Sport – calendario judo 2027",
+          "url": "https://www.oasport.it/2026/12/calendario-judo-tutti-gli-eventi-del-2027-mondiali-europei-ed-una-pioggia-di-grand-slam/"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "tiro-con-l-arco",
       "competitionId": "mondiali-giovanili-tiro-con-l-arco",
       "date": "2027-10-04",
@@ -1442,6 +1595,56 @@
         {
           "label": "World Archery – Antalya 2027 World Archery Youth Championships",
           "url": "https://www.worldarchery.sport/competition/31557"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "judo",
+      "competitionId": "mondiali-giovanili-judo",
+      "date": "2027-10-07",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali juniores di judo – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Amman",
+      "venue": "Amman (Giordania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mondiali Under 21 di judo dal 7 al 10 ottobre ad Amman.",
+      "sources": [
+        {
+          "label": "OA Sport – calendario judo 2027",
+          "url": "https://www.oasport.it/2026/12/calendario-judo-tutti-gli-eventi-del-2027-mondiali-europei-ed-una-pioggia-di-grand-slam/"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "ginnastica",
+      "competitionId": "mondiali-juniores-ginnastica",
+      "date": "2027-10-26",
+      "time": null,
+      "timeTbd": true,
+      "title": "Mondiali juniores di ginnastica artistica – inizio",
+      "home": null,
+      "away": null,
+      "phase": "Il Cairo",
+      "venue": "Il Cairo (Egitto)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Quarta edizione dei Mondiali juniores di artistica maschile e femminile, dal 26 al 31 ottobre al Cairo.",
+      "sources": [
+        {
+          "label": "World Gymnastics – 4th Artistic Gymnastics Junior World Championships",
+          "url": "https://www.gymnastics.sport/site/events/detail.php?id=18624"
         }
       ],
       "result": null

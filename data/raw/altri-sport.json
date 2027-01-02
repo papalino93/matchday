@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T07:00:00+01:00",
-  "notes": "Lacune: (1) Pallanuoto: calendario Serie A1 2026-27 e date della Champions League (fase successiva ai gironi) non reperiti su fonti verificabili, nessun evento inserito. (2) Scherma: calendario FIE 2026-27 non verificato; le prime prove di Coppa del Mondo del 2027 risultano dal 15 gennaio (fioretto), quindi fuori periodo; nessun evento inserito. (3) Nuoto: Mondiali in vasca corta (Pechino, 1-6 dicembre) e Assoluti invernali già conclusi, Europei vasca corta 2026 non previsti/non trovati: nessun evento. (4) Tennis: Sinner operato al ginocchio il 24/11, salta l'inizio stagione; canali TV italiani per United Cup, Brisbane e Hong Kong 2027 non confermati (nel 2026 United Cup su SuperTennis). Date di Brisbane e Hong Kong '3-10 gennaio' come comunicate dagli organizzatori (tabellone principale presumibilmente dal 4). (5) Ciclocross: orari élite (13:40 donne, 15:10 uomini) dai programmi UCI; TV dal palinsesto Rai Sport (26/12): in diretta élite donne a Gavere e Namur, élite uomini a Besançon; streaming in abbonamento (Eurosport 1, discovery+, HBO Max, DAZN) verificato solo per Gavere. (6) Europei di cross: TV italiana non confermata (streaming gratuito Eurovision Sport). (7) Campaccio: gara élite il 6 gennaio (confermata da OA Sport), orari non pubblicati. BOclassic: Battocletti e Crippa confermati. (8) Rugby: TV per singola partita non verificata, indicati i detentori dei diritti (URC: Sky Sport/NOW; Challenge Cup: DAZN); Champions Cup senza squadre italiane, non inserita. (9) NFL: diritti TV italiani per le partite di Natale non verificati. Dakar: sportId 'rally-raid' proposto (non presente in lista). Premier Padel Finals: presenza italiana non verificata (posta a false).",
+  "generatedAt": "2027-01-02T06:00:00+01:00",
+  "notes": "Lacune: (1) Pallanuoto: calendario Serie A1 2026-27 e date della Champions League (fase successiva ai gironi) non reperiti su fonti verificabili, nessun evento inserito. (2) Scherma: calendario FIE 2026-27 non verificato; le prime prove di Coppa del Mondo del 2027 risultano dal 15 gennaio (fioretto), quindi fuori periodo; nessun evento inserito. (3) Nuoto: Mondiali in vasca corta (Pechino, 1-6 dicembre) e Assoluti invernali già conclusi, Europei vasca corta 2026 non previsti/non trovati: nessun evento. (4) Tennis: Sinner operato al ginocchio il 24/11, salta l'inizio stagione; canali TV italiani per United Cup, Brisbane e Hong Kong 2027 non confermati (nel 2026 United Cup su SuperTennis). Brisbane 3-10 gennaio (ATP/WTA), Hong Kong 4-10 gennaio secondo il sito ATP (evento spostato al 4/1 il 02/01/2027); ordini di gioco non ancora pubblicati. (5) Ciclocross: orari élite (13:40 donne, 15:10 uomini) dai programmi UCI; TV dal palinsesto Rai Sport (26/12): in diretta élite donne a Gavere e Namur, élite uomini a Besançon; streaming in abbonamento (Eurosport 1, discovery+, HBO Max, DAZN) verificato solo per Gavere. (6) Europei di cross: TV italiana non confermata (streaming gratuito Eurovision Sport). (7) Campaccio: orari élite dal programma ufficiale (14:15 donne, 14:53 uomini); TV non confermata (su Rai Sport il 6/1 solo un generico blocco 'Atletica' 11:00-12:55). BOclassic: Battocletti e Crippa confermati. (8) Rugby: TV per singola partita non verificata, indicati i detentori dei diritti (URC: Sky Sport/NOW; Challenge Cup: DAZN); Champions Cup senza squadre italiane, non inserita. (9) NFL: diritti TV italiani per le partite di Natale non verificati. Dakar: sportId 'rally-raid' proposto (non presente in lista); partenza spostata a Portimão (Portugal Resident, Pixidia), TV italiana 2027 non annunciata. Premier Padel Finals: presenza italiana non verificata (posta a false).",
   "newCompetitions": [
     {
       "id": "challenge-cup-rugby",
@@ -1220,7 +1220,7 @@
           "free": true
         }
       ],
-      "description": "Esordio azzurro alla United Cup dalle 03:00 italiane: Cocciaretto contro Tauson, Cobolli contro Rune, poi il doppio misto (Moratelli/Romano) se necessario. Solo la prima del girone va ai quarti (più la miglior seconda). Squadra azzurra (capitano Stefano Cobolli): Flavio Cobolli, Andrea Pellegrino e Filippo Romano; Elisabetta Cocciaretto, Nuria Brancaccio e Angelica Moratelli. In diretta e in chiaro su SuperTennis (canale 64 del digitale terrestre, 212 di Sky).",
+      "description": "Esordio azzurro alla United Cup dalle 03:00 italiane: Cocciaretto contro Tauson, Cobolli contro Rune, poi il doppio misto (Moratelli/Pellegrino contro Tauson/Rune). Solo la prima del girone va ai quarti (più la miglior seconda). Squadra azzurra (capitano Stefano Cobolli): Flavio Cobolli, Andrea Pellegrino e Filippo Romano; Elisabetta Cocciaretto, Nuria Brancaccio e Angelica Moratelli. In diretta e in chiaro su SuperTennis (canale 64 del digitale terrestre, 212 di Sky).",
       "sources": [
         {
           "label": "United Cup – calendario 2027",
@@ -1237,6 +1237,10 @@
         {
           "label": "Il Tennis Italiano – United Cup 2027, la squadra e il programma",
           "url": "https://www.tennisitaliano.it/united-cup-2027-il-programma-dellitalia-si-parte-il-2-gennaio-contro-la-danimarca/"
+        },
+        {
+          "label": "ATP Tour – ordine di gioco United Cup, 2 gennaio",
+          "url": "https://www.atptour.com/en/scores/current/perth-sydney/9900/country-schedule?day=2"
         }
       ],
       "result": null
@@ -1399,7 +1403,7 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Torneo combinato di apertura stagione verso gli Australian Open: nel femminile Rybakina, Andreeva, Sabalenka e Swiatek, nel maschile Zverev, Medvedev e Fritz. Al via Paolini e Arnaldi (testa di serie n. 8 nel singolare maschile); in doppio Andrea Vavassori con Marcelo Arévalo (n. 1) ed Errani/Paolini (n. 3). Tabellone e ordine di gioco non ancora pubblicati.",
+      "description": "Torneo combinato di apertura stagione verso gli Australian Open: nel femminile Rybakina, Andreeva, Sabalenka e Swiatek, nel maschile Zverev, Medvedev e Fritz. Nel tabellone maschile Matteo Arnaldi (testa di serie n. 8) esordisce contro un giocatore proveniente dalle qualificazioni; al via anche Jasmine Paolini. In doppio Andrea Vavassori con Marcelo Arévalo (n. 1) ed Errani/Paolini (n. 3). Ordine di gioco non ancora pubblicato.",
       "sources": [
         {
           "label": "Tennis Tour Talk – campo partecipanti Brisbane 2027",
@@ -1408,6 +1412,10 @@
         {
           "label": "Wikipedia – 2027 Brisbane International (teste di serie)",
           "url": "https://en.wikipedia.org/wiki/2027_Brisbane_International"
+        },
+        {
+          "label": "ATP Tour – tabellone Brisbane 2027",
+          "url": "https://www.atptour.com/en/scores/current/brisbane/339/draws"
         }
       ],
       "result": null,
@@ -1416,7 +1424,7 @@
     {
       "sportId": "tennis",
       "competitionId": "atp-500",
-      "date": "2027-01-03",
+      "date": "2027-01-04",
       "time": null,
       "title": "Hong Kong Tennis Open (ATP 250)",
       "home": null,
@@ -1431,11 +1439,19 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "ATP 250 di inizio stagione con il campione uscente Bublik, Ruud e due azzurri annunciati dagli organizzatori: Musetti e Berrettini.",
+      "description": "ATP 250 di inizio stagione (4-10 gennaio) con il campione uscente Bublik, Ruud e due azzurri annunciati dagli organizzatori: Musetti, reduce dal successo al Six Kings Slam e finalista qui nel 2026, e Berrettini. Tabellone non ancora pubblicato.",
       "sources": [
         {
           "label": "The Standard – partecipanti Hong Kong 2027",
           "url": "https://www.thestandard.com.hk/sports-updates/article/350294/Bublik-returns-as-Hong-Kong-Tennis-Open-unveils-star-lineup"
+        },
+        {
+          "label": "ATP Tour – Hong Kong 2027 (4-10 gennaio)",
+          "url": "https://www.atptour.com/en/scores/current/hong-kong/336/draws"
+        },
+        {
+          "label": "OA Sport – Musetti inizia da Hong Kong il 2027",
+          "url": "https://www.oasport.it/2026/12/musetti-inizia-da-hong-kong-il-2027-i-principali-avversari-in-tabellone/"
         }
       ],
       "result": null,
@@ -1510,7 +1526,7 @@
       "sportId": "atletica",
       "competitionId": "campaccio",
       "date": "2027-01-06",
-      "time": null,
+      "time": "14:15",
       "title": "Campaccio – cross internazionale",
       "home": null,
       "away": null,
@@ -1525,7 +1541,7 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "70ª edizione dello storico cross di San Giorgio su Legnano, tappa Gold del World Athletics Cross Country Tour, nella tradizionale data dell'Epifania. Nadia Battocletti, fresca del terzo titolo europeo di cross di fila, cerca il terzo successo consecutivo al Campaccio; tra gli uomini gli azzurri Pasquale Selvarolo e Luca Alfieri.",
+      "description": "70ª edizione dello storico cross di San Giorgio su Legnano, tappa Gold del World Athletics Cross Country Tour, nella tradizionale data dell'Epifania. Gara élite femminile (8 km) alle 14:15, maschile (8 km) alle 14:53. Nadia Battocletti, fresca del terzo titolo europeo di cross di fila, cerca il terzo successo consecutivo al Campaccio; tra gli uomini gli azzurri Pasquale Selvarolo e Luca Alfieri.",
       "sources": [
         {
           "label": "Il Giorno – 70° Campaccio",
@@ -1534,10 +1550,13 @@
         {
           "label": "OA Sport – Battocletti correrà il Campaccio",
           "url": "https://www.oasport.it/2026/12/nadia-battocletti-correra-il-campaccio-svelate-le-avversarie-per-la-classica-dellepifania/"
+        },
+        {
+          "label": "Campaccio – programma 2027",
+          "url": "https://www.campaccio.it/programma/"
         }
       ],
-      "result": null,
-      "timeTbd": true
+      "result": null
     },
     {
       "sportId": "rugby",
@@ -1608,14 +1627,14 @@
       "title": "Dakar 2027 – partenza e prologo",
       "home": null,
       "away": null,
-      "phase": "Loulé (Portogallo)",
-      "venue": "Estádio Algarve, Loulé-Faro (Portogallo)",
+      "phase": "Portimão (Portogallo)",
+      "venue": "Autódromo Internacional do Algarve, Portimão (Portogallo)",
       "athletes": [],
-      "italians": false,
+      "italians": true,
       "italyNational": false,
       "tier": 2,
       "tv": [],
-      "description": "Al via la 49ª Dakar, spostata dall'Arabia Saudita a un percorso Portogallo-Marocco per motivi di sicurezza: prologo e prima speciale in Algarve, arrivo a Marrakech il 23 gennaio.",
+      "description": "Al via la 49ª Dakar, spostata dall'Arabia Saudita a un percorso Portogallo-Marocco (12 tappe, 7.824 km di cui 4.341 cronometrati) con arrivo a Marrakech il 23 gennaio. Per l'alto numero di iscritti gli organizzatori hanno spostato la base di partenza dallo Stadio dell'Algarve di Loulé-Faro all'autodromo di Portimão; prologo di 29 km cronometrati e podio di partenza alla marina di Vilamoura. Circa 70 gli italiani in gara in tutte le categorie.",
       "sources": [
         {
           "label": "Cycle News – percorso Dakar 2027",
@@ -1624,6 +1643,14 @@
         {
           "label": "Al Jazeera – Dakar 2027 in Portogallo e Marocco",
           "url": "https://aljazeera.com/sports/2026/10/30/dakar-rally-2027-to-be-held-in-portugal-morocco-as-saudi-hosting-revoked"
+        },
+        {
+          "label": "Sky TG24 – Dakar 2027, 70 italiani al via",
+          "url": "https://tg24.sky.it/sport/2026/12/21/dakar-2027-marocco-portogallo"
+        },
+        {
+          "label": "Portugal Resident – la partenza si sposta a Portimão",
+          "url": "https://www.portugalresident.com/dakar-rally-2027-start-moves-portimao/"
         }
       ],
       "result": null,
@@ -1640,7 +1667,7 @@
       "phase": "Marrakech (Marocco)",
       "venue": "Marrakech (Marocco)",
       "athletes": [],
-      "italians": false,
+      "italians": true,
       "italyNational": false,
       "tier": 2,
       "tv": [],

@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-26T10:00:00+01:00",
- "notes": "Aggiornamento del 26/12/2026. SERIE A 2026-27: 20ª e 21ª giornata con date, orari e TV ufficiali (programma Lega riportato da TuttoMercatoWeb il 22/12, con lo spostamento di Genoa-Parma e Fiorentina-Sassuolo chiesto dalla Questura di Genova); 22ª-38ª giornata con la data della domenica del turno (dateApprox) perché anticipi e posticipi non sono ancora pubblicati; incluse con orario le due gare dell'11/01 (Cagliari-Sassuolo, Udinese-Napoli). 37ª e 38ª: domenica 23 e 30 maggio, tutte alle 15:00 salvo blocchi orari, quindi time null. TV: tutte su DAZN; co-esclusive Sky note fino alla 21ª. SERIE A 2027-28, Coppa Italia 2027-28 e Supercoppa italiana 2027-28: date non ancora pubblicate, nessun evento. COPPA ITALIA: ottavi Roma-Verona 12/01, Milan-Monza 13/01, Atalanta-Udinese 26/01 (21:00); quarti Inter-Bologna, Cremonese-vincente Milan-Monza, vincente Roma-Verona-Juventus, Fiorentina-vincente Atalanta-Udinese il 3 o il 10 febbraio (messi al 3/02 con dateApprox); semifinali 3/03 e 21/04; finale 19/05 all'Olimpico. TV Mediaset (in chiaro) senza canale specifico. COPPE EUROPEE: partite delle italiane alla 7ª e 8ª giornata con orari UEFA; turni a eliminazione diretta come eventi di turno (date dal calendario UEFA 2027 pubblicato il 21/12). Atalanta 3ª nella fase campionato di Conference League, direttamente agli ottavi (11 e 18 marzo): gli spareggi di febbraio non hanno italiane. Emittenti per singola partita non verificate, quindi tv vuoto. Stagione 2027-28: giornate 1-6 della fase campionato di Champions, Europa e Conference League dal calendario UEFA; Supercoppa UEFA 2027 (11/08, Amsterdam) è in y-grandi-momenti. NAZIONALI: Italia nel gruppo K delle qualificazioni a Euro 2028 (sorteggio del 6/12/2026), orari UEFA; stadi delle gare casalinghe e amichevoli 2027 non ancora annunciati. L'Italia, terza nel gruppo A1, non gioca i quarti di Nations League di marzo. Femminile: Women's Nations League 2027 gruppo A3 (solo date, sedi e orari non pubblicati) e Mondiale 2027 in Brasile (gruppo D, orari convertiti dall'ora di Brasilia; Cina-Italia cade all'01:00 del 7 luglio). Coppa Italia Women: quarti d'andata 19-20/01 su Sky Sport e NOW, ritorno tra il 16 e il 18/02 (messo al 17/02 con dateApprox). PRIMAVERA 1 e SERIE A FEMMINILE: solo le partite della Fiorentina, con la data di riferimento del turno (dateApprox); il C.U. Lega n.78 con gli orari di 20ª e 21ª giornata Primavera non è stato reperito per intero. Fase finale Primavera senza date.",
+ "generatedAt": "2027-01-02T07:00:00+01:00",
+ "notes": "Aggiornamento del 02/01/2027 (finestra fino al 02/01/2028). Verifica: date, orari e ripartizione DAZN/Sky di 19ª (11/01), 20ª e 21ª giornata di Serie A confermati dal calendario ufficiale della Lega (dati legaseriea.it); anticipi e posticipi dalla 22ª giornata non ancora fissati (Lega ed ESPN: orari da definire), date dei turni 22ª-38ª invariate. Coppa Italia: date dei quarti (3/02, orario da definire) e canale Mediaset degli ottavi ancora 'da definire' per la Lega. Primavera 1: orari e TV della 20ª e 21ª giornata dal C.U. Lega n.78 (dati legaseriea.it) per le gare della Fiorentina, aggiunta Fiorentina-Inter della 19ª giornata (lunedì 11/01, 17:00). Nessuna novità verificata per Nazionale (sede di Italia-Finlandia non annunciata), Serie A Women (programmazione della 10ª-12ª giornata non ancora pubblicata), coppe europee e stagione 2027-28 (calendari non pubblicati: nessun evento tra il 17/12/2027 e il 02/01/2028). Precedente: aggiornamento del 26/12/2026. SERIE A 2026-27: 20ª e 21ª giornata con date, orari e TV ufficiali (programma Lega riportato da TuttoMercatoWeb il 22/12, con lo spostamento di Genoa-Parma e Fiorentina-Sassuolo chiesto dalla Questura di Genova); 22ª-38ª giornata con la data della domenica del turno (dateApprox) perché anticipi e posticipi non sono ancora pubblicati; incluse con orario le due gare dell'11/01 (Cagliari-Sassuolo, Udinese-Napoli). 37ª e 38ª: domenica 23 e 30 maggio, tutte alle 15:00 salvo blocchi orari, quindi time null. TV: tutte su DAZN; co-esclusive Sky note fino alla 21ª. SERIE A 2027-28, Coppa Italia 2027-28 e Supercoppa italiana 2027-28: date non ancora pubblicate, nessun evento. COPPA ITALIA: ottavi Roma-Verona 12/01, Milan-Monza 13/01, Atalanta-Udinese 26/01 (21:00); quarti Inter-Bologna, Cremonese-vincente Milan-Monza, vincente Roma-Verona-Juventus, Fiorentina-vincente Atalanta-Udinese il 3 o il 10 febbraio (messi al 3/02 con dateApprox); semifinali 3/03 e 21/04; finale 19/05 all'Olimpico. TV Mediaset (in chiaro) senza canale specifico. COPPE EUROPEE: partite delle italiane alla 7ª e 8ª giornata con orari UEFA; turni a eliminazione diretta come eventi di turno (date dal calendario UEFA 2027 pubblicato il 21/12). Atalanta 3ª nella fase campionato di Conference League, direttamente agli ottavi (11 e 18 marzo): gli spareggi di febbraio non hanno italiane. Emittenti per singola partita non verificate, quindi tv vuoto. Stagione 2027-28: giornate 1-6 della fase campionato di Champions, Europa e Conference League dal calendario UEFA; Supercoppa UEFA 2027 (11/08, Amsterdam) è in y-grandi-momenti. NAZIONALI: Italia nel gruppo K delle qualificazioni a Euro 2028 (sorteggio del 6/12/2026), orari UEFA; stadi delle gare casalinghe e amichevoli 2027 non ancora annunciati. L'Italia, terza nel gruppo A1, non gioca i quarti di Nations League di marzo. Femminile: Women's Nations League 2027 gruppo A3 (solo date, sedi e orari non pubblicati) e Mondiale 2027 in Brasile (gruppo D, orari convertiti dall'ora di Brasilia; Cina-Italia cade all'01:00 del 7 luglio). Coppa Italia Women: quarti d'andata 19-20/01 su Sky Sport e NOW, ritorno tra il 16 e il 18/02 (messo al 17/02 con dateApprox). PRIMAVERA 1 e SERIE A FEMMINILE: solo le partite della Fiorentina, con la data di riferimento del turno (dateApprox) dove anticipi e posticipi non sono ancora fissati (Primavera dalla 22ª giornata). Fase finale Primavera senza date.",
  "newCompetitions": [],
  "events": [
   {
@@ -32,6 +32,10 @@
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    },
+    {
+     "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+     "url": "https://www.legaseriea.it/"
     }
    ],
    "result": null
@@ -69,6 +73,43 @@
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    },
+    {
+     "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+     "url": "https://www.legaseriea.it/"
+    }
+   ],
+   "result": null
+  },
+  {
+   "sportId": "calcio",
+   "competitionId": "primavera-1",
+   "date": "2027-01-11",
+   "time": "17:00",
+   "title": "Fiorentina Primavera – Inter Primavera",
+   "home": "Fiorentina Primavera",
+   "away": "Inter Primavera",
+   "phase": "19ª giornata",
+   "venue": "Viola Park (Stadio Curva Fiesole – Rocco B. Commisso), Bagno a Ripoli",
+   "athletes": [],
+   "italians": true,
+   "italyNational": false,
+   "tier": null,
+   "tv": [
+    {
+     "name": "Sportitalia (canale 60)",
+     "free": true
+    }
+   ],
+   "description": "Posticipo del lunedì che chiude il girone d'andata del campionato Primavera 1: la Fiorentina riceve l'Inter al Viola Park, in diretta su Sportitalia.",
+   "sources": [
+    {
+     "label": "Lega Serie A – calendario ufficiale Primavera 1 2026/27 (date, orari, campi e TV)",
+     "url": "https://www.legaseriea.it/"
+    },
+    {
+     "label": "Inter.it – calendario Inter Primavera 2026/27",
+     "url": "https://www.inter.it/it/notizie/inter-primavera-calendario-2026-27"
     }
    ],
    "result": null
@@ -172,6 +213,10 @@
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    },
+    {
+     "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+     "url": "https://www.legaseriea.it/"
     }
    ],
    "result": null
@@ -209,6 +254,10 @@
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    },
+    {
+     "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+     "url": "https://www.legaseriea.it/"
     }
    ],
    "result": null
@@ -246,6 +295,10 @@
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    },
+    {
+     "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+     "url": "https://www.legaseriea.it/"
     }
    ],
    "result": null
@@ -283,6 +336,10 @@
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    },
+    {
+     "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+     "url": "https://www.legaseriea.it/"
     }
    ],
    "result": null
@@ -324,6 +381,10 @@
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    },
+    {
+     "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+     "url": "https://www.legaseriea.it/"
     }
    ],
    "result": null
@@ -361,6 +422,10 @@
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    },
+    {
+     "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+     "url": "https://www.legaseriea.it/"
     }
    ],
    "result": null
@@ -398,6 +463,10 @@
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    },
+    {
+     "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+     "url": "https://www.legaseriea.it/"
     }
    ],
    "result": null
@@ -439,6 +508,10 @@
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    },
+    {
+     "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+     "url": "https://www.legaseriea.it/"
     }
    ],
    "result": null
@@ -476,6 +549,10 @@
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    },
+    {
+     "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+     "url": "https://www.legaseriea.it/"
     }
    ],
    "result": null
@@ -484,24 +561,35 @@
    "sportId": "calcio",
    "competitionId": "primavera-1",
    "date": "2027-01-17",
-   "time": null,
-   "timeTbd": true,
-   "dateApprox": true,
+   "time": "15:00",
    "title": "Parma Primavera – Fiorentina Primavera",
    "home": "Parma Primavera",
    "away": "Fiorentina Primavera",
    "phase": "20ª giornata",
-   "venue": null,
+   "venue": "Il Noce – Campo A, Noceto",
    "athletes": [],
    "italians": true,
    "italyNational": false,
    "tier": null,
-   "tv": [],
-   "description": "20ª giornata del campionato Primavera 1 per la Fiorentina di categoria; giorno e orario esatti da definire.",
+   "tv": [
+    {
+     "name": "Sportitalia (canale 60)",
+     "free": true
+    }
+   ],
+   "description": "20ª giornata del campionato Primavera 1: la Fiorentina di categoria in trasferta a Noceto contro il Parma, in diretta su Sportitalia.",
    "sources": [
     {
      "label": "Wikipedia – Campionato Primavera 1 2026-2027",
      "url": "https://it.wikipedia.org/wiki/Campionato_Primavera_1_2026-2027"
+    },
+    {
+     "label": "Lega Serie A – calendario ufficiale Primavera 1 2026/27 (date, orari, campi e TV)",
+     "url": "https://www.legaseriea.it/"
+    },
+    {
+     "label": "Juventus.com – C.U. Lega n.78: anticipi e posticipi 20ª e 21ª giornata Primavera 1",
+     "url": "https://www.juventus.com/it/news/articoli/primavera-1-anticipi-e-posticipi-di-20a-e-21a-giornata-dell-under-20"
     }
    ],
    "result": null
@@ -569,6 +657,10 @@
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    },
+    {
+     "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+     "url": "https://www.legaseriea.it/"
     }
    ],
    "result": null
@@ -898,6 +990,10 @@
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    },
+    {
+     "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+     "url": "https://www.legaseriea.it/"
     }
    ],
    "result": null
@@ -935,6 +1031,10 @@
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    },
+    {
+     "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+     "url": "https://www.legaseriea.it/"
     }
    ],
    "result": null
@@ -972,6 +1072,10 @@
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    },
+    {
+     "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+     "url": "https://www.legaseriea.it/"
     }
    ],
    "result": null
@@ -1009,6 +1113,10 @@
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    },
+    {
+     "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+     "url": "https://www.legaseriea.it/"
     }
    ],
    "result": null
@@ -1050,6 +1158,10 @@
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    },
+    {
+     "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+     "url": "https://www.legaseriea.it/"
     }
    ],
    "result": null
@@ -1087,6 +1199,10 @@
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    },
+    {
+     "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+     "url": "https://www.legaseriea.it/"
     }
    ],
    "result": null
@@ -1124,6 +1240,10 @@
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    },
+    {
+     "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+     "url": "https://www.legaseriea.it/"
     }
    ],
    "result": null
@@ -1165,6 +1285,10 @@
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    },
+    {
+     "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+     "url": "https://www.legaseriea.it/"
     }
    ],
    "result": null
@@ -1202,6 +1326,10 @@
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    },
+    {
+     "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+     "url": "https://www.legaseriea.it/"
     }
    ],
    "result": null
@@ -1210,24 +1338,35 @@
    "sportId": "calcio",
    "competitionId": "primavera-1",
    "date": "2027-01-24",
-   "time": null,
-   "timeTbd": true,
-   "dateApprox": true,
+   "time": "11:00",
    "title": "Fiorentina Primavera – Lecce Primavera",
    "home": "Fiorentina Primavera",
    "away": "Lecce Primavera",
    "phase": "21ª giornata",
-   "venue": "Viola Park, Bagno a Ripoli",
+   "venue": "Viola Park (Stadio Curva Fiesole – Rocco B. Commisso), Bagno a Ripoli",
    "athletes": [],
    "italians": true,
    "italyNational": false,
    "tier": null,
-   "tv": [],
-   "description": "21ª giornata del campionato Primavera 1 per la Fiorentina di categoria; giorno e orario esatti da definire.",
+   "tv": [
+    {
+     "name": "Primavera TV (streaming Sportitalia)",
+     "free": true
+    }
+   ],
+   "description": "21ª giornata del campionato Primavera 1: la Fiorentina di categoria riceve il Lecce al Viola Park.",
    "sources": [
     {
      "label": "Wikipedia – Campionato Primavera 1 2026-2027",
      "url": "https://it.wikipedia.org/wiki/Campionato_Primavera_1_2026-2027"
+    },
+    {
+     "label": "Lega Serie A – calendario ufficiale Primavera 1 2026/27 (date, orari, campi e TV)",
+     "url": "https://www.legaseriea.it/"
+    },
+    {
+     "label": "Juventus.com – C.U. Lega n.78: anticipi e posticipi 20ª e 21ª giornata Primavera 1",
+     "url": "https://www.juventus.com/it/news/articoli/primavera-1-anticipi-e-posticipi-di-20a-e-21a-giornata-dell-under-20"
     }
    ],
    "result": null
@@ -1295,6 +1434,10 @@
     {
      "label": "Wikipedia – Serie A 2026-2027 (calendario)",
      "url": "https://it.wikipedia.org/wiki/Serie_A_2026-2027"
+    },
+    {
+     "label": "Lega Serie A – calendario ufficiale 2026/27 (orari e DAZN/Sky)",
+     "url": "https://www.legaseriea.it/"
     }
    ],
    "result": null

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T09:00:00+01:00",
-  "notes": "Periodo 11/01/2027-12/12/2027, sport olimpici estivi 'minori' (programma LA 2028). Orari mai noti a questa distanza: time null + timeTbd. TV non indicate (nessun accordo 2027 verificato). sportId 'multisport' per cerimonie di Giochi Europei e Universiadi. dateApprox=true dove le date provengono da calendari non ufficiali o provvisori: Mondiali pugilato Astana (aprile), Mondiali/Europei pesistica, Mondiali taekwondo Astana, Mondiali tennistavolo Astana, Mondiali pentathlon Budapest, Mondiali artistica Chengdu (fonti discordi 23/28/29 set-6/7/8 ott), Europei salto ostacoli Waregem, Mondiali slalom La Seu, Ryder Cup: si gioca nel 2027 (17-19 settembre, Adare Manor), quindi inclusa. Majors 2027: The Open è a St Andrews (non Carnoustie). LACUNE (dati non trovati o non verificabili, eventi omessi): Mondiali canoa velocità a Szeged (date non pubblicate); Europei lotta (5-11 aprile secondo un calendario, sede ignota); Europei tiro a segno 25/50m e shotgun (sede/date non confermate); CdM pentathlon (Cairo, Kaunas, Pazardzhik, West Hollywood, senza date); skateboard (calendario WST 2027 non pubblicato); Europei di baseball a Regensburg (date non trovate), softball, flag football (Italia argento mondiale 2026, nessun evento 2027 trovato), lacrosse (Mondiali maschili 2027 in Giappone senza date), squash (presente ai Giochi Europei; Mondiali 2027 non trovati); Europei badminton/tennistavolo/taekwondo/pugilato 2027 non trovati (taekwondo, pugilato - qualificazione continentale - e altri si disputano ai Giochi Europei); Piazza di Siena 2027 e Finali di Coppa del Mondo FEI a Göteborg (date non trovate); Giochi Panamericani Lima 2027 (non inclusi, nessun azzurro). Budget di ricerche web esaurito prima di completare baseball/softball, flag football, lacrosse, squash, skateboard: da integrare. AGGIORNAMENTO 26/12/2026: la FIE (dicembre 2026) ha spostato fuori dall'UE diverse gare per consentire la presenza dei russi: CdM fioretto M Parigi → Tbilisi; CdM spada M Heidenheim → Rio de Janeiro (doppia); CdM sciabola Padova → Tbilisi (doppia); GP fioretto Torino → Il Cairo; GP spada Budapest → sede da definire; CdM sciabola Panagyurishte/Budapest → Xi'an (doppia). L'Italia non ha più tappe senior di scherma in casa nel 2027. Aggiunte da calendari ufficiali: CdM sciabola Tashkent e spada Astana (FIE), tutti i Grand Slam/Grand Prix IJF 2027 e l'European Open di Roma, 7 tappe World Climbing Series mancanti, Finale CdM ISSF Daegu ed Europei 10m Granada, Finale CdM arco (sede da definire), Europei canottaggio Bled e CdM III Račice, CdM canoa slalom Praga e Augusta, nuovo Triathlon World Tour (Mondiali élite ora gara secca T50 ad Amburgo 11-12/9; tappe italiane Roma con Mondiali staffetta mista, Cesenatico, Porto Cervo, Forte Village; Finals in Qatar). Lacune residue: CdM canoa slalom di Lee Valley e Pau (date discordanti tra ICF e Paddle UK) e Montgomery; CdM canoa velocità; sedi CdM canottaggio I e II; calendario Premier Padel 2027 (sito FIP non accessibile; il Major di Roma è in y-lacune.json); date Mondiali artistica Chengdu ancora discordanti; Mondiali pugilato Astana date non ufficiali (AllSportDB 12-25/4). Nessun evento di questo file nei giorni 26-29/12/2026.",
+  "generatedAt": "2027-01-02T07:00:00+01:00",
+  "notes": "Periodo 11/01/2027-12/12/2027, sport olimpici estivi 'minori' (programma LA 2028). Orari mai noti a questa distanza: time null + timeTbd. TV non indicate (nessun accordo 2027 verificato). sportId 'multisport' per cerimonie di Giochi Europei e Universiadi. dateApprox=true dove le date provengono da calendari non ufficiali o provvisori: Mondiali pugilato Astana (aprile), Mondiali/Europei pesistica, Mondiali taekwondo Astana, Mondiali tennistavolo Astana, Mondiali pentathlon Budapest, Mondiali artistica Chengdu (fonti discordi 23/28/29 set-6/7/8 ott), Europei salto ostacoli Waregem, Mondiali slalom La Seu, Ryder Cup: si gioca nel 2027 (17-19 settembre, Adare Manor), quindi inclusa. Majors 2027: The Open è a St Andrews (non Carnoustie). LACUNE (dati non trovati o non verificabili, eventi omessi): Mondiali canoa velocità a Szeged (date non pubblicate); Europei lotta (5-11 aprile secondo un calendario, sede ignota); Europei tiro a segno 25/50m e shotgun (sede/date non confermate); CdM pentathlon (Cairo, Kaunas, Pazardzhik, West Hollywood, senza date); skateboard (calendario WST 2027 non pubblicato); Europei di baseball a Regensburg (date non trovate), softball, flag football (Italia argento mondiale 2026, nessun evento 2027 trovato), lacrosse (Mondiali maschili 2027 in Giappone senza date), squash (presente ai Giochi Europei; Mondiali 2027 non trovati); Europei badminton/tennistavolo/taekwondo/pugilato 2027 non trovati (taekwondo, pugilato - qualificazione continentale - e altri si disputano ai Giochi Europei); Piazza di Siena 2027 e Finali di Coppa del Mondo FEI a Göteborg (date non trovate); Giochi Panamericani Lima 2027 (non inclusi, nessun azzurro). Budget di ricerche web esaurito prima di completare baseball/softball, flag football, lacrosse, squash, skateboard: da integrare. AGGIORNAMENTO 26/12/2026: la FIE (dicembre 2026) ha spostato fuori dall'UE diverse gare per consentire la presenza dei russi: CdM fioretto M Parigi → Tbilisi; CdM spada M Heidenheim → Rio de Janeiro (doppia); CdM sciabola Padova → Tbilisi (doppia); GP fioretto Torino → Il Cairo; GP spada Budapest → sede da definire; CdM sciabola Panagyurishte/Budapest → Xi'an (doppia). L'Italia non ha più tappe senior di scherma in casa nel 2027. Aggiunte da calendari ufficiali: CdM sciabola Tashkent e spada Astana (FIE), tutti i Grand Slam/Grand Prix IJF 2027 e l'European Open di Roma, 7 tappe World Climbing Series mancanti, Finale CdM ISSF Daegu ed Europei 10m Granada, Finale CdM arco (sede da definire), Europei canottaggio Bled e CdM III Račice, CdM canoa slalom Praga e Augusta, nuovo Triathlon World Tour (Mondiali élite ora gara secca T50 ad Amburgo 11-12/9; tappe italiane Roma con Mondiali staffetta mista, Cesenatico, Porto Cervo, Forte Village; Finals in Qatar). Lacune residue: CdM canoa slalom di Lee Valley e Pau (date discordanti tra ICF e Paddle UK) e Montgomery; CdM canoa velocità; sedi CdM canottaggio I e II; calendario Premier Padel 2027 (sito FIP non accessibile; il Major di Roma è in y-lacune.json); date Mondiali artistica Chengdu ancora discordanti; Mondiali pugilato Astana date non ufficiali (AllSportDB 12-25/4). Nessun evento di questo file nei giorni 26-29/12/2026. AGGIORNAMENTO 02/01/2027: Mondiali artistica Chengdu ora con date ufficiali FIG (29/9-8/10, tolto dateApprox); aggiunte CdM ritmica Milano (28-30/5, Unipol Forum) e CdM trampolino Riccione (1-3/10), CdM canoa velocità (Duisburg 27-30/5, Komatsu 16-18/9, Tokyo 23-26/9; Mondiali Szeged sono in y-qualifiche-la28), CdM canottaggio Seghedino (18-20/6, date da AllSportDB, dateApprox: la pagina World Rowing non le riporta), World Judo Masters Tashkent (17-19/12), calendario Premier Padel 2027 dalle pagine ufficiali premierpadel.com (finali di ogni torneo, più inizio per Major, Milano P1 e Finals; Major di Roma già in y-lacune.json; Bordeaux e Málaga da calendario giornalistico). Nessuna gara senior di questo file tra il 2 e il 14/1 (prime prove FIE 15-17/1). Lacune residue: Mondiali pugilato Astana ancora senza date ufficiali World Boxing; GP spada 12-14/3 ancora sede da definire (FIE: 'TBD'); canali TV padel 2027 non comunicati; CdM canottaggio: solo Seghedino e Račice in calendario.",
   "newCompetitions": [
     {
       "id": "giochi-europei-2027",
@@ -90,6 +90,18 @@
       "id": "cdm-canoa-slalom",
       "name": "Coppa del Mondo di canoa slalom",
       "sportId": "canoa",
+      "tier": 1
+    },
+    {
+      "id": "cdm-canoa-velocita",
+      "name": "Coppa del Mondo di canoa velocità",
+      "sportId": "canoa",
+      "tier": 1
+    },
+    {
+      "id": "cdm-ginnastica",
+      "name": "Coppa del Mondo di ginnastica",
+      "sportId": "ginnastica",
       "tier": 1
     }
   ],
@@ -400,6 +412,35 @@
       "result": null
     },
     {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-02-21",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier Padel – Abu Dhabi P1: finali",
+      "home": null,
+      "away": null,
+      "phase": "Finali",
+      "venue": "Abu Dhabi (Emirati Arabi Uniti)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Abu Dhabi P1, torneo di categoria P1 del circuito Premier Padel, dal 15 febbraio al 21 febbraio (torneo che apre la stagione 2027, nuova sede del circuito). Giornata delle finali maschile e femminile.",
+      "sources": [
+        {
+          "label": "Premier Padel – Abu Dhabi P1 2027",
+          "url": "https://premierpadel.com/en/tournaments-detail/abu-dhabi-p1-2027"
+        },
+        {
+          "label": "Qatar Tribune – il calendario Premier Padel 2027 (23/12/2026)",
+          "url": "https://www.qatar-tribune.com/article/271023/sports/premier-padel-and-fip-accelerate-the-sports-global-growth-with-landmark-2027-calendar"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "scherma",
       "competitionId": "cdm-scherma",
       "date": "2027-02-26",
@@ -478,6 +519,35 @@
         {
           "label": "ISSF – calendario competizioni (European Championship 10m, Granada 6-13/3/2027)",
           "url": "https://www.issf-sports.org/competitions"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-03-07",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier Padel – Gijón P2: finali",
+      "home": null,
+      "away": null,
+      "phase": "Finali",
+      "venue": "Gijón (Spagna)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Gijón P2, torneo di categoria P2 del circuito Premier Padel, dal 1 marzo al 7 marzo. Giornata delle finali maschile e femminile.",
+      "sources": [
+        {
+          "label": "Premier Padel – Gijón P2 2027",
+          "url": "https://premierpadel.com/en/tournaments-detail/gijn-p2-2027"
+        },
+        {
+          "label": "Qatar Tribune – il calendario Premier Padel 2027 (23/12/2026)",
+          "url": "https://www.qatar-tribune.com/article/271023/sports/premier-padel-and-fip-accelerate-the-sports-global-growth-with-landmark-2027-calendar"
         }
       ],
       "result": null
@@ -621,6 +691,35 @@
       "result": null
     },
     {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-03-21",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier Padel – Cancún P2: finali",
+      "home": null,
+      "away": null,
+      "phase": "Finali",
+      "venue": "Cancún (Messico)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Cancún P2, torneo di categoria P2 del circuito Premier Padel, dal 15 marzo al 21 marzo (prima tappa della trasferta americana). Giornata delle finali maschile e femminile.",
+      "sources": [
+        {
+          "label": "Premier Padel – Cancún P2 2027",
+          "url": "https://premierpadel.com/en/tournaments-detail/cancn-p2-2027"
+        },
+        {
+          "label": "Qatar Tribune – il calendario Premier Padel 2027 (23/12/2026)",
+          "url": "https://www.qatar-tribune.com/article/271023/sports/premier-padel-and-fip-accelerate-the-sports-global-growth-with-landmark-2027-calendar"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "scherma",
       "competitionId": "cdm-scherma",
       "date": "2027-03-25",
@@ -700,6 +799,64 @@
       "result": null
     },
     {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-03-28",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier Padel – Miami P1: finali",
+      "home": null,
+      "away": null,
+      "phase": "Finali",
+      "venue": "Miami (USA)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Miami P1, torneo di categoria P1 del circuito Premier Padel, dal 22 marzo al 28 marzo. Giornata delle finali maschile e femminile.",
+      "sources": [
+        {
+          "label": "Premier Padel – Miami P1 2027",
+          "url": "https://premierpadel.com/en/tournaments-detail/miami-p1-2027"
+        },
+        {
+          "label": "Qatar Tribune – il calendario Premier Padel 2027 (23/12/2026)",
+          "url": "https://www.qatar-tribune.com/article/271023/sports/premier-padel-and-fip-accelerate-the-sports-global-growth-with-landmark-2027-calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-04-05",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier Padel – Qatar Major: al via",
+      "home": null,
+      "away": null,
+      "phase": "Doha",
+      "venue": "Doha (Qatar)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Qatar Major, torneo di categoria Major del circuito Premier Padel, dal 5 aprile al 10 aprile (primo Major della stagione). Tabelloni e orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "Premier Padel – Qatar Major 2027",
+          "url": "https://premierpadel.com/en/tournaments-detail/qatar-major-2027"
+        },
+        {
+          "label": "Qatar Tribune – il calendario Premier Padel 2027 (23/12/2026)",
+          "url": "https://www.qatar-tribune.com/article/271023/sports/premier-padel-and-fip-accelerate-the-sports-global-growth-with-landmark-2027-calendar"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "golf",
       "competitionId": "major-golf",
       "date": "2027-04-08",
@@ -749,6 +906,35 @@
         {
           "label": "Lacrux – calendario World Climbing 2027",
           "url": "https://www.lacrux.com/en/competition/World-Cups--World-Championships--Olympic-qualification%3A-World-Climbing-presents-its-2027-season-calendar./"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-04-10",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier Padel – Qatar Major: finali",
+      "home": null,
+      "away": null,
+      "phase": "Finali",
+      "venue": "Doha (Qatar)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Qatar Major, torneo di categoria Major del circuito Premier Padel, dal 5 aprile al 10 aprile (primo Major della stagione). Giornata delle finali maschile e femminile.",
+      "sources": [
+        {
+          "label": "Premier Padel – Qatar Major 2027",
+          "url": "https://premierpadel.com/en/tournaments-detail/qatar-major-2027"
+        },
+        {
+          "label": "Qatar Tribune – il calendario Premier Padel 2027 (23/12/2026)",
+          "url": "https://www.qatar-tribune.com/article/271023/sports/premier-padel-and-fip-accelerate-the-sports-global-growth-with-landmark-2027-calendar"
         }
       ],
       "result": null
@@ -928,6 +1114,35 @@
       "result": null
     },
     {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-04-17",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier Padel – NewGiza P2: finali",
+      "home": null,
+      "away": null,
+      "phase": "Finali",
+      "venue": "NewGiza (Egitto)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "NewGiza P2, torneo di categoria P2 del circuito Premier Padel, dal 12 aprile al 17 aprile. Giornata delle finali maschile e femminile.",
+      "sources": [
+        {
+          "label": "Premier Padel – NewGiza P2 2027",
+          "url": "https://premierpadel.com/en/tournaments-detail/newgiza-p2-2027"
+        },
+        {
+          "label": "Qatar Tribune – il calendario Premier Padel 2027 (23/12/2026)",
+          "url": "https://www.qatar-tribune.com/article/271023/sports/premier-padel-and-fip-accelerate-the-sports-global-growth-with-landmark-2027-calendar"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "judo",
       "competitionId": "europei-judo",
       "date": "2027-04-18",
@@ -1003,6 +1218,35 @@
         {
           "label": "World Climbing – World Climbing Series Shanghai 2027",
           "url": "https://ifsc.results.info/event/1546"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-04-25",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier Padel – Brussels P2: finali",
+      "home": null,
+      "away": null,
+      "phase": "Finali",
+      "venue": "Bruxelles (Belgio)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Brussels P2, torneo di categoria P2 del circuito Premier Padel, dal 19 aprile al 25 aprile. Giornata delle finali maschile e femminile.",
+      "sources": [
+        {
+          "label": "Premier Padel – Brussels P2 2027",
+          "url": "https://premierpadel.com/en/tournaments-detail/brussels-p2-2027"
+        },
+        {
+          "label": "Qatar Tribune – il calendario Premier Padel 2027 (23/12/2026)",
+          "url": "https://www.qatar-tribune.com/article/271023/sports/premier-padel-and-fip-accelerate-the-sports-global-growth-with-landmark-2027-calendar"
         }
       ],
       "result": null
@@ -1287,6 +1531,35 @@
       "result": null
     },
     {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-05-09",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier Padel – Asunción P2: finali",
+      "home": null,
+      "away": null,
+      "phase": "Finali",
+      "venue": "Asunción (Paraguay)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Asunción P2, torneo di categoria P2 del circuito Premier Padel, dal 3 maggio al 9 maggio. Giornata delle finali maschile e femminile.",
+      "sources": [
+        {
+          "label": "Premier Padel – Asunción P2 2027",
+          "url": "https://premierpadel.com/en/tournaments-detail/asuncion-p2-2027"
+        },
+        {
+          "label": "Qatar Tribune – il calendario Premier Padel 2027 (23/12/2026)",
+          "url": "https://www.qatar-tribune.com/article/271023/sports/premier-padel-and-fip-accelerate-the-sports-global-growth-with-landmark-2027-calendar"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "ginnastica",
       "competitionId": "europei-ginnastica",
       "date": "2027-05-12",
@@ -1382,6 +1655,35 @@
         {
           "label": "European Gymnastics – Europei ritmica Pamplona 2027",
           "url": "https://www.europeangymnastics.com/event/2027-european-championships-rhythmic-gymnastics-pamplona-esp"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-05-16",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier Padel – Buenos Aires P1: finali",
+      "home": null,
+      "away": null,
+      "phase": "Finali",
+      "venue": "Buenos Aires (Argentina)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Buenos Aires P1, torneo di categoria P1 del circuito Premier Padel, dal 10 maggio al 16 maggio. Giornata delle finali maschile e femminile.",
+      "sources": [
+        {
+          "label": "Premier Padel – Buenos Aires P1 2027",
+          "url": "https://premierpadel.com/en/tournaments-detail/buenos-aires-p1-2027"
+        },
+        {
+          "label": "Qatar Tribune – il calendario Premier Padel 2027 (23/12/2026)",
+          "url": "https://www.qatar-tribune.com/article/271023/sports/premier-padel-and-fip-accelerate-the-sports-global-growth-with-landmark-2027-calendar"
         }
       ],
       "result": null
@@ -1610,6 +1912,35 @@
       "result": null
     },
     {
+      "sportId": "canoa",
+      "competitionId": "cdm-canoa-velocita",
+      "date": "2027-05-27",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di canoa velocità – 1ª tappa",
+      "home": null,
+      "away": null,
+      "phase": "Duisburg",
+      "venue": "Duisburg (Germania)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Apre la stagione della Coppa del Mondo di canoa velocità dal 27 al 30 maggio a Duisburg.",
+      "sources": [
+        {
+          "label": "AllSportDB – Canoe Sprint World Cup Duisburg 2027",
+          "url": "https://allsportdb.com/Events/2027-Canoe-Sprint-World-Cup-20253"
+        },
+        {
+          "label": "AllSportDB – Canoe Sprint World Cup 2027",
+          "url": "https://allsportdb.com/Competitions/Canoe-Sprint-World-Cup-371?year=2027"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "arrampicata",
       "competitionId": "cdm-arrampicata",
       "date": "2027-05-28",
@@ -1658,6 +1989,32 @@
         }
       ],
       "result": null
+    },
+    {
+      "sportId": "ginnastica",
+      "competitionId": "cdm-ginnastica",
+      "date": "2027-05-28",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di ginnastica ritmica – Milano",
+      "home": null,
+      "away": null,
+      "phase": "Milano",
+      "venue": "Unipol Forum, Assago (Milano)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa italiana di Coppa del Mondo di ritmica (individuale e squadra) dal 28 al 30 maggio all'Unipol Forum, organizzata dalla Federginnastica e valida per la qualificazione olimpica a Los Angeles 2028.",
+      "sources": [
+        {
+          "label": "World Gymnastics – World Cup 2027 Milano",
+          "url": "https://www.gymnastics.sport/site/events/detail.php?id=18681"
+        }
+      ],
+      "result": null,
+      "laQual": "Tappa di Coppa del Mondo valida per la qualificazione a LA 2028"
     },
     {
       "sportId": "surf",
@@ -2101,6 +2458,36 @@
       "result": null
     },
     {
+      "sportId": "canottaggio",
+      "competitionId": "cdm-canottaggio",
+      "date": "2027-06-18",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di canottaggio – tappa di Seghedino",
+      "home": null,
+      "away": null,
+      "phase": "Seghedino",
+      "venue": "Seghedino (Ungheria)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa di World Rowing Cup a Seghedino, in calendario dal 18 al 20 giugno (date da calendario non ufficiale: la pagina World Rowing dell'evento non le indica ancora). Precede la tappa di Račice di luglio.",
+      "sources": [
+        {
+          "label": "World Rowing – 2027 World Rowing Cup Szeged",
+          "url": "https://worldrowing.com/event/2027-world-rowing-cup-szeged/"
+        },
+        {
+          "label": "AllSportDB – World Rowing Cup 2027 (Seghedino)",
+          "url": "https://allsportdb.com/Events/2027-World-Rowing-Cup-21820"
+        }
+      ],
+      "result": null,
+      "dateApprox": true
+    },
+    {
       "sportId": "golf",
       "competitionId": "major-golf",
       "date": "2027-06-20",
@@ -2125,6 +2512,35 @@
         {
           "label": "PGA Tour – calendario 2027",
           "url": "https://www.pgatour.com/article/news/latest/2026/08/26/pga-tour-announces-2027-schedule-through-tour-championship"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-06-20",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier Padel – Bordeaux P2: finali",
+      "home": null,
+      "away": null,
+      "phase": "Finali",
+      "venue": "Bordeaux (Francia)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Bordeaux P2, torneo di categoria P2 del circuito Premier Padel, dal 14 giugno al 20 giugno. Giornata delle finali maschile e femminile.",
+      "sources": [
+        {
+          "label": "BetBrothers – calendario Premier Padel 2027 (agg. 28/12/2026)",
+          "url": "https://betbrothers.es/noticias/calendario-premier-padel-2027/"
+        },
+        {
+          "label": "Qatar Tribune – il calendario Premier Padel 2027 (23/12/2026)",
+          "url": "https://www.qatar-tribune.com/article/271023/sports/premier-padel-and-fip-accelerate-the-sports-global-growth-with-landmark-2027-calendar"
         }
       ],
       "result": null
@@ -2314,6 +2730,35 @@
       "result": null
     },
     {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-07-04",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier Padel – Valladolid P2: finali",
+      "home": null,
+      "away": null,
+      "phase": "Finali",
+      "venue": "Valladolid (Spagna)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Valladolid P2, torneo di categoria P2 del circuito Premier Padel, dal 28 giugno al 4 luglio. Giornata delle finali maschile e femminile.",
+      "sources": [
+        {
+          "label": "Premier Padel – Valladolid P2 2027",
+          "url": "https://premierpadel.com/en/tournaments-detail/valladolid-p2-2027"
+        },
+        {
+          "label": "Qatar Tribune – il calendario Premier Padel 2027 (23/12/2026)",
+          "url": "https://www.qatar-tribune.com/article/271023/sports/premier-padel-and-fip-accelerate-the-sports-global-growth-with-landmark-2027-calendar"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "tiro-con-l-arco",
       "competitionId": "cdm-tiro-con-l-arco",
       "date": "2027-07-06",
@@ -2410,7 +2855,7 @@
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Terza prova della World Rowing Cup dal 9 all'11 luglio, la prima mai ospitata da Račice. Le sedi delle prime due tappe (12-13 e 26-27 giugno) non sono ancora confermate.",
+      "description": "Terza prova della World Rowing Cup dal 9 all'11 luglio, la prima mai ospitata da Račice. Prima, dal 18 al 20 giugno, c'è la tappa di Seghedino (Ungheria).",
       "sources": [
         {
           "label": "World Rowing – Coppa del Mondo III a Račice nel 2027",
@@ -2622,6 +3067,35 @@
       "result": null
     },
     {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-07-18",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier Padel – Valencia P1: finali",
+      "home": null,
+      "away": null,
+      "phase": "Finali",
+      "venue": "Valencia (Spagna)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Valencia P1, torneo di categoria P1 del circuito Premier Padel, dal 12 luglio al 18 luglio. Giornata delle finali maschile e femminile.",
+      "sources": [
+        {
+          "label": "Premier Padel – Valencia P1 2027",
+          "url": "https://premierpadel.com/en/tournaments-detail/valencia-p1-2027"
+        },
+        {
+          "label": "Qatar Tribune – il calendario Premier Padel 2027 (23/12/2026)",
+          "url": "https://www.qatar-tribune.com/article/271023/sports/premier-padel-and-fip-accelerate-the-sports-global-growth-with-landmark-2027-calendar"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "scherma",
       "competitionId": "mondiali-scherma",
       "date": "2027-07-20",
@@ -2740,6 +3214,35 @@
       ],
       "result": null,
       "laQual": "Punti per il ranking olimpico BWF (finestra dal 3 maggio 2027)"
+    },
+    {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-07-25",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier Padel – Munich P2: finali",
+      "home": null,
+      "away": null,
+      "phase": "Finali",
+      "venue": "SAP Garden, Monaco di Baviera (Germania)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Munich P2, torneo di categoria P2 del circuito Premier Padel, dal 19 luglio al 25 luglio (primo torneo Premier Padel in Germania). Giornata delle finali maschile e femminile.",
+      "sources": [
+        {
+          "label": "Premier Padel – Munich P2 2027",
+          "url": "https://premierpadel.com/en/tournaments-detail/munich-p2-2027"
+        },
+        {
+          "label": "Qatar Tribune – il calendario Premier Padel 2027 (23/12/2026)",
+          "url": "https://www.qatar-tribune.com/article/271023/sports/premier-padel-and-fip-accelerate-the-sports-global-growth-with-landmark-2027-calendar"
+        }
+      ],
+      "result": null
     },
     {
       "sportId": "scherma",
@@ -2885,6 +3388,35 @@
       ],
       "result": null,
       "laQual": "Classi doppie: assegna 32 posti barca per LA 2028 alle nazioni"
+    },
+    {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-08-08",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier Padel – London P1: finali",
+      "home": null,
+      "away": null,
+      "phase": "Finali",
+      "venue": "Londra (Regno Unito)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "London P1, torneo di categoria P1 del circuito Premier Padel, dal 2 agosto al 8 agosto. Giornata delle finali maschile e femminile.",
+      "sources": [
+        {
+          "label": "Premier Padel – London P1 2027",
+          "url": "https://premierpadel.com/en/tournaments-detail/london-p1-2027"
+        },
+        {
+          "label": "Qatar Tribune – il calendario Premier Padel 2027 (23/12/2026)",
+          "url": "https://www.qatar-tribune.com/article/271023/sports/premier-padel-and-fip-accelerate-the-sports-global-growth-with-landmark-2027-calendar"
+        }
+      ],
+      "result": null
     },
     {
       "sportId": "multisport",
@@ -3177,6 +3709,64 @@
       "result": null
     },
     {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-09-05",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier Padel – Madrid P1: finali",
+      "home": null,
+      "away": null,
+      "phase": "Finali",
+      "venue": "Madrid (Spagna)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Madrid P1, torneo di categoria P1 del circuito Premier Padel, dal 30 agosto al 5 settembre. Giornata delle finali maschile e femminile.",
+      "sources": [
+        {
+          "label": "Premier Padel – Madrid P1 2027",
+          "url": "https://premierpadel.com/en/tournaments-detail/madrid-p1-2027"
+        },
+        {
+          "label": "Qatar Tribune – il calendario Premier Padel 2027 (23/12/2026)",
+          "url": "https://www.qatar-tribune.com/article/271023/sports/premier-padel-and-fip-accelerate-the-sports-global-growth-with-landmark-2027-calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-09-06",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier Padel – Paris Major: al via",
+      "home": null,
+      "away": null,
+      "phase": "Parigi",
+      "venue": "Parigi (Francia)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Paris Major, torneo di categoria Major del circuito Premier Padel, dal 6 settembre al 12 settembre. Tabelloni e orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "Premier Padel – Paris Major 2027",
+          "url": "https://premierpadel.com/en/tournaments-detail/paris-major-2027"
+        },
+        {
+          "label": "Qatar Tribune – il calendario Premier Padel 2027 (23/12/2026)",
+          "url": "https://www.qatar-tribune.com/article/271023/sports/premier-padel-and-fip-accelerate-the-sports-global-growth-with-landmark-2027-calendar"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "arrampicata",
       "competitionId": "cdm-arrampicata",
       "date": "2027-09-07",
@@ -3317,6 +3907,35 @@
       "result": null
     },
     {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-09-12",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier Padel – Paris Major: finali",
+      "home": null,
+      "away": null,
+      "phase": "Finali",
+      "venue": "Parigi (Francia)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Paris Major, torneo di categoria Major del circuito Premier Padel, dal 6 settembre al 12 settembre. Giornata delle finali maschile e femminile.",
+      "sources": [
+        {
+          "label": "Premier Padel – Paris Major 2027",
+          "url": "https://premierpadel.com/en/tournaments-detail/paris-major-2027"
+        },
+        {
+          "label": "Qatar Tribune – il calendario Premier Padel 2027 (23/12/2026)",
+          "url": "https://www.qatar-tribune.com/article/271023/sports/premier-padel-and-fip-accelerate-the-sports-global-growth-with-landmark-2027-calendar"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "equitazione",
       "competitionId": "europei-equitazione",
       "date": "2027-09-15",
@@ -3371,6 +3990,31 @@
       ],
       "result": null,
       "laQual": "Prime 12 individualiste all-around e 4 squadre conquistano posti per LA 2028"
+    },
+    {
+      "sportId": "canoa",
+      "competitionId": "cdm-canoa-velocita",
+      "date": "2027-09-16",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di canoa velocità – tappa di Komatsu",
+      "home": null,
+      "away": null,
+      "phase": "Komatsu",
+      "venue": "Komatsu (Giappone)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa di Coppa del Mondo di canoa velocità dal 16 al 18 settembre a Komatsu, prima della doppia trasferta giapponese che si chiude a Tokyo.",
+      "sources": [
+        {
+          "label": "AllSportDB – Canoe Sprint World Cup 2027",
+          "url": "https://allsportdb.com/Competitions/Canoe-Sprint-World-Cup-371?year=2027"
+        }
+      ],
+      "result": null
     },
     {
       "sportId": "golf",
@@ -3607,6 +4251,31 @@
       "laQual": "Assegna 3 posti a LA 2028 per gara: fossa e skeet, uomini e donne"
     },
     {
+      "sportId": "canoa",
+      "competitionId": "cdm-canoa-velocita",
+      "date": "2027-09-23",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di canoa velocità – tappa di Tokyo",
+      "home": null,
+      "away": null,
+      "phase": "Tokyo",
+      "venue": "Tokyo (Giappone)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa di Coppa del Mondo di canoa velocità dal 23 al 26 settembre a Tokyo, ultima in calendario dopo Komatsu.",
+      "sources": [
+        {
+          "label": "AllSportDB – Canoe Sprint World Cup 2027",
+          "url": "https://allsportdb.com/Competitions/Canoe-Sprint-World-Cup-371?year=2027"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "arrampicata",
       "competitionId": "cdm-arrampicata",
       "date": "2027-09-24",
@@ -3627,6 +4296,35 @@
         {
           "label": "Lacrux – calendario World Climbing 2027",
           "url": "https://www.lacrux.com/en/competition/World-Cups--World-Championships--Olympic-qualification%3A-World-Climbing-presents-its-2027-season-calendar./"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-09-26",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier Padel – Málaga P1: finali",
+      "home": null,
+      "away": null,
+      "phase": "Finali",
+      "venue": "Málaga (Spagna)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Málaga P1, torneo di categoria P1 del circuito Premier Padel, dal 20 settembre al 26 settembre. Giornata delle finali maschile e femminile.",
+      "sources": [
+        {
+          "label": "BetBrothers – calendario Premier Padel 2027 (agg. 28/12/2026)",
+          "url": "https://betbrothers.es/noticias/calendario-premier-padel-2027/"
+        },
+        {
+          "label": "Qatar Tribune – il calendario Premier Padel 2027 (23/12/2026)",
+          "url": "https://www.qatar-tribune.com/article/271023/sports/premier-padel-and-fip-accelerate-the-sports-global-growth-with-landmark-2027-calendar"
         }
       ],
       "result": null
@@ -3660,22 +4358,25 @@
     {
       "sportId": "ginnastica",
       "competitionId": "mondiali-ginnastica",
-      "date": "2027-09-28",
+      "date": "2027-09-29",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
       "title": "Mondiali di ginnastica artistica – inizio",
       "home": null,
       "away": null,
       "phase": "Chengdu",
-      "venue": "Chengdu (Cina)",
+      "venue": "Dong'an Lake Multi-purpose Pavilion, Chengdu (Cina)",
       "athletes": [],
       "italians": true,
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Iniziano i 55i Mondiali di artistica a Chengdu. Le fonti riportano date leggermente diverse (28 settembre-6 ottobre secondo Xinhua/Chengdu; il calendario FIG indica fine settembre-inizio ottobre).",
+      "description": "Iniziano i 55i Mondiali di ginnastica artistica maschile e femminile, dal 29 settembre all'8 ottobre al Dong'an Lake Multi-purpose Pavilion di Chengdu (date ufficiali del calendario della federazione internazionale).",
       "sources": [
+        {
+          "label": "World Gymnastics – 55th Artistic Gymnastics World Championships Chengdu",
+          "url": "https://www.gymnastics.sport/site/events/detail.php?id=17648"
+        },
         {
           "label": "GoChengdu – Mondiali di artistica 2027",
           "url": "https://www.gochengdu.cn/article/news/4243"
@@ -3716,6 +4417,32 @@
         }
       ],
       "result": null
+    },
+    {
+      "sportId": "ginnastica",
+      "competitionId": "cdm-ginnastica",
+      "date": "2027-10-01",
+      "time": null,
+      "timeTbd": true,
+      "title": "Coppa del Mondo di trampolino elastico – Riccione",
+      "home": null,
+      "away": null,
+      "phase": "Riccione",
+      "venue": "Riccione",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Tappa italiana di Coppa del Mondo di trampolino elastico e tumbling dal 1° al 3 ottobre a Riccione, valida per la qualificazione olimpica a Los Angeles 2028.",
+      "sources": [
+        {
+          "label": "World Gymnastics – Trampoline & Tumbling World Cup Riccione 2027",
+          "url": "https://www.gymnastics.sport/site/events/detail.php?id=18671"
+        }
+      ],
+      "result": null,
+      "laQual": "Tappa di Coppa del Mondo valida per la qualificazione a LA 2028"
     },
     {
       "sportId": "cricket",
@@ -3769,6 +4496,64 @@
       "laQual": "Assegna 3 posti a LA 2028 per gara: fossa e skeet, uomini e donne"
     },
     {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-10-03",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier Padel – Rotterdam P2: finali",
+      "home": null,
+      "away": null,
+      "phase": "Finali",
+      "venue": "Rotterdam (Paesi Bassi)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Rotterdam P2, torneo di categoria P2 del circuito Premier Padel, dal 27 settembre al 3 ottobre. Giornata delle finali maschile e femminile.",
+      "sources": [
+        {
+          "label": "Premier Padel – Rotterdam P2 2027",
+          "url": "https://premierpadel.com/en/tournaments-detail/rotterdam-p2-2027"
+        },
+        {
+          "label": "Qatar Tribune – il calendario Premier Padel 2027 (23/12/2026)",
+          "url": "https://www.qatar-tribune.com/article/271023/sports/premier-padel-and-fip-accelerate-the-sports-global-growth-with-landmark-2027-calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-10-04",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier Padel – Milano P1: al via",
+      "home": null,
+      "away": null,
+      "phase": "Milano",
+      "venue": "Milano",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Milano P1, torneo di categoria P1 del circuito Premier Padel, dal 4 ottobre al 10 ottobre (tappa italiana del circuito). Tabelloni e orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "Premier Padel – Milano P1 2027",
+          "url": "https://premierpadel.com/en/tournaments-detail/milano-p1-2027"
+        },
+        {
+          "label": "Qatar Tribune – il calendario Premier Padel 2027 (23/12/2026)",
+          "url": "https://www.qatar-tribune.com/article/271023/sports/premier-padel-and-fip-accelerate-the-sports-global-growth-with-landmark-2027-calendar"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "tiro-a-segno",
       "competitionId": "cdm-tiro-a-segno",
       "date": "2027-10-05",
@@ -3797,22 +4582,25 @@
     {
       "sportId": "ginnastica",
       "competitionId": "mondiali-ginnastica",
-      "date": "2027-10-06",
+      "date": "2027-10-08",
       "time": null,
       "timeTbd": true,
-      "dateApprox": true,
       "title": "Mondiali di ginnastica artistica – ultima giornata",
       "home": null,
       "away": null,
       "phase": "Chengdu",
-      "venue": "Chengdu (Cina)",
+      "venue": "Dong'an Lake Multi-purpose Pavilion, Chengdu (Cina)",
       "athletes": [],
       "italians": true,
       "italyNational": false,
       "tier": null,
       "tv": [],
-      "description": "Ultima giornata dei Mondiali di artistica di Chengdu (data da confermare in via definitiva dalla FIG).",
+      "description": "Ultima giornata dei Mondiali di ginnastica artistica di Chengdu (29 settembre-8 ottobre), con le ultime finali di specialità.",
       "sources": [
+        {
+          "label": "World Gymnastics – 55th Artistic Gymnastics World Championships Chengdu",
+          "url": "https://www.gymnastics.sport/site/events/detail.php?id=17648"
+        },
         {
           "label": "GoChengdu – Mondiali di artistica 2027",
           "url": "https://www.gochengdu.cn/article/news/4243"
@@ -3846,6 +4634,35 @@
         {
           "label": "World Triathlon – calendario Triathlon World Tour 2027 (23/12/2026)",
           "url": "https://triathlon.org/news/triathlon-world-tour-announces-single-day-t50-world-championship-record-t50-prize-fund--new-triathlon-world-tour-finals"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-10-10",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier Padel – Milano P1: finali",
+      "home": null,
+      "away": null,
+      "phase": "Finali",
+      "venue": "Milano",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Milano P1, torneo di categoria P1 del circuito Premier Padel, dal 4 ottobre al 10 ottobre (tappa italiana del circuito). Giornata delle finali maschile e femminile.",
+      "sources": [
+        {
+          "label": "Premier Padel – Milano P1 2027",
+          "url": "https://premierpadel.com/en/tournaments-detail/milano-p1-2027"
+        },
+        {
+          "label": "Qatar Tribune – il calendario Premier Padel 2027 (23/12/2026)",
+          "url": "https://www.qatar-tribune.com/article/271023/sports/premier-padel-and-fip-accelerate-the-sports-global-growth-with-landmark-2027-calendar"
         }
       ],
       "result": null
@@ -3933,6 +4750,35 @@
       ],
       "result": null,
       "laQual": "Assegna 3 posti a LA 2028 per ogni gara olimpica di carabina e pistola"
+    },
+    {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-10-31",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier Padel – Durban P1: finali",
+      "home": null,
+      "away": null,
+      "phase": "Finali",
+      "venue": "Durban (Sudafrica)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Durban P1, torneo di categoria P1 del circuito Premier Padel, dal 25 ottobre al 31 ottobre (nuova sede del circuito). Giornata delle finali maschile e femminile.",
+      "sources": [
+        {
+          "label": "Premier Padel – Durban P1 2027",
+          "url": "https://premierpadel.com/en/tournaments-detail/durban-p1-2027"
+        },
+        {
+          "label": "Qatar Tribune – il calendario Premier Padel 2027 (23/12/2026)",
+          "url": "https://www.qatar-tribune.com/article/271023/sports/premier-padel-and-fip-accelerate-the-sports-global-growth-with-landmark-2027-calendar"
+        }
+      ],
+      "result": null
     },
     {
       "sportId": "judo",
@@ -4069,6 +4915,35 @@
       "result": null
     },
     {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-11-14",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier Padel – Dubai P1: finali",
+      "home": null,
+      "away": null,
+      "phase": "Finali",
+      "venue": "Dubai (Emirati Arabi Uniti)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Dubai P1, torneo di categoria P1 del circuito Premier Padel, dal 8 novembre al 14 novembre. Giornata delle finali maschile e femminile.",
+      "sources": [
+        {
+          "label": "Premier Padel – Dubai P1 2027",
+          "url": "https://premierpadel.com/en/tournaments-detail/dubai-p1-2027"
+        },
+        {
+          "label": "Qatar Tribune – il calendario Premier Padel 2027 (23/12/2026)",
+          "url": "https://www.qatar-tribune.com/article/271023/sports/premier-padel-and-fip-accelerate-the-sports-global-growth-with-landmark-2027-calendar"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "cricket",
       "competitionId": "mondiali-cricket",
       "date": "2027-11-21",
@@ -4089,6 +4964,35 @@
         {
           "label": "Wikipedia – 2027 Cricket World Cup",
           "url": "https://en.wikipedia.org/wiki/2027_Cricket_World_Cup"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-11-22",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier Padel – Mexico Major: al via",
+      "home": null,
+      "away": null,
+      "phase": "Messico",
+      "venue": "Messico (città da definire)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Mexico Major, torneo di categoria Major del circuito Premier Padel, dal 22 novembre al 28 novembre (ultimo Major, chiude la stagione regolare). Tabelloni e orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "Premier Padel – Mexico Major 2027",
+          "url": "https://premierpadel.com/en/tournaments-detail/mexico-major-2027"
+        },
+        {
+          "label": "Qatar Tribune – il calendario Premier Padel 2027 (23/12/2026)",
+          "url": "https://www.qatar-tribune.com/article/271023/sports/premier-padel-and-fip-accelerate-the-sports-global-growth-with-landmark-2027-calendar"
         }
       ],
       "result": null
@@ -4119,6 +5023,35 @@
       "result": null
     },
     {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-11-28",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier Padel – Mexico Major: finali",
+      "home": null,
+      "away": null,
+      "phase": "Finali",
+      "venue": "Messico (città da definire)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Mexico Major, torneo di categoria Major del circuito Premier Padel, dal 22 novembre al 28 novembre (ultimo Major, chiude la stagione regolare). Giornata delle finali maschile e femminile.",
+      "sources": [
+        {
+          "label": "Premier Padel – Mexico Major 2027",
+          "url": "https://premierpadel.com/en/tournaments-detail/mexico-major-2027"
+        },
+        {
+          "label": "Qatar Tribune – il calendario Premier Padel 2027 (23/12/2026)",
+          "url": "https://www.qatar-tribune.com/article/271023/sports/premier-padel-and-fip-accelerate-the-sports-global-growth-with-landmark-2027-calendar"
+        }
+      ],
+      "result": null
+    },
+    {
       "sportId": "judo",
       "competitionId": "ijf-world-tour",
       "date": "2027-12-04",
@@ -4143,6 +5076,89 @@
         {
           "label": "IJF – calendario 2027",
           "url": "https://ijf.org/events?year=2027"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-12-06",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier Padel Finals: al via",
+      "home": null,
+      "away": null,
+      "phase": "Barcellona",
+      "venue": "Barcellona (Spagna)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Premier Padel Finals dal 6 dicembre al 12 dicembre (torneo conclusivo della stagione). Tabelloni e orari non ancora pubblicati.",
+      "sources": [
+        {
+          "label": "Premier Padel – Premier Padel Finals 2027",
+          "url": "https://premierpadel.com/en/tournaments-detail/premier-padel-finals-2027"
+        },
+        {
+          "label": "Qatar Tribune – il calendario Premier Padel 2027 (23/12/2026)",
+          "url": "https://www.qatar-tribune.com/article/271023/sports/premier-padel-and-fip-accelerate-the-sports-global-growth-with-landmark-2027-calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "padel",
+      "competitionId": "premier-padel",
+      "date": "2027-12-12",
+      "time": null,
+      "timeTbd": true,
+      "title": "Premier Padel Finals: finali",
+      "home": null,
+      "away": null,
+      "phase": "Finali",
+      "venue": "Barcellona (Spagna)",
+      "athletes": [],
+      "italians": false,
+      "italyNational": false,
+      "tier": 2,
+      "tv": [],
+      "description": "Premier Padel Finals dal 6 dicembre al 12 dicembre (torneo conclusivo della stagione). Giornata delle finali maschile e femminile.",
+      "sources": [
+        {
+          "label": "Premier Padel – Premier Padel Finals 2027",
+          "url": "https://premierpadel.com/en/tournaments-detail/premier-padel-finals-2027"
+        },
+        {
+          "label": "Qatar Tribune – il calendario Premier Padel 2027 (23/12/2026)",
+          "url": "https://www.qatar-tribune.com/article/271023/sports/premier-padel-and-fip-accelerate-the-sports-global-growth-with-landmark-2027-calendar"
+        }
+      ],
+      "result": null
+    },
+    {
+      "sportId": "judo",
+      "competitionId": "ijf-world-tour",
+      "date": "2027-12-17",
+      "time": null,
+      "timeTbd": true,
+      "title": "World Judo Masters",
+      "home": null,
+      "away": null,
+      "phase": "Tashkent",
+      "venue": "Tashkent (Uzbekistan)",
+      "athletes": [],
+      "italians": true,
+      "italyNational": false,
+      "tier": null,
+      "tv": [],
+      "description": "Il Masters di fine anno, riservato ai migliori judoka del ranking mondiale per ogni categoria, chiude la stagione IJF dal 17 al 19 dicembre a Tashkent.",
+      "sources": [
+        {
+          "label": "OA Sport – calendario judo 2027",
+          "url": "https://www.oasport.it/2026/12/calendario-judo-tutti-gli-eventi-del-2027-mondiali-europei-ed-una-pioggia-di-grand-slam/"
         }
       ],
       "result": null

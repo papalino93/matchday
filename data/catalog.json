@@ -175,6 +175,30 @@
    "tier": 1
   },
   {
+   "id": "cdm-giovanile-scherma",
+   "name": "Coppa del Mondo Under 20 di scherma",
+   "sportId": "scherma",
+   "tier": 1
+  },
+  {
+   "id": "europei-giovanili-judo",
+   "name": "Europei giovanili di judo",
+   "sportId": "judo",
+   "tier": 1
+  },
+  {
+   "id": "mondiali-giovanili-judo",
+   "name": "Mondiali giovanili di judo",
+   "sportId": "judo",
+   "tier": 1
+  },
+  {
+   "id": "mondiali-juniores-ginnastica",
+   "name": "Mondiali juniores di ginnastica",
+   "sportId": "ginnastica",
+   "tier": 1
+  },
+  {
    "id": "cdm-salto",
    "name": "Coppa del Mondo di salto con gli sci",
    "sportId": "salto",
@@ -244,6 +268,30 @@
    "id": "maratone-major",
    "name": "Maratone major",
    "sportId": "atletica",
+   "tier": 1
+  },
+  {
+   "id": "world-indoor-tour",
+   "name": "World Athletics Indoor Tour",
+   "sportId": "atletica",
+   "tier": 1
+  },
+  {
+   "id": "cdm-tuffi",
+   "name": "Coppa del Mondo di tuffi",
+   "sportId": "tuffi",
+   "tier": 1
+  },
+  {
+   "id": "campionati-italiani-nuoto",
+   "name": "Campionati italiani assoluti di nuoto",
+   "sportId": "nuoto",
+   "tier": 1
+  },
+  {
+   "id": "cdm-nuoto",
+   "name": "Coppa del Mondo di nuoto (vasca e acque libere)",
+   "sportId": "nuoto",
    "tier": 1
   },
   {
@@ -384,6 +432,18 @@
    "id": "cdm-canoa-slalom",
    "name": "Coppa del Mondo di canoa slalom",
    "sportId": "canoa",
+   "tier": 1
+  },
+  {
+   "id": "cdm-canoa-velocita",
+   "name": "Coppa del Mondo di canoa velocità",
+   "sportId": "canoa",
+   "tier": 1
+  },
+  {
+   "id": "cdm-ginnastica",
+   "name": "Coppa del Mondo di ginnastica",
+   "sportId": "ginnastica",
    "tier": 1
   },
   {
@@ -2824,6 +2884,17 @@
    "color": "#472624"
   },
   {
+   "id": "belgio-tennis",
+   "kind": "team",
+   "name": "Belgio",
+   "sportId": "tennis",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "BEL",
+   "color": "#3A3A3A"
+  },
+  {
    "id": "aston-villa",
    "kind": "team",
    "name": "Aston Villa",
@@ -3009,6 +3080,50 @@
    "italyNational": false,
    "short": "CRY",
    "color": "#007A3D"
+  },
+  {
+   "id": "italia-pallanuoto-pallanuoto",
+   "kind": "team",
+   "name": "Italia",
+   "sportId": "pallanuoto",
+   "category": "maschile",
+   "italian": true,
+   "italyNational": true,
+   "short": "ITA",
+   "color": "#472624"
+  },
+  {
+   "id": "stati-uniti-pallanuoto",
+   "kind": "team",
+   "name": "Stati Uniti",
+   "sportId": "pallanuoto",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "STA",
+   "color": "#007A3D"
+  },
+  {
+   "id": "grecia-pallanuoto",
+   "kind": "team",
+   "name": "Grecia",
+   "sportId": "pallanuoto",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "GRE",
+   "color": "#1A4233"
+  },
+  {
+   "id": "serbia-pallanuoto",
+   "kind": "team",
+   "name": "Serbia",
+   "sportId": "pallanuoto",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "SER",
+   "color": "#472624"
   },
   {
    "id": "ratiopharm-ulm-basket",
@@ -3691,6 +3806,61 @@
    "italyNational": false,
    "short": "GEO",
    "color": "#472624"
+  },
+  {
+   "id": "germania-pallamano",
+   "kind": "team",
+   "name": "Germania",
+   "sportId": "pallamano",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "GER",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "slovacchia-pallamano",
+   "kind": "team",
+   "name": "Slovacchia",
+   "sportId": "pallamano",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "SLO",
+   "color": "#AD9665"
+  },
+  {
+   "id": "belgio-pallamano",
+   "kind": "team",
+   "name": "Belgio",
+   "sportId": "pallamano",
+   "category": "maschile",
+   "italian": false,
+   "italyNational": false,
+   "short": "BEL",
+   "color": "#2B3E5E"
+  },
+  {
+   "id": "romania-femminile-pallamano",
+   "kind": "team",
+   "name": "Romania femminile",
+   "sportId": "pallamano",
+   "category": "femminile",
+   "italian": false,
+   "italyNational": false,
+   "short": "ROM",
+   "color": "#472624"
+  },
+  {
+   "id": "italia-femminile-pallamano",
+   "kind": "team",
+   "name": "Italia femminile",
+   "sportId": "pallamano",
+   "category": "femminile",
+   "italian": true,
+   "italyNational": true,
+   "short": "ITA",
+   "color": "#AD9665"
   }
  ],
  "athletes": [
@@ -4080,6 +4250,90 @@
    "italian": true
   },
   {
+   "id": "elia-barp",
+   "kind": "athlete",
+   "name": "Elia Barp",
+   "sportId": "sci-fondo",
+   "italian": true
+  },
+  {
+   "id": "davide-graz",
+   "kind": "athlete",
+   "name": "Davide Graz",
+   "sportId": "sci-fondo",
+   "italian": true
+  },
+  {
+   "id": "simone-mocellini",
+   "kind": "athlete",
+   "name": "Simone Mocellini",
+   "sportId": "sci-fondo",
+   "italian": true
+  },
+  {
+   "id": "iris-de-martin-pinter",
+   "kind": "athlete",
+   "name": "Iris De Martin Pinter",
+   "sportId": "sci-fondo",
+   "italian": true
+  },
+  {
+   "id": "caterina-ganz",
+   "kind": "athlete",
+   "name": "Caterina Ganz",
+   "sportId": "sci-fondo",
+   "italian": true
+  },
+  {
+   "id": "federica-cassol",
+   "kind": "athlete",
+   "name": "Federica Cassol",
+   "sportId": "sci-fondo",
+   "italian": true
+  },
+  {
+   "id": "nicola-romanin",
+   "kind": "athlete",
+   "name": "Nicola Romanin",
+   "sportId": "biathlon",
+   "italian": true
+  },
+  {
+   "id": "elia-zeni",
+   "kind": "athlete",
+   "name": "Elia Zeni",
+   "sportId": "biathlon",
+   "italian": true
+  },
+  {
+   "id": "christoph-pircher",
+   "kind": "athlete",
+   "name": "Christoph Pircher",
+   "sportId": "biathlon",
+   "italian": true
+  },
+  {
+   "id": "hannah-auchentaller",
+   "kind": "athlete",
+   "name": "Hannah Auchentaller",
+   "sportId": "biathlon",
+   "italian": true
+  },
+  {
+   "id": "samuela-comola",
+   "kind": "athlete",
+   "name": "Samuela Comola",
+   "sportId": "biathlon",
+   "italian": true
+  },
+  {
+   "id": "martina-trabucchi",
+   "kind": "athlete",
+   "name": "Martina Trabucchi",
+   "sportId": "biathlon",
+   "italian": true
+  },
+  {
    "id": "michela-moioli",
    "kind": "athlete",
    "name": "Michela Moioli",
@@ -4350,6 +4604,41 @@
    "kind": "athlete",
    "name": "Christof Innerhofer",
    "sportId": "sci-alpino",
+   "italian": true
+  },
+  {
+   "id": "giovanni-borsotti",
+   "kind": "athlete",
+   "name": "Giovanni Borsotti",
+   "sportId": "sci-alpino",
+   "italian": true
+  },
+  {
+   "id": "luca-de-aliprandini",
+   "kind": "athlete",
+   "name": "Luca De Aliprandini",
+   "sportId": "sci-alpino",
+   "italian": true
+  },
+  {
+   "id": "dariya-derkach",
+   "kind": "athlete",
+   "name": "Dariya Derkach",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "kelly-doualla",
+   "kind": "athlete",
+   "name": "Kelly Doualla",
+   "sportId": "atletica",
+   "italian": true
+  },
+  {
+   "id": "luciano-darderi",
+   "kind": "athlete",
+   "name": "Luciano Darderi",
+   "sportId": "tennis",
    "italian": true
   },
   {
